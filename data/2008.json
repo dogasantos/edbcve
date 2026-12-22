@@ -4667,7 +4667,7 @@
       "exploits": [
         {
           "edb_id": "4919",
-          "description": "Blog:CMS 4.2.1b - Multiple SQL Injections (SQLi) / Multiple Reflected Cross-Site Scripting (XSS)",
+          "description": "BLOG:CMS 4.2.1b - Multiple SQL Injections (SQLi) / Multiple Reflected Cross-Site Scripting (XSS)",
           "date": "2008-01-16",
           "date_added": "2008-01-15",
           "date_updated": "2016-11-09",
@@ -4700,7 +4700,7 @@
       "exploits": [
         {
           "edb_id": "4919",
-          "description": "Blog:CMS 4.2.1b - Multiple SQL Injections (SQLi) / Multiple Reflected Cross-Site Scripting (XSS)",
+          "description": "BLOG:CMS 4.2.1b - Multiple SQL Injections (SQLi) / Multiple Reflected Cross-Site Scripting (XSS)",
           "date": "2008-01-16",
           "date_added": "2008-01-15",
           "date_updated": "2016-11-09",

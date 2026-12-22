@@ -39003,7 +39003,7 @@
       "exploits": [
         {
           "edb_id": "15743",
-          "description": "Blog:CMS 4.2.1e - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
+          "description": "BLOG:CMS 4.2.1e - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
           "date": "2010-12-15",
           "date_added": "2010-12-15",
           "date_updated": "2010-12-15",
@@ -39034,7 +39034,7 @@
       "exploits": [
         {
           "edb_id": "15743",
-          "description": "Blog:CMS 4.2.1e - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
+          "description": "BLOG:CMS 4.2.1e - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
           "date": "2010-12-15",
           "date_added": "2010-12-15",
           "date_updated": "2010-12-15",
