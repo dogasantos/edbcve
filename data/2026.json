@@ -1,0 +1,3876 @@
+{
+  "year": 2026,
+  "total_cves": 136,
+  "cves": {
+    "CVE-2026-0740": {
+      "cve_id": "CVE-2026-0740",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52560",
+          "description": "Ninja Forms Uploads - Unauthenticated PHP File Upload",
+          "date": "2026-05-13",
+          "date_added": "2026-05-13",
+          "date_updated": "2026-05-13",
+          "author": "selim.lanouar",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52560.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52560"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-0770": {
+      "cve_id": "CVE-2026-0770",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52597",
+          "description": "Langflow 1.3.0 - Remote Code Execution (RCE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-12-15",
+          "author": "Diamorphine",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZDI-26-036"
+          ],
+          "file": "exploits/multiple/webapps/52597.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52597"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-0926": {
+      "cve_id": "CVE-2026-0926",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52598",
+          "description": "Prodigy Commerce 3.3.0 - Local File Inclusion (LFI)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Diamorphine",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52598.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52598"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-1830": {
+      "cve_id": "CVE-2026-1830",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52596",
+          "description": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52596.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52596"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-2441": {
+      "cve_id": "CVE-2026-2441",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52542",
+          "description": "Google Chrome 145.0.7632.75 - CSSFontFeatureValuesMap",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-04-30",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/local/52542.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52542"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-2624": {
+      "cve_id": "CVE-2026-2624",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52562",
+          "description": "ePati Antikor NGFW 2.0.1301 - Authentication Bypass",
+          "date": "2026-05-14",
+          "date_added": "2026-05-14",
+          "date_updated": "2026-05-14",
+          "author": "Sadık Ertürk",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52562.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52562"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-3180": {
+      "cve_id": "CVE-2026-3180",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52609",
+          "description": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
+          "date": "2026-06-05",
+          "date_added": "2026-06-05",
+          "date_updated": "2026-06-05",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52609.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52609"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-3576": {
+      "cve_id": "CVE-2026-3576",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52636",
+          "description": "Planyo_Online_Reservation_System 3.0 - Arbitrary File Read via Server-Side Request Forgery (SSRF)",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-08-11",
+          "author": "Balachandar Gowrisankar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52636.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52636"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-3891": {
+      "cve_id": "CVE-2026-3891",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52642",
+          "description": "WooCommerce 1.5.0 - Unauthenticated Arbitrary File Upload",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-08-17",
+          "author": "Mohammad Hossein Sadeghian",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52642.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52642"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-4257": {
+      "cve_id": "CVE-2026-4257",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52564",
+          "description": "WordPress Plugin Supsystic Contact Form 1.7.36 - Server-Side Template Injection (SSTI)",
+          "date": "2026-05-14",
+          "date_added": "2026-05-14",
+          "date_updated": "2026-05-14",
+          "author": "bootstrapbool",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52564.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52564"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-4631": {
+      "cve_id": "CVE-2026-4631",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52572",
+          "description": "Cockpit 359 - Unauthenticated Command Injection",
+          "date": "2026-05-21",
+          "date_added": "2026-05-21",
+          "date_updated": "2026-12-15",
+          "author": "Abdelazim Mohammed",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-m4gv-x78h-3427"
+          ],
+          "file": "exploits/multiple/webapps/52572.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52572"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-5027": {
+      "cve_id": "CVE-2026-5027",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52659",
+          "description": "Langflow 1.8.4 - Path Traversal to Remote Code Execution (RCE)",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-08-31",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52659.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52659"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-6815": {
+      "cve_id": "CVE-2026-6815",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52584",
+          "description": "Casdoor 3.54.1 - 'pathPrefix' Authenticated Arbitrary File Write via Directory Traversal",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-05-27",
+          "author": "sixpain",
+          "type": "webapps",
+          "platform": "go",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/go/webapps/52584.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52584"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-7567": {
+      "cve_id": "CVE-2026-7567",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52575",
+          "description": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
+          "date": "2026-05-26",
+          "date_added": "2026-05-26",
+          "date_updated": "2026-05-26",
+          "author": "Amir Hossein Jamshidi",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52575.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52575"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-9082": {
+      "cve_id": "CVE-2026-9082",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52608",
+          "description": "Drupal Core 10.5.5 - 'filter' Error-Based SQL Injection (SQLi)",
+          "date": "2026-06-01",
+          "date_added": "2026-06-01",
+          "date_updated": "2026-12-15",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "SA-CORE-2026-004"
+          ],
+          "file": "exploits/php/webapps/52608.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52608"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-9198": {
+      "cve_id": "CVE-2026-9198",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52675",
+          "description": "Langflow 1.10.0 - '/api/v1/validate/code' Unauthenticated Remote Code Execution (RCE)",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Richard Howe",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52675.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52675"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-9271": {
+      "cve_id": "CVE-2026-9271",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52614",
+          "description": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
+          "date": "2026-07-06",
+          "date_added": "2026-07-06",
+          "date_updated": "2026-07-06",
+          "author": "Pavan N",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52614.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52614"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-14620": {
+      "cve_id": "CVE-2026-14620",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52649",
+          "description": "webpack_devserver 5.2.5 - Cross-Site Request Forgery (CSRF)",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-12-15",
+          "author": "Jorge González Milla",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-f5vj-f2hx-8m93"
+          ],
+          "file": "exploits/multiple/webapps/52649.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52649"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-15013": {
+      "cve_id": "CVE-2026-15013",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52668",
+          "description": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
+          "date": "2026-09-01",
+          "date_added": "2026-09-01",
+          "date_updated": "2026-09-01",
+          "author": "zer0dayf",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52668.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52668"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-18963": {
+      "cve_id": "CVE-2026-18963",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52699",
+          "description": "Keycloak 26.7.2 - Unauthenticated Account Takeover",
+          "date": "2026-10-21",
+          "date_added": "2026-10-21",
+          "date_updated": "2026-12-15",
+          "author": "Abel Maldonado",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "RHSA-2026:56519",
+            "RHSA-2026:56520",
+            "RHSA-2026:56523",
+            "RHSA-2026:56524",
+            "RHSA-2026:99763",
+            "RHSA-2026:99764",
+            "RHSA-2026:99765",
+            "RHSA-2026:99766",
+            "RHSA-2026:99767"
+          ],
+          "file": "exploits/multiple/webapps/52699.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52699"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-21244": {
+      "cve_id": "CVE-2026-21244",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52537",
+          "description": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-04-30",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52537.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52537"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-21248": {
+      "cve_id": "CVE-2026-21248",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52537",
+          "description": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-04-30",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52537.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52537"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-21250": {
+      "cve_id": "CVE-2026-21250",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52546",
+          "description": "Microsoft Windows 11 24H2 - Local Privilege Escalation (LPE)",
+          "date": "2026-05-04",
+          "date_added": "2026-05-04",
+          "date_updated": "2026-05-04",
+          "author": "3302509675",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52546.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52546"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-21876": {
+      "cve_id": "CVE-2026-21876",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52558",
+          "description": "coreruleset 4.21.0 - Firewall Bypass",
+          "date": "2026-05-13",
+          "date_added": "2026-05-13",
+          "date_updated": "2026-12-15",
+          "author": "anonimicerum",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-36fv-25j3-r2c5"
+          ],
+          "file": "exploits/multiple/webapps/52558.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52558"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-22241": {
+      "cve_id": "CVE-2026-22241",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52519",
+          "description": "GUnet OpenEclass E-learning platform < 4.2 - Remote Code Execution (RCE)",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-15",
+          "author": "unico007x",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-rf6j-xgqp-wjxg",
+            "GHSA-gq72-7mwg-424r"
+          ],
+          "file": "exploits/multiple/webapps/52519.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52519"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-22594": {
+      "cve_id": "CVE-2026-22594",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52676",
+          "description": "Ghost_CMS 6.19.0 - Remote Code Execution (RCE) (Metasploit)",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-12-15",
+          "author": "Maksim Rogov",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-cgc2-rcrh-qr5x",
+            "GHSA-5fp7-g646-ccf4"
+          ],
+          "file": "exploits/multiple/webapps/52676.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52676"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-22704": {
+      "cve_id": "CVE-2026-22704",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52526",
+          "description": "HAX CMS 24.x - Stored Cross-Site Scripting (XSS)",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-3fm2-xfq7-7778"
+          ],
+          "file": "exploits/multiple/webapps/52526.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52526"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-23231": {
+      "cve_id": "CVE-2026-23231",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52549",
+          "description": "Linux nf_tables 6.19.3 - Local Privilege Escalation (LPE)",
+          "date": "2026-05-04",
+          "date_added": "2026-05-04",
+          "date_updated": "2026-05-04",
+          "author": "aviralyash27",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52549.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52549"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-23744": {
+      "cve_id": "CVE-2026-23744",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52625",
+          "description": "MCPJam Inspector - Remote Code Execution (RCE)",
+          "date": "2026-07-07",
+          "date_added": "2026-07-07",
+          "date_updated": "2026-12-15",
+          "author": "Diamorphine",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-232v-j27c-5pp6"
+          ],
+          "file": "exploits/multiple/webapps/52625.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52625"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-23918": {
+      "cve_id": "CVE-2026-23918",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52577",
+          "description": "Apache HTTP Server 2.4.66 - 'mod_http2' Double Free Crash (PoC)",
+          "date": "2026-05-26",
+          "date_added": "2026-05-26",
+          "date_updated": "2026-05-26",
+          "author": "alisunbul",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52577.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52577"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24061": {
+      "cve_id": "CVE-2026-24061",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52524",
+          "description": "GNU InetUtils 2.6 - Telnetd Remote Privilege Escalation",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-04-29",
+          "author": "aliguliyev",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/remote/52524.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52524"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24421": {
+      "cve_id": "CVE-2026-24421",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52523",
+          "description": "phpMyFAQ 4.0.16 - Improper Authorization",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-15",
+          "author": "contact",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-wm8h-26fv-mg7g"
+          ],
+          "file": "exploits/php/webapps/52523.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52523"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24479": {
+      "cve_id": "CVE-2026-24479",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52539",
+          "description": "HUSTOJ Zip-Slip 26.01.24 - Remote Code Execution (RCE) (Metasploit)",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "Marshall Whittaker",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-xmgg-2rw4-7fxj"
+          ],
+          "file": "exploits/multiple/webapps/52539.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52539"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24486": {
+      "cve_id": "CVE-2026-24486",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52543",
+          "description": "Python-Multipart 0.0.22 - Path Traversal",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "jefersoncardoso.dev",
+          "type": "webapps",
+          "platform": "python",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-wp53-j4wj-2cfg"
+          ],
+          "file": "exploits/python/webapps/52543.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52543"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24849": {
+      "cve_id": "CVE-2026-24849",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52610",
+          "description": "OpenEMR 7.0.2 - 'file_path' Authenticated Arbitrary File Read",
+          "date": "2026-06-08",
+          "date_added": "2026-06-08",
+          "date_updated": "2026-12-15",
+          "author": "doany1",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w6vc-hx2x-48pc"
+          ],
+          "file": "exploits/php/webapps/52610.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52610"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-24897": {
+      "cve_id": "CVE-2026-24897",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52529",
+          "description": "Erugo 0.2.14 - Remote Code Execution (RCE)",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "abdulmoiz",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-336w-hgpq-6369"
+          ],
+          "file": "exploits/multiple/webapps/52529.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52529"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25047": {
+      "cve_id": "CVE-2026-25047",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52528",
+          "description": "deephas 1.0.7 - Prototype Pollution",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-2733-6c58-pf27"
+          ],
+          "file": "exploits/multiple/webapps/52528.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52528"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25099": {
+      "cve_id": "CVE-2026-25099",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52553",
+          "description": "Bludit CMS 3.18.4 - Authenticated Remote Code Execution (RCE)",
+          "date": "2026-05-07",
+          "date_added": "2026-05-07",
+          "date_updated": "2026-05-07",
+          "author": "yahia",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52553.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52553"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25130": {
+      "cve_id": "CVE-2026-25130",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52530",
+          "description": "Cybersecurity AI (CAI) Framework 0.5.10 - Command Injection",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-jfpc-wj3m-qw2m"
+          ],
+          "file": "exploits/multiple/webapps/52530.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52530"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25544": {
+      "cve_id": "CVE-2026-25544",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52671",
+          "description": "Payload CMS 3.72.0 - Blind SQL Injection (SQLi)",
+          "date": "2026-09-01",
+          "date_added": "2026-09-01",
+          "date_updated": "2026-12-15",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-xx6w-jxg9-2wh8"
+          ],
+          "file": "exploits/multiple/webapps/52671.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52671"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25643": {
+      "cve_id": "CVE-2026-25643",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52533",
+          "description": "Frigate NVR 0.16.3 - Remote Code Execution (RCE)",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "jduardo2704",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-4c97-5jmr-8f6x"
+          ],
+          "file": "exploits/multiple/webapps/52533.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52533"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25732": {
+      "cve_id": "CVE-2026-25732",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52534",
+          "description": "NiceGUI 3.6.1 - Path Traversal",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-9ffm-fxg3-xrhh"
+          ],
+          "file": "exploits/multiple/webapps/52534.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52534"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25895": {
+      "cve_id": "CVE-2026-25895",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52568",
+          "description": "FUXA 1.2.9 - 'destination' Unauthenticated Directory Traversal / Remote Code Execution (RCE)",
+          "date": "2026-05-21",
+          "date_added": "2026-05-21",
+          "date_updated": "2026-12-15",
+          "author": "Anthony Cihan",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-88qh-cphv-996c"
+          ],
+          "file": "exploits/multiple/webapps/52568.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52568"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25961": {
+      "cve_id": "CVE-2026-25961",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52535",
+          "description": "SumatraPDF 3.5.2 - Remote Code Execution (RCE)",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-xpm2-rr5m-x96q"
+          ],
+          "file": "exploits/multiple/webapps/52535.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52535"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-25994": {
+      "cve_id": "CVE-2026-25994",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52561",
+          "description": "PJPROJECT 2.16 - Heap Bufferoverflow",
+          "date": "2026-05-14",
+          "date_added": "2026-05-14",
+          "date_updated": "2026-12-15",
+          "author": "vabismo452",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-j29p-pvh2-pvqp"
+          ],
+          "file": "exploits/multiple/webapps/52561.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52561"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-26157": {
+      "cve_id": "CVE-2026-26157",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52538",
+          "description": "BusyBox 1.37.0 - Path Traversal",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-04-30",
+          "author": "Calil Khalil",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52538.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52538"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-26235": {
+      "cve_id": "CVE-2026-26235",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52536",
+          "description": "JUNG Smart Visu Server 1.1.1050 - Dos",
+          "date": "2026-04-30",
+          "date_added": "2026-04-30",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZSL-2026-5971"
+          ],
+          "file": "exploits/multiple/webapps/52536.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52536"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-26980": {
+      "cve_id": "CVE-2026-26980",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52555",
+          "description": "Ghost CMS 6.19.0 - 'filter' Unauthenticated SQL Injection (SQLi)",
+          "date": "2026-05-07",
+          "date_added": "2026-05-07",
+          "date_updated": "2026-12-15",
+          "author": "Maksim Rogov",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w52v-v783-gw97"
+          ],
+          "file": "exploits/multiple/webapps/52555.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52555"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-27483": {
+      "cve_id": "CVE-2026-27483",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52547",
+          "description": "MindsDB 25.9.1.1 - Directory Traversal / Remote Code Execution (RCE)",
+          "date": "2026-05-04",
+          "date_added": "2026-05-04",
+          "date_updated": "2026-12-15",
+          "author": "thewhiteh4t",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-4894-xqv6-vrfq"
+          ],
+          "file": "exploits/multiple/webapps/52547.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52547"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-29053": {
+      "cve_id": "CVE-2026-29053",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52676",
+          "description": "Ghost_CMS 6.19.0 - Remote Code Execution (RCE) (Metasploit)",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-12-15",
+          "author": "Maksim Rogov",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-cgc2-rcrh-qr5x",
+            "GHSA-5fp7-g646-ccf4"
+          ],
+          "file": "exploits/multiple/webapps/52676.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52676"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-31431": {
+      "cve_id": "CVE-2026-31431",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52573",
+          "description": "Linux Kernel 6.8 - Local Privilege Escalation (LPE)",
+          "date": "2026-05-26",
+          "date_added": "2026-05-26",
+          "date_updated": "2026-11-23",
+          "author": "Long Fong Chan",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52573.rs",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52573"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-32202": {
+      "cve_id": "CVE-2026-32202",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52601",
+          "description": "Microsoft Windows Shell - '.lnk' NTLMv2 Hash Capture",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/52601.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52601"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-32746": {
+      "cve_id": "CVE-2026-32746",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52556",
+          "description": "GNU telnetd 2.7 - Buffer Overflow",
+          "date": "2026-05-07",
+          "date_added": "2026-05-07",
+          "date_updated": "2026-05-07",
+          "author": "jeffbarron",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52556.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52556"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-33017": {
+      "cve_id": "CVE-2026-33017",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52627",
+          "description": "Langflow 1.9.0 - 'build_public_tmp' Remote Code Execution (RCE)",
+          "date": "2026-07-08",
+          "date_added": "2026-07-08",
+          "date_updated": "2026-12-15",
+          "author": "Diamorphine",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-vwmf-pq79-vjvx"
+          ],
+          "file": "exploits/multiple/webapps/52627.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52627"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-33534": {
+      "cve_id": "CVE-2026-33534",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52583",
+          "description": "EspoCRM 9.3.3 - 'fromImageUrl' Authenticated Server-Side Request Forgery (SSRF)",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-12-15",
+          "author": "Max Gabriel",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-h7gx-8gwv-7g73"
+          ],
+          "file": "exploits/php/webapps/52583.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52583"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-33641": {
+      "cve_id": "CVE-2026-33641",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52559",
+          "description": "glances 4.5.2 - Command Injection",
+          "date": "2026-05-13",
+          "date_added": "2026-05-13",
+          "date_updated": "2026-12-15",
+          "author": "best.sell",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-qhj7-v7h7-q4c7"
+          ],
+          "file": "exploits/multiple/webapps/52559.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52559"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-33829": {
+      "cve_id": "CVE-2026-33829",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52567",
+          "description": "Microsoft Windows Snipping Tool - NTLMv2 Hash Hijack",
+          "date": "2026-05-15",
+          "date_added": "2026-05-15",
+          "date_updated": "2026-05-15",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52567.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52567"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-34156": {
+      "cve_id": "CVE-2026-34156",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52552",
+          "description": "NocoBase 2.0.27 - Authenticated VM Sandbox Escape",
+          "date": "2026-05-07",
+          "date_added": "2026-05-07",
+          "date_updated": "2026-12-15",
+          "author": "onurcangencbilkent",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-px3p-vgh9-m57c"
+          ],
+          "file": "exploits/multiple/local/52552.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52552"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-34472": {
+      "cve_id": "CVE-2026-34472",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52593",
+          "description": "ZTE ZXHN H188A V6 - Authentication Bypass",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Mina Nageh Salalma",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/local/52593.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52593"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-34473": {
+      "cve_id": "CVE-2026-34473",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52594",
+          "description": "ZTE ZXHN Routers - 'post.lua' Unauthenticated Denial of Service (DoS)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Mina Nageh Salalma",
+          "type": "local",
+          "platform": "cgi",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/local/52594.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52594"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-34474": {
+      "cve_id": "CVE-2026-34474",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52592",
+          "description": "ZTE H298A/H108N - Unauthenticated Credential Exposure",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Mina Nageh Salalma",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/local/52592.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52592"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-35330": {
+      "cve_id": "CVE-2026-35330",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52587",
+          "description": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow Crash (PoC)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Lukas Johannes Moeller",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52587.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52587"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-35333": {
+      "cve_id": "CVE-2026-35333",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52586",
+          "description": "strongSwan 5.9.13 - 'attribute_enumerate()' Unauthenticated Denial of Service (DoS)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Lukas Johannes Moeller",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/dos/52586.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52586"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-36213": {
+      "cve_id": "CVE-2026-36213",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52615",
+          "description": "Microvirt MEmu Android Emulator 9.2.7.0 - 'MemuService.exe' Local Privilege Escalation (LPE)",
+          "date": "2026-07-06",
+          "date_added": "2026-07-06",
+          "date_updated": "2026-07-06",
+          "author": "Mohammad",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52615.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52615"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-36355": {
+      "cve_id": "CVE-2026-36355",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52580",
+          "description": "Realtek rtl819x - Local Privilege",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-05-27",
+          "author": "Daniil Gordeev",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52580.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52580"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-36356": {
+      "cve_id": "CVE-2026-36356",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52581",
+          "description": "MeiG Smart FORGE_SLT711 - OS Command Injection",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-05-27",
+          "author": "Daniil Gordeev",
+          "type": "hardware",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/hardware/52581.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52581"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-38526": {
+      "cve_id": "CVE-2026-38526",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52629",
+          "description": "Krayin CRM 2.2.x - Authenticated Remote Code Execution (RCE)",
+          "date": "2026-07-08",
+          "date_added": "2026-07-08",
+          "date_updated": "2026-07-08",
+          "author": "Diamorphine",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52629.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52629"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-39987": {
+      "cve_id": "CVE-2026-39987",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52673",
+          "description": "Marimo 0.20.4 - '/terminal/ws' Unauthenticated Remote Command Execution",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-12-15",
+          "author": "Jason Bernier",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-2679-6mx9-h9xc"
+          ],
+          "file": "exploits/multiple/webapps/52673.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52673"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-40297": {
+      "cve_id": "CVE-2026-40297",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52685",
+          "description": "InvoicePlane 1.7.1 - Remote Code Execution (RCE)",
+          "date": "2026-10-01",
+          "date_added": "2026-10-01",
+          "date_updated": "2026-10-01",
+          "author": "Mustafa Murat Akgül",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52685.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52685"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-41456": {
+      "cve_id": "CVE-2026-41456",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52678",
+          "description": "Bludit CMS 3.20.0 - Reflected Cross-Site Scripting (XSS)",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Ranjit Kumar Singh",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52678.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52678"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-41917": {
+      "cve_id": "CVE-2026-41917",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52520",
+          "description": "OpenKM 6.3.12 - Multiple",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-11",
+          "author": "skumar",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52520.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52520"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-41940": {
+      "cve_id": "CVE-2026-41940",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52574",
+          "description": "cPanel - Unauthenticated CRLF Injection / Authentication Bypass",
+          "date": "2026-05-26",
+          "date_added": "2026-05-26",
+          "date_updated": "2026-05-26",
+          "author": "nu11secur1ty",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52574.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52574"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42167": {
+      "cve_id": "CVE-2026-42167",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52658",
+          "description": "ProFTPD mod_sql - Authenticated SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "date": "2026-08-25",
+          "date_added": "2026-08-25",
+          "date_updated": "2026-08-28",
+          "author": "youcef-!",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [
+            "Proof of Concept (PoC)"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52658.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52658"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42425": {
+      "cve_id": "CVE-2026-42425",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52520",
+          "description": "OpenKM 6.3.12 - Multiple",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-11",
+          "author": "skumar",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52520.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52520"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42471": {
+      "cve_id": "CVE-2026-42471",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52590",
+          "description": "MixPHP Framework 2.2.17 - Unsafe Deserialization Remote Code Execution (RCE)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52590.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52590"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42568": {
+      "cve_id": "CVE-2026-42568",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52603",
+          "description": "YAMCS yamcs-core 5.12.7 - 'username' LDAP Injection",
+          "date": "2026-05-30",
+          "date_added": "2026-05-30",
+          "date_updated": "2026-12-15",
+          "author": "Daniel Miranda",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-cqh3-jg8p-336j"
+          ],
+          "file": "exploits/multiple/webapps/52603.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52603"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42607": {
+      "cve_id": "CVE-2026-42607",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52578",
+          "description": "Grav CMS 2.0.0-beta.2 - 'direct-install' Authenticated Remote Code Execution (RCE)",
+          "date": "2026-05-26",
+          "date_added": "2026-05-26",
+          "date_updated": "2026-12-15",
+          "author": "Mustafa Murat Akgül",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w48r-jppp-rcfw"
+          ],
+          "file": "exploits/php/webapps/52578.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52578"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-42785": {
+      "cve_id": "CVE-2026-42785",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52520",
+          "description": "OpenKM 6.3.12 - Multiple",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-12-11",
+          "author": "skumar",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52520.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52520"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-43284": {
+      "cve_id": "CVE-2026-43284",
+      "exploit_count": 2,
+      "exploits": [
+        {
+          "edb_id": "52591",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52591.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52591"
+          ]
+        },
+        {
+          "edb_id": "52585",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (1)",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-05-27",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52585.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52585"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-43500": {
+      "cve_id": "CVE-2026-43500",
+      "exploit_count": 2,
+      "exploits": [
+        {
+          "edb_id": "52591",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52591.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52591"
+          ]
+        },
+        {
+          "edb_id": "52585",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (1)",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-05-27",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52585.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52585"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44225": {
+      "cve_id": "CVE-2026-44225",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52616",
+          "description": "Pulpy 0.1.1-Beta - 'validateFsPath()' Filesystem Sandbox Bypass",
+          "date": "2026-07-06",
+          "date_added": "2026-07-06",
+          "date_updated": "2026-12-15",
+          "author": "Onur BILICI",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-h9q2-w73v-g7hf"
+          ],
+          "file": "exploits/multiple/webapps/52616.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52616"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44262": {
+      "cve_id": "CVE-2026-44262",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52582",
+          "description": "scramble - Remote Code Execution (RCE)",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-12-15",
+          "author": "joshua",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-4rm2-28vj-fj39"
+          ],
+          "file": "exploits/php/webapps/52582.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52582"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44376": {
+      "cve_id": "CVE-2026-44376",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52588",
+          "description": "Devellion CubeCart < 6.7.0 - Unauthenticated Reflected Cross-Site Scripting (XSS)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-12-15",
+          "author": "Th3-SAx11",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-gvcp-wpvp-c6f7"
+          ],
+          "file": "exploits/multiple/webapps/52588.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52588"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44403": {
+      "cve_id": "CVE-2026-44403",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52589",
+          "description": "Wing FTP Server 8.1.3 - Authenticated Remote Code Execution (RCE)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "Ünsal Furkan Harani",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52589.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52589"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44595": {
+      "cve_id": "CVE-2026-44595",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52604",
+          "description": "YAMCS yamcs-core 5.12.7 - Authenticated User Enumeration",
+          "date": "2026-05-30",
+          "date_added": "2026-05-30",
+          "date_updated": "2026-12-15",
+          "author": "Daniel Miranda",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-p2rj-mrmc-9w29"
+          ],
+          "file": "exploits/multiple/webapps/52604.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52604"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44596": {
+      "cve_id": "CVE-2026-44596",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52605",
+          "description": "YAMCS yamcs-core 5.12.7 - '/auth/token' Unauthenticated No Rate Limiting",
+          "date": "2026-05-30",
+          "date_added": "2026-05-30",
+          "date_updated": "2026-12-15",
+          "author": "Daniel Miranda",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w5r6-mcgq-7pq4"
+          ],
+          "file": "exploits/multiple/webapps/52605.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52605"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-44680": {
+      "cve_id": "CVE-2026-44680",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52600",
+          "description": "MikroORM 7.0.13 - SQL Injection (SQLi)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-12-15",
+          "author": "cardosource",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-cfw5-68c4-ffqp"
+          ],
+          "file": "exploits/multiple/webapps/52600.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52600"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-46300": {
+      "cve_id": "CVE-2026-46300",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52591",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52591.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52591"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-46368": {
+      "cve_id": "CVE-2026-46368",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52521",
+          "description": "OpenWrt 23.05 - Authenticated Remote Code Execution (RCE)",
+          "date": "2026-04-29",
+          "date_added": "2026-04-29",
+          "date_updated": "2026-07-06",
+          "author": "Ahmet Mersin",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52521.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52521"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-46522": {
+      "cve_id": "CVE-2026-46522",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52595",
+          "description": "ImageMagick - MIFF Decoder Infinite Loop Denial of Service (DoS)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-12-15",
+          "author": "Jose Rivas",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-7gg8-qqx7-92g5"
+          ],
+          "file": "exploits/multiple/local/52595.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52595"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-48778": {
+      "cve_id": "CVE-2026-48778",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52606",
+          "description": "Notepad++ 8.9.6 - 'commandLineInterpreter' Arbitrary Code Execution",
+          "date": "2026-05-30",
+          "date_added": "2026-05-30",
+          "date_updated": "2026-12-15",
+          "author": "Kavin Jindal",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-7hm3-wp5q-ccv9"
+          ],
+          "file": "exploits/windows/remote/52606.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52606"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-48907": {
+      "cve_id": "CVE-2026-48907",
+      "exploit_count": 2,
+      "exploits": [
+        {
+          "edb_id": "52645",
+          "description": "Joomla JCE_2.9.15 - Remote Code Execution (RCE)",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-08-17",
+          "author": "Jared Brits",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52645.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52645"
+          ]
+        },
+        {
+          "edb_id": "52630",
+          "description": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2026-08-10",
+          "date_added": "2026-08-10",
+          "date_updated": "2026-08-10",
+          "author": "Jared Brits",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52630.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52630"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-48909": {
+      "cve_id": "CVE-2026-48909",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52617",
+          "description": "Joomla Extension 4.1.4 - PHP Object Injection",
+          "date": "2026-07-06",
+          "date_added": "2026-07-06",
+          "date_updated": "2026-07-06",
+          "author": "Amin İsayev",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52617.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52617"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-49069": {
+      "cve_id": "CVE-2026-49069",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52611",
+          "description": "WordPress Plugin WPZOOM Portfolio <= 1.4.21 - 'posts_data' Unauthenticated Reflected Cross-Site Scripting (XSS)",
+          "date": "2026-07-06",
+          "date_added": "2026-07-06",
+          "date_updated": "2026-07-06",
+          "author": "Kent Apostol",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52611.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52611"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-49489": {
+      "cve_id": "CVE-2026-49489",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52579",
+          "description": "OpenCATS <= 0.9.7.4 - 'sortDirection' Authenticated SQL Injection (SQLi)",
+          "date": "2026-05-27",
+          "date_added": "2026-05-27",
+          "date_updated": "2026-12-15",
+          "author": "Gabriel Rodrigues",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-8mc8-5gw6-c7w4"
+          ],
+          "file": "exploits/php/webapps/52579.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52579"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-49876": {
+      "cve_id": "CVE-2026-49876",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52641",
+          "description": "Apache Gravitino 1.2.1 - 'fetchFileFromUri()' Authenticated Server-Side Request Forgery (SSRF)",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-11-23",
+          "author": "Ajay Rajpurohit",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52641.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52641"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-49952": {
+      "cve_id": "CVE-2026-49952",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52621",
+          "description": "Discuz! X5.0 - 'dbbak.php' Authentication Bypass",
+          "date": "2026-07-07",
+          "date_added": "2026-07-07",
+          "date_updated": "2026-07-07",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52621.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52621"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51133": {
+      "cve_id": "CVE-2026-51133",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52665",
+          "description": "C-MOR 6.0104 - Cross-Site Scripting (XSS)",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-08-31",
+          "author": "Samir Shamdin",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/webapps/52665.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52665"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51134": {
+      "cve_id": "CVE-2026-51134",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52666",
+          "description": "za-internet C-MOR Video Surveillance <= 6.0104 - 'cam' Unauthenticated Directory Traversal",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-08-31",
+          "author": "Samir Shamdin",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52666.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52666"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51402": {
+      "cve_id": "CVE-2026-51402",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51403": {
+      "cve_id": "CVE-2026-51403",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51404": {
+      "cve_id": "CVE-2026-51404",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51405": {
+      "cve_id": "CVE-2026-51405",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51406": {
+      "cve_id": "CVE-2026-51406",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-51407": {
+      "cve_id": "CVE-2026-51407",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52674",
+          "description": "Fullhan FH8626V100 - Multiple Vulnerabilities",
+          "date": "2026-09-02",
+          "date_added": "2026-09-02",
+          "date_updated": "2026-09-02",
+          "author": "Amir Aliu",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52674.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52674"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-54644": {
+      "cve_id": "CVE-2026-54644",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52661",
+          "description": "Devellion CubeCart 6.7.4 - Cross-Site Scripting (XSS)",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-12-15",
+          "author": "Mikail KOCADAĞ",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-v55x-fh73-29vq"
+          ],
+          "file": "exploits/php/webapps/52661.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52661"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-54645": {
+      "cve_id": "CVE-2026-54645",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52662",
+          "description": "Devellion CubeCart 6.7.4 - 'products.index.inc.php' Authenticated Stored Cross-Site Scripting (XSS)",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-12-15",
+          "author": "Mikail KOCADAĞ",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-43f6-gfcf-wj9c"
+          ],
+          "file": "exploits/php/webapps/52662.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52662"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-54646": {
+      "cve_id": "CVE-2026-54646",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52663",
+          "description": "Devellion CubeCart 6.7.4 - SQL",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-12-15",
+          "author": "Mikail KOCADAĞ",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-qcx6-cg43-ffmx"
+          ],
+          "file": "exploits/php/webapps/52663.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52663"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-54647": {
+      "cve_id": "CVE-2026-54647",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52664",
+          "description": "Devellion CubeCart 6.7.4 - 'download_expire' Authenticated SQL Injection (SQLi)",
+          "date": "2026-08-31",
+          "date_added": "2026-08-31",
+          "date_updated": "2026-12-15",
+          "author": "Mikail KOCADAĞ",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-hvmw-v8gc-4c29"
+          ],
+          "file": "exploits/php/webapps/52664.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52664"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-55584": {
+      "cve_id": "CVE-2026-55584",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52648",
+          "description": "phpSysInfo 3.4.5 - 'X-Forwarded-For' IP Allowlist Bypass",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-12-15",
+          "author": "Muhammed Mirac Kayikci",
+          "type": "remote",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-786w-p5pm-cvgh"
+          ],
+          "file": "exploits/php/remote/52648.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52648"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-55780": {
+      "cve_id": "CVE-2026-55780",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52652",
+          "description": "M2Team NanaZip < 6.5.1749.0 - 'DotNetSingleFile' Denial of Service (DoS)",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-12-15",
+          "author": "Jorge González Milla",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-ppm9-5267-rq72"
+          ],
+          "file": "exploits/windows/dos/52652.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52652"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-55781": {
+      "cve_id": "CVE-2026-55781",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52656",
+          "description": "M2Team NanaZip 6.5 - 'fs_bsize' Denial of Service (DoS)",
+          "date": "2026-08-18",
+          "date_added": "2026-08-18",
+          "date_updated": "2026-12-15",
+          "author": "Jorge González Milla",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-m34h-jf84-m74h"
+          ],
+          "file": "exploits/windows/dos/52656.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52656"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-56290": {
+      "cve_id": "CVE-2026-56290",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52626",
+          "description": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
+          "date": "2026-07-08",
+          "date_added": "2026-07-08",
+          "date_updated": "2026-07-08",
+          "author": "M@rAz Ali",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52626.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52626"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-56766": {
+      "cve_id": "CVE-2026-56766",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52622",
+          "description": "THC Hydra <= 9.7 - Stack Buffer Overflow",
+          "date": "2026-07-07",
+          "date_added": "2026-07-07",
+          "date_updated": "2026-07-07",
+          "author": "banyamer",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/remote/52622.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52622"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-57588": {
+      "cve_id": "CVE-2026-57588",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52620",
+          "description": "Tenable Nessus 10.12.1 - SQL Injection (SQLi)",
+          "date": "2026-07-07",
+          "date_added": "2026-07-07",
+          "date_updated": "2026-07-07",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52620.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52620"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-58057": {
+      "cve_id": "CVE-2026-58057",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52623",
+          "description": "Flowise 3.1.3 - Arbitrary Code Execution",
+          "date": "2026-07-07",
+          "date_added": "2026-07-07",
+          "date_updated": "2026-07-07",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52623.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52623"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-58058": {
+      "cve_id": "CVE-2026-58058",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52647",
+          "description": "Nmap 7.99 - 'ipv6_get_data_primitive' IPv6 Extension Header Integer Underflow (PoC)",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-08-17",
+          "author": "banyamer",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/dos/52647.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52647"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-58138": {
+      "cve_id": "CVE-2026-58138",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52633",
+          "description": "OrkesConductor 3.30.2 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2026-08-10",
+          "date_added": "2026-08-10",
+          "date_updated": "2026-08-10",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52633.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52633"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-58289": {
+      "cve_id": "CVE-2026-58289",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52632",
+          "description": "Microsoft Edge 150.0.4078.48 - Remote Code Execution (RCE)",
+          "date": "2026-08-10",
+          "date_added": "2026-08-10",
+          "date_updated": "2026-08-10",
+          "author": "banyamer",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52632.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52632"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-58480": {
+      "cve_id": "CVE-2026-58480",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52640",
+          "description": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-08-11",
+          "author": "banyamer",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52640.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52640"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-59726": {
+      "cve_id": "CVE-2026-59726",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52705",
+          "description": "Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)",
+          "date": "2026-11-11",
+          "date_added": "2026-11-11",
+          "date_updated": "2026-12-15",
+          "author": "Liliane Zukerman",
+          "type": "remote",
+          "platform": "python",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-c4hm-4h84-2cf3"
+          ],
+          "file": "exploits/python/remote/52705.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52705"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-59827": {
+      "cve_id": "CVE-2026-59827",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52680",
+          "description": "Metabase 0.61.0 - Authenticated Remote Code Execution (RCE)",
+          "date": "2026-09-03",
+          "date_added": "2026-09-03",
+          "date_updated": "2026-12-15",
+          "author": "Gutierre0x80",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w95f-x9v9-wv36"
+          ],
+          "file": "exploits/multiple/webapps/52680.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52680"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-61447": {
+      "cve_id": "CVE-2026-61447",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52639",
+          "description": "MervinPraison PraisonAI praisonaiagents 1.6.77 - 'CodeAgent._execute_python()' Remote Code Execution (RCE)",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-2xv2-w8cq-5gxw"
+          ],
+          "file": "exploits/multiple/remote/52639.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52639"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-61459": {
+      "cve_id": "CVE-2026-61459",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52638",
+          "description": "mcp-server-kubernetes 3.8.x - 'resourceType' Argument Injection",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-08-11",
+          "author": "banyamer",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52638.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52638"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-61876": {
+      "cve_id": "CVE-2026-61876",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52637",
+          "description": "OpenWrt LuCI DHCPv6 - Lease Hostname Stored Cross-Site Scripting (XSS)",
+          "date": "2026-08-11",
+          "date_added": "2026-08-11",
+          "date_updated": "2026-12-15",
+          "author": "banyamer",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-686p-p8p9-x6fh"
+          ],
+          "file": "exploits/multiple/dos/52637.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52637"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-63505": {
+      "cve_id": "CVE-2026-63505",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52650",
+          "description": "Probo 0.222.2 - 'riskId' Insecure Direct Object Reference (IDOR)",
+          "date": "2026-08-17",
+          "date_added": "2026-08-17",
+          "date_updated": "2026-12-15",
+          "author": "Jorge González Milla",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-c74x-79w6-63jh"
+          ],
+          "file": "exploits/multiple/webapps/52650.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52650"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-65008": {
+      "cve_id": "CVE-2026-65008",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52669",
+          "description": "Grav CMS 2.0.7 - 'Blueprint::dynamicData()' Authenticated Remote Code Execution (RCE)",
+          "date": "2026-09-01",
+          "date_added": "2026-09-01",
+          "date_updated": "2026-12-15",
+          "author": "zer0dayf",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-fj2p-qj2f-74v5"
+          ],
+          "file": "exploits/php/webapps/52669.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52669"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-67206": {
+      "cve_id": "CVE-2026-67206",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52672",
+          "description": "Wolf CMS <= 0.8.3.1 - 'file_manager' Authenticated Remote Code Execution (RCE)",
+          "date": "2026-09-01",
+          "date_added": "2026-09-01",
+          "date_updated": "2026-09-01",
+          "author": "Balachandar Gowrisankar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52672.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52672"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-67279": {
+      "cve_id": "CVE-2026-67279",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52683",
+          "description": "MikroTik RouterOS 6.0.0/6.49.21/7.0.0/7.23.4/7.24/7.24.2 - Remote Code Execution (RCE)",
+          "date": "2026-09-24",
+          "date_added": "2026-09-30",
+          "date_updated": "2026-12-11",
+          "author": "DigiProSec",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52683.py",
+          "application_url": "",
+          "source_url": "https://github.com/digiprosec/MicroTrick",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52683"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-69137": {
+      "cve_id": "CVE-2026-69137",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52686",
+          "description": "SuiteCRM 8.10.1 - Authenticated Server-Side Request Forgery (SSRF)",
+          "date": "2026-10-01",
+          "date_added": "2026-10-01",
+          "date_updated": "2026-12-15",
+          "author": "Max Gabriel",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-72r3-24x4-j46c"
+          ],
+          "file": "exploits/multiple/webapps/52686.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52686"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-80428": {
+      "cve_id": "CVE-2026-80428",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52682",
+          "description": "ILIAS < 9.22 / 10.0 < 10.10 / 11.0 < 11.3 - 'Shibboleth' Unauthenticated PHP Object Injection / Remote Code Execution (RCE)",
+          "date": "2026-09-11",
+          "date_added": "2026-09-11",
+          "date_updated": "2026-09-11",
+          "author": "DigiProSec",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52682.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52682"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-86060": {
+      "cve_id": "CVE-2026-86060",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52683",
+          "description": "MikroTik RouterOS 6.0.0/6.49.21/7.0.0/7.23.4/7.24/7.24.2 - Remote Code Execution (RCE)",
+          "date": "2026-09-24",
+          "date_added": "2026-09-30",
+          "date_updated": "2026-12-11",
+          "author": "DigiProSec",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/52683.py",
+          "application_url": "",
+          "source_url": "https://github.com/digiprosec/MicroTrick",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52683"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-87902": {
+      "cve_id": "CVE-2026-87902",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52690",
+          "description": "WordPress 7.0.2 - Path Travesal",
+          "date": "2026-10-01",
+          "date_added": "2026-10-01",
+          "date_updated": "2026-12-15",
+          "author": "Robert Ressl",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-7hp8-65ch-5whp"
+          ],
+          "file": "exploits/multiple/webapps/52690.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52690"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-100885": {
+      "cve_id": "CVE-2026-100885",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52687",
+          "description": "Krayin CRM 2.2.4 - Insecure Direct Object Reference (IDOR)",
+          "date": "2026-10-01",
+          "date_added": "2026-10-01",
+          "date_updated": "2026-10-01",
+          "author": "bl4dsc4n",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52687.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52687"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-109618": {
+      "cve_id": "CVE-2026-109618",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52704",
+          "description": "PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE)",
+          "date": "2026-10-22",
+          "date_added": "2026-10-22",
+          "date_updated": "2026-12-15",
+          "author": "OffSec",
+          "type": "remote",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w8hw-w9fx-j79w",
+            "GHSA-6wmf-4rv5-p3rp"
+          ],
+          "file": "exploits/php/remote/52704.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52704"
+          ]
+        }
+      ]
+    },
+    "CVE-2026-109619": {
+      "cve_id": "CVE-2026-109619",
+      "exploit_count": 1,
+      "exploits": [
+        {
+          "edb_id": "52704",
+          "description": "PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE)",
+          "date": "2026-10-22",
+          "date_added": "2026-10-22",
+          "date_updated": "2026-12-15",
+          "author": "OffSec",
+          "type": "remote",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-w8hw-w9fx-j79w",
+            "GHSA-6wmf-4rv5-p3rp"
+          ],
+          "file": "exploits/php/remote/52704.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52704"
+          ]
+        }
+      ]
+    }
+  }
+}

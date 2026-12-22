@@ -1,202 +1,61 @@
-name: Update Exploit-DB CVE Database
+name: Update dataset
 
 on:
   schedule:
-    # Run daily at 2:00 AM UTC
     - cron: '0 2 * * *'
-  workflow_dispatch:  # Allow manual trigger
+  workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
-      - 'process_exploitdb.py'
+      - process_exploitdb.py
+      - .github/workflows/update.yaml
+
+concurrency:
+  group: update-dataset
+
+permissions:
+  contents: write
 
 jobs:
-  update-database:
+  update:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-      
-      - name: Set up Python
-        uses: actions/setup-python@v5
+          # A queued run must start from the latest dataset commit.
+          ref: main
+
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
-      
-      - name: Install dependencies
+          python-version: '3.13'
+
+      - name: Test
+        run: python -m unittest discover tests
+
+      - name: Build dataset
+        run: python process_exploitdb.py --dist dist
+
+      - name: Commit and release
         run: |
-          python -m pip install --upgrade pip
-          pip install requests
-      
-      - name: Run Exploit-DB processor
-        run: |
-          python process_exploitdb.py
-      
-      - name: Check for changes
-        id: check_changes
-        run: |
-          git add exploitdb_cves.json
+          git add --all
           if git diff --cached --quiet; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "No changes detected"
-          else
-            echo "changed=true" >> $GITHUB_OUTPUT
-            echo "Changes detected"
+            echo "Exploit-DB has no new CVE data." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
-      
-      - name: Get statistics
-        if: steps.check_changes.outputs.changed == 'true'
-        id: stats
-        run: |
-          TOTAL_CVES=$(python3 -c "import json; data=json.load(open('exploitdb_cves.json')); print(data['metadata']['total_cves'])")
-          TOTAL_EXPLOITS=$(python3 -c "import json; data=json.load(open('exploitdb_cves.json')); print(data['metadata']['total_exploits'])")
-          YEAR_RANGE=$(python3 -c "import json; data=json.load(open('exploitdb_cves.json')); print(data['metadata']['year_range'])")
-          echo "total_cves=$TOTAL_CVES" >> $GITHUB_OUTPUT
-          echo "total_exploits=$TOTAL_EXPLOITS" >> $GITHUB_OUTPUT
-          echo "year_range=$YEAR_RANGE" >> $GITHUB_OUTPUT
-          echo "Total CVEs: $TOTAL_CVES"
-          echo "Total Exploits: $TOTAL_EXPLOITS"
-          echo "Year Range: $YEAR_RANGE"
-      
-      - name: Generate release tag
-        if: steps.check_changes.outputs.changed == 'true'
-        id: tag
-        run: |
-          TAG_NAME="v$(date -u +'%Y.%m.%d.%H%M')"
-          echo "tag_name=$TAG_NAME" >> $GITHUB_OUTPUT
-          echo "Generated tag: $TAG_NAME"
-      
-      - name: Commit and push changes
-        if: steps.check_changes.outputs.changed == 'true'
-        run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git commit -m "Update Exploit-DB CVE database - $(date -u +'%Y-%m-%d %H:%M:%S UTC')" -m "Year Range: ${{ steps.stats.outputs.year_range }}" -m "Total CVEs: ${{ steps.stats.outputs.total_cves }}" -m "Total Exploits: ${{ steps.stats.outputs.total_exploits }}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Update Exploit-DB CVE database - $(date -u +'%Y-%m-%d')"
           git push
-      
-      - name: Create Release
-        if: steps.check_changes.outputs.changed == 'true'
-        uses: softprops/action-gh-release@v1
-        with:
-          tag_name: ${{ steps.tag.outputs.tag_name }}
-          name: Exploit-DB CVE Database - ${{ steps.tag.outputs.tag_name }}
-          body: |
-            ## 📊 Exploit-DB CVE Database Update
-            
-            **Generated:** $(date -u +'%Y-%m-%d %H:%M:%S UTC')
-            
-            ### Statistics
-            - **Year Range:** ${{ steps.stats.outputs.year_range }}
-            - **Total CVEs:** ${{ steps.stats.outputs.total_cves }}
-            - **Total Exploits:** ${{ steps.stats.outputs.total_exploits }}
-            
-            ### File
-            - `exploitdb_cves.json` - Complete database with metadata
-            
-            ### Usage
-            
-            **Direct Download (Latest Release):**
-            ```
-            https://github.com/${{ github.repository }}/releases/latest/download/exploitdb_cves.json
-            ```
-            
-            **Raw GitHub (Main Branch - Always Latest):**
-            ```
-            https://raw.githubusercontent.com/${{ github.repository }}/main/exploitdb_cves.json
-            ```
-            
-            ### Integration Example (n8n)
-            
-            ```javascript
-            // Fetch Exploit-DB data (do this once at workflow start)
-            const exploitDbData = $items("Fetch Exploit-DB JSON")[0].json;
-            
-            // Check for CVE in the loop
-            const cveId = "CVE-2021-44228";
-            const cveEntry = exploitDbData.cves[cveId];
-            
-            if (cveEntry) {
-              console.log(`${cveId} has ${cveEntry.exploit_count} Exploit-DB entries`);
-              
-              // Access exploit details
-              cveEntry.exploits.forEach(exploit => {
-                console.log(`  - ${exploit.description}`);
-                exploit.urls.forEach(url => {
-                  console.log(`    URL: ${url}`);
-                });
-              });
-            }
-            ```
-            
-            ### JSON Structure
-            
-            ```json
-            {
-              "metadata": {
-                "generated_at": "2025-11-16T19:00:00Z",
-                "source": "Exploit-DB",
-                "year_range": "2015-2025",
-                "total_cves": 15000,
-                "total_exploits": 20000
-              },
-              "cves": {
-                "CVE-2021-44228": {
-                  "cve_id": "CVE-2021-44228",
-                  "exploit_count": 15,
-                  "exploits": [
-                    {
-                      "edb_id": "50592",
-                      "description": "Apache Log4j 2 - Remote Code Execution (RCE)",
-                      "date": "2021-12-14",
-                      "author": "kozmer",
-                      "type": "remote",
-                      "platform": "java",
-                      "urls": [
-                        "https://www.exploit-db.com/exploits/50592"
-                      ]
-                    }
-                  ]
-                }
-              }
-            }
-            ```
-            
-            ---
-            
-            **Source:** [Exploit-DB](https://www.exploit-db.com/)  
-            **Automated by:** GitHub Actions  
-            **Filter:** Last 10 years only
-          files: |
-            exploitdb_cves.json
-          draft: false
-          prerelease: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      
-      - name: Summary
-        if: steps.check_changes.outputs.changed == 'true'
-        run: |
-          echo "## Database Updated Successfully" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "**Tag:** ${{ steps.tag.outputs.tag_name }}" >> $GITHUB_STEP_SUMMARY
-          echo "**Year Range:** ${{ steps.stats.outputs.year_range }}" >> $GITHUB_STEP_SUMMARY
-          echo "**Total CVEs:** ${{ steps.stats.outputs.total_cves }}" >> $GITHUB_STEP_SUMMARY
-          echo "**Total Exploits:** ${{ steps.stats.outputs.total_exploits }}" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "**Release URL:** https://github.com/${{ github.repository }}/releases/tag/${{ steps.tag.outputs.tag_name }}" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "**Download URLs:**" >> $GITHUB_STEP_SUMMARY
-          echo "- Latest Release: https://github.com/${{ github.repository }}/releases/latest/download/exploitdb_cves.json" >> $GITHUB_STEP_SUMMARY
-          echo "- Main Branch: https://raw.githubusercontent.com/${{ github.repository }}/main/exploitdb_cves.json" >> $GITHUB_STEP_SUMMARY
-      
-      - name: No changes summary
-        if: steps.check_changes.outputs.changed == 'false'
-        run: |
-          echo "## No Changes Detected" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "The Exploit-DB database has not changed since the last update." >> $GITHUB_STEP_SUMMARY
+
+          mv dist/RELEASE_NOTES.md "$RUNNER_TEMP/notes.md"
+          (cd dist && sha256sum -- * > "$RUNNER_TEMP/SHA256SUMS")
+          tag="v$(date -u +'%Y.%m.%d.%H%M')"
+          gh release create "$tag" dist/* "$RUNNER_TEMP/SHA256SUMS" \
+            --target "$(git rev-parse HEAD)" \
+            --title "Exploit-DB CVE database $tag" \
+            --notes-file "$RUNNER_TEMP/notes.md"
+          cat "$RUNNER_TEMP/notes.md" >> "$GITHUB_STEP_SUMMARY"
