@@ -116,7 +116,7 @@
       "exploits": [
         {
           "edb_id": "49721",
-          "description": "Concrete5 8.5.4 - 'name' Stored Cross-Site Scripting (XSS)",
+          "description": "concrete5 8.5.4 - 'name' Stored Cross-Site Scripting (XSS)",
           "date": "2021-03-29",
           "date_added": "2021-03-29",
           "date_updated": "2021-03-29",

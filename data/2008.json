@@ -6426,7 +6426,7 @@
       "exploits": [
         {
           "edb_id": "4960",
-          "description": "Easysitenetwork Recipe - 'categoryid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Recipe - 'categoryid' SQL Injection (SQLi)",
           "date": "2008-01-22",
           "date_added": "2008-01-21",
           "date_updated": "2016-10-27",
@@ -73959,7 +73959,7 @@
       "exploits": [
         {
           "edb_id": "5946",
-          "description": "Easysitenetwork Riddles Complete Website 1.2.1 - 'riddleid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Riddles Complete Website 1.2.1 - 'riddleid' SQL Injection (SQLi)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -74017,7 +74017,7 @@
       "exploits": [
         {
           "edb_id": "5947",
-          "description": "Easysitenetwork Tips Complete Website 1.2.0 - 'tipid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Tips Complete Website 1.2.0 - 'tipid' SQL Injection (SQLi)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -74046,7 +74046,7 @@
       "exploits": [
         {
           "edb_id": "5949",
-          "description": "Easysitenetwork Drinks Complete Website 2.1.0 - 'drinkid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Drinks Complete Website 2.1.0 - 'drinkid' SQL Injection (SQLi)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -74075,7 +74075,7 @@
       "exploits": [
         {
           "edb_id": "5950",
-          "description": "Easysitenetwork Cheats Complete Website 1.1.1 - 'itemid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Cheats Complete Website 1.1.1 - 'itemid' SQL Injection (SQLi)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -74133,7 +74133,7 @@
       "exploits": [
         {
           "edb_id": "5948",
-          "description": "Easysitenetwork Jokes Complete Website 2.1.3 - 'jokeid' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Jokes Complete Website 2.1.3 - 'jokeid' SQL Injection (SQLi)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -108214,7 +108214,7 @@
       "exploits": [
         {
           "edb_id": "32672",
-          "description": "Easysitenetwork Jokes Complete Website - 'joke.php' SQL Injection (SQLi)",
+          "description": "EasySiteNetwork Jokes Complete Website - 'joke.php' SQL Injection (SQLi)",
           "date": "2008-12-18",
           "date_added": "2008-12-18",
           "date_updated": "2014-04-03",

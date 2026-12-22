@@ -13655,7 +13655,7 @@
       "exploits": [
         {
           "edb_id": "41885",
-          "description": "Concrete5 CMS 8.1.0 - 'Host' Header Injection",
+          "description": "concrete5 CMS 8.1.0 - 'Host' Header Injection",
           "date": "2017-04-14",
           "date_added": "2017-04-14",
           "date_updated": "2018-07-17",
@@ -35052,7 +35052,7 @@
       "exploits": [
         {
           "edb_id": "44194",
-          "description": "Concrete5 CMS < 8.3.0 - 'cnvID' Insecure Direct Object Reference (IDOR)",
+          "description": "concrete5 CMS < 8.3.0 - 'cnvID' Insecure Direct Object Reference (IDOR)",
           "date": "2018-02-27",
           "date_added": "2018-02-27",
           "date_updated": "2019-09-20",
