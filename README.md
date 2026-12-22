@@ -20,10 +20,7 @@
 <sub>Data last changed on 2026-12-22.</sub>
 <!-- summary:end -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cves-by-year-dark.svg">
-  <img alt="Column chart of CVEs with a public exploit in Exploit-DB, by CVE year. The counts are in data/stats.json." src="assets/cves-by-year-light.svg" width="100%">
-</picture>
+<img alt="Column chart of CVEs with a public exploit in Exploit-DB, by CVE year. The counts are in data/stats.json." src="assets/cves-by-year.svg" width="100%">
 
 Exploit-DB publishes its index as a CSV keyed by exploit. This repository turns that index around and keys it by CVE. A GitHub Action checks the source every day at 02:00 UTC and publishes a release when the CVE data changes.
 
