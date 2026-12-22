@@ -84,33 +84,40 @@ Every JSON data file has a `cves` object keyed by CVE ID:
   "CVE-2021-44228": {
     "cve_id": "CVE-2021-44228",
     "exploit_count": 3,
-    "exploits": [{ "edb_id": "51183", "...": "..." }]
+    "exploits": [{ "edb_id": "50592", "...": "..." }]
   }
 }
 ```
 
-Exploits are sorted by `edb_id`, newest first. Missing text values are empty strings.
+Exploits keep the order of the Exploit-DB CSV. Missing text values are empty strings.
+
+These fields are in every JSON data file:
 
 | Field | Type | Content |
 |---|---|---|
 | `edb_id` | string | Exploit-DB ID |
 | `description` | string | Exploit title |
 | `date` | string | Publication date, `YYYY-MM-DD` |
-| `date_added`, `date_updated` | string | When Exploit-DB added and last edited the entry |
 | `author` | string | Exploit author |
 | `type` | string | `webapps`, `remote`, `local`, `dos` or `hardware` |
 | `platform` | string | Target platform, such as `php` or `windows` |
 | `port` | string | Target port |
+| `file` | string | Path in the [Exploit-DB repository](https://gitlab.com/exploit-database/exploitdb) |
+| `urls` | string array | Exploit-DB page |
+
+`data/<year>.json` and `exploitdb_cves_all.json.gz` also have:
+
+| Field | Type | Content |
+|---|---|---|
+| `date_added`, `date_updated` | string | When Exploit-DB added and last edited the entry |
 | `verified` | boolean | Exploit-DB marked the exploit as verified |
 | `tags` | string array | Exploit-DB tags |
 | `aliases` | string | Other names for the exploit |
 | `references` | string array | Other advisory IDs, such as OSVDB or ZDI |
-| `file` | string | Path in the [Exploit-DB repository](https://gitlab.com/exploit-database/exploitdb) |
 | `application_url` | string | Vulnerable application download |
 | `source_url` | string | Original publication |
-| `urls` | string array | Exploit-DB page |
 
-In `metadata`, `total_exploits` counts CVE and exploit pairs, so an exploit that covers two CVEs counts twice. `unique_exploits` counts it once. `generated_at` is the time the data last changed.
+In the `metadata` of `exploitdb_cves.json`, `total_exploits` counts CVE and exploit pairs, so an exploit that covers two CVEs counts twice. `generated_at` is the time the data last changed.
 
 > [!NOTE]
 > A CVE that is absent here can still have a public exploit elsewhere. Exploit-DB is the only source, and an exploit appears only when Exploit-DB links it to a CVE.
