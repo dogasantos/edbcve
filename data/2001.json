@@ -95,29 +95,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20530",
-          "description": "Lotus Domino Server <= 5.0.6 - Directory Traversal (2)",
-          "date": "2001-01-05",
-          "date_added": "2001-01-05",
-          "date_updated": "2012-08-14",
-          "author": "Georgi Guninski",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1703"
-          ],
-          "file": "exploits/multiple/remote/20530.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2173/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20530"
-          ]
-        },
-        {
           "edb_id": "20529",
           "description": "Lotus Domino Server <= 5.0.6 - Directory Traversal (1)",
           "date": "2001-01-15",
@@ -139,6 +116,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20529"
           ]
+        },
+        {
+          "edb_id": "20530",
+          "description": "Lotus Domino Server <= 5.0.6 - Directory Traversal (2)",
+          "date": "2001-01-05",
+          "date_added": "2001-01-05",
+          "date_updated": "2012-08-14",
+          "author": "Georgi Guninski",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1703"
+          ],
+          "file": "exploits/multiple/remote/20530.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2173/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20530"
+          ]
         }
       ]
     },
@@ -146,6 +146,52 @@
       "cve_id": "CVE-2001-0010",
       "exploit_count": 4,
       "exploits": [
+        {
+          "edb_id": "277",
+          "description": "ISC BIND 8.2.x - 'TSIG' Remote Stack Buffer Overflow (1)",
+          "date": "2001-03-01",
+          "date_added": "2001-02-28",
+          "date_updated": "2017-09-08",
+          "author": "Gneisenau",
+          "type": "remote",
+          "platform": "linux",
+          "port": "53",
+          "verified": true,
+          "tags": [],
+          "aliases": "tsig0wn.c",
+          "references": [
+            "OSVDB-14795"
+          ],
+          "file": "exploits/linux/remote/277.c",
+          "application_url": "http://www.exploit-db.combind-src.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/277"
+          ]
+        },
+        {
+          "edb_id": "279",
+          "description": "ISC BIND 8.2.x - 'TSIG' Remote Stack Buffer Overflow (2)",
+          "date": "2001-03-01",
+          "date_added": "2001-02-28",
+          "date_updated": "2017-09-08",
+          "author": "LSD-PLaNET",
+          "type": "remote",
+          "platform": "linux",
+          "port": "53",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14795"
+          ],
+          "file": "exploits/linux/remote/279.c",
+          "application_url": "http://www.exploit-db.combind-src.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/279"
+          ]
+        },
         {
           "edb_id": "282",
           "description": "ISC BIND 8.2.x - 'TSIG' Remote Stack Buffer Overflow (4)",
@@ -190,52 +236,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/280"
-          ]
-        },
-        {
-          "edb_id": "279",
-          "description": "ISC BIND 8.2.x - 'TSIG' Remote Stack Buffer Overflow (2)",
-          "date": "2001-03-01",
-          "date_added": "2001-02-28",
-          "date_updated": "2017-09-08",
-          "author": "LSD-PLaNET",
-          "type": "remote",
-          "platform": "linux",
-          "port": "53",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14795"
-          ],
-          "file": "exploits/linux/remote/279.c",
-          "application_url": "http://www.exploit-db.combind-src.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/279"
-          ]
-        },
-        {
-          "edb_id": "277",
-          "description": "ISC BIND 8.2.x - 'TSIG' Remote Stack Buffer Overflow (1)",
-          "date": "2001-03-01",
-          "date_added": "2001-02-28",
-          "date_updated": "2017-09-08",
-          "author": "Gneisenau",
-          "type": "remote",
-          "platform": "linux",
-          "port": "53",
-          "verified": true,
-          "tags": [],
-          "aliases": "tsig0wn.c",
-          "references": [
-            "OSVDB-14795"
-          ],
-          "file": "exploits/linux/remote/277.c",
-          "application_url": "http://www.exploit-db.combind-src.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/277"
           ]
         }
       ]
@@ -819,29 +819,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20512",
-          "description": "BSD ftpd 0.3.2 - 'replydirname()' Single Byte Buffer Overflow",
-          "date": "2000-12-18",
-          "date_added": "2000-12-18",
-          "date_updated": "2012-08-27",
-          "author": "Scrippie",
-          "type": "remote",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1693"
-          ],
-          "file": "exploits/unix/remote/20512.txt",
-          "application_url": "http://www.exploit-db.comftpd-BSD-0.2.3.tar.gz",
-          "source_url": "https://www.securityfocus.com/bid/2124/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20512"
-          ]
-        },
-        {
           "edb_id": "234",
           "description": "OpenBSD ftpd 2.6/2.7 - Remote Buffer Overflow",
           "date": "2000-12-20",
@@ -862,6 +839,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/234"
+          ]
+        },
+        {
+          "edb_id": "20512",
+          "description": "BSD ftpd 0.3.2 - 'replydirname()' Single Byte Buffer Overflow",
+          "date": "2000-12-18",
+          "date_added": "2000-12-18",
+          "date_updated": "2012-08-27",
+          "author": "Scrippie",
+          "type": "remote",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1693"
+          ],
+          "file": "exploits/unix/remote/20512.txt",
+          "application_url": "http://www.exploit-db.comftpd-BSD-0.2.3.tar.gz",
+          "source_url": "https://www.securityfocus.com/bid/2124/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20512"
           ]
         }
       ]
@@ -1162,13 +1162,13 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "20521",
-          "description": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
-          "date": "2000-11-21",
-          "date_added": "2000-11-21",
-          "date_updated": "2016-10-27",
-          "author": "Vapid Labs",
-          "type": "local",
+          "edb_id": "235",
+          "description": "Sun SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
+          "date": "2000-12-20",
+          "date_added": "2000-12-19",
+          "date_updated": "",
+          "author": "lwc",
+          "type": "dos",
           "platform": "solaris",
           "port": "",
           "verified": true,
@@ -1177,11 +1177,11 @@
           "references": [
             "OSVDB-6024"
           ],
-          "file": "exploits/solaris/local/20521.pl",
+          "file": "exploits/solaris/dos/235.pl",
           "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2149/info",
+          "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/20521"
+            "https://www.exploit-db.com/exploits/235"
           ]
         },
         {
@@ -1208,13 +1208,13 @@
           ]
         },
         {
-          "edb_id": "235",
-          "description": "Sun SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
-          "date": "2000-12-20",
-          "date_added": "2000-12-19",
-          "date_updated": "",
-          "author": "lwc",
-          "type": "dos",
+          "edb_id": "20521",
+          "description": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
+          "date": "2000-11-21",
+          "date_added": "2000-11-21",
+          "date_updated": "2016-10-27",
+          "author": "Vapid Labs",
+          "type": "local",
           "platform": "solaris",
           "port": "",
           "verified": true,
@@ -1223,11 +1223,11 @@
           "references": [
             "OSVDB-6024"
           ],
-          "file": "exploits/solaris/dos/235.pl",
+          "file": "exploits/solaris/local/20521.pl",
           "application_url": "",
-          "source_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2149/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/235"
+            "https://www.exploit-db.com/exploits/20521"
           ]
         },
         {
@@ -1376,29 +1376,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20555",
-          "description": "SuSE 6.x/7.0 - 'rctab' MkDir Error Handling Race Condition (2)",
-          "date": "2001-01-13",
-          "date_added": "2001-01-13",
-          "date_updated": "2012-08-16",
-          "author": "IhaQueR",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1727"
-          ],
-          "file": "exploits/linux/local/20555.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2207/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20555"
-          ]
-        },
-        {
           "edb_id": "20554",
           "description": "SuSE 6.x/7.0 - 'rctab' MkDir Error Handling Race Condition (1)",
           "date": "2001-01-13",
@@ -1419,6 +1396,29 @@
           "source_url": "https://www.securityfocus.com/bid/2207/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20554"
+          ]
+        },
+        {
+          "edb_id": "20555",
+          "description": "SuSE 6.x/7.0 - 'rctab' MkDir Error Handling Race Condition (2)",
+          "date": "2001-01-13",
+          "date_added": "2001-01-13",
+          "date_updated": "2012-08-16",
+          "author": "IhaQueR",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1727"
+          ],
+          "file": "exploits/linux/local/20555.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2207/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20555"
           ]
         }
       ]
@@ -1794,29 +1794,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20617",
-          "description": "SSH Communications Security SSH 1.2.x - CRC-32 Compensation Attack Detector",
-          "date": "2001-02-08",
-          "date_added": "2001-02-08",
-          "date_updated": "2012-08-18",
-          "author": "Michal Zalewski",
-          "type": "remote",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-795"
-          ],
-          "file": "exploits/unix/remote/20617.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2347/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20617"
-          ]
-        },
-        {
           "edb_id": "349",
           "description": "SSH (x2) - Remote Command Execution",
           "date": "2002-05-01",
@@ -1837,6 +1814,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/349"
+          ]
+        },
+        {
+          "edb_id": "20617",
+          "description": "SSH Communications Security SSH 1.2.x - CRC-32 Compensation Attack Detector",
+          "date": "2001-02-08",
+          "date_added": "2001-02-08",
+          "date_updated": "2012-08-18",
+          "author": "Michal Zalewski",
+          "type": "remote",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-795"
+          ],
+          "file": "exploits/unix/remote/20617.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2347/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20617"
           ]
         }
       ]
@@ -2085,29 +2085,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "317",
-          "description": "Resolv+ 'RESOLV_HOST_CONF' - Linux Library Command Execution",
-          "date": "1996-01-01",
-          "date_added": "1995-12-31",
-          "date_updated": "2017-11-22",
-          "author": "Jared Mauch",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1710"
-          ],
-          "file": "exploits/linux/local/317.txt",
-          "application_url": "http://www.exploit-db.comglibc-2.1.92-14.i686.rpm",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/317"
-          ]
-        },
-        {
           "edb_id": "258",
           "description": "glibc-2.2 / openssh-2.3.0p1 / glibc 2.1.9x - 'RESOLV_HOST_CONF' Local Arbitrary File Read",
           "date": "2001-01-25",
@@ -2128,6 +2105,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/258"
+          ]
+        },
+        {
+          "edb_id": "317",
+          "description": "Resolv+ 'RESOLV_HOST_CONF' - Linux Library Command Execution",
+          "date": "1996-01-01",
+          "date_added": "1995-12-31",
+          "date_updated": "2017-11-22",
+          "author": "Jared Mauch",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1710"
+          ],
+          "file": "exploits/linux/local/317.txt",
+          "application_url": "http://www.exploit-db.comglibc-2.1.92-14.i686.rpm",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/317"
           ]
         }
       ]
@@ -3007,29 +3007,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20649",
-          "description": "Sun Solaris 2.6/7.0/8 - snmpXdmid Buffer Overflow (Metasploit)",
-          "date": "2001-03-15",
-          "date_added": "2001-03-15",
-          "date_updated": "2012-08-20",
-          "author": "vlad902",
-          "type": "remote",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-546"
-          ],
-          "file": "exploits/solaris/remote/20649.pm",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2417/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20649"
-          ]
-        },
-        {
           "edb_id": "20648",
           "description": "Sun Solaris 2.6/7.0/8 - snmpXdmid Buffer Overflow",
           "date": "2001-03-15",
@@ -3050,6 +3027,29 @@
           "source_url": "https://www.securityfocus.com/bid/2417/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20648"
+          ]
+        },
+        {
+          "edb_id": "20649",
+          "description": "Sun Solaris 2.6/7.0/8 - snmpXdmid Buffer Overflow (Metasploit)",
+          "date": "2001-03-15",
+          "date_added": "2001-03-15",
+          "date_updated": "2012-08-20",
+          "author": "vlad902",
+          "type": "remote",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-546"
+          ],
+          "file": "exploits/solaris/remote/20649.pm",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2417/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20649"
           ]
         }
       ]
@@ -3089,12 +3089,12 @@
       "exploit_count": 7,
       "exploits": [
         {
-          "edb_id": "20818",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (4)",
+          "edb_id": "20815",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (1)",
           "date": "2001-05-01",
           "date_added": "2001-05-01",
           "date_updated": "2026-12-15",
-          "author": "Cyrus The Great",
+          "author": "storm",
           "type": "remote",
           "platform": "windows",
           "port": "",
@@ -3105,35 +3105,11 @@
             "MS01-023",
             "OSVDB-3323"
           ],
-          "file": "exploits/windows/remote/20818.txt",
+          "file": "exploits/windows/remote/20815.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2674/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20818"
-          ]
-        },
-        {
-          "edb_id": "20817",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (3)",
-          "date": "2005-02-02",
-          "date_added": "2005-02-02",
-          "date_updated": "2026-12-15",
-          "author": "styx",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS01-023",
-            "OSVDB-3323"
-          ],
-          "file": "exploits/windows/remote/20817.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2674/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20817"
+            "https://www.exploit-db.com/exploits/20815"
           ]
         },
         {
@@ -3161,12 +3137,12 @@
           ]
         },
         {
-          "edb_id": "20815",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (1)",
-          "date": "2001-05-01",
-          "date_added": "2001-05-01",
+          "edb_id": "20817",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (3)",
+          "date": "2005-02-02",
+          "date_added": "2005-02-02",
           "date_updated": "2026-12-15",
-          "author": "storm",
+          "author": "styx",
           "type": "remote",
           "platform": "windows",
           "port": "",
@@ -3177,11 +3153,35 @@
             "MS01-023",
             "OSVDB-3323"
           ],
-          "file": "exploits/windows/remote/20815.pl",
+          "file": "exploits/windows/remote/20817.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2674/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20815"
+            "https://www.exploit-db.com/exploits/20817"
+          ]
+        },
+        {
+          "edb_id": "20818",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (4)",
+          "date": "2001-05-01",
+          "date_added": "2001-05-01",
+          "date_updated": "2026-12-15",
+          "author": "Cyrus The Great",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS01-023",
+            "OSVDB-3323"
+          ],
+          "file": "exploits/windows/remote/20818.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2674/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20818"
           ]
         },
         {
@@ -3211,30 +3211,6 @@
           ]
         },
         {
-          "edb_id": "268",
-          "description": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (2)",
-          "date": "2001-05-08",
-          "date_added": "2001-05-07",
-          "date_updated": "2026-12-15",
-          "author": "dark spyrit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "80",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-3323",
-            "MS01-023"
-          ],
-          "file": "exploits/windows/remote/268.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/268"
-          ]
-        },
-        {
           "edb_id": "266",
           "description": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (1)",
           "date": "2001-05-07",
@@ -3257,6 +3233,30 @@
           "urls": [
             "https://www.exploit-db.com/exploits/266"
           ]
+        },
+        {
+          "edb_id": "268",
+          "description": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (2)",
+          "date": "2001-05-08",
+          "date_added": "2001-05-07",
+          "date_updated": "2026-12-15",
+          "author": "dark spyrit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "80",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-3323",
+            "MS01-023"
+          ],
+          "file": "exploits/windows/remote/268.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/268"
+          ]
         }
       ]
     },
@@ -3265,14 +3265,14 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "20733",
-          "description": "OpenBSD 2.x < 2.8 FTPd - 'glob()' Remote Buffer Overflow",
-          "date": "2001-04-16",
-          "date_added": "2001-04-16",
+          "edb_id": "20731",
+          "description": "FreeBSD 2.2-4.2 / NetBSD 1.2-4.5 / OpenBSD 2.x - FTPd 'glob()' Authenticated Remote Buffer Overflow",
+          "date": "2001-04-14",
+          "date_added": "2001-04-14",
           "date_updated": "2012-08-22",
-          "author": "Elias Levy",
+          "author": "fish stiqz",
           "type": "remote",
-          "platform": "openbsd",
+          "platform": "bsd",
           "port": "",
           "verified": true,
           "tags": [],
@@ -3280,11 +3280,11 @@
           "references": [
             "OSVDB-537"
           ],
-          "file": "exploits/openbsd/remote/20733.c",
+          "file": "exploits/bsd/remote/20731.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2548/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20733"
+            "https://www.exploit-db.com/exploits/20731"
           ]
         },
         {
@@ -3311,14 +3311,14 @@
           ]
         },
         {
-          "edb_id": "20731",
-          "description": "FreeBSD 2.2-4.2 / NetBSD 1.2-4.5 / OpenBSD 2.x - FTPd 'glob()' Authenticated Remote Buffer Overflow",
-          "date": "2001-04-14",
-          "date_added": "2001-04-14",
+          "edb_id": "20733",
+          "description": "OpenBSD 2.x < 2.8 FTPd - 'glob()' Remote Buffer Overflow",
+          "date": "2001-04-16",
+          "date_added": "2001-04-16",
           "date_updated": "2012-08-22",
-          "author": "fish stiqz",
+          "author": "Elias Levy",
           "type": "remote",
-          "platform": "bsd",
+          "platform": "openbsd",
           "port": "",
           "verified": true,
           "tags": [],
@@ -3326,11 +3326,11 @@
           "references": [
             "OSVDB-537"
           ],
-          "file": "exploits/bsd/remote/20731.c",
+          "file": "exploits/openbsd/remote/20733.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2548/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20731"
+            "https://www.exploit-db.com/exploits/20733"
           ]
         }
       ]
@@ -4152,6 +4152,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "1114",
+          "description": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution",
+          "date": "2000-12-21",
+          "date_added": "2000-12-20",
+          "date_updated": "2017-11-22",
+          "author": "DiGiT",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "5555",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-6018"
+          ],
+          "file": "exploits/multiple/remote/1114.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/1114"
+          ]
+        },
+        {
           "edb_id": "16291",
           "description": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution (Metasploit)",
           "date": "2010-09-20",
@@ -4200,29 +4223,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/9942"
           ]
-        },
-        {
-          "edb_id": "1114",
-          "description": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution",
-          "date": "2000-12-21",
-          "date_added": "2000-12-20",
-          "date_updated": "2017-11-22",
-          "author": "DiGiT",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "5555",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-6018"
-          ],
-          "file": "exploits/multiple/remote/1114.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/1114"
-          ]
         }
       ]
     },
@@ -4260,29 +4260,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20721",
-          "description": "Linux Kernel 2.2.18 (Red Hat 6.2/7.0 / 2.2.14/2.2.18/2.2.18ow4) - 'ptrace'/'execve' Race Condition Local Privilege Escalation (LPE) (2)",
-          "date": "2001-03-27",
-          "date_added": "2001-03-27",
-          "date_updated": "2016-09-04",
-          "author": "Wojciech Purczynski",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "epcs2;epcs.c",
-          "references": [
-            "OSVDB-5843"
-          ],
-          "file": "exploits/linux/local/20721.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2529/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20721"
-          ]
-        },
-        {
           "edb_id": "20720",
           "description": "Linux Kernel 2.2.18 (Red Hat 6.2/7.0 / 2.2.14/2.2.18/2.2.18ow4) - 'ptrace'/'execve' Race Condition Local Privilege Escalation (LPE) (1)",
           "date": "2001-03-27",
@@ -4303,6 +4280,29 @@
           "source_url": "https://www.securityfocus.com/bid/2529/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20720"
+          ]
+        },
+        {
+          "edb_id": "20721",
+          "description": "Linux Kernel 2.2.18 (Red Hat 6.2/7.0 / 2.2.14/2.2.18/2.2.18ow4) - 'ptrace'/'execve' Race Condition Local Privilege Escalation (LPE) (2)",
+          "date": "2001-03-27",
+          "date_added": "2001-03-27",
+          "date_updated": "2016-09-04",
+          "author": "Wojciech Purczynski",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "epcs2;epcs.c",
+          "references": [
+            "OSVDB-5843"
+          ],
+          "file": "exploits/linux/local/20721.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2529/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20721"
           ]
         }
       ]
@@ -4428,81 +4428,12 @@
       "exploit_count": 9,
       "exploits": [
         {
-          "edb_id": "20842",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (8)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2012-09-02",
-          "author": "Roelof",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-556"
-          ],
-          "file": "exploits/windows/remote/20842.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2708/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20842"
-          ]
-        },
-        {
-          "edb_id": "20841",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (7)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2012-09-02",
-          "author": "Gary O'Leary-Steele",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-556"
-          ],
-          "file": "exploits/windows/remote/20841.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2708/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20841"
-          ]
-        },
-        {
-          "edb_id": "20840",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (6)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2012-09-02",
-          "author": "A.Ramos",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-556"
-          ],
-          "file": "exploits/windows/remote/20840.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2708/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20840"
-          ]
-        },
-        {
-          "edb_id": "20839",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (5)",
+          "edb_id": "20835",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (1)",
           "date": "2001-05-15",
           "date_added": "2001-05-15",
           "date_updated": "2012-08-26",
-          "author": "Leif Jakob",
+          "author": "Filip Maertens",
           "type": "remote",
           "platform": "windows",
           "port": "",
@@ -4512,57 +4443,11 @@
           "references": [
             "OSVDB-556"
           ],
-          "file": "exploits/windows/remote/20839.sh",
+          "file": "exploits/windows/remote/20835.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2708/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20839"
-          ]
-        },
-        {
-          "edb_id": "20838",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (4)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2012-08-26",
-          "author": "MovAX",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-556"
-          ],
-          "file": "exploits/windows/remote/20838.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2708/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20838"
-          ]
-        },
-        {
-          "edb_id": "20837",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (3)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2012-08-26",
-          "author": "Cyrus The Gerat",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-556"
-          ],
-          "file": "exploits/windows/remote/20837.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2708/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20837"
+            "https://www.exploit-db.com/exploits/20835"
           ]
         },
         {
@@ -4589,12 +4474,12 @@
           ]
         },
         {
-          "edb_id": "20835",
-          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (1)",
+          "edb_id": "20837",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (3)",
           "date": "2001-05-15",
           "date_added": "2001-05-15",
           "date_updated": "2012-08-26",
-          "author": "Filip Maertens",
+          "author": "Cyrus The Gerat",
           "type": "remote",
           "platform": "windows",
           "port": "",
@@ -4604,11 +4489,126 @@
           "references": [
             "OSVDB-556"
           ],
-          "file": "exploits/windows/remote/20835.c",
+          "file": "exploits/windows/remote/20837.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2708/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20835"
+            "https://www.exploit-db.com/exploits/20837"
+          ]
+        },
+        {
+          "edb_id": "20838",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (4)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2012-08-26",
+          "author": "MovAX",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-556"
+          ],
+          "file": "exploits/windows/remote/20838.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2708/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20838"
+          ]
+        },
+        {
+          "edb_id": "20839",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (5)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2012-08-26",
+          "author": "Leif Jakob",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-556"
+          ],
+          "file": "exploits/windows/remote/20839.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2708/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20839"
+          ]
+        },
+        {
+          "edb_id": "20840",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (6)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2012-09-02",
+          "author": "A.Ramos",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-556"
+          ],
+          "file": "exploits/windows/remote/20840.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2708/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20840"
+          ]
+        },
+        {
+          "edb_id": "20841",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (7)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2012-09-02",
+          "author": "Gary O'Leary-Steele",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-556"
+          ],
+          "file": "exploits/windows/remote/20841.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2708/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20841"
+          ]
+        },
+        {
+          "edb_id": "20842",
+          "description": "Microsoft IIS 3.0/4.0/5.0 - PWS Escaped Characters Decoding Command Execution (8)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2012-09-02",
+          "author": "Roelof",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-556"
+          ],
+          "file": "exploits/windows/remote/20842.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2708/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20842"
           ]
         },
         {
@@ -5287,29 +5287,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "20727",
-          "description": "NTPd - 'readvar' Remote Buffer Overflow",
-          "date": "2001-04-04",
-          "date_added": "2001-04-04",
-          "date_updated": "2016-10-27",
-          "author": "babcia padlina ltd",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-805"
-          ],
-          "file": "exploits/linux/remote/20727.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2540/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20727"
-          ]
-        },
-        {
           "edb_id": "16285",
           "description": "NTP daemon readvar - Remote Buffer Overflow (Metasploit)",
           "date": "2010-08-25",
@@ -5332,6 +5309,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16285"
+          ]
+        },
+        {
+          "edb_id": "20727",
+          "description": "NTPd - 'readvar' Remote Buffer Overflow",
+          "date": "2001-04-04",
+          "date_added": "2001-04-04",
+          "date_updated": "2016-10-27",
+          "author": "babcia padlina ltd",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-805"
+          ],
+          "file": "exploits/linux/remote/20727.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2540/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20727"
           ]
         },
         {
@@ -5685,29 +5685,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "25933",
-          "description": "WhitSoft SlimServe HTTPd 1.0/1.1 - Directory Traversal",
-          "date": "2001-03-04",
-          "date_added": "2001-03-04",
-          "date_updated": "2016-10-27",
-          "author": "se00020",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-7726"
-          ],
-          "file": "exploits/windows/remote/25933.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/14132/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/25933"
-          ]
-        },
-        {
           "edb_id": "20663",
           "description": "WhitSoft SlimServe ftpd 1.0/2.0 - Directory Traversal",
           "date": "2001-02-28",
@@ -5728,6 +5705,29 @@
           "source_url": "https://www.securityfocus.com/bid/2452/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20663"
+          ]
+        },
+        {
+          "edb_id": "25933",
+          "description": "WhitSoft SlimServe HTTPd 1.0/1.1 - Directory Traversal",
+          "date": "2001-03-04",
+          "date_added": "2001-03-04",
+          "date_updated": "2016-10-27",
+          "author": "se00020",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-7726"
+          ],
+          "file": "exploits/windows/remote/25933.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/14132/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/25933"
           ]
         }
       ]
@@ -6108,29 +6108,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20804",
-          "description": "SGI IRIX 5.3/6.x - 'netprint' Arbitrary Shared Library Usage",
-          "date": "2001-04-26",
-          "date_added": "2001-04-26",
-          "date_updated": "2012-08-25",
-          "author": "V9",
-          "type": "local",
-          "platform": "irix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-8571"
-          ],
-          "file": "exploits/irix/local/20804.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2656/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20804"
-          ]
-        },
-        {
           "edb_id": "270",
           "description": "SGI IRIX 5.3/6.2/6.3/6.4/6.5/6.5.11 - '/usr/lib/print/netprint' Local Privilege Escalation (LPE)",
           "date": "2001-05-08",
@@ -6151,6 +6128,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/270"
+          ]
+        },
+        {
+          "edb_id": "20804",
+          "description": "SGI IRIX 5.3/6.x - 'netprint' Arbitrary Shared Library Usage",
+          "date": "2001-04-26",
+          "date_added": "2001-04-26",
+          "date_updated": "2012-08-25",
+          "author": "V9",
+          "type": "local",
+          "platform": "irix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-8571"
+          ],
+          "file": "exploits/irix/local/20804.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2656/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20804"
           ]
         }
       ]
@@ -6276,29 +6276,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20980",
-          "description": "Oracle 8i - TNS Listener Buffer Overflow",
-          "date": "2001-07-20",
-          "date_added": "2001-07-20",
-          "date_updated": "2012-09-01",
-          "author": "benjurry",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-9427"
-          ],
-          "file": "exploits/windows/remote/20980.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2941/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20980"
-          ]
-        },
-        {
           "edb_id": "16340",
           "description": "Oracle 8i - TNS Listener 'ARGUMENTS' Remote Buffer Overflow (Metasploit)",
           "date": "2010-11-24",
@@ -6322,6 +6299,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/16340"
           ]
+        },
+        {
+          "edb_id": "20980",
+          "description": "Oracle 8i - TNS Listener Buffer Overflow",
+          "date": "2001-07-20",
+          "date_added": "2001-07-20",
+          "date_updated": "2012-09-01",
+          "author": "benjurry",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-9427"
+          ],
+          "file": "exploits/windows/remote/20980.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2941/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20980"
+          ]
         }
       ]
     },
@@ -6329,75 +6329,6 @@
       "cve_id": "CVE-2001-0500",
       "exploit_count": 5,
       "exploits": [
-        {
-          "edb_id": "20933",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow",
-          "date": "2001-06-18",
-          "date_added": "2001-06-18",
-          "date_updated": "2016-12-08",
-          "author": "blackangels",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-568"
-          ],
-          "file": "exploits/windows/remote/20933.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2880/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20933"
-          ]
-        },
-        {
-          "edb_id": "20932",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (2)",
-          "date": "2001-06-18",
-          "date_added": "2001-06-18",
-          "date_updated": "2016-12-08",
-          "author": "mat",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-568"
-          ],
-          "file": "exploits/windows/remote/20932.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2880/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20932"
-          ]
-        },
-        {
-          "edb_id": "20931",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (1)",
-          "date": "2001-06-21",
-          "date_added": "2001-06-21",
-          "date_updated": "2016-12-08",
-          "author": "hsj",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-568"
-          ],
-          "file": "exploits/windows/remote/20931.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2880/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20931"
-          ]
-        },
         {
           "edb_id": "20930",
           "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow Crash (PoC)",
@@ -6445,6 +6376,75 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16472"
+          ]
+        },
+        {
+          "edb_id": "20931",
+          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (1)",
+          "date": "2001-06-21",
+          "date_added": "2001-06-21",
+          "date_updated": "2016-12-08",
+          "author": "hsj",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-568"
+          ],
+          "file": "exploits/windows/remote/20931.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2880/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20931"
+          ]
+        },
+        {
+          "edb_id": "20932",
+          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (2)",
+          "date": "2001-06-18",
+          "date_added": "2001-06-18",
+          "date_updated": "2016-12-08",
+          "author": "mat",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-568"
+          ],
+          "file": "exploits/windows/remote/20932.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2880/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20932"
+          ]
+        },
+        {
+          "edb_id": "20933",
+          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow",
+          "date": "2001-06-18",
+          "date_added": "2001-06-18",
+          "date_updated": "2016-12-08",
+          "author": "blackangels",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-568"
+          ],
+          "file": "exploits/windows/remote/20933.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2880/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20933"
           ]
         }
       ]
@@ -6686,12 +6686,12 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "20978",
-          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (4)",
+          "edb_id": "20975",
+          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (1)",
           "date": "2001-06-27",
           "date_added": "2001-06-27",
           "date_updated": "2017-06-15",
-          "author": "blackangels",
+          "author": "cronos",
           "type": "remote",
           "platform": "hardware",
           "port": "",
@@ -6701,34 +6701,11 @@
           "references": [
             "OSVDB-578"
           ],
-          "file": "exploits/hardware/remote/20978.pl",
+          "file": "exploits/hardware/remote/20975.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2936/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20978"
-          ]
-        },
-        {
-          "edb_id": "20977",
-          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (3)",
-          "date": "2001-03-07",
-          "date_added": "2001-03-07",
-          "date_updated": "2017-06-15",
-          "author": "hypoclear",
-          "type": "remote",
-          "platform": "hardware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-578"
-          ],
-          "file": "exploits/hardware/remote/20977.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2936/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20977"
+            "https://www.exploit-db.com/exploits/20975"
           ]
         },
         {
@@ -6755,12 +6732,12 @@
           ]
         },
         {
-          "edb_id": "20975",
-          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (1)",
-          "date": "2001-06-27",
-          "date_added": "2001-06-27",
+          "edb_id": "20977",
+          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (3)",
+          "date": "2001-03-07",
+          "date_added": "2001-03-07",
           "date_updated": "2017-06-15",
-          "author": "cronos",
+          "author": "hypoclear",
           "type": "remote",
           "platform": "hardware",
           "port": "",
@@ -6770,11 +6747,34 @@
           "references": [
             "OSVDB-578"
           ],
-          "file": "exploits/hardware/remote/20975.pl",
+          "file": "exploits/hardware/remote/20977.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2936/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20975"
+            "https://www.exploit-db.com/exploits/20977"
+          ]
+        },
+        {
+          "edb_id": "20978",
+          "description": "Cisco IOS 11.x/12.x - HTTP Configuration Authentication Bypass (4)",
+          "date": "2001-06-27",
+          "date_added": "2001-06-27",
+          "date_updated": "2017-06-15",
+          "author": "blackangels",
+          "type": "remote",
+          "platform": "hardware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-578"
+          ],
+          "file": "exploits/hardware/remote/20978.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2936/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20978"
           ]
         }
       ]
@@ -6867,29 +6867,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21161",
-          "description": "WU-FTPD 2.6 - File Globbing Heap Corruption",
-          "date": "2001-11-27",
-          "date_added": "2001-11-27",
-          "date_updated": "2012-09-08",
-          "author": "Core Security Technologies",
-          "type": "remote",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-686"
-          ],
-          "file": "exploits/unix/remote/21161.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3581/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21161"
-          ]
-        },
-        {
           "edb_id": "348",
           "description": "WU-FTPD 2.6.1 - 'glob' Heap Corruption / Remote Code Execution (RCE)",
           "date": "2002-05-14",
@@ -6910,6 +6887,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/348"
+          ]
+        },
+        {
+          "edb_id": "21161",
+          "description": "WU-FTPD 2.6 - File Globbing Heap Corruption",
+          "date": "2001-11-27",
+          "date_added": "2001-11-27",
+          "date_updated": "2012-09-08",
+          "author": "Core Security Technologies",
+          "type": "remote",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-686"
+          ],
+          "file": "exploits/unix/remote/21161.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3581/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21161"
           ]
         }
       ]
@@ -6977,29 +6977,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21018",
-          "description": "Solaris 2.x/7.0/8 / IRIX 6.5.x/OpenBSD 2.x/NetBSD 1.x/Debian 3 / HP-UX 10 - 'TelnetD' Remote Buffer Overflow",
-          "date": "2001-07-18",
-          "date_added": "2001-07-18",
-          "date_updated": "2012-09-02",
-          "author": "Dvorak",
-          "type": "remote",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-809"
-          ],
-          "file": "exploits/unix/remote/21018.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3064/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21018"
-          ]
-        },
-        {
           "edb_id": "409",
           "description": "BSD - 'TelnetD'/'AYT' Remote Buffer Overflow",
           "date": "2001-06-09",
@@ -7020,6 +6997,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/409"
+          ]
+        },
+        {
+          "edb_id": "21018",
+          "description": "Solaris 2.x/7.0/8 / IRIX 6.5.x/OpenBSD 2.x/NetBSD 1.x/Debian 3 / HP-UX 10 - 'TelnetD' Remote Buffer Overflow",
+          "date": "2001-07-18",
+          "date_added": "2001-07-18",
+          "date_updated": "2012-09-02",
+          "author": "Dvorak",
+          "type": "remote",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-809"
+          ],
+          "file": "exploits/unix/remote/21018.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3064/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21018"
           ]
         }
       ]
@@ -7116,29 +7116,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20823",
-          "description": "Vixie Cron crontab 3.0 - Privilege Lowering Failure (2)",
-          "date": "2001-07-05",
-          "date_added": "2001-07-05",
-          "date_updated": "2012-08-26",
-          "author": "cairnsc",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1813"
-          ],
-          "file": "exploits/linux/local/20823.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2687/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20823"
-          ]
-        },
-        {
           "edb_id": "20822",
           "description": "Vixie Cron crontab 3.0 - Privilege Lowering Failure (1)",
           "date": "2001-05-07",
@@ -7160,6 +7137,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20822"
           ]
+        },
+        {
+          "edb_id": "20823",
+          "description": "Vixie Cron crontab 3.0 - Privilege Lowering Failure (2)",
+          "date": "2001-07-05",
+          "date_added": "2001-07-05",
+          "date_updated": "2012-08-26",
+          "author": "cairnsc",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1813"
+          ],
+          "file": "exploits/linux/local/20823.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2687/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20823"
+          ]
         }
       ]
     },
@@ -7168,8 +7168,8 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "20833",
-          "description": "Drummond Miles A1Stats 1.0 - 'a1disp4.cgi' Directory Traversal",
+          "edb_id": "20831",
+          "description": "Drummond Miles A1Stats 1.0 - 'a1disp2.cgi' Directory Traversal",
           "date": "2001-05-07",
           "date_added": "2001-05-07",
           "date_updated": "2012-08-26",
@@ -7181,13 +7181,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-15387"
+            "OSVDB-554"
           ],
-          "file": "exploits/cgi/remote/20833.txt",
+          "file": "exploits/cgi/remote/20831.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2705/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20833"
+            "https://www.exploit-db.com/exploits/20831"
           ]
         },
         {
@@ -7214,8 +7214,8 @@
           ]
         },
         {
-          "edb_id": "20831",
-          "description": "Drummond Miles A1Stats 1.0 - 'a1disp2.cgi' Directory Traversal",
+          "edb_id": "20833",
+          "description": "Drummond Miles A1Stats 1.0 - 'a1disp4.cgi' Directory Traversal",
           "date": "2001-05-07",
           "date_added": "2001-05-07",
           "date_updated": "2012-08-26",
@@ -7227,13 +7227,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-554"
+            "OSVDB-15387"
           ],
-          "file": "exploits/cgi/remote/20831.txt",
+          "file": "exploits/cgi/remote/20833.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2705/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20831"
+            "https://www.exploit-db.com/exploits/20833"
           ]
         }
       ]
@@ -7301,29 +7301,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20773",
-          "description": "Sun Solaris 2.5/2.6/7.0/8 - 'mailx -F' Local Buffer Overflow (2)",
-          "date": "2001-04-15",
-          "date_added": "2001-04-15",
-          "date_updated": "2012-08-24",
-          "author": "Pablo Sor",
-          "type": "local",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1788"
-          ],
-          "file": "exploits/solaris/local/20773.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2610/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20773"
-          ]
-        },
-        {
           "edb_id": "20772",
           "description": "Sun Solaris 2.5/2.6/7.0/8 - 'mailx -F' Local Buffer Overflow (1)",
           "date": "2001-04-01",
@@ -7344,6 +7321,29 @@
           "source_url": "https://www.securityfocus.com/bid/2610/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20772"
+          ]
+        },
+        {
+          "edb_id": "20773",
+          "description": "Sun Solaris 2.5/2.6/7.0/8 - 'mailx -F' Local Buffer Overflow (2)",
+          "date": "2001-04-15",
+          "date_added": "2001-04-15",
+          "date_updated": "2012-08-24",
+          "author": "Pablo Sor",
+          "type": "local",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1788"
+          ],
+          "file": "exploits/solaris/local/20773.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2610/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20773"
           ]
         }
       ]
@@ -7730,29 +7730,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20741",
-          "description": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
-          "date": "2001-04-09",
-          "date_added": "2001-04-09",
-          "date_updated": "2012-08-22",
-          "author": "Adam Slattery",
-          "type": "local",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14817"
-          ],
-          "file": "exploits/solaris/local/20741.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2558/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20741"
-          ]
-        },
-        {
           "edb_id": "20740",
           "description": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (1)",
           "date": "2001-04-09",
@@ -7774,20 +7751,14 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20740"
           ]
-        }
-      ]
-    },
-    "CVE-2001-0595": {
-      "cve_id": "CVE-2001-0595",
-      "exploit_count": 2,
-      "exploits": [
+        },
         {
-          "edb_id": "20768",
-          "description": "Sun Solaris 2.5/2.6/7.0/8 - kcms_configure KCMS_PROFILES Buffer Overflow (2)",
-          "date": "1999-12-01",
-          "date_added": "1999-12-01",
-          "date_updated": "2017-11-15",
-          "author": "Last Stage of Delirium",
+          "edb_id": "20741",
+          "description": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
+          "date": "2001-04-09",
+          "date_added": "2001-04-09",
+          "date_updated": "2012-08-22",
+          "author": "Adam Slattery",
           "type": "local",
           "platform": "solaris",
           "port": "",
@@ -7795,15 +7766,21 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-1791"
+            "OSVDB-14817"
           ],
-          "file": "exploits/solaris/local/20768.c",
+          "file": "exploits/solaris/local/20741.c",
           "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2605/info",
+          "source_url": "https://www.securityfocus.com/bid/2558/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20768"
+            "https://www.exploit-db.com/exploits/20741"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2001-0595": {
+      "cve_id": "CVE-2001-0595",
+      "exploit_count": 2,
+      "exploits": [
         {
           "edb_id": "20767",
           "description": "Sun Solaris 2.5/2.6/7.0/8 - kcms_configure KCMS_PROFILES Buffer Overflow (1)",
@@ -7825,6 +7802,29 @@
           "source_url": "https://www.securityfocus.com/bid/2605/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20767"
+          ]
+        },
+        {
+          "edb_id": "20768",
+          "description": "Sun Solaris 2.5/2.6/7.0/8 - kcms_configure KCMS_PROFILES Buffer Overflow (2)",
+          "date": "1999-12-01",
+          "date_added": "1999-12-01",
+          "date_updated": "2017-11-15",
+          "author": "Last Stage of Delirium",
+          "type": "local",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1791"
+          ],
+          "file": "exploits/solaris/local/20768.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2605/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20768"
           ]
         }
       ]
@@ -7892,29 +7892,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20749",
-          "description": "cfingerd 1.4 - 'syslog()' Format String (2)",
-          "date": "2001-04-16",
-          "date_added": "2001-04-16",
-          "date_updated": "2012-08-22",
-          "author": "VeNoMouS",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-541"
-          ],
-          "file": "exploits/linux/remote/20749.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2576/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20749"
-          ]
-        },
-        {
           "edb_id": "20748",
           "description": "cfingerd 1.4 - 'syslog()' Format String (1)",
           "date": "2001-04-11",
@@ -7935,6 +7912,29 @@
           "source_url": "https://www.securityfocus.com/bid/2576/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20748"
+          ]
+        },
+        {
+          "edb_id": "20749",
+          "description": "cfingerd 1.4 - 'syslog()' Format String (2)",
+          "date": "2001-04-16",
+          "date_added": "2001-04-16",
+          "date_updated": "2012-08-22",
+          "author": "VeNoMouS",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-541"
+          ],
+          "file": "exploits/linux/remote/20749.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2576/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20749"
           ]
         }
       ]
@@ -8060,29 +8060,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20798",
-          "description": "Sendfile 1.x/2.1 - 'notification' Serialization Error / Local Privilege Escalation (LPE)",
-          "date": "2001-04-24",
-          "date_added": "2001-04-24",
-          "date_updated": "2012-08-25",
-          "author": "Cade Cairns",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-13906"
-          ],
-          "file": "exploits/linux/local/20798.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2652/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20798"
-          ]
-        },
-        {
           "edb_id": "20795",
           "description": "Sendfile 1.x/2.1 - 'forward' Forced Privilege Lowering Failure / Local Privilege Escalation (LPE)",
           "date": "2001-04-24",
@@ -8103,6 +8080,29 @@
           "source_url": "https://www.securityfocus.com/bid/2645/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20795"
+          ]
+        },
+        {
+          "edb_id": "20798",
+          "description": "Sendfile 1.x/2.1 - 'notification' Serialization Error / Local Privilege Escalation (LPE)",
+          "date": "2001-04-24",
+          "date_added": "2001-04-24",
+          "date_updated": "2012-08-25",
+          "author": "Cade Cairns",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-13906"
+          ],
+          "file": "exploits/linux/local/20798.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2652/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20798"
           ]
         }
       ]
@@ -8315,29 +8315,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21059",
-          "description": "Sun Solaris 8 - x86 xlock Heap Buffer Overflow",
-          "date": "2001-08-10",
-          "date_added": "2001-08-10",
-          "date_updated": "2012-09-04",
-          "author": "Nsfocus",
-          "type": "local",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1924"
-          ],
-          "file": "exploits/solaris/local/21059.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3160/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21059"
-          ]
-        },
-        {
           "edb_id": "21058",
           "description": "Sun Solaris 2.6/7/8 (SPARC) - xlock Heap Buffer Overflow",
           "date": "2001-08-10",
@@ -8359,6 +8336,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/21058"
           ]
+        },
+        {
+          "edb_id": "21059",
+          "description": "Sun Solaris 8 - x86 xlock Heap Buffer Overflow",
+          "date": "2001-08-10",
+          "date_added": "2001-08-10",
+          "date_updated": "2012-09-04",
+          "author": "Nsfocus",
+          "type": "local",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1924"
+          ],
+          "file": "exploits/solaris/local/21059.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3160/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21059"
+          ]
         }
       ]
     },
@@ -8367,12 +8367,12 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "21063",
-          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (4)",
+          "edb_id": "21060",
+          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (1)",
           "date": "2001-08-17",
           "date_added": "2001-08-17",
-          "date_updated": "2012-09-10",
-          "author": "RoMaN SoFt",
+          "date_updated": "2012-09-04",
+          "author": "grange",
           "type": "local",
           "platform": "linux",
           "port": "",
@@ -8382,34 +8382,11 @@
           "references": [
             "OSVDB-605"
           ],
-          "file": "exploits/linux/local/21063.txt",
+          "file": "exploits/linux/local/21060.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/3163/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/21063"
-          ]
-        },
-        {
-          "edb_id": "21062",
-          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (3)",
-          "date": "2001-08-17",
-          "date_added": "2001-08-17",
-          "date_updated": "2012-09-10",
-          "author": "Lucian Hudin",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-605"
-          ],
-          "file": "exploits/linux/local/21062.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3163/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21062"
+            "https://www.exploit-db.com/exploits/21060"
           ]
         },
         {
@@ -8436,12 +8413,12 @@
           ]
         },
         {
-          "edb_id": "21060",
-          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (1)",
+          "edb_id": "21062",
+          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (3)",
           "date": "2001-08-17",
           "date_added": "2001-08-17",
-          "date_updated": "2012-09-04",
-          "author": "grange",
+          "date_updated": "2012-09-10",
+          "author": "Lucian Hudin",
           "type": "local",
           "platform": "linux",
           "port": "",
@@ -8451,11 +8428,34 @@
           "references": [
             "OSVDB-605"
           ],
-          "file": "exploits/linux/local/21060.c",
+          "file": "exploits/linux/local/21062.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/3163/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/21060"
+            "https://www.exploit-db.com/exploits/21062"
+          ]
+        },
+        {
+          "edb_id": "21063",
+          "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (4)",
+          "date": "2001-08-17",
+          "date_added": "2001-08-17",
+          "date_updated": "2012-09-10",
+          "author": "RoMaN SoFt",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-605"
+          ],
+          "file": "exploits/linux/local/21063.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3163/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21063"
           ]
         }
       ]
@@ -9071,6 +9071,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "20962",
+          "description": "cfingerd 1.4.1/1.4.2/1.4.3 Utilities - '.nofinger' Local Buffer Overflow (1)",
+          "date": "2001-06-21",
+          "date_added": "2001-06-21",
+          "date_updated": "2012-08-31",
+          "author": "teleh0r",
+          "type": "local",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-13960"
+          ],
+          "file": "exploits/unix/local/20962.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2914/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20962"
+          ]
+        },
+        {
           "edb_id": "20964",
           "description": "cfingerd 1.4.1/1.4.2/1.4.3 Utilities - '.nofinger' Local Buffer Overflow (2)",
           "date": "2001-07-10",
@@ -9114,29 +9137,6 @@
           "source_url": "https://www.securityfocus.com/bid/2914/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20963"
-          ]
-        },
-        {
-          "edb_id": "20962",
-          "description": "cfingerd 1.4.1/1.4.2/1.4.3 Utilities - '.nofinger' Local Buffer Overflow (1)",
-          "date": "2001-06-21",
-          "date_added": "2001-06-21",
-          "date_updated": "2012-08-31",
-          "author": "teleh0r",
-          "type": "local",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-13960"
-          ],
-          "file": "exploits/unix/local/20962.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2914/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20962"
           ]
         }
       ]
@@ -9262,6 +9262,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "20852",
+          "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (1)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2026-12-09",
+          "author": "Santi Claus",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-3235"
+          ],
+          "file": "exploits/multiple/dos/20852.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2732/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20852"
+          ]
+        },
+        {
           "edb_id": "20853",
           "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (2)",
           "date": "2001-05-15",
@@ -9283,7 +9306,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20853"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2001-0747": {
+      "cve_id": "CVE-2001-0747",
+      "exploit_count": 3,
+      "exploits": [
         {
           "edb_id": "20852",
           "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (1)",
@@ -9306,13 +9335,30 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20852"
           ]
-        }
-      ]
-    },
-    "CVE-2001-0747": {
-      "cve_id": "CVE-2001-0747",
-      "exploit_count": 3,
-      "exploits": [
+        },
+        {
+          "edb_id": "20853",
+          "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (2)",
+          "date": "2001-05-15",
+          "date_added": "2001-05-15",
+          "date_updated": "2026-12-09",
+          "author": "Gabriel Maggiotti",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-3235"
+          ],
+          "file": "exploits/multiple/dos/20853.php",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2732/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20853"
+          ]
+        },
         {
           "edb_id": "22230",
           "description": "Netscape Enterprise Server 4.1 - Long HTTP Method Denial of Service (DoS)",
@@ -9332,52 +9378,6 @@
           "source_url": "https://www.securityfocus.com/bid/6792/info",
           "urls": [
             "https://www.exploit-db.com/exploits/22230"
-          ]
-        },
-        {
-          "edb_id": "20853",
-          "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (2)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2026-12-09",
-          "author": "Gabriel Maggiotti",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-3235"
-          ],
-          "file": "exploits/multiple/dos/20853.php",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2732/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20853"
-          ]
-        },
-        {
-          "edb_id": "20852",
-          "description": "iPlanet 4.1 Web Server - Long HTTP Method Denial of Service (DoS) (1)",
-          "date": "2001-05-15",
-          "date_added": "2001-05-15",
-          "date_updated": "2026-12-09",
-          "author": "Santi Claus",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-3235"
-          ],
-          "file": "exploits/multiple/dos/20852.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2732/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20852"
           ]
         }
       ]
@@ -9851,29 +9851,6 @@
       "exploit_count": 8,
       "exploits": [
         {
-          "edb_id": "21179",
-          "description": "Sun Solaris 2.x/7.0/8 - 'login' Unauthenticated Remote Buffer Overflow",
-          "date": "2003-01-09",
-          "date_added": "2003-01-09",
-          "date_updated": "2012-09-09",
-          "author": "snooq",
-          "type": "remote",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-690"
-          ],
-          "file": "exploits/solaris/remote/21179.pl",
-          "application_url": "",
-          "source_url": "http://www.cert.org/advisories/CA-2001-34.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21179"
-          ]
-        },
-        {
           "edb_id": "16928",
           "description": "System V Derived /bin/login - Extraneous Arguments Buffer Overflow (Metasploit)",
           "date": "2010-07-03",
@@ -9900,6 +9877,29 @@
           ]
         },
         {
+          "edb_id": "346",
+          "description": "Sun Solaris /bin/login (SPARC/x86) - Remote Code Execution (RCE)",
+          "date": "2001-12-20",
+          "date_added": "2001-12-19",
+          "date_updated": "2016-12-05",
+          "author": "Teso",
+          "type": "remote",
+          "platform": "linux_sparc",
+          "port": "23",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-690"
+          ],
+          "file": "exploits/linux_sparc/remote/346.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/346"
+          ]
+        },
+        {
           "edb_id": "16327",
           "description": "Oracle Solaris TelnetD - 'TTYPROMPT' Remote Buffer Overflow (2) (Metasploit)",
           "date": "2010-06-22",
@@ -9922,31 +9922,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16327"
-          ]
-        },
-        {
-          "edb_id": "10036",
-          "description": "System V Derived /bin/login - Extraneous Arguments Buffer Overflow (modem based) (Metasploit)",
-          "date": "2001-12-12",
-          "date_added": "2001-12-11",
-          "date_updated": "",
-          "author": "I)ruid",
-          "type": "remote",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-690"
-          ],
-          "file": "exploits/solaris/remote/10036.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/10036"
           ]
         },
         {
@@ -9996,29 +9971,6 @@
           ]
         },
         {
-          "edb_id": "346",
-          "description": "Sun Solaris /bin/login (SPARC/x86) - Remote Code Execution (RCE)",
-          "date": "2001-12-20",
-          "date_added": "2001-12-19",
-          "date_updated": "2016-12-05",
-          "author": "Teso",
-          "type": "remote",
-          "platform": "linux_sparc",
-          "port": "23",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-690"
-          ],
-          "file": "exploits/linux_sparc/remote/346.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/346"
-          ]
-        },
-        {
           "edb_id": "57",
           "description": "Sun Solaris 2.6/7/8 - 'TTYPROMPT in.telnet' Remote Authentication Bypass",
           "date": "2002-11-02",
@@ -10039,6 +9991,54 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/57"
+          ]
+        },
+        {
+          "edb_id": "21179",
+          "description": "Sun Solaris 2.x/7.0/8 - 'login' Unauthenticated Remote Buffer Overflow",
+          "date": "2003-01-09",
+          "date_added": "2003-01-09",
+          "date_updated": "2012-09-09",
+          "author": "snooq",
+          "type": "remote",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-690"
+          ],
+          "file": "exploits/solaris/remote/21179.pl",
+          "application_url": "",
+          "source_url": "http://www.cert.org/advisories/CA-2001-34.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21179"
+          ]
+        },
+        {
+          "edb_id": "10036",
+          "description": "System V Derived /bin/login - Extraneous Arguments Buffer Overflow (modem based) (Metasploit)",
+          "date": "2001-12-12",
+          "date_added": "2001-12-11",
+          "date_updated": "",
+          "author": "I)ruid",
+          "type": "remote",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-690"
+          ],
+          "file": "exploits/solaris/remote/10036.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/10036"
           ]
         }
       ]
@@ -10079,31 +10079,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "16323",
-          "description": "Oracle Solaris dtspcd - Remote Heap Buffer Overflow (Metasploit)",
-          "date": "2010-04-30",
-          "date_added": "2010-04-30",
-          "date_updated": "2011-03-06",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "solaris_sparc",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-4503"
-          ],
-          "file": "exploits/solaris_sparc/remote/16323.rb",
-          "application_url": "",
-          "source_url": "http://www.cert.org/advisories/CA-2001-31.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/16323"
-          ]
-        },
-        {
           "edb_id": "9923",
           "description": "Sun Solaris 8 dtspcd - Remote Heap Buffer Overflow (Metasploit)",
           "date": "2002-06-10",
@@ -10126,6 +10101,31 @@
           "source_url": "http://www.cert.org/advisories/CA-2001-31.html",
           "urls": [
             "https://www.exploit-db.com/exploits/9923"
+          ]
+        },
+        {
+          "edb_id": "16323",
+          "description": "Oracle Solaris dtspcd - Remote Heap Buffer Overflow (Metasploit)",
+          "date": "2010-04-30",
+          "date_added": "2010-04-30",
+          "date_updated": "2011-03-06",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "solaris_sparc",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-4503"
+          ],
+          "file": "exploits/solaris_sparc/remote/16323.rb",
+          "application_url": "",
+          "source_url": "http://www.cert.org/advisories/CA-2001-31.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/16323"
           ]
         }
       ]
@@ -10193,6 +10193,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "21152",
+          "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
+          "date": "2001-11-15",
+          "date_added": "2001-11-15",
+          "date_updated": "2012-09-08",
+          "author": "Indigo",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-678"
+          ],
+          "file": "exploits/linux/remote/21152.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3526/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21152"
+          ]
+        },
+        {
           "edb_id": "21154",
           "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (3)",
           "date": "2001-11-15",
@@ -10237,29 +10260,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/21153"
           ]
-        },
-        {
-          "edb_id": "21152",
-          "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
-          "date": "2001-11-15",
-          "date_added": "2001-11-15",
-          "date_updated": "2012-09-08",
-          "author": "Indigo",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-678"
-          ],
-          "file": "exploits/linux/remote/21152.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3526/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21152"
-          ]
         }
       ]
     },
@@ -10297,29 +10297,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21937",
-          "description": "GazTek ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
-          "date": "2002-10-07",
-          "date_added": "2002-10-07",
-          "date_updated": "2012-10-13",
-          "author": "flea",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11789"
-          ],
-          "file": "exploits/linux/remote/21937.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/5960/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21937"
-          ]
-        },
-        {
           "edb_id": "20929",
           "description": "GazTek ghttpd 1.4 - Daemon Buffer Overflow",
           "date": "2001-06-17",
@@ -10340,6 +10317,29 @@
           "source_url": "https://www.securityfocus.com/bid/2879/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20929"
+          ]
+        },
+        {
+          "edb_id": "21937",
+          "description": "GazTek ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
+          "date": "2002-10-07",
+          "date_added": "2002-10-07",
+          "date_updated": "2012-10-13",
+          "author": "flea",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11789"
+          ],
+          "file": "exploits/linux/remote/21937.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/5960/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21937"
           ]
         }
       ]
@@ -10747,30 +10747,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21189",
-          "description": "Microsoft Windows 98/XP/ME - UPnP NOTIFY Buffer Overflow (2)",
-          "date": "2001-12-20",
-          "date_added": "2001-12-20",
-          "date_updated": "2026-12-15",
-          "author": "JOCANOR",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-692",
-            "MS01-059"
-          ],
-          "file": "exploits/windows/remote/21189.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3723/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21189"
-          ]
-        },
-        {
           "edb_id": "21188",
           "description": "Microsoft Windows 98/XP/ME - UPnP NOTIFY Buffer Overflow (1)",
           "date": "2001-12-20",
@@ -10792,6 +10768,30 @@
           "source_url": "https://www.securityfocus.com/bid/3723/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21188"
+          ]
+        },
+        {
+          "edb_id": "21189",
+          "description": "Microsoft Windows 98/XP/ME - UPnP NOTIFY Buffer Overflow (2)",
+          "date": "2001-12-20",
+          "date_added": "2001-12-20",
+          "date_updated": "2026-12-15",
+          "author": "JOCANOR",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-692",
+            "MS01-059"
+          ],
+          "file": "exploits/windows/remote/21189.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3723/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21189"
           ]
         }
       ]
@@ -11062,12 +11062,12 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "20695",
-          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (4)",
+          "edb_id": "20692",
+          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (1)",
           "date": "2001-06-13",
           "date_added": "2001-06-13",
           "date_updated": "2012-08-20",
-          "author": "farm9",
+          "author": "rfp",
           "type": "remote",
           "platform": "multiple",
           "port": "",
@@ -11077,34 +11077,11 @@
           "references": [
             "OSVDB-9699"
           ],
-          "file": "exploits/multiple/remote/20695.pl",
+          "file": "exploits/multiple/remote/20692.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2503/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20695"
-          ]
-        },
-        {
-          "edb_id": "20694",
-          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (3)",
-          "date": "2001-06-13",
-          "date_added": "2001-06-13",
-          "date_updated": "2012-08-20",
-          "author": "farm9",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-9699"
-          ],
-          "file": "exploits/multiple/remote/20694.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2503/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20694"
+            "https://www.exploit-db.com/exploits/20692"
           ]
         },
         {
@@ -11131,12 +11108,12 @@
           ]
         },
         {
-          "edb_id": "20692",
-          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (1)",
+          "edb_id": "20694",
+          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (3)",
           "date": "2001-06-13",
           "date_added": "2001-06-13",
           "date_updated": "2012-08-20",
-          "author": "rfp",
+          "author": "farm9",
           "type": "remote",
           "platform": "multiple",
           "port": "",
@@ -11146,11 +11123,34 @@
           "references": [
             "OSVDB-9699"
           ],
-          "file": "exploits/multiple/remote/20692.pl",
+          "file": "exploits/multiple/remote/20694.pl",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/2503/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20692"
+            "https://www.exploit-db.com/exploits/20694"
+          ]
+        },
+        {
+          "edb_id": "20695",
+          "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (4)",
+          "date": "2001-06-13",
+          "date_added": "2001-06-13",
+          "date_updated": "2012-08-20",
+          "author": "farm9",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-9699"
+          ],
+          "file": "exploits/multiple/remote/20695.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2503/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20695"
           ]
         }
       ]
@@ -11241,29 +11241,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21172",
-          "description": "Microsoft Windows Server 2000 - Internet Key Exchange Denial of Service (DoS) (2)",
-          "date": "2001-12-07",
-          "date_added": "2001-12-07",
-          "date_updated": "2012-09-09",
-          "author": "Nelson Brito",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-13996"
-          ],
-          "file": "exploits/windows/dos/21172.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3652/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21172"
-          ]
-        },
-        {
           "edb_id": "21171",
           "description": "Microsoft Windows Server 2000 - Internet Key Exchange Denial of Service (DoS) (1)",
           "date": "2001-12-11",
@@ -11284,6 +11261,29 @@
           "source_url": "https://www.securityfocus.com/bid/3652/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21171"
+          ]
+        },
+        {
+          "edb_id": "21172",
+          "description": "Microsoft Windows Server 2000 - Internet Key Exchange Denial of Service (DoS) (2)",
+          "date": "2001-12-07",
+          "date_added": "2001-12-07",
+          "date_updated": "2012-09-09",
+          "author": "Nelson Brito",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-13996"
+          ],
+          "file": "exploits/windows/dos/21172.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3652/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21172"
           ]
         }
       ]
@@ -11832,29 +11832,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21036",
-          "description": "Ipswitch WS_FTP Server 2.0 - Anonymous Multiple FTP Command Buffer Overflows",
-          "date": "2001-07-25",
-          "date_added": "2001-07-25",
-          "date_updated": "2016-10-27",
-          "author": "andreas",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14115"
-          ],
-          "file": "exploits/windows/remote/21036.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3102/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21036"
-          ]
-        },
-        {
           "edb_id": "1158",
           "description": "Ipswitch WS_FTP Server 5.03 - 'RNFR' Buffer Overflow Crash (PoC)",
           "date": "2004-11-29",
@@ -11875,6 +11852,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/1158"
+          ]
+        },
+        {
+          "edb_id": "21036",
+          "description": "Ipswitch WS_FTP Server 2.0 - Anonymous Multiple FTP Command Buffer Overflows",
+          "date": "2001-07-25",
+          "date_added": "2001-07-25",
+          "date_updated": "2016-10-27",
+          "author": "andreas",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14115"
+          ],
+          "file": "exploits/windows/remote/21036.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3102/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21036"
           ]
         }
       ]
@@ -12087,29 +12087,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21089",
-          "description": "AOLServer 3 - 'Authentication String' Remote Buffer Overflow (2)",
-          "date": "2001-09-05",
-          "date_added": "2001-09-05",
-          "date_updated": "2012-09-05",
-          "author": "qitest1",
-          "type": "remote",
-          "platform": "unix",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-1939"
-          ],
-          "file": "exploits/unix/remote/21089.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3230/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21089"
-          ]
-        },
-        {
           "edb_id": "21088",
           "description": "AOLServer 3 - 'Authentication String' Remote Buffer Overflow (1)",
           "date": "2001-08-22",
@@ -12130,6 +12107,29 @@
           "source_url": "https://www.securityfocus.com/bid/3230/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21088"
+          ]
+        },
+        {
+          "edb_id": "21089",
+          "description": "AOLServer 3 - 'Authentication String' Remote Buffer Overflow (2)",
+          "date": "2001-09-05",
+          "date_added": "2001-09-05",
+          "date_updated": "2012-09-05",
+          "author": "qitest1",
+          "type": "remote",
+          "platform": "unix",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-1939"
+          ],
+          "file": "exploits/unix/remote/21089.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3230/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21089"
           ]
         }
       ]
@@ -12226,52 +12226,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "20954",
-          "description": "eXtremail 1.x/2.1 - 'USER' Remote Format String",
-          "date": "2006-10-06",
-          "date_added": "2006-10-06",
-          "date_updated": "2012-08-30",
-          "author": "mu-b",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14147"
-          ],
-          "file": "exploits/linux/remote/20954.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2908/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20954"
-          ]
-        },
-        {
-          "edb_id": "20953",
-          "description": "eXtremail 1.x/2.1 - SMTP 'MAIL FROM' Remote Format String",
-          "date": "2001-06-21",
-          "date_added": "2001-06-21",
-          "date_updated": "2012-08-30",
-          "author": "mu-b",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14147"
-          ],
-          "file": "exploits/linux/remote/20953.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2908/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20953"
-          ]
-        },
-        {
           "edb_id": "20952",
           "description": "eXtremail 1.x/2.1 - 'login' Remote Format String Crash (PoC)",
           "date": "2001-06-21",
@@ -12315,6 +12269,52 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49"
+          ]
+        },
+        {
+          "edb_id": "20954",
+          "description": "eXtremail 1.x/2.1 - 'USER' Remote Format String",
+          "date": "2006-10-06",
+          "date_added": "2006-10-06",
+          "date_updated": "2012-08-30",
+          "author": "mu-b",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14147"
+          ],
+          "file": "exploits/linux/remote/20954.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2908/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20954"
+          ]
+        },
+        {
+          "edb_id": "20953",
+          "description": "eXtremail 1.x/2.1 - SMTP 'MAIL FROM' Remote Format String",
+          "date": "2001-06-21",
+          "date_added": "2001-06-21",
+          "date_updated": "2012-08-30",
+          "author": "mu-b",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14147"
+          ],
+          "file": "exploits/linux/remote/20953.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2908/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20953"
           ]
         }
       ]
@@ -12759,29 +12759,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21359",
-          "description": "Progress Database 9.1 - 'sqlcpp' Local Buffer Overflow",
-          "date": "2002-03-22",
-          "date_added": "2002-03-22",
-          "date_updated": "2016-10-27",
-          "author": "kf",
-          "type": "local",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11904"
-          ],
-          "file": "exploits/multiple/local/21359.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/4402/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21359"
-          ]
-        },
-        {
           "edb_id": "21117",
           "description": "Progress Database 8.3/9.1 - Multiple Buffer Overflows",
           "date": "2001-10-05",
@@ -12802,6 +12779,29 @@
           "source_url": "https://www.securityfocus.com/bid/3404/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21117"
+          ]
+        },
+        {
+          "edb_id": "21359",
+          "description": "Progress Database 9.1 - 'sqlcpp' Local Buffer Overflow",
+          "date": "2002-03-22",
+          "date_added": "2002-03-22",
+          "date_updated": "2016-10-27",
+          "author": "kf",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11904"
+          ],
+          "file": "exploits/multiple/local/21359.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/4402/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21359"
           ]
         }
       ]
@@ -13132,12 +13132,12 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "21001",
-          "description": "Samsung ml85p Printer Driver 1.0 - Insecure Temporary File Creation (3)",
+          "edb_id": "20999",
+          "description": "Samsung ml85p Printer Driver 1.0 - Insecure Temporary File Creation (1)",
           "date": "2001-07-10",
           "date_added": "2001-07-10",
-          "date_updated": "2012-09-10",
-          "author": "ml85p",
+          "date_updated": "2012-09-02",
+          "author": "Charles Stevenson",
           "type": "local",
           "platform": "hardware",
           "port": "",
@@ -13147,11 +13147,11 @@
           "references": [
             "OSVDB-1898"
           ],
-          "file": "exploits/hardware/local/21001.txt",
+          "file": "exploits/hardware/local/20999.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/3008/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/21001"
+            "https://www.exploit-db.com/exploits/20999"
           ]
         },
         {
@@ -13178,12 +13178,12 @@
           ]
         },
         {
-          "edb_id": "20999",
-          "description": "Samsung ml85p Printer Driver 1.0 - Insecure Temporary File Creation (1)",
+          "edb_id": "21001",
+          "description": "Samsung ml85p Printer Driver 1.0 - Insecure Temporary File Creation (3)",
           "date": "2001-07-10",
           "date_added": "2001-07-10",
-          "date_updated": "2012-09-02",
-          "author": "Charles Stevenson",
+          "date_updated": "2012-09-10",
+          "author": "ml85p",
           "type": "local",
           "platform": "hardware",
           "port": "",
@@ -13193,11 +13193,11 @@
           "references": [
             "OSVDB-1898"
           ],
-          "file": "exploits/hardware/local/20999.c",
+          "file": "exploits/hardware/local/21001.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/3008/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/20999"
+            "https://www.exploit-db.com/exploits/21001"
           ]
         }
       ]
@@ -13236,29 +13236,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21175",
-          "description": "Denicomp Winsock RSHD/NT Standard Error 2.21.00 - Denial of Service (DoS)",
-          "date": "2001-12-10",
-          "date_added": "2001-12-10",
-          "date_updated": "2012-09-09",
-          "author": "jimmers",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14179"
-          ],
-          "file": "exploits/windows/dos/21175.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3659/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21175"
-          ]
-        },
-        {
           "edb_id": "21174",
           "description": "Denicomp Winsock RSHD/NT Standard Error 2.20.00 - Denial of Service (DoS)",
           "date": "2001-12-10",
@@ -13279,6 +13256,29 @@
           "source_url": "https://www.securityfocus.com/bid/3659/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21174"
+          ]
+        },
+        {
+          "edb_id": "21175",
+          "description": "Denicomp Winsock RSHD/NT Standard Error 2.21.00 - Denial of Service (DoS)",
+          "date": "2001-12-10",
+          "date_added": "2001-12-10",
+          "date_updated": "2012-09-09",
+          "author": "jimmers",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14179"
+          ],
+          "file": "exploits/windows/dos/21175.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3659/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21175"
           ]
         }
       ]
@@ -13578,29 +13578,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20991",
-          "description": "Microsoft IIS 4.0/5.0 - Device File Remote Denial of Service (DoS)",
-          "date": "2001-07-04",
-          "date_added": "2001-07-04",
-          "date_updated": "2012-09-01",
-          "author": "VIPER_SV",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14229"
-          ],
-          "file": "exploits/windows/dos/20991.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2977/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20991"
-          ]
-        },
-        {
           "edb_id": "20989",
           "description": "Microsoft IIS 4.0/5.0 - Device File Local Denial of Service (DoS)",
           "date": "2001-07-04",
@@ -13621,6 +13598,29 @@
           "source_url": "https://www.securityfocus.com/bid/2973/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20989"
+          ]
+        },
+        {
+          "edb_id": "20991",
+          "description": "Microsoft IIS 4.0/5.0 - Device File Remote Denial of Service (DoS)",
+          "date": "2001-07-04",
+          "date_added": "2001-07-04",
+          "date_updated": "2012-09-01",
+          "author": "VIPER_SV",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14229"
+          ],
+          "file": "exploits/windows/dos/20991.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2977/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20991"
           ]
         }
       ]
@@ -14155,29 +14155,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20868",
-          "description": "Computer Associates ARCservIT 6.61/6.63 Client - 'inetd.tmp' Arbitrary File Overwrite",
-          "date": "2001-05-18",
-          "date_added": "2001-05-18",
-          "date_updated": "2012-08-28",
-          "author": "Jonas Eriksson",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-6765"
-          ],
-          "file": "exploits/linux/local/20868.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2748/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20868"
-          ]
-        },
-        {
           "edb_id": "20867",
           "description": "Computer Associates ARCservIT 6.61/6.63 Client - 'asagent.tmp' Arbitrary File Overwrite",
           "date": "2001-05-18",
@@ -14198,6 +14175,29 @@
           "source_url": "https://www.securityfocus.com/bid/2741/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20867"
+          ]
+        },
+        {
+          "edb_id": "20868",
+          "description": "Computer Associates ARCservIT 6.61/6.63 Client - 'inetd.tmp' Arbitrary File Overwrite",
+          "date": "2001-05-18",
+          "date_added": "2001-05-18",
+          "date_updated": "2012-08-28",
+          "author": "Jonas Eriksson",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-6765"
+          ],
+          "file": "exploits/linux/local/20868.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2748/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20868"
           ]
         }
       ]
@@ -14410,29 +14410,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20778",
-          "description": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (2)",
-          "date": "2001-04-18",
-          "date_added": "2001-04-18",
-          "date_updated": "2012-08-24",
-          "author": "Enrique A.",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-19132"
-          ],
-          "file": "exploits/linux/local/20778.sh",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2620/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20778"
-          ]
-        },
-        {
           "edb_id": "20777",
           "description": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (1)",
           "date": "2001-04-18",
@@ -14453,6 +14430,29 @@
           "source_url": "https://www.securityfocus.com/bid/2620/info",
           "urls": [
             "https://www.exploit-db.com/exploits/20777"
+          ]
+        },
+        {
+          "edb_id": "20778",
+          "description": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (2)",
+          "date": "2001-04-18",
+          "date_added": "2001-04-18",
+          "date_updated": "2012-08-24",
+          "author": "Enrique A.",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-19132"
+          ],
+          "file": "exploits/linux/local/20778.sh",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2620/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20778"
           ]
         }
       ]
@@ -15042,29 +15042,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "20970",
-          "description": "Sun Solaris 8 libsldap - Local Buffer Overflow (2)",
-          "date": "2001-06-27",
-          "date_added": "2001-06-27",
-          "date_updated": "2012-08-31",
-          "author": "Fyodor",
-          "type": "local",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-45904"
-          ],
-          "file": "exploits/solaris/local/20970.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2931/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20970"
-          ]
-        },
-        {
           "edb_id": "20969",
           "description": "Sun Solaris 8 libsldap - Local Buffer Overflow (1)",
           "date": "2001-06-26",
@@ -15086,6 +15063,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/20969"
           ]
+        },
+        {
+          "edb_id": "20970",
+          "description": "Sun Solaris 8 libsldap - Local Buffer Overflow (2)",
+          "date": "2001-06-27",
+          "date_added": "2001-06-27",
+          "date_updated": "2012-08-31",
+          "author": "Fyodor",
+          "type": "local",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-45904"
+          ],
+          "file": "exploits/solaris/local/20970.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2931/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20970"
+          ]
         }
       ]
     },
@@ -15093,29 +15093,6 @@
       "cve_id": "CVE-2001-1583",
       "exploit_count": 4,
       "exploits": [
-        {
-          "edb_id": "21097",
-          "description": "Sun Solaris 2.x/7.0/8 LPD - Remote Command Execution",
-          "date": "2001-08-31",
-          "date_added": "2001-08-31",
-          "date_updated": "2016-10-27",
-          "author": "ron1n",
-          "type": "remote",
-          "platform": "solaris",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-15131"
-          ],
-          "file": "exploits/solaris/remote/21097.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/3274/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21097"
-          ]
-        },
         {
           "edb_id": "16322",
           "description": "Solaris <= 8.0 LPD - Command Execution (Metasploit)",
@@ -15142,31 +15119,6 @@
           ]
         },
         {
-          "edb_id": "9921",
-          "description": "Sun Solaris 8.0 LPD - Command Execution (Metasploit)",
-          "date": "2001-08-31",
-          "date_added": "2001-08-30",
-          "date_updated": "2016-10-27",
-          "author": "H D Moore",
-          "type": "remote",
-          "platform": "solaris",
-          "port": "515",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-15131"
-          ],
-          "file": "exploits/solaris/remote/9921.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/9921"
-          ]
-        },
-        {
           "edb_id": "1167",
           "description": "Sun Solaris 10 LPD - Arbitrary File Delete (Metasploit)",
           "date": "2005-08-19",
@@ -15189,6 +15141,54 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/1167"
+          ]
+        },
+        {
+          "edb_id": "21097",
+          "description": "Sun Solaris 2.x/7.0/8 LPD - Remote Command Execution",
+          "date": "2001-08-31",
+          "date_added": "2001-08-31",
+          "date_updated": "2016-10-27",
+          "author": "ron1n",
+          "type": "remote",
+          "platform": "solaris",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-15131"
+          ],
+          "file": "exploits/solaris/remote/21097.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/3274/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21097"
+          ]
+        },
+        {
+          "edb_id": "9921",
+          "description": "Sun Solaris 8.0 LPD - Command Execution (Metasploit)",
+          "date": "2001-08-31",
+          "date_added": "2001-08-30",
+          "date_updated": "2016-10-27",
+          "author": "H D Moore",
+          "type": "remote",
+          "platform": "solaris",
+          "port": "515",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-15131"
+          ],
+          "file": "exploits/solaris/remote/9921.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/9921"
           ]
         }
       ]

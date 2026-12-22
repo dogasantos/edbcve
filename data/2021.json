@@ -277,27 +277,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49522",
-          "description": "Sudo 1.9.5p1 - 'Baron Samedit' Heap Buffer Overflow / Local Privilege Escalation (LPE) (2)",
-          "date": "2021-02-03",
-          "date_added": "2021-02-03",
-          "date_updated": "2026-12-18",
-          "author": "nu11secur1ty",
-          "type": "local",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "Baron Samedit",
-          "references": [],
-          "file": "exploits/multiple/local/49522.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49522"
-          ]
-        },
-        {
           "edb_id": "49521",
           "description": "Sudo 1.9.5p1 - 'Baron Samedit' Heap Buffer Overflow / Local Privilege Escalation (LPE) (1)",
           "date": "2021-02-03",
@@ -316,6 +295,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49521"
+          ]
+        },
+        {
+          "edb_id": "49522",
+          "description": "Sudo 1.9.5p1 - 'Baron Samedit' Heap Buffer Overflow / Local Privilege Escalation (LPE) (2)",
+          "date": "2021-02-03",
+          "date_added": "2021-02-03",
+          "date_updated": "2026-12-18",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "Baron Samedit",
+          "references": [],
+          "file": "exploits/multiple/local/49522.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49522"
           ]
         }
       ]
@@ -1540,27 +1540,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50108",
-          "description": "Rocket.Chat 3.12.1 - Unauthenticated NoSQL Injection / Remote Code Execution (RCE)",
-          "date": "2021-07-07",
-          "date_added": "2021-07-07",
-          "date_updated": "2021-07-07",
-          "author": "enox",
-          "type": "webapps",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/webapps/50108.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50108"
-          ]
-        },
-        {
           "edb_id": "49960",
           "description": "Rocket.Chat 3.12.1 - Unauthenticated NoSQL Injection / Remote Code Execution (RCE)",
           "date": "2021-06-07",
@@ -1579,6 +1558,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49960"
+          ]
+        },
+        {
+          "edb_id": "50108",
+          "description": "Rocket.Chat 3.12.1 - Unauthenticated NoSQL Injection / Remote Code Execution (RCE)",
+          "date": "2021-07-07",
+          "date_added": "2021-07-07",
+          "date_updated": "2021-07-07",
+          "author": "enox",
+          "type": "webapps",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/webapps/50108.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50108"
           ]
         }
       ]
@@ -3528,45 +3528,24 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "49895",
-          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Unauthenticated Email Download (Metasploit)",
-          "date": "2021-05-21",
-          "date_added": "2021-05-21",
+          "edb_id": "49637",
+          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Server-Side Request Forgery (SSRF) / Arbitrary File Write",
+          "date": "2021-03-11",
+          "date_added": "2021-03-11",
           "date_updated": "2026-12-18",
-          "author": "mekhalleh",
+          "author": "testanull",
           "type": "webapps",
-          "platform": "windows",
+          "platform": "aspx",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "ProxyLogon",
           "references": [],
-          "file": "exploits/windows/webapps/49895.rb",
+          "file": "exploits/aspx/webapps/49637.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/49895"
-          ]
-        },
-        {
-          "edb_id": "49879",
-          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Unauthenticated Email Download",
-          "date": "2021-05-18",
-          "date_added": "2021-05-18",
-          "date_updated": "2026-12-18",
-          "author": "Gonzalo Villegas",
-          "type": "webapps",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "ProxyLogon",
-          "references": [],
-          "file": "exploits/windows/webapps/49879.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49879"
+            "https://www.exploit-db.com/exploits/49637"
           ]
         },
         {
@@ -3591,24 +3570,45 @@
           ]
         },
         {
-          "edb_id": "49637",
-          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Server-Side Request Forgery (SSRF) / Arbitrary File Write",
-          "date": "2021-03-11",
-          "date_added": "2021-03-11",
+          "edb_id": "49879",
+          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Unauthenticated Email Download",
+          "date": "2021-05-18",
+          "date_added": "2021-05-18",
           "date_updated": "2026-12-18",
-          "author": "testanull",
+          "author": "Gonzalo Villegas",
           "type": "webapps",
-          "platform": "aspx",
+          "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "ProxyLogon",
           "references": [],
-          "file": "exploits/aspx/webapps/49637.py",
+          "file": "exploits/windows/webapps/49879.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/49637"
+            "https://www.exploit-db.com/exploits/49879"
+          ]
+        },
+        {
+          "edb_id": "49895",
+          "description": "Microsoft Exchange 2019 - 'ProxyLogon' Unauthenticated Email Download (Metasploit)",
+          "date": "2021-05-21",
+          "date_added": "2021-05-21",
+          "date_updated": "2026-12-18",
+          "author": "mekhalleh",
+          "type": "webapps",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "ProxyLogon",
+          "references": [],
+          "file": "exploits/windows/webapps/49895.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49895"
           ]
         }
       ]
@@ -7765,27 +7765,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50205",
-          "description": "Simple Water Refilling Station Management System 1.0 - Remote Code Execution (RCE) Through File Upload",
-          "date": "2021-08-16",
-          "date_added": "2021-08-16",
-          "date_updated": "2026-11-23",
-          "author": "Matt Sorrell",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50205.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50205"
-          ]
-        },
-        {
           "edb_id": "50204",
           "description": "Simple Water Refilling Station Management System 1.0 - 'username' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
           "date": "2021-08-16",
@@ -7804,6 +7783,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/50204"
+          ]
+        },
+        {
+          "edb_id": "50205",
+          "description": "Simple Water Refilling Station Management System 1.0 - Remote Code Execution (RCE) Through File Upload",
+          "date": "2021-08-16",
+          "date_added": "2021-08-16",
+          "date_updated": "2026-11-23",
+          "author": "Matt Sorrell",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50205.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50205"
           ]
         }
       ]
@@ -8812,27 +8812,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50512",
-          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (3)",
-          "date": "2021-11-11",
-          "date_added": "2021-11-11",
-          "date_updated": "2022-04-19",
-          "author": "Valentin Lobstein",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/webapps/50512.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50512"
-          ]
-        },
-        {
           "edb_id": "50383",
           "description": "Apache HTTP Server 2.4.49 - Directory Traversal / Remote Code Execution (RCE)",
           "date": "2021-10-06",
@@ -8851,6 +8830,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/50383"
+          ]
+        },
+        {
+          "edb_id": "50512",
+          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (3)",
+          "date": "2021-11-11",
+          "date_added": "2021-11-11",
+          "date_updated": "2022-04-19",
+          "author": "Valentin Lobstein",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/50512.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50512"
           ]
         }
       ]
@@ -8887,12 +8887,12 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "50512",
-          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (3)",
-          "date": "2021-11-11",
-          "date_added": "2021-11-11",
-          "date_updated": "2022-04-19",
-          "author": "Valentin Lobstein",
+          "edb_id": "50406",
+          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (1)",
+          "date": "2021-10-13",
+          "date_added": "2021-10-13",
+          "date_updated": "2021-10-13",
+          "author": "Lucas Souza",
           "type": "webapps",
           "platform": "multiple",
           "port": "",
@@ -8900,11 +8900,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/multiple/webapps/50512.py",
+          "file": "exploits/multiple/webapps/50406.sh",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/50512"
+            "https://www.exploit-db.com/exploits/50406"
           ]
         },
         {
@@ -8929,12 +8929,12 @@
           ]
         },
         {
-          "edb_id": "50406",
-          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (1)",
-          "date": "2021-10-13",
-          "date_added": "2021-10-13",
-          "date_updated": "2021-10-13",
-          "author": "Lucas Souza",
+          "edb_id": "50512",
+          "description": "Apache HTTP Server 2.4.50 - Directory Traversal / Remote Code Execution (RCE) (3)",
+          "date": "2021-11-11",
+          "date_added": "2021-11-11",
+          "date_updated": "2022-04-19",
+          "author": "Valentin Lobstein",
           "type": "webapps",
           "platform": "multiple",
           "port": "",
@@ -8942,11 +8942,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/multiple/webapps/50406.sh",
+          "file": "exploits/multiple/webapps/50512.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/50406"
+            "https://www.exploit-db.com/exploits/50512"
           ]
         }
       ]
@@ -10574,27 +10574,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "51183",
-          "description": "ManageEngine AD Manager Plus 7122 - 'Log4Shell' Remote Code Execution (RCE)",
-          "date": "2023-04-01",
-          "date_added": "2023-04-01",
-          "date_updated": "2026-12-18",
-          "author": "Chan Nyein Wai",
-          "type": "remote",
-          "platform": "java",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "Log4Shell",
-          "references": [],
-          "file": "exploits/java/remote/51183.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/51183"
-          ]
-        },
-        {
           "edb_id": "50592",
           "description": "Apache Log4j 2 - 'Log4Shell' Remote Code Execution (RCE)",
           "date": "2021-12-14",
@@ -10634,6 +10613,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/50590"
+          ]
+        },
+        {
+          "edb_id": "51183",
+          "description": "ManageEngine AD Manager Plus 7122 - 'Log4Shell' Remote Code Execution (RCE)",
+          "date": "2023-04-01",
+          "date_added": "2023-04-01",
+          "date_updated": "2026-12-18",
+          "author": "Chan Nyein Wai",
+          "type": "remote",
+          "platform": "java",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "Log4Shell",
+          "references": [],
+          "file": "exploits/java/remote/51183.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/51183"
           ]
         }
       ]
@@ -11858,27 +11858,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50948",
-          "description": "Telesquare SDT-CW3B1 1.1.0 - 'Cmd' Unauthenticated Remote Code Execution (RCE) (2)",
-          "date": "2022-06-03",
-          "date_added": "2022-06-03",
-          "date_updated": "2022-06-03",
-          "author": "Bryan Leong",
-          "type": "remote",
-          "platform": "cgi",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/cgi/remote/50948.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50948"
-          ]
-        },
-        {
           "edb_id": "50936",
           "description": "Telesquare SDT-CW3B1 1.1.0 - 'Cmd' Unauthenticated Remote Code Execution (RCE) (1)",
           "date": "2022-05-17",
@@ -11897,6 +11876,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/50936"
+          ]
+        },
+        {
+          "edb_id": "50948",
+          "description": "Telesquare SDT-CW3B1 1.1.0 - 'Cmd' Unauthenticated Remote Code Execution (RCE) (2)",
+          "date": "2022-06-03",
+          "date_added": "2022-06-03",
+          "date_updated": "2022-06-03",
+          "author": "Bryan Leong",
+          "type": "remote",
+          "platform": "cgi",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/remote/50948.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50948"
           ]
         }
       ]
@@ -15389,27 +15389,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49798",
-          "description": "GetSimple CMS My SMTP Contact Plugin 1.1.2 - 'm_smtp_c_sender_name' Stored Cross-Site Scripting (XSS)",
-          "date": "2021-04-23",
-          "date_added": "2021-04-23",
-          "date_updated": "2026-11-23",
-          "author": "boku",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49798.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49798"
-          ]
-        },
-        {
           "edb_id": "49774",
           "description": "GetSimple CMS My SMTP Contact Plugin 1.1.1 - Cross-Site Request Forgery (CSRF) / 'm_smtp_c_arr_fields_Code' PHP Code Injection / Remote Code Execution (RCE)",
           "date": "2021-04-16",
@@ -15428,6 +15407,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49774"
+          ]
+        },
+        {
+          "edb_id": "49798",
+          "description": "GetSimple CMS My SMTP Contact Plugin 1.1.2 - 'm_smtp_c_sender_name' Stored Cross-Site Scripting (XSS)",
+          "date": "2021-04-23",
+          "date_added": "2021-04-23",
+          "date_updated": "2026-11-23",
+          "author": "boku",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49798.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49798"
           ]
         }
       ]
@@ -16139,27 +16139,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49816",
-          "description": "GetSimple CMS Custom JS 0.1 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS) / Remote Code Execution (RCE)",
-          "date": "2021-05-03",
-          "date_added": "2021-05-03",
-          "date_updated": "2026-11-23",
-          "author": "boku",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49816.py",
-          "application_url": "http://www.exploit-db.comcustom-js.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49816"
-          ]
-        },
-        {
           "edb_id": "49712",
           "description": "'customhs_js_content' - 'customhs_js_content' Cross-Site Request Forgery (CSRF)",
           "date": "2021-03-26",
@@ -16178,6 +16157,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49712"
+          ]
+        },
+        {
+          "edb_id": "49816",
+          "description": "GetSimple CMS Custom JS 0.1 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS) / Remote Code Execution (RCE)",
+          "date": "2021-05-03",
+          "date_added": "2021-05-03",
+          "date_updated": "2026-11-23",
+          "author": "boku",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49816.py",
+          "application_url": "http://www.exploit-db.comcustom-js.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49816"
           ]
         }
       ]
@@ -17321,27 +17321,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49524",
-          "description": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
-          "date": "2021-02-05",
-          "date_added": "2021-02-05",
-          "date_updated": "2026-11-23",
-          "author": "Kr0ff",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49524.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49524"
-          ]
-        },
-        {
           "edb_id": "46645",
           "description": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
           "date": "2019-04-03",
@@ -17360,6 +17339,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/46645"
+          ]
+        },
+        {
+          "edb_id": "49524",
+          "description": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
+          "date": "2021-02-05",
+          "date_added": "2021-02-05",
+          "date_updated": "2026-11-23",
+          "author": "Kr0ff",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49524.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49524"
           ]
         }
       ]
@@ -18017,27 +18017,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50415",
-          "description": "Textpattern CMS 4.8.7 - Authenticated Remote Command Execution (RCE)",
-          "date": "2021-10-14",
-          "date_added": "2021-10-14",
-          "date_updated": "2026-11-23",
-          "author": "Mert Daş",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50415.txt",
-          "application_url": "http://www.exploit-db.comtextpattern-4.8.7.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50415"
-          ]
-        },
-        {
           "edb_id": "49996",
           "description": "Textpattern CMS 4.8.7 - Authenticated Remote Command Execution",
           "date": "2021-06-14",
@@ -18056,6 +18035,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49996"
+          ]
+        },
+        {
+          "edb_id": "50415",
+          "description": "Textpattern CMS 4.8.7 - Authenticated Remote Command Execution (RCE)",
+          "date": "2021-10-14",
+          "date_added": "2021-10-14",
+          "date_updated": "2026-11-23",
+          "author": "Mert Daş",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50415.txt",
+          "application_url": "http://www.exploit-db.comtextpattern-4.8.7.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50415"
           ]
         }
       ]

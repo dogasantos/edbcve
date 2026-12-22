@@ -607,29 +607,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52331",
-          "description": "PHP CGI Module 8.3.4 - Argument Injection / Remote Code Execution (RCE)",
-          "date": "2025-06-15",
-          "date_added": "2025-06-15",
-          "date_updated": "2026-12-15",
-          "author": "İbrahimsql",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "GHSA-3qgc-jrrr-25jv"
-          ],
-          "file": "exploits/php/webapps/52331.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52331"
-          ]
-        },
-        {
           "edb_id": "52047",
           "description": "PHP < 8.3.8 - Unauthenticated Remote Code Execution (RCE) (Windows)",
           "date": "2024-06-14",
@@ -650,6 +627,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52047"
+          ]
+        },
+        {
+          "edb_id": "52331",
+          "description": "PHP CGI Module 8.3.4 - Argument Injection / Remote Code Execution (RCE)",
+          "date": "2025-06-15",
+          "date_added": "2025-06-15",
+          "date_updated": "2026-12-15",
+          "author": "İbrahimsql",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-3qgc-jrrr-25jv"
+          ],
+          "file": "exploits/php/webapps/52331.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52331"
           ]
         }
       ]
@@ -875,27 +875,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52215",
-          "description": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
-          "date": "2025-04-15",
-          "date_added": "2025-04-15",
-          "date_updated": "2025-04-15",
-          "author": "LiquidWorm",
-          "type": "hardware",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/hardware/52215.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52215"
-          ]
-        },
-        {
           "edb_id": "52214",
           "description": "ABB Cylon Aspect 3.08.02 - 'licenseServerUpdate.php' Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2025-04-15",
@@ -914,6 +893,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52214"
+          ]
+        },
+        {
+          "edb_id": "52215",
+          "description": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
+          "date": "2025-04-15",
+          "date_added": "2025-04-15",
+          "date_updated": "2025-04-15",
+          "author": "LiquidWorm",
+          "type": "hardware",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/hardware/52215.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52215"
           ]
         }
       ]
@@ -1822,27 +1822,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52275",
-          "description": "Microsoft Windows 11 - 'AipSmartHashImageFile' Kernel Local Privilege Escalation (LPE)",
-          "date": "2025-04-22",
-          "date_added": "2025-04-22",
-          "date_updated": "2025-04-22",
-          "author": "Milad karimi",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/52275.cpp",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52275"
-          ]
-        },
-        {
           "edb_id": "51946",
           "description": "Microsoft Windows 10.0.17763.5458 - Kernel Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2024-04-02",
@@ -1861,6 +1840,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51946"
+          ]
+        },
+        {
+          "edb_id": "52275",
+          "description": "Microsoft Windows 11 - 'AipSmartHashImageFile' Kernel Local Privilege Escalation (LPE)",
+          "date": "2025-04-22",
+          "date_added": "2025-04-22",
+          "date_updated": "2025-04-22",
+          "author": "Milad karimi",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52275.cpp",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52275"
           ]
         }
       ]
@@ -4590,27 +4590,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52253",
-          "description": "Angular-Base64-Upload Library 0.1.21 - Unauthenticated Remote Code Execution (RCE)",
-          "date": "2025-04-17",
-          "date_added": "2025-04-17",
-          "date_updated": "2025-04-17",
-          "author": "Ravindu Wickramasinghe",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/52253.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52253"
-          ]
-        },
-        {
           "edb_id": "52121",
           "description": "Angular-Base64-Upload Library 0.1.20 - Remote Code Execution (RCE)",
           "date": "2025-04-04",
@@ -4629,6 +4608,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52121"
+          ]
+        },
+        {
+          "edb_id": "52253",
+          "description": "Angular-Base64-Upload Library 0.1.21 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2025-04-17",
+          "date_added": "2025-04-17",
+          "date_updated": "2025-04-17",
+          "author": "Ravindu Wickramasinghe",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52253.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52253"
           ]
         }
       ]
@@ -4800,27 +4800,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52254",
-          "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (2)",
-          "date": "2025-04-17",
-          "date_added": "2025-04-17",
-          "date_updated": "2025-04-17",
-          "author": "Kjesper",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/cgi/webapps/52254.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52254"
-          ]
-        },
-        {
           "edb_id": "52114",
           "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (1)",
           "date": "2025-04-03",
@@ -4839,6 +4818,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52114"
+          ]
+        },
+        {
+          "edb_id": "52254",
+          "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (2)",
+          "date": "2025-04-17",
+          "date_added": "2025-04-17",
+          "date_updated": "2025-04-17",
+          "author": "Kjesper",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/webapps/52254.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52254"
           ]
         }
       ]
@@ -5334,27 +5334,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52188",
-          "description": "ABB Cylon FLXeon <= 9.3.4 - 'timeConfig' Authenticated Command Injection",
-          "date": "2025-04-11",
-          "date_added": "2025-04-11",
-          "date_updated": "2025-04-11",
-          "author": "LiquidWorm",
-          "type": "hardware",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/hardware/52188.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52188"
-          ]
-        },
-        {
           "edb_id": "52186",
           "description": "ABB Cylon FLXeon <= 9.3.4 - 'newPassword' Authenticated Command Injection",
           "date": "2025-04-11",
@@ -5373,6 +5352,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52186"
+          ]
+        },
+        {
+          "edb_id": "52188",
+          "description": "ABB Cylon FLXeon <= 9.3.4 - 'timeConfig' Authenticated Command Injection",
+          "date": "2025-04-11",
+          "date_added": "2025-04-11",
+          "date_updated": "2025-04-11",
+          "author": "LiquidWorm",
+          "type": "hardware",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/hardware/52188.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52188"
           ]
         }
       ]
@@ -5978,27 +5978,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52198",
-          "description": "OpenPanel Copy and View functions in the File Manager 0.3.4 - Directory Traversal",
-          "date": "2025-04-14",
-          "date_added": "2025-04-14",
-          "date_updated": "2025-04-14",
-          "author": "Korn Chaisuwan_ Charanin Thongudom_ Pongtorn Angsuchotmetee",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/webapps/52198.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52198"
-          ]
-        },
-        {
           "edb_id": "52196",
           "description": "OpenPanel 0.3.4 - Missing Authorization",
           "date": "2025-04-14",
@@ -6017,6 +5996,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52196"
+          ]
+        },
+        {
+          "edb_id": "52198",
+          "description": "OpenPanel Copy and View functions in the File Manager 0.3.4 - Directory Traversal",
+          "date": "2025-04-14",
+          "date_added": "2025-04-14",
+          "date_updated": "2025-04-14",
+          "author": "Korn Chaisuwan_ Charanin Thongudom_ Pongtorn Angsuchotmetee",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52198.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52198"
           ]
         }
       ]

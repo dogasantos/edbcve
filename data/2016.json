@@ -150,6 +150,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "40039",
+          "description": "Microsoft Windows 7 SP1 (x86) - Local Privilege Escalation (LPE) (MS16-014)",
+          "date": "2016-06-29",
+          "date_added": "2016-06-29",
+          "date_updated": "2026-12-11",
+          "author": "blomster81",
+          "type": "local",
+          "platform": "windows_x86",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS16-014"
+          ],
+          "file": "exploits/windows_x86/local/40039.cpp",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40039"
+          ]
+        },
+        {
           "edb_id": "44586",
           "description": "Microsoft Windows 7 SP0/SP1 (x64) - 'MS16-014' WMI Receive Notification Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-05-04",
@@ -172,29 +195,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/ce5be387c43dde62c30e76229bac45a0ada01a1c/modules/exploits/windows/local/ms16_014_wmi_recv_notif.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44586"
-          ]
-        },
-        {
-          "edb_id": "40039",
-          "description": "Microsoft Windows 7 SP1 (x86) - Local Privilege Escalation (LPE) (MS16-014)",
-          "date": "2016-06-29",
-          "date_added": "2016-06-29",
-          "date_updated": "2026-12-11",
-          "author": "blomster81",
-          "type": "local",
-          "platform": "windows_x86",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS16-014"
-          ],
-          "file": "exploits/windows_x86/local/40039.cpp",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40039"
           ]
         }
       ]
@@ -266,6 +266,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "39788",
+          "description": "Microsoft Windows 7 - 'WebDAV' Local Privilege Escalation (LPE) (MS16-016)",
+          "date": "2016-05-09",
+          "date_added": "2016-05-09",
+          "date_updated": "2016-10-10",
+          "author": "hex0r",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS16-016"
+          ],
+          "file": "exploits/windows/local/39788.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39788"
+          ]
+        },
+        {
           "edb_id": "40085",
           "description": "Microsoft Windows 7 SP1 - 'mrxdav.sys' WebDAV Local Privilege Escalation (LPE) (MS16-016) (Metasploit)",
           "date": "2016-07-11",
@@ -288,29 +311,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/40085"
-          ]
-        },
-        {
-          "edb_id": "39788",
-          "description": "Microsoft Windows 7 - 'WebDAV' Local Privilege Escalation (LPE) (MS16-016)",
-          "date": "2016-05-09",
-          "date_added": "2016-05-09",
-          "date_updated": "2016-10-10",
-          "author": "hex0r",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS16-016"
-          ],
-          "file": "exploits/windows/local/39788.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39788"
           ]
         },
         {
@@ -547,6 +547,29 @@
       "exploit_count": 4,
       "exploits": [
         {
+          "edb_id": "39809",
+          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 (x86/x64) - 'MS16-032' Local Privilege Escalation (LPE)",
+          "date": "2016-04-25",
+          "date_added": "2016-04-25",
+          "date_updated": "2016-05-12",
+          "author": "fdiskyou",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS16-032"
+          ],
+          "file": "exploits/windows/local/39809.cs",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39809"
+          ]
+        },
+        {
           "edb_id": "40107",
           "description": "Microsoft Windows 7 < 10 / 2008 < 2012 (x86/x64) - Secondary Logon Handle Local Privilege Escalation (LPE) (MS16-032) (Metasploit)",
           "date": "2016-07-13",
@@ -569,29 +592,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/40107"
-          ]
-        },
-        {
-          "edb_id": "39809",
-          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 (x86/x64) - 'MS16-032' Local Privilege Escalation (LPE)",
-          "date": "2016-04-25",
-          "date_added": "2016-04-25",
-          "date_updated": "2016-05-12",
-          "author": "fdiskyou",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS16-032"
-          ],
-          "file": "exploits/windows/local/39809.cs",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39809"
           ]
         },
         {
@@ -1402,27 +1402,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "40003",
-          "description": "Linux Kernel 4.4.1 - 'keyrings' REFCOUNT Overflow / Use-After-Free (UAF) / Local Privilege Escalation (LPE) (2)",
-          "date": "2016-01-19",
-          "date_added": "2016-06-22",
-          "date_updated": "2016-06-22",
-          "author": "Federico Bento",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "cve_2016_0728;cve_2016_0728.c;pp_key",
-          "references": [],
-          "file": "exploits/linux/local/40003.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40003"
-          ]
-        },
-        {
           "edb_id": "39277",
           "description": "Linux Kernel 4.4.1 - 'keyrings' REFCOUNT Overflow / Use-After-Free (UAF) / Local Privilege Escalation (LPE) (1)",
           "date": "2016-01-19",
@@ -1441,6 +1420,27 @@
           "source_url": "http://perception-point.io/2016/01/14/analysis-and-exploitation-of-a-linux-kernel-vulnerability-cve-2016-0728/",
           "urls": [
             "https://www.exploit-db.com/exploits/39277"
+          ]
+        },
+        {
+          "edb_id": "40003",
+          "description": "Linux Kernel 4.4.1 - 'keyrings' REFCOUNT Overflow / Use-After-Free (UAF) / Local Privilege Escalation (LPE) (2)",
+          "date": "2016-01-19",
+          "date_added": "2016-06-22",
+          "date_updated": "2016-06-22",
+          "author": "Federico Bento",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "cve_2016_0728;cve_2016_0728.c;pp_key",
+          "references": [],
+          "file": "exploits/linux/local/40003.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40003"
           ]
         }
       ]
@@ -1560,6 +1560,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42394",
+          "description": "Jenkins < 1.650 / LTS < 1.642.2 - Java Deserialization",
+          "date": "2017-07-30",
+          "date_added": "2017-07-31",
+          "date_updated": "2018-09-11",
+          "author": "Janusz Piechówka",
+          "type": "remote",
+          "platform": "java",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/java/remote/42394.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42394"
+          ]
+        },
+        {
           "edb_id": "43375",
           "description": "Jenkins < 1.650 / LTS < 1.642.2 - 'XStream' Unauthenticated Deserialization Remote Code Execution (RCE) (Metasploit)",
           "date": "2017-12-19",
@@ -1580,27 +1601,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/76823e9fe6e38e88c2a25bc5a13c6b2bec6aeeb2/modules/exploits/multi/http/jenkins_xstream_deserialize.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43375"
-          ]
-        },
-        {
-          "edb_id": "42394",
-          "description": "Jenkins < 1.650 / LTS < 1.642.2 - Java Deserialization",
-          "date": "2017-07-30",
-          "date_added": "2017-07-31",
-          "date_updated": "2018-09-11",
-          "author": "Janusz Piechówka",
-          "type": "remote",
-          "platform": "java",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/java/remote/42394.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42394"
           ]
         }
       ]
@@ -3083,6 +3083,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "39535",
+          "description": "Exim 4.84-3 - Local Privilege Escalation (LPE)",
+          "date": "2016-03-09",
+          "date_added": "2016-03-09",
+          "date_updated": "2016-10-10",
+          "author": "Hacker Fantastic",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/39535.sh",
+          "application_url": "http://www.exploit-db.comexim4_4.84.orig.tar.bz2",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39535"
+          ]
+        },
+        {
           "edb_id": "39702",
           "description": "Exim < 4.86.2 - 'perl_startup' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2016-04-15",
@@ -3125,27 +3146,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/39549"
           ]
-        },
-        {
-          "edb_id": "39535",
-          "description": "Exim 4.84-3 - Local Privilege Escalation (LPE)",
-          "date": "2016-03-09",
-          "date_added": "2016-03-09",
-          "date_updated": "2016-10-10",
-          "author": "Hacker Fantastic",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/39535.sh",
-          "application_url": "http://www.exploit-db.comexim4_4.84.orig.tar.bz2",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39535"
-          ]
         }
       ]
     },
@@ -3153,6 +3153,27 @@
       "cve_id": "CVE-2016-1542",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "43902",
+          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Remote Command Execution",
+          "date": "2018-01-26",
+          "date_added": "2018-01-26",
+          "date_updated": "2018-01-28",
+          "author": "Paul Taylor",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/43902.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43902"
+          ]
+        },
         {
           "edb_id": "43939",
           "description": "BMC Server Automation RSCD Agent - Unauthenticated NSH Remote Command Execution (Metasploit)",
@@ -3174,27 +3195,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/8be2b1f59ee8f68917771d427a509454d6256732/modules/exploits/multi/misc/bmc_server_automation_rscd_nsh_rce.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43939"
-          ]
-        },
-        {
-          "edb_id": "43902",
-          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Remote Command Execution",
-          "date": "2018-01-26",
-          "date_added": "2018-01-26",
-          "date_updated": "2018-01-28",
-          "author": "Paul Taylor",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/remote/43902.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43902"
           ]
         }
       ]
@@ -3204,6 +3204,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "43902",
+          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Remote Command Execution",
+          "date": "2018-01-26",
+          "date_added": "2018-01-26",
+          "date_updated": "2018-01-28",
+          "author": "Paul Taylor",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/43902.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43902"
+          ]
+        },
+        {
           "edb_id": "43939",
           "description": "BMC Server Automation RSCD Agent - Unauthenticated NSH Remote Command Execution (Metasploit)",
           "date": "2018-02-01",
@@ -3224,27 +3245,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/8be2b1f59ee8f68917771d427a509454d6256732/modules/exploits/multi/misc/bmc_server_automation_rscd_nsh_rce.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43939"
-          ]
-        },
-        {
-          "edb_id": "43902",
-          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Remote Command Execution",
-          "date": "2018-01-26",
-          "date_added": "2018-01-26",
-          "date_updated": "2018-01-28",
-          "author": "Paul Taylor",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/remote/43902.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43902"
           ]
         }
       ]
@@ -3766,8 +3766,8 @@
       "exploit_count": 6,
       "exploits": [
         {
-          "edb_id": "39364",
-          "description": "Apple iOS Kernel - IOReportHub Use-After-Free (UAF)",
+          "edb_id": "39360",
+          "description": "Apple iOS Kernel - AppleOscarAccelerometer Use-After-Free (UAF)",
           "date": "2016-01-28",
           "date_added": "2016-01-28",
           "date_updated": "2026-12-15",
@@ -3784,37 +3784,11 @@
             "HT205729",
             "HT205732"
           ],
-          "file": "exploits/ios/dos/39364.txt",
+          "file": "exploits/ios/dos/39360.txt",
           "application_url": "",
           "source_url": "https://support.apple.com/en-us/HT205731",
           "urls": [
-            "https://www.exploit-db.com/exploits/39364"
-          ]
-        },
-        {
-          "edb_id": "39363",
-          "description": "Apple iOS Kernel - IOHIDEventService Use-After-Free (UAF)",
-          "date": "2016-01-28",
-          "date_added": "2016-01-28",
-          "date_updated": "2026-12-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "ios",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "HT206168",
-            "HT205731",
-            "HT205729",
-            "HT205732"
-          ],
-          "file": "exploits/ios/dos/39363.txt",
-          "application_url": "",
-          "source_url": "https://support.apple.com/en-us/HT205731",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39363"
+            "https://www.exploit-db.com/exploits/39360"
           ]
         },
         {
@@ -3870,32 +3844,6 @@
           ]
         },
         {
-          "edb_id": "39360",
-          "description": "Apple iOS Kernel - AppleOscarAccelerometer Use-After-Free (UAF)",
-          "date": "2016-01-28",
-          "date_added": "2016-01-28",
-          "date_updated": "2026-12-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "ios",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "HT206168",
-            "HT205731",
-            "HT205729",
-            "HT205732"
-          ],
-          "file": "exploits/ios/dos/39360.txt",
-          "application_url": "",
-          "source_url": "https://support.apple.com/en-us/HT205731",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39360"
-          ]
-        },
-        {
           "edb_id": "39359",
           "description": "Apple iOS Kernel - AppleOscarGyro Use-After-Free (UAF)",
           "date": "2016-01-28",
@@ -3919,6 +3867,58 @@
           "source_url": "https://support.apple.com/en-us/HT205731",
           "urls": [
             "https://www.exploit-db.com/exploits/39359"
+          ]
+        },
+        {
+          "edb_id": "39363",
+          "description": "Apple iOS Kernel - IOHIDEventService Use-After-Free (UAF)",
+          "date": "2016-01-28",
+          "date_added": "2016-01-28",
+          "date_updated": "2026-12-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "ios",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "HT206168",
+            "HT205731",
+            "HT205729",
+            "HT205732"
+          ],
+          "file": "exploits/ios/dos/39363.txt",
+          "application_url": "",
+          "source_url": "https://support.apple.com/en-us/HT205731",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39363"
+          ]
+        },
+        {
+          "edb_id": "39364",
+          "description": "Apple iOS Kernel - IOReportHub Use-After-Free (UAF)",
+          "date": "2016-01-28",
+          "date_added": "2016-01-28",
+          "date_updated": "2026-12-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "ios",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "HT206168",
+            "HT205731",
+            "HT205729",
+            "HT205732"
+          ],
+          "file": "exploits/ios/dos/39364.txt",
+          "application_url": "",
+          "source_url": "https://support.apple.com/en-us/HT205731",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39364"
           ]
         }
       ]
@@ -4166,30 +4166,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "39741",
-          "description": "Apple OS X < 10.11.4 - Local Privilege Escalation (LPE)",
-          "date": "2016-04-27",
-          "date_added": "2016-04-27",
-          "date_updated": "2026-12-15",
-          "author": "fG!",
-          "type": "local",
-          "platform": "osx",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "HT206167",
-            "HT206166"
-          ],
-          "file": "exploits/osx/local/39741.txt",
-          "application_url": "",
-          "source_url": "https://github.com/gdbinit/mach_race",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39741"
-          ]
-        },
-        {
           "edb_id": "39595",
           "description": "Apple Mac OSX/iOS - SUID Binary Race Condition Local Privilege Escalation (LPE)",
           "date": "2016-03-23",
@@ -4211,6 +4187,30 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=676",
           "urls": [
             "https://www.exploit-db.com/exploits/39595"
+          ]
+        },
+        {
+          "edb_id": "39741",
+          "description": "Apple OS X < 10.11.4 - Local Privilege Escalation (LPE)",
+          "date": "2016-04-27",
+          "date_added": "2016-04-27",
+          "date_updated": "2026-12-15",
+          "author": "fG!",
+          "type": "local",
+          "platform": "osx",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "HT206167",
+            "HT206166"
+          ],
+          "file": "exploits/osx/local/39741.txt",
+          "application_url": "",
+          "source_url": "https://github.com/gdbinit/mach_race",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39741"
           ]
         }
       ]
@@ -5133,6 +5133,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "39858",
+          "description": "HP Data Protector <= A.09.00 - Arbitrary Command Execution",
+          "date": "2016-05-26",
+          "date_added": "2016-05-26",
+          "date_updated": "2026-12-11",
+          "author": "Ian Lovering",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/39858.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39858"
+          ]
+        },
+        {
           "edb_id": "39874",
           "description": "HP Data Protector <= A.09.00 - Encrypted Communications Arbitrary Command Execution (Metasploit)",
           "date": "2016-05-31",
@@ -5153,27 +5174,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/39874"
-          ]
-        },
-        {
-          "edb_id": "39858",
-          "description": "HP Data Protector <= A.09.00 - Arbitrary Command Execution",
-          "date": "2016-05-26",
-          "date_added": "2016-05-26",
-          "date_updated": "2026-12-11",
-          "author": "Ian Lovering",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/39858.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39858"
           ]
         }
       ]
@@ -7792,6 +7792,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "39767",
+          "description": "ImageMagick 7.0.1-0/6.9.3-9 - 'ImageTragick' Multiple Vulnerabilities",
+          "date": "2016-05-04",
+          "date_added": "2016-05-04",
+          "date_updated": "2018-04-29",
+          "author": "Nikolay Ermishkin",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "ImageTragick",
+          "references": [],
+          "file": "exploits/multiple/dos/39767.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39767"
+          ]
+        },
+        {
           "edb_id": "39791",
           "description": "ImageMagick <= 6.9.3-9 / <= 7.0.1-0 - 'ImageTragick' Delegate Arbitrary Command Execution (Metasploit)",
           "date": "2016-05-09",
@@ -7812,27 +7833,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/39791"
-          ]
-        },
-        {
-          "edb_id": "39767",
-          "description": "ImageMagick 7.0.1-0/6.9.3-9 - 'ImageTragick' Multiple Vulnerabilities",
-          "date": "2016-05-04",
-          "date_added": "2016-05-04",
-          "date_updated": "2018-04-29",
-          "author": "Nikolay Ermishkin",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "ImageTragick",
-          "references": [],
-          "file": "exploits/multiple/dos/39767.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39767"
           ]
         }
       ]
@@ -9744,6 +9744,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "44213",
+          "description": "Nintendo Switch - WebKit Code Execution (PoC)",
+          "date": "2017-03-12",
+          "date_added": "2018-02-28",
+          "date_updated": "2018-03-01",
+          "author": "qwertyoruiop",
+          "type": "dos",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/dos/44213.html",
+          "application_url": "",
+          "source_url": "https://github.com/LiveOverflow/lo_nintendoswitch/tree/f69ac68de64480de6be4b38b091c1bdad2a88d1c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44213"
+          ]
+        },
+        {
           "edb_id": "44836",
           "description": "Apple WebKit - not_number defineProperties Use-After-Free (UAF) (Metasploit)",
           "date": "2018-06-05",
@@ -9767,27 +9788,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/61a98b94b62c8ae33148f8d9a21d07fd1bbe8745/modules/exploits/apple_ios/browser/webkit_trident.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44836"
-          ]
-        },
-        {
-          "edb_id": "44213",
-          "description": "Nintendo Switch - WebKit Code Execution (PoC)",
-          "date": "2017-03-12",
-          "date_added": "2018-02-28",
-          "date_updated": "2018-03-01",
-          "author": "qwertyoruiop",
-          "type": "dos",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/dos/44213.html",
-          "application_url": "",
-          "source_url": "https://github.com/LiveOverflow/lo_nintendoswitch/tree/f69ac68de64480de6be4b38b091c1bdad2a88d1c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44213"
           ]
         }
       ]
@@ -10066,27 +10066,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "43934",
-          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Windows Users Information Disclosure",
-          "date": "2018-01-30",
-          "date_added": "2018-01-30",
-          "date_updated": "2018-01-30",
-          "author": "Paul Taylor",
-          "type": "webapps",
-          "platform": "windows",
-          "port": "4750",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/webapps/43934.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43934"
-          ]
-        },
-        {
           "edb_id": "43902",
           "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Remote Command Execution",
           "date": "2018-01-26",
@@ -10105,6 +10084,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43902"
+          ]
+        },
+        {
+          "edb_id": "43934",
+          "description": "BMC BladeLogic RSCD Agent 8.3.00.64 - Windows Users Information Disclosure",
+          "date": "2018-01-30",
+          "date_added": "2018-01-30",
+          "date_updated": "2018-01-30",
+          "author": "Paul Taylor",
+          "type": "webapps",
+          "platform": "windows",
+          "port": "4750",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/webapps/43934.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43934"
           ]
         }
       ]
@@ -10141,6 +10141,27 @@
       "exploit_count": 5,
       "exploits": [
         {
+          "edb_id": "40616",
+          "description": "Linux Kernel 2.6.22 < 3.9 (x86/x64) - 'Dirty COW /proc/self/mem' Race Condition Local Privilege Escalation (LPE) (SUID Method)",
+          "date": "2016-10-21",
+          "date_added": "2016-10-21",
+          "date_updated": "2017-07-24",
+          "author": "Robin Verton",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "cowroot;cowroot.c;dirtycow",
+          "references": [],
+          "file": "exploits/linux/local/40616.c",
+          "application_url": "http://www.exploit-db.comlinux-3.13.1.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40616"
+          ]
+        },
+        {
           "edb_id": "40847",
           "description": "Linux Kernel 2.6.22 < 3.9 - 'Dirty COW /proc/self/mem' Race Condition Local Privilege Escalation (LPE) (/etc/passwd Method)",
           "date": "2016-11-27",
@@ -10159,27 +10180,6 @@
           "source_url": "https://github.com/gbonacini/CVE-2016-5195/blob/fd9929d60ab928a46356506e414d8961661febb5/dcow.cpp",
           "urls": [
             "https://www.exploit-db.com/exploits/40847"
-          ]
-        },
-        {
-          "edb_id": "40839",
-          "description": "Linux Kernel 2.6.22 < 3.9 - 'Dirty COW'/'PTRACE_POKEDATA' Race Condition Local Privilege Escalation (LPE) (/etc/passwd Method)",
-          "date": "2016-11-28",
-          "date_added": "2016-11-28",
-          "date_updated": "2017-11-28",
-          "author": "FireFart",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "dirty cow;dirty.c;dirtycow",
-          "references": [],
-          "file": "exploits/linux/local/40839.c",
-          "application_url": "http://www.exploit-db.comlinux-3.13.1.tar.gz",
-          "source_url": "https://github.com/FireFart/dirtycow/blob/2580beeef4063124df89d0f650e5f199fcdd09ff/dirty.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40839"
           ]
         },
         {
@@ -10204,27 +10204,6 @@
           ]
         },
         {
-          "edb_id": "40616",
-          "description": "Linux Kernel 2.6.22 < 3.9 (x86/x64) - 'Dirty COW /proc/self/mem' Race Condition Local Privilege Escalation (LPE) (SUID Method)",
-          "date": "2016-10-21",
-          "date_added": "2016-10-21",
-          "date_updated": "2017-07-24",
-          "author": "Robin Verton",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "cowroot;cowroot.c;dirtycow",
-          "references": [],
-          "file": "exploits/linux/local/40616.c",
-          "application_url": "http://www.exploit-db.comlinux-3.13.1.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40616"
-          ]
-        },
-        {
           "edb_id": "40611",
           "description": "Linux Kernel 2.6.22 < 3.9 - 'Dirty COW'/'/proc/self/mem' Race Condition (Write Access Method)",
           "date": "2016-10-19",
@@ -10243,6 +10222,27 @@
           "source_url": "https://github.com/dirtycow/dirtycow.github.io/blob/866a2fdf425d084d7a9576e866db1a80c640f841/dirtyc0w.c",
           "urls": [
             "https://www.exploit-db.com/exploits/40611"
+          ]
+        },
+        {
+          "edb_id": "40839",
+          "description": "Linux Kernel 2.6.22 < 3.9 - 'Dirty COW'/'PTRACE_POKEDATA' Race Condition Local Privilege Escalation (LPE) (/etc/passwd Method)",
+          "date": "2016-11-28",
+          "date_added": "2016-11-28",
+          "date_updated": "2017-11-28",
+          "author": "FireFart",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "dirty cow;dirty.c;dirtycow",
+          "references": [],
+          "file": "exploits/linux/local/40839.c",
+          "application_url": "http://www.exploit-db.comlinux-3.13.1.tar.gz",
+          "source_url": "https://github.com/FireFart/dirtycow/blob/2580beeef4063124df89d0f650e5f199fcdd09ff/dirty.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40839"
           ]
         }
       ]
@@ -11282,6 +11282,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "40141",
+          "description": "NetBSD - 'mail.local(8)' Local Privilege Escalation (LPE)",
+          "date": "2016-07-21",
+          "date_added": "2016-07-22",
+          "date_updated": "2016-09-16",
+          "author": "akat1",
+          "type": "local",
+          "platform": "bsd",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/bsd/local/40141.c",
+          "application_url": "",
+          "source_url": "http://akat1.pl/?id=2",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40141"
+          ]
+        },
+        {
           "edb_id": "40385",
           "description": "NetBSD - 'mail.local(8)' Race Condition / Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2016-09-15",
@@ -11302,27 +11323,6 @@
           "source_url": "http://ftp.netbsd.org/pub/NetBSD/security/advisories/NetBSD-SA2016-006.txt.asc",
           "urls": [
             "https://www.exploit-db.com/exploits/40385"
-          ]
-        },
-        {
-          "edb_id": "40141",
-          "description": "NetBSD - 'mail.local(8)' Local Privilege Escalation (LPE)",
-          "date": "2016-07-21",
-          "date_added": "2016-07-22",
-          "date_updated": "2016-09-16",
-          "author": "akat1",
-          "type": "local",
-          "platform": "bsd",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/bsd/local/40141.c",
-          "application_url": "",
-          "source_url": "http://akat1.pl/?id=2",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40141"
           ]
         }
       ]
@@ -11415,27 +11415,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "47782",
-          "description": "Netgear R6400 - Remote Code Execution (RCE)",
-          "date": "2019-12-17",
-          "date_added": "2019-12-17",
-          "date_updated": "2026-11-23",
-          "author": "Kevin Randall",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/webapps/47782.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47782"
-          ]
-        },
-        {
           "edb_id": "41598",
           "description": "Netgear R7000 1.0.7.2_1.1.93 / R6400 1.0.1.12_1.0.11 - 'cgi-bin' Command Injection (Metasploit)",
           "date": "2017-03-13",
@@ -11478,6 +11457,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/40889"
+          ]
+        },
+        {
+          "edb_id": "47782",
+          "description": "Netgear R6400 - Remote Code Execution (RCE)",
+          "date": "2019-12-17",
+          "date_added": "2019-12-17",
+          "date_updated": "2026-11-23",
+          "author": "Kevin Randall",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/webapps/47782.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47782"
           ]
         }
       ]
@@ -11603,6 +11603,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "40463",
+          "description": "Cisco Firepower Threat Management Console 6.0.1 - 'rulesimport.cgi' Authenticated Remote Command Execution",
+          "date": "2016-10-05",
+          "date_added": "2016-10-05",
+          "date_updated": "2026-12-15",
+          "author": "KoreLogic",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "cisco-sa-20161005-ftmc"
+          ],
+          "file": "exploits/cgi/webapps/40463.txt",
+          "application_url": "",
+          "source_url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20161005-ftmc",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40463"
+          ]
+        },
+        {
           "edb_id": "41041",
           "description": "Cisco Firepower Management Console 6.0 - Post Authentication UserAdd (Metasploit)",
           "date": "2017-01-13",
@@ -11625,29 +11648,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41041"
-          ]
-        },
-        {
-          "edb_id": "40463",
-          "description": "Cisco Firepower Threat Management Console 6.0.1 - 'rulesimport.cgi' Authenticated Remote Command Execution",
-          "date": "2016-10-05",
-          "date_added": "2016-10-05",
-          "date_updated": "2026-12-15",
-          "author": "KoreLogic",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "cisco-sa-20161005-ftmc"
-          ],
-          "file": "exploits/cgi/webapps/40463.txt",
-          "application_url": "",
-          "source_url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20161005-ftmc",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40463"
           ]
         }
       ]
@@ -12896,31 +12896,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "40990",
-          "description": "Microsoft Edge (Windows 10) - 'chakra.dll' Information Disclosure / Type Confusion Remote Code Execution (RCE)",
-          "date": "2017-01-05",
-          "date_added": "2017-01-05",
-          "date_updated": "2026-12-15",
-          "author": "Brian Pak",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [
-            "Client Side"
-          ],
-          "aliases": "",
-          "references": [
-            "MS16-129"
-          ],
-          "file": "exploits/windows/remote/40990.txt",
-          "application_url": "",
-          "source_url": "https://github.com/theori-io/chakra-2016-11",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40990"
-          ]
-        },
-        {
           "edb_id": "40785",
           "description": "Microsoft Edge - 'Array.filter' Information Disclosure",
           "date": "2016-11-18",
@@ -12942,13 +12917,7 @@
           "urls": [
             "https://www.exploit-db.com/exploits/40785"
           ]
-        }
-      ]
-    },
-    "CVE-2016-7201": {
-      "cve_id": "CVE-2016-7201",
-      "exploit_count": 2,
-      "exploits": [
+        },
         {
           "edb_id": "40990",
           "description": "Microsoft Edge (Windows 10) - 'chakra.dll' Information Disclosure / Type Confusion Remote Code Execution (RCE)",
@@ -12973,7 +12942,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/40990"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2016-7201": {
+      "cve_id": "CVE-2016-7201",
+      "exploit_count": 2,
+      "exploits": [
         {
           "edb_id": "40784",
           "description": "Microsoft Edge - 'FillFromPrototypes' Type Confusion Crash (PoC)",
@@ -12996,6 +12971,31 @@
           "urls": [
             "https://www.exploit-db.com/exploits/40784"
           ]
+        },
+        {
+          "edb_id": "40990",
+          "description": "Microsoft Edge (Windows 10) - 'chakra.dll' Information Disclosure / Type Confusion Remote Code Execution (RCE)",
+          "date": "2017-01-05",
+          "date_added": "2017-01-05",
+          "date_updated": "2026-12-15",
+          "author": "Brian Pak",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [
+            "Client Side"
+          ],
+          "aliases": "",
+          "references": [
+            "MS16-129"
+          ],
+          "file": "exploits/windows/remote/40990.txt",
+          "application_url": "",
+          "source_url": "https://github.com/theori-io/chakra-2016-11",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40990"
+          ]
         }
       ]
     },
@@ -13003,31 +13003,6 @@
       "cve_id": "CVE-2016-7202",
       "exploit_count": 2,
       "exploits": [
-        {
-          "edb_id": "40793",
-          "description": "Microsoft Edge Scripting Engine - 'MS16-129' Memory Corruption Crash (PoC)",
-          "date": "2016-11-21",
-          "date_added": "2016-11-21",
-          "date_updated": "2026-12-16",
-          "author": "Security-Assessment.com",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS16-129",
-            "ZDI-16-593",
-            "MS16-144"
-          ],
-          "file": "exploits/windows/dos/40793.html",
-          "application_url": "",
-          "source_url": "http://www.security-assessment.com/files/documents/advisory/edge_chakra_mem_corruption.pdf",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40793"
-          ]
-        },
         {
           "edb_id": "40786",
           "description": "Microsoft Edge - 'Array.reverse' Overflow Crash (PoC)",
@@ -13051,6 +13026,31 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=925",
           "urls": [
             "https://www.exploit-db.com/exploits/40786"
+          ]
+        },
+        {
+          "edb_id": "40793",
+          "description": "Microsoft Edge Scripting Engine - 'MS16-129' Memory Corruption Crash (PoC)",
+          "date": "2016-11-21",
+          "date_added": "2016-11-21",
+          "date_updated": "2026-12-16",
+          "author": "Security-Assessment.com",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS16-129",
+            "ZDI-16-593",
+            "MS16-144"
+          ],
+          "file": "exploits/windows/dos/40793.html",
+          "application_url": "",
+          "source_url": "http://www.security-assessment.com/files/documents/advisory/edge_chakra_mem_corruption.pdf",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40793"
           ]
         }
       ]
@@ -13293,13 +13293,13 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "41015",
-          "description": "Microsoft Windows Kernel - 'MS16-135'/'win32k.sys NtSetWindowLongPtr' Local Privilege Escalation (LPE) (2)",
-          "date": "2017-01-08",
-          "date_added": "2017-01-11",
-          "date_updated": "2017-01-11",
-          "author": "Rick Larabee",
-          "type": "local",
+          "edb_id": "40745",
+          "description": "Microsoft Windows Kernel - 'MS16-135'/'win32k' Memory Corruption Crash (PoC)",
+          "date": "2016-11-09",
+          "date_added": "2016-11-09",
+          "date_updated": "2016-11-09",
+          "author": "TinySec",
+          "type": "dos",
           "platform": "windows",
           "port": "",
           "verified": false,
@@ -13308,11 +13308,11 @@
           "references": [
             "MS16-135"
           ],
-          "file": "exploits/windows/local/41015.c",
+          "file": "exploits/windows/dos/40745.c",
           "application_url": "",
-          "source_url": "https://github.com/rlarabee/exploits/tree/8b9eb646516d7f022a010f28018209f331c28975",
+          "source_url": "https://github.com/tinysec/public/tree/master/CVE-2016-7255",
           "urls": [
-            "https://www.exploit-db.com/exploits/41015"
+            "https://www.exploit-db.com/exploits/40745"
           ]
         },
         {
@@ -13339,13 +13339,13 @@
           ]
         },
         {
-          "edb_id": "40745",
-          "description": "Microsoft Windows Kernel - 'MS16-135'/'win32k' Memory Corruption Crash (PoC)",
-          "date": "2016-11-09",
-          "date_added": "2016-11-09",
-          "date_updated": "2016-11-09",
-          "author": "TinySec",
-          "type": "dos",
+          "edb_id": "41015",
+          "description": "Microsoft Windows Kernel - 'MS16-135'/'win32k.sys NtSetWindowLongPtr' Local Privilege Escalation (LPE) (2)",
+          "date": "2017-01-08",
+          "date_added": "2017-01-11",
+          "date_updated": "2017-01-11",
+          "author": "Rick Larabee",
+          "type": "local",
           "platform": "windows",
           "port": "",
           "verified": false,
@@ -13354,11 +13354,11 @@
           "references": [
             "MS16-135"
           ],
-          "file": "exploits/windows/dos/40745.c",
+          "file": "exploits/windows/local/41015.c",
           "application_url": "",
-          "source_url": "https://github.com/tinysec/public/tree/master/CVE-2016-7255",
+          "source_url": "https://github.com/rlarabee/exploits/tree/8b9eb646516d7f022a010f28018209f331c28975",
           "urls": [
-            "https://www.exploit-db.com/exploits/40745"
+            "https://www.exploit-db.com/exploits/41015"
           ]
         }
       ]
@@ -13851,30 +13851,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "44237",
-          "description": "Apple macOS Sierra 10.12.1 - 'physmem' Local Privilege Escalation (LPE)",
-          "date": "2017-01-16",
-          "date_added": "2018-03-03",
-          "date_updated": "2026-12-15",
-          "author": "Brandon Azad",
-          "type": "local",
-          "platform": "macos",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "HT207423",
-            "HT206567"
-          ],
-          "file": "exploits/macos/local/44237.md",
-          "application_url": "",
-          "source_url": "https://github.com/bazad/physmem/tree/376a35d0644391341bc4da7e145d1b3357005926",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44237"
-          ]
-        },
-        {
           "edb_id": "40952",
           "description": "Apple macOS 10.12.1 Kernel - Writable Privileged IOKit Registry Properties Code Execution",
           "date": "2016-12-22",
@@ -13897,6 +13873,30 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=974",
           "urls": [
             "https://www.exploit-db.com/exploits/40952"
+          ]
+        },
+        {
+          "edb_id": "44237",
+          "description": "Apple macOS Sierra 10.12.1 - 'physmem' Local Privilege Escalation (LPE)",
+          "date": "2017-01-16",
+          "date_added": "2018-03-03",
+          "date_updated": "2026-12-15",
+          "author": "Brandon Azad",
+          "type": "local",
+          "platform": "macos",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "HT207423",
+            "HT206567"
+          ],
+          "file": "exploits/macos/local/44237.md",
+          "application_url": "",
+          "source_url": "https://github.com/bazad/physmem/tree/376a35d0644391341bc4da7e145d1b3357005926",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44237"
           ]
         }
       ]
@@ -14873,27 +14873,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "47170",
-          "description": "Linux Kernel 4.4.0-21 < 4.4.0-51 (Ubuntu 14.04/16.04 x64) - 'AF_PACKET' Race Condition / Local Privilege Escalation (LPE)",
-          "date": "2018-12-29",
-          "date_added": "2019-07-26",
-          "date_updated": "2019-07-26",
-          "author": "bcoles",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/47170.c",
-          "application_url": "",
-          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2016-8655/chocobo_root.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47170"
-          ]
-        },
-        {
           "edb_id": "44696",
           "description": "Linux Kernel 4.4.0 < 4.4.0-53 - 'AF_PACKET chocobo_root' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-05-22",
@@ -14915,6 +14894,27 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/88ab836e15dc5da85050b99910861cd10778c882/modules/exploits/linux/local/af_packet_chocobo_root_priv_esc.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44696"
+          ]
+        },
+        {
+          "edb_id": "47170",
+          "description": "Linux Kernel 4.4.0-21 < 4.4.0-51 (Ubuntu 14.04/16.04 x64) - 'AF_PACKET' Race Condition / Local Privilege Escalation (LPE)",
+          "date": "2018-12-29",
+          "date_added": "2019-07-26",
+          "date_updated": "2019-07-26",
+          "author": "bcoles",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/47170.c",
+          "application_url": "",
+          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2016-8655/chocobo_root.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47170"
           ]
         },
         {
@@ -15824,27 +15824,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "42402",
-          "description": "Advantech SUSIAccess <= 3.0 - 'RecoveryMgmt' File Upload",
-          "date": "2017-08-01",
-          "date_added": "2017-08-01",
-          "date_updated": "2017-08-08",
-          "author": "James Fitts",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/jsp/webapps/42402.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42402"
-          ]
-        },
-        {
           "edb_id": "42401",
           "description": "Advantech SUSIAccess <= 3.0 - 'downloadCSV.jsp' Directory Traversal / Information Disclosure (Metasploit)",
           "date": "2017-08-01",
@@ -15863,6 +15842,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42401"
+          ]
+        },
+        {
+          "edb_id": "42402",
+          "description": "Advantech SUSIAccess <= 3.0 - 'RecoveryMgmt' File Upload",
+          "date": "2017-08-01",
+          "date_added": "2017-08-01",
+          "date_updated": "2017-08-08",
+          "author": "James Fitts",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/jsp/webapps/42402.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42402"
           ]
         }
       ]
@@ -16535,24 +16535,45 @@
       "exploit_count": 10,
       "exploits": [
         {
-          "edb_id": "42221",
-          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
-          "date": "2017-06-21",
-          "date_added": "2017-06-21",
-          "date_updated": "2017-08-03",
-          "author": "phackt_ul",
+          "edb_id": "41688",
+          "description": "PHPMailer < 5.2.19 - Sendmail Argument Injection (Metasploit)",
+          "date": "2016-12-26",
+          "date_added": "2017-03-23",
+          "date_updated": "2026-11-23",
+          "author": "Metasploit",
           "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/41688.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/3155af679a7a6fb63d38d7049b4a53e6c0303c3f/modules/exploits/multi/http/phpmailer_arg_injection.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41688"
+          ]
+        },
+        {
+          "edb_id": "41996",
+          "description": "Vanilla Forums < 2.3 - Remote Code Execution (RCE)",
+          "date": "2017-05-11",
+          "date_added": "2017-05-12",
+          "date_updated": "2017-05-12",
+          "author": "Dawid Golunski",
+          "type": "remote",
           "platform": "php",
           "port": "",
           "verified": false,
           "tags": [],
-          "aliases": "",
+          "aliases": "vanilla-forums-rce-exploit.sh",
           "references": [],
-          "file": "exploits/php/webapps/42221.py",
-          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "",
+          "file": "exploits/php/remote/41996.sh",
+          "application_url": "",
+          "source_url": "https://exploitbox.io/vuln/Vanilla-Forums-Exploit-RCE-0day-Remote-Code-Exec-CVE-2016-10033.html",
           "urls": [
-            "https://www.exploit-db.com/exploits/42221"
+            "https://www.exploit-db.com/exploits/41996"
           ]
         },
         {
@@ -16579,108 +16600,24 @@
           ]
         },
         {
-          "edb_id": "41996",
-          "description": "Vanilla Forums < 2.3 - Remote Code Execution (RCE)",
-          "date": "2017-05-11",
-          "date_added": "2017-05-12",
-          "date_updated": "2017-05-12",
-          "author": "Dawid Golunski",
-          "type": "remote",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "vanilla-forums-rce-exploit.sh",
-          "references": [],
-          "file": "exploits/php/remote/41996.sh",
-          "application_url": "",
-          "source_url": "https://exploitbox.io/vuln/Vanilla-Forums-Exploit-RCE-0day-Remote-Code-Exec-CVE-2016-10033.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41996"
-          ]
-        },
-        {
-          "edb_id": "41962",
-          "description": "WordPress Core 4.6 - Unauthenticated Remote Code Execution (RCE)",
-          "date": "2017-05-03",
-          "date_added": "2017-05-04",
-          "date_updated": "2017-05-04",
-          "author": "Dawid Golunski",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/41962.sh",
-          "application_url": "http://www.exploit-db.comWordPress-4.6.zip",
-          "source_url": "https://exploitbox.io/vuln/WordPress-Exploit-4-6-RCE-CODE-EXEC-CVE-2016-10033.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41962"
-          ]
-        },
-        {
-          "edb_id": "41688",
-          "description": "PHPMailer < 5.2.19 - Sendmail Argument Injection (Metasploit)",
+          "edb_id": "40968",
+          "description": "PHPMailer < 5.2.18 - Remote Code Execution (RCE) (1)",
           "date": "2016-12-26",
-          "date_added": "2017-03-23",
-          "date_updated": "2026-11-23",
-          "author": "Metasploit",
+          "date_added": "2016-12-26",
+          "date_updated": "2020-03-23",
+          "author": "Dawid Golunski",
           "type": "webapps",
-          "platform": "multiple",
+          "platform": "php",
           "port": "",
           "verified": true,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/multiple/webapps/41688.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/3155af679a7a6fb63d38d7049b4a53e6c0303c3f/modules/exploits/multi/http/phpmailer_arg_injection.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41688"
-          ]
-        },
-        {
-          "edb_id": "40986",
-          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
-          "date": "2017-01-02",
-          "date_added": "2017-01-02",
-          "date_updated": "2017-01-02",
-          "author": "Dawid Golunski",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "PwnScriptum",
-          "references": [],
-          "file": "exploits/php/webapps/40986.py",
-          "application_url": "",
-          "source_url": "https://legalhackers.com/videos/PHPMailer-Exploit-Remote-Code-Exec-Vuln-CVE-2016-10033-PoC.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40986"
-          ]
-        },
-        {
-          "edb_id": "40974",
-          "description": "PHPMailer < 5.2.18 - Remote Code Execution (RCE) (3)",
-          "date": "2016-12-29",
-          "date_added": "2016-12-29",
-          "date_updated": "2016-12-29",
-          "author": "anarc0der",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/40974.py",
+          "file": "exploits/php/webapps/40968.sh",
           "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "",
+          "source_url": "https://github.com/opsxcq/exploit-CVE-2016-10033/commit/1f6642cf116ecb6b6b96b5ec966915d5100adfe3",
           "urls": [
-            "https://www.exploit-db.com/exploits/40974"
+            "https://www.exploit-db.com/exploits/40968"
           ]
         },
         {
@@ -16705,6 +16642,27 @@
           ]
         },
         {
+          "edb_id": "40974",
+          "description": "PHPMailer < 5.2.18 - Remote Code Execution (RCE) (3)",
+          "date": "2016-12-29",
+          "date_added": "2016-12-29",
+          "date_updated": "2016-12-29",
+          "author": "anarc0der",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/40974.py",
+          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40974"
+          ]
+        },
+        {
           "edb_id": "40969",
           "description": "PHPMailer < 5.2.20 - Remote Code Execution (RCE)",
           "date": "2016-12-27",
@@ -16726,32 +16684,26 @@
           ]
         },
         {
-          "edb_id": "40968",
-          "description": "PHPMailer < 5.2.18 - Remote Code Execution (RCE) (1)",
-          "date": "2016-12-26",
-          "date_added": "2016-12-26",
-          "date_updated": "2020-03-23",
+          "edb_id": "40986",
+          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
+          "date": "2017-01-02",
+          "date_added": "2017-01-02",
+          "date_updated": "2017-01-02",
           "author": "Dawid Golunski",
           "type": "webapps",
           "platform": "php",
           "port": "",
-          "verified": true,
+          "verified": false,
           "tags": [],
-          "aliases": "",
+          "aliases": "PwnScriptum",
           "references": [],
-          "file": "exploits/php/webapps/40968.sh",
-          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "https://github.com/opsxcq/exploit-CVE-2016-10033/commit/1f6642cf116ecb6b6b96b5ec966915d5100adfe3",
+          "file": "exploits/php/webapps/40986.py",
+          "application_url": "",
+          "source_url": "https://legalhackers.com/videos/PHPMailer-Exploit-Remote-Code-Exec-Vuln-CVE-2016-10033-PoC.html",
           "urls": [
-            "https://www.exploit-db.com/exploits/40968"
+            "https://www.exploit-db.com/exploits/40986"
           ]
-        }
-      ]
-    },
-    "CVE-2016-10034": {
-      "cve_id": "CVE-2016-10034",
-      "exploit_count": 3,
-      "exploits": [
+        },
         {
           "edb_id": "42221",
           "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
@@ -16774,6 +16726,33 @@
           ]
         },
         {
+          "edb_id": "41962",
+          "description": "WordPress Core 4.6 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2017-05-03",
+          "date_added": "2017-05-04",
+          "date_updated": "2017-05-04",
+          "author": "Dawid Golunski",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/41962.sh",
+          "application_url": "http://www.exploit-db.comWordPress-4.6.zip",
+          "source_url": "https://exploitbox.io/vuln/WordPress-Exploit-4-6-RCE-CODE-EXEC-CVE-2016-10033.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41962"
+          ]
+        }
+      ]
+    },
+    "CVE-2016-10034": {
+      "cve_id": "CVE-2016-10034",
+      "exploit_count": 3,
+      "exploits": [
+        {
           "edb_id": "40986",
           "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
@@ -16792,6 +16771,27 @@
           "source_url": "https://legalhackers.com/videos/PHPMailer-Exploit-Remote-Code-Exec-Vuln-CVE-2016-10033-PoC.html",
           "urls": [
             "https://www.exploit-db.com/exploits/40986"
+          ]
+        },
+        {
+          "edb_id": "42221",
+          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
+          "date": "2017-06-21",
+          "date_added": "2017-06-21",
+          "date_updated": "2017-08-03",
+          "author": "phackt_ul",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/42221.py",
+          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42221"
           ]
         },
         {
@@ -16876,27 +16876,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "42221",
-          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
-          "date": "2017-06-21",
-          "date_added": "2017-06-21",
-          "date_updated": "2017-08-03",
-          "author": "phackt_ul",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/42221.py",
-          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42221"
-          ]
-        },
-        {
           "edb_id": "41688",
           "description": "PHPMailer < 5.2.19 - Sendmail Argument Injection (Metasploit)",
           "date": "2016-12-26",
@@ -16915,6 +16894,27 @@
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/3155af679a7a6fb63d38d7049b4a53e6c0303c3f/modules/exploits/multi/http/phpmailer_arg_injection.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/41688"
+          ]
+        },
+        {
+          "edb_id": "40969",
+          "description": "PHPMailer < 5.2.20 - Remote Code Execution (RCE)",
+          "date": "2016-12-27",
+          "date_added": "2016-12-28",
+          "date_updated": "2016-12-28",
+          "author": "Dawid Golunski",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/40969.py",
+          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
+          "source_url": "https://legalhackers.com/advisories/PHPMailer-Exploit-Remote-Code-Exec-CVE-2016-10045-Vuln-Patch-Bypass.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40969"
           ]
         },
         {
@@ -16939,12 +16939,12 @@
           ]
         },
         {
-          "edb_id": "40969",
-          "description": "PHPMailer < 5.2.20 - Remote Code Execution (RCE)",
-          "date": "2016-12-27",
-          "date_added": "2016-12-28",
-          "date_updated": "2016-12-28",
-          "author": "Dawid Golunski",
+          "edb_id": "42221",
+          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
+          "date": "2017-06-21",
+          "date_added": "2017-06-21",
+          "date_updated": "2017-08-03",
+          "author": "phackt_ul",
           "type": "webapps",
           "platform": "php",
           "port": "",
@@ -16952,11 +16952,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/php/webapps/40969.py",
+          "file": "exploits/php/webapps/42221.py",
           "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "https://legalhackers.com/advisories/PHPMailer-Exploit-Remote-Code-Exec-CVE-2016-10045-Vuln-Patch-Bypass.html",
+          "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/40969"
+            "https://www.exploit-db.com/exploits/42221"
           ]
         }
       ]
@@ -16993,27 +16993,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "42221",
-          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
-          "date": "2017-06-21",
-          "date_added": "2017-06-21",
-          "date_updated": "2017-08-03",
-          "author": "phackt_ul",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/42221.py",
-          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42221"
-          ]
-        },
-        {
           "edb_id": "40986",
           "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
@@ -17032,6 +17011,27 @@
           "source_url": "https://legalhackers.com/videos/PHPMailer-Exploit-Remote-Code-Exec-Vuln-CVE-2016-10033-PoC.html",
           "urls": [
             "https://www.exploit-db.com/exploits/40986"
+          ]
+        },
+        {
+          "edb_id": "42221",
+          "description": "PHPMailer < 5.2.20 with Exim MTA - Remote Code Execution (RCE)",
+          "date": "2017-06-21",
+          "date_added": "2017-06-21",
+          "date_updated": "2017-08-03",
+          "author": "phackt_ul",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/42221.py",
+          "application_url": "http://www.exploit-db.comPHPMailer-5.2.17.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42221"
           ]
         },
         {
@@ -17170,29 +17170,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "41719",
-          "description": "Netgear WNR2000v5 1.0.0.18/1.0.0.34 - 'hidden_lang_avi' Remote Stack Buffer Overflow (Metasploit)",
-          "date": "2017-03-24",
-          "date_added": "2017-03-24",
-          "date_updated": "2018-01-25",
-          "author": "Pedro Ribeiro",
-          "type": "remote",
-          "platform": "cgi",
-          "port": "80",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/cgi/remote/41719.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/e04f01ed6bdf974821f892f104635e688b89e756/modules/exploits/linux/http/netgear_wnr2000_rce.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41719"
-          ]
-        },
-        {
           "edb_id": "40949",
           "description": "Netgear WNR2000v5 - 'apply_noauth.cgi' Authentication Bypass / Buffer Overflow / Remote Code Execution (RCE)",
           "date": "2016-12-21",
@@ -17213,6 +17190,29 @@
           "source_url": "https://github.com/pedrib/PoC/blob/f2eff0fdb735bec0f0302cf2e10d6325284417bc/exploits/netgearPwn.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/40949"
+          ]
+        },
+        {
+          "edb_id": "41719",
+          "description": "Netgear WNR2000v5 1.0.0.18/1.0.0.34 - 'hidden_lang_avi' Remote Stack Buffer Overflow (Metasploit)",
+          "date": "2017-03-24",
+          "date_added": "2017-03-24",
+          "date_updated": "2018-01-25",
+          "author": "Pedro Ribeiro",
+          "type": "remote",
+          "platform": "cgi",
+          "port": "80",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/remote/41719.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/e04f01ed6bdf974821f892f104635e688b89e756/modules/exploits/linux/http/netgear_wnr2000_rce.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41719"
           ]
         }
       ]
@@ -17766,6 +17766,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "39433",
+          "description": "Deepin Linux 15 - 'lastore-daemon' Local Privilege Escalation (LPE) (1)",
+          "date": "2016-02-10",
+          "date_added": "2016-02-10",
+          "date_updated": "2026-11-23",
+          "author": "King's Way",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/39433.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39433"
+          ]
+        },
+        {
           "edb_id": "44523",
           "description": "Wuhan Deepin Technology lastore-daemon D-Bus - Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-04-24",
@@ -17786,27 +17807,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/1c92134606ea17032693c0ab0e40abe463119fbe/modules/exploits/linux/local/lastore_daemon_dbus_priv_esc.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44523"
-          ]
-        },
-        {
-          "edb_id": "39433",
-          "description": "Deepin Linux 15 - 'lastore-daemon' Local Privilege Escalation (LPE) (1)",
-          "date": "2016-02-10",
-          "date_added": "2016-02-10",
-          "date_updated": "2026-11-23",
-          "author": "King's Way",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/39433.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39433"
           ]
         }
       ]
@@ -20008,6 +20008,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "40413",
+          "description": "Joomla! Component com_videogallerylite 1.0.9 - SQL Injection (SQLi)",
+          "date": "2016-09-22",
+          "date_added": "2016-09-22",
+          "date_updated": "2026-11-23",
+          "author": "Larry W. Cashdollar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "80",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/40413.txt",
+          "application_url": "",
+          "source_url": "http://www.vapidlabs.com/advisory.php?v=169",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40413"
+          ]
+        },
+        {
           "edb_id": "42596",
           "description": "Joomla! Component Huge-IT Video Gallery 1.0.9 - 'galleryid' Unauthenticated SQL Injection (SQLi)",
           "date": "2017-08-31",
@@ -20029,27 +20050,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/42596"
           ]
-        },
-        {
-          "edb_id": "40413",
-          "description": "Joomla! Component com_videogallerylite 1.0.9 - SQL Injection (SQLi)",
-          "date": "2016-09-22",
-          "date_added": "2016-09-22",
-          "date_updated": "2026-11-23",
-          "author": "Larry W. Cashdollar",
-          "type": "webapps",
-          "platform": "php",
-          "port": "80",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/40413.txt",
-          "application_url": "",
-          "source_url": "http://www.vapidlabs.com/advisory.php?v=169",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40413"
-          ]
         }
       ]
     },
@@ -20057,6 +20057,27 @@
       "cve_id": "CVE-2016-1000124",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "40852",
+          "description": "Joomla! Component Huge-IT Portfolio Gallery 1.0.6 - 'galleryid' Unauthenticated SQL Injection (SQLi)",
+          "date": "2016-09-16",
+          "date_added": "2016-11-30",
+          "date_updated": "2026-11-23",
+          "author": "Larry W. Cashdollar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/40852.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40852"
+          ]
+        },
         {
           "edb_id": "42597",
           "description": "Joomla! Component Huge-IT Portfolio Gallery Plugin 1.0.6 - 'galleryid' Unauthenticated SQL Injection (SQLi)",
@@ -20079,10 +20100,16 @@
           "urls": [
             "https://www.exploit-db.com/exploits/42597"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2016-1000125": {
+      "cve_id": "CVE-2016-1000125",
+      "exploit_count": 2,
+      "exploits": [
         {
-          "edb_id": "40852",
-          "description": "Joomla! Component Huge-IT Portfolio Gallery 1.0.6 - 'galleryid' Unauthenticated SQL Injection (SQLi)",
+          "edb_id": "40851",
+          "description": "Joomla! Component Catalog 1.0.7 - SQL Injection (SQLi)",
           "date": "2016-09-16",
           "date_added": "2016-11-30",
           "date_updated": "2026-11-23",
@@ -20094,19 +20121,13 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/php/webapps/40852.txt",
+          "file": "exploits/php/webapps/40851.txt",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/40852"
+            "https://www.exploit-db.com/exploits/40851"
           ]
-        }
-      ]
-    },
-    "CVE-2016-1000125": {
-      "cve_id": "CVE-2016-1000125",
-      "exploit_count": 2,
-      "exploits": [
+        },
         {
           "edb_id": "42598",
           "description": "Joomla! Component Huge-IT Portfolio Gallery Plugin 1.0.7 - SQL Injection (SQLi)",
@@ -20128,27 +20149,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42598"
-          ]
-        },
-        {
-          "edb_id": "40851",
-          "description": "Joomla! Component Catalog 1.0.7 - SQL Injection (SQLi)",
-          "date": "2016-09-16",
-          "date_added": "2016-11-30",
-          "date_updated": "2026-11-23",
-          "author": "Larry W. Cashdollar",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/40851.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40851"
           ]
         }
       ]

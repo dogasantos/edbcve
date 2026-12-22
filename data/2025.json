@@ -169,27 +169,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52475",
-          "description": "Kubernetes Ingress-NGINX Admission Controller 1.11.1 - 'IngressNightmare' File Descriptor Injection / Remote Code Execution (RCE)",
-          "date": "2026-02-04",
-          "date_added": "2026-02-04",
-          "date_updated": "2026-12-18",
-          "author": "Beatriz Fresno Naumova",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "IngressNightmare",
-          "references": [],
-          "file": "exploits/multiple/remote/52475.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52475"
-          ]
-        },
-        {
           "edb_id": "52338",
           "description": "Ingress-NGINX 4.11.0 - Remote Code Execution (RCE)",
           "date": "2025-06-20",
@@ -208,6 +187,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52338"
+          ]
+        },
+        {
+          "edb_id": "52475",
+          "description": "Kubernetes Ingress-NGINX Admission Controller 1.11.1 - 'IngressNightmare' File Descriptor Injection / Remote Code Execution (RCE)",
+          "date": "2026-02-04",
+          "date_added": "2026-02-04",
+          "date_updated": "2026-12-18",
+          "author": "Beatriz Fresno Naumova",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "IngressNightmare",
+          "references": [],
+          "file": "exploits/multiple/remote/52475.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52475"
           ]
         }
       ]
@@ -1756,6 +1756,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "52280",
+          "description": "Microsoft Windows - '.library-ms' NTLM Hash Disclosure Spoofing",
+          "date": "2025-05-01",
+          "date_added": "2025-05-01",
+          "date_updated": "2025-05-01",
+          "author": "hyp3rlinx",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52280.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52280"
+          ]
+        },
+        {
           "edb_id": "52480",
           "description": "Microsoft Windows 10.0.17763.7009 - Spoofing Vulnerability",
           "date": "2026-02-11",
@@ -1795,27 +1816,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52478"
-          ]
-        },
-        {
-          "edb_id": "52280",
-          "description": "Microsoft Windows - '.library-ms' NTLM Hash Disclosure Spoofing",
-          "date": "2025-05-01",
-          "date_added": "2025-05-01",
-          "date_updated": "2025-05-01",
-          "author": "hyp3rlinx",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/52280.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52280"
           ]
         }
       ]
@@ -1981,29 +1981,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52429",
-          "description": "XWiki Platform 15.10.10 - Remote Code Execution (RCE) (Metasploit)",
-          "date": "2025-09-16",
-          "date_added": "2025-09-16",
-          "date_updated": "2026-12-15",
-          "author": "Maksim Rogov",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "GHSA-rr6p-3pfg-562j"
-          ],
-          "file": "exploits/multiple/webapps/52429.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52429"
-          ]
-        },
-        {
           "edb_id": "52136",
           "description": "XWiki Platform 15.10.10 - 'SolrSearch' Unauthenticated Remote Code Execution (RCE)",
           "date": "2025-04-07",
@@ -2024,6 +2001,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52136"
+          ]
+        },
+        {
+          "edb_id": "52429",
+          "description": "XWiki Platform 15.10.10 - Remote Code Execution (RCE) (Metasploit)",
+          "date": "2025-09-16",
+          "date_added": "2025-09-16",
+          "date_updated": "2026-12-15",
+          "author": "Maksim Rogov",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-rr6p-3pfg-562j"
+          ],
+          "file": "exploits/multiple/webapps/52429.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52429"
           ]
         }
       ]
@@ -3965,27 +3965,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "42395",
-          "description": "DiskBoss Enterprise 8.2.14 - Remote Buffer Overflow",
-          "date": "2017-07-30",
-          "date_added": "2017-07-31",
-          "date_updated": "2026-11-23",
-          "author": "Ahmad Mahfouz",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/42395.py",
-          "application_url": "http://www.exploit-db.comdiskbossent_setup_v8.2.14.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42395"
-          ]
-        },
-        {
           "edb_id": "40869",
           "description": "DiskBoss Enterprise 7.4.28 - 'GET' Remote SEH Buffer Overflow",
           "date": "2016-12-05",
@@ -4004,6 +3983,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/40869"
+          ]
+        },
+        {
+          "edb_id": "42395",
+          "description": "DiskBoss Enterprise 8.2.14 - Remote Buffer Overflow",
+          "date": "2017-07-30",
+          "date_added": "2017-07-31",
+          "date_updated": "2026-11-23",
+          "author": "Ahmad Mahfouz",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/42395.py",
+          "application_url": "http://www.exploit-db.comdiskbossent_setup_v8.2.14.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42395"
           ]
         }
       ]
@@ -4497,6 +4497,30 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "36025",
+          "description": "Achat 0.150 beta7 - Remote Buffer Overflow",
+          "date": "2015-02-08",
+          "date_added": "2015-02-08",
+          "date_updated": "2026-12-11",
+          "author": "KAhara MAnhara",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-118206",
+            "OSVDB-118104"
+          ],
+          "file": "exploits/windows/remote/36025.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36025"
+          ]
+        },
+        {
           "edb_id": "36056",
           "description": "Achat 0.150 beta7 - Remote Buffer Overflow (Metasploit)",
           "date": "2015-02-11",
@@ -4519,30 +4543,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/36056"
-          ]
-        },
-        {
-          "edb_id": "36025",
-          "description": "Achat 0.150 beta7 - Remote Buffer Overflow",
-          "date": "2015-02-08",
-          "date_added": "2015-02-08",
-          "date_updated": "2026-12-11",
-          "author": "KAhara MAnhara",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-118206",
-            "OSVDB-118104"
-          ],
-          "file": "exploits/windows/remote/36025.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36025"
           ]
         }
       ]
@@ -4633,27 +4633,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52258",
-          "description": "AnyDesk 9.0.1 - Unquoted Service Path",
-          "date": "2025-04-17",
-          "date_added": "2025-04-17",
-          "date_updated": "2026-12-11",
-          "author": "Parastou Razi",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/52258.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52258"
-          ]
-        },
-        {
           "edb_id": "51968",
           "description": "AnyDesk 7.0.15 - Unquoted Service Path",
           "date": "2024-04-08",
@@ -4672,6 +4651,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51968"
+          ]
+        },
+        {
+          "edb_id": "52258",
+          "description": "AnyDesk 9.0.1 - Unquoted Service Path",
+          "date": "2025-04-17",
+          "date_added": "2025-04-17",
+          "date_updated": "2026-12-11",
+          "author": "Parastou Razi",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/52258.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52258"
           ]
         }
       ]
@@ -6896,27 +6896,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52502",
-          "description": "Fortinet FortiWeb 8.0.2 - Remote Code Execution (RCE)",
-          "date": "2026-04-08",
-          "date_added": "2026-04-08",
-          "date_updated": "2026-04-08",
-          "author": "Mohammed Idrees Banyamer",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/webapps/52502.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52502"
-          ]
-        },
-        {
           "edb_id": "52495",
           "description": "Fortinet FortiWeb 8.0.1 - Authentication Bypass",
           "date": "2026-04-06",
@@ -6935,6 +6914,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52495"
+          ]
+        },
+        {
+          "edb_id": "52502",
+          "description": "Fortinet FortiWeb 8.0.2 - Remote Code Execution (RCE)",
+          "date": "2026-04-08",
+          "date_added": "2026-04-08",
+          "date_updated": "2026-04-08",
+          "author": "Mohammed Idrees Banyamer",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52502.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52502"
           ]
         }
       ]

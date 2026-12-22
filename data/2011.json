@@ -351,6 +351,30 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17419",
+          "description": "Mozilla Firefox - 'nsTreeRange' Dangling Pointer",
+          "date": "2011-06-20",
+          "date_added": "2011-06-20",
+          "date_updated": "2026-12-15",
+          "author": "Abysssec",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "nsTreeRange_XP.zip;nsTreeRange_7.zip",
+          "references": [
+            "OSVDB-72087",
+            "MFSA 2011-13"
+          ],
+          "file": "exploits/windows/remote/17419.txt",
+          "application_url": "http://www.exploit-db.comfirefox352.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17419"
+          ]
+        },
+        {
           "edb_id": "17520",
           "description": "Mozilla Firefox - 'nsTreeRange' Use-After-Free (UAF) (Metasploit)",
           "date": "2011-07-10",
@@ -374,30 +398,6 @@
           "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-157/",
           "urls": [
             "https://www.exploit-db.com/exploits/17520"
-          ]
-        },
-        {
-          "edb_id": "17419",
-          "description": "Mozilla Firefox - 'nsTreeRange' Dangling Pointer",
-          "date": "2011-06-20",
-          "date_added": "2011-06-20",
-          "date_updated": "2026-12-15",
-          "author": "Abysssec",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "nsTreeRange_XP.zip;nsTreeRange_7.zip",
-          "references": [
-            "OSVDB-72087",
-            "MFSA 2011-13"
-          ],
-          "file": "exploits/windows/remote/17419.txt",
-          "application_url": "http://www.exploit-db.comfirefox352.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17419"
           ]
         }
       ]
@@ -619,31 +619,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17575",
-          "description": "Apple Safari 5.0.5 - SVG Remote Code Execution (RCE) + DEP Bypass",
-          "date": "2011-07-26",
-          "date_added": "2011-07-26",
-          "date_updated": "2026-12-15",
-          "author": "Abysssec",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "CVE-2011-0222_WinXP_Exploit.zip",
-          "references": [
-            "HT4981",
-            "HT4999",
-            "HT4808"
-          ],
-          "file": "exploits/windows/remote/17575.txt",
-          "application_url": "http://www.exploit-db.comSafariSetup.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17575"
-          ]
-        },
-        {
           "edb_id": "17567",
           "description": "Apple Safari 5.0.6/5.1 - SVG DOM Processing (PoC)",
           "date": "2011-07-25",
@@ -666,6 +641,31 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17567"
+          ]
+        },
+        {
+          "edb_id": "17575",
+          "description": "Apple Safari 5.0.5 - SVG Remote Code Execution (RCE) + DEP Bypass",
+          "date": "2011-07-26",
+          "date_added": "2011-07-26",
+          "date_updated": "2026-12-15",
+          "author": "Abysssec",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "CVE-2011-0222_WinXP_Exploit.zip",
+          "references": [
+            "HT4981",
+            "HT4999",
+            "HT4808"
+          ],
+          "file": "exploits/windows/remote/17575.txt",
+          "application_url": "http://www.exploit-db.comSafariSetup.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17575"
           ]
         }
       ]
@@ -1149,29 +1149,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "35354",
-          "description": "PHP 5.3.5 - 'grapheme_extract()' Null Pointer Dereference Denial of Service (DoS)",
-          "date": "2011-02-17",
-          "date_added": "2011-02-17",
-          "date_updated": "2014-11-24",
-          "author": "Maksymilian Arciemowicz",
-          "type": "dos",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73275"
-          ],
-          "file": "exploits/php/dos/35354.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/46429/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35354"
-          ]
-        },
-        {
           "edb_id": "16182",
           "description": "PHP 5.3.5 - 'grapheme_extract()' Null Pointer Dereference",
           "date": "2011-02-17",
@@ -1192,6 +1169,29 @@
           "source_url": "http://securityreason.com/securityalert/8087",
           "urls": [
             "https://www.exploit-db.com/exploits/16182"
+          ]
+        },
+        {
+          "edb_id": "35354",
+          "description": "PHP 5.3.5 - 'grapheme_extract()' Null Pointer Dereference Denial of Service (DoS)",
+          "date": "2011-02-17",
+          "date_added": "2011-02-17",
+          "date_updated": "2014-11-24",
+          "author": "Maksymilian Arciemowicz",
+          "type": "dos",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73275"
+          ],
+          "file": "exploits/php/dos/35354.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/46429/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35354"
           ]
         }
       ]
@@ -1315,6 +1315,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "15936",
+          "description": "VeryTools VideoSpirit Pro 1.68 - Local Buffer Overflow",
+          "date": "2011-01-08",
+          "date_added": "2011-01-08",
+          "date_updated": "2016-10-27",
+          "author": "xsploitedsec",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70619"
+          ],
+          "file": "exploits/windows/local/15936.py",
+          "application_url": "http://www.exploit-db.comVideoSpirit_Pro_Setup168.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/15936"
+          ]
+        },
+        {
           "edb_id": "17153",
           "description": "VeryTools VideoSpirit Pro 1.70 - '.visprj' Local Buffer Overflow (Metasploit)",
           "date": "2011-04-11",
@@ -1337,29 +1360,6 @@
           "source_url": "http://www.corelan.be/advisories.php?id=CORELAN-11-001",
           "urls": [
             "https://www.exploit-db.com/exploits/17153"
-          ]
-        },
-        {
-          "edb_id": "15936",
-          "description": "VeryTools VideoSpirit Pro 1.68 - Local Buffer Overflow",
-          "date": "2011-01-08",
-          "date_added": "2011-01-08",
-          "date_updated": "2016-10-27",
-          "author": "xsploitedsec",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70619"
-          ],
-          "file": "exploits/windows/local/15936.py",
-          "application_url": "http://www.exploit-db.comVideoSpirit_Pro_Setup168.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/15936"
           ]
         }
       ]
@@ -1369,6 +1369,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "15936",
+          "description": "VeryTools VideoSpirit Pro 1.68 - Local Buffer Overflow",
+          "date": "2011-01-08",
+          "date_added": "2011-01-08",
+          "date_updated": "2016-10-27",
+          "author": "xsploitedsec",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70619"
+          ],
+          "file": "exploits/windows/local/15936.py",
+          "application_url": "http://www.exploit-db.comVideoSpirit_Pro_Setup168.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/15936"
+          ]
+        },
+        {
           "edb_id": "17153",
           "description": "VeryTools VideoSpirit Pro 1.70 - '.visprj' Local Buffer Overflow (Metasploit)",
           "date": "2011-04-11",
@@ -1391,29 +1414,6 @@
           "source_url": "http://www.corelan.be/advisories.php?id=CORELAN-11-001",
           "urls": [
             "https://www.exploit-db.com/exploits/17153"
-          ]
-        },
-        {
-          "edb_id": "15936",
-          "description": "VeryTools VideoSpirit Pro 1.68 - Local Buffer Overflow",
-          "date": "2011-01-08",
-          "date_added": "2011-01-08",
-          "date_updated": "2016-10-27",
-          "author": "xsploitedsec",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70619"
-          ],
-          "file": "exploits/windows/local/15936.py",
-          "application_url": "http://www.exploit-db.comVideoSpirit_Pro_Setup168.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/15936"
           ]
         }
       ]
@@ -1834,6 +1834,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "15992",
+          "description": "Sielco Sistemi Winlog 2.07.00 - Stack Buffer Overflow",
+          "date": "2011-01-14",
+          "date_added": "2011-01-14",
+          "date_updated": "2011-01-14",
+          "author": "Luigi Auriemma",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "udpsz.zip",
+          "references": [
+            "OSVDB-70418"
+          ],
+          "file": "exploits/windows/dos/15992.txt",
+          "application_url": "",
+          "source_url": "http://aluigi.org/adv/winlog_1-adv.txt",
+          "urls": [
+            "https://www.exploit-db.com/exploits/15992"
+          ]
+        },
+        {
           "edb_id": "17430",
           "description": "Sielco Sistemi Winlog <= 2.07.00 - 'Runtime.exe' Remote Buffer Overflow (Metasploit)",
           "date": "2011-06-21",
@@ -1856,29 +1879,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17430"
-          ]
-        },
-        {
-          "edb_id": "15992",
-          "description": "Sielco Sistemi Winlog 2.07.00 - Stack Buffer Overflow",
-          "date": "2011-01-14",
-          "date_added": "2011-01-14",
-          "date_updated": "2011-01-14",
-          "author": "Luigi Auriemma",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "udpsz.zip",
-          "references": [
-            "OSVDB-70418"
-          ],
-          "file": "exploits/windows/dos/15992.txt",
-          "application_url": "",
-          "source_url": "http://aluigi.org/adv/winlog_1-adv.txt",
-          "urls": [
-            "https://www.exploit-db.com/exploits/15992"
           ]
         }
       ]
@@ -2389,29 +2389,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "35239",
-          "description": "phpCMS 2008 V2 - 'data.php' SQL Injection (SQLi)",
-          "date": "2011-01-17",
-          "date_added": "2011-01-17",
-          "date_updated": "2014-11-15",
-          "author": "R3d-D3V!L",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70655"
-          ],
-          "file": "exploits/php/webapps/35239.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/45913/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35239"
-          ]
-        },
-        {
           "edb_id": "16019",
           "description": "phpCMS 2008 - 'modelid' SQL Injection (SQLi)",
           "date": "2011-01-20",
@@ -2433,6 +2410,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16019"
+          ]
+        },
+        {
+          "edb_id": "35239",
+          "description": "phpCMS 2008 V2 - 'data.php' SQL Injection (SQLi)",
+          "date": "2011-01-17",
+          "date_added": "2011-01-17",
+          "date_updated": "2014-11-15",
+          "author": "R3d-D3V!L",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70655"
+          ],
+          "file": "exploits/php/webapps/35239.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/45913/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35239"
           ]
         }
       ]
@@ -2795,29 +2795,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "35260",
-          "description": "PivotX 2.2 - '/pivotx/includes/timwrapper.php?src' Cross-Site Scripting (XSS)",
-          "date": "2011-01-25",
-          "date_added": "2011-01-25",
-          "date_updated": "2014-11-17",
-          "author": "High-Tech Bridge SA",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70674"
-          ],
-          "file": "exploits/php/webapps/35260.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/45996/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35260"
-          ]
-        },
-        {
           "edb_id": "35259",
           "description": "PivotX 2.2 - '/pivotx/includes/blogroll.php?color' Cross-Site Scripting (XSS)",
           "date": "2011-01-25",
@@ -2838,6 +2815,29 @@
           "source_url": "https://www.securityfocus.com/bid/45996/info",
           "urls": [
             "https://www.exploit-db.com/exploits/35259"
+          ]
+        },
+        {
+          "edb_id": "35260",
+          "description": "PivotX 2.2 - '/pivotx/includes/timwrapper.php?src' Cross-Site Scripting (XSS)",
+          "date": "2011-01-25",
+          "date_added": "2011-01-25",
+          "date_updated": "2014-11-17",
+          "author": "High-Tech Bridge SA",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70674"
+          ],
+          "file": "exploits/php/webapps/35260.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/45996/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35260"
           ]
         }
       ]
@@ -2905,6 +2905,75 @@
       "exploit_count": 5,
       "exploits": [
         {
+          "edb_id": "35638",
+          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu.maf?jdeowpBackButtonProtect' Cross-Site Scripting (XSS)",
+          "date": "2011-04-19",
+          "date_added": "2011-04-19",
+          "date_updated": "2014-12-28",
+          "author": "Juan Manuel Garcia",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-71913"
+          ],
+          "file": "exploits/multiple/remote/35638.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/47479/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35638"
+          ]
+        },
+        {
+          "edb_id": "35639",
+          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu_Menu.mafService?e1.namespace' Cross-Site Scripting (XSS)",
+          "date": "2011-04-19",
+          "date_added": "2011-04-19",
+          "date_updated": "2014-12-28",
+          "author": "Juan Manuel Garcia",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-71914"
+          ],
+          "file": "exploits/multiple/remote/35639.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/47479/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35639"
+          ]
+        },
+        {
+          "edb_id": "35640",
+          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu_OCL.mafService?e1.namespace' Cross-Site Scripting (XSS)",
+          "date": "2011-04-19",
+          "date_added": "2011-04-19",
+          "date_updated": "2014-12-28",
+          "author": "Juan Manuel Garcia",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-71915"
+          ],
+          "file": "exploits/multiple/remote/35640.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/47479/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35640"
+          ]
+        },
+        {
           "edb_id": "35642",
           "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/JASMafletMafBrowserClose.mafService?jdemafjasLinkTarget' Cross-Site Scripting (XSS)",
           "date": "2011-04-19",
@@ -2948,75 +3017,6 @@
           "source_url": "https://www.securityfocus.com/bid/47479/info",
           "urls": [
             "https://www.exploit-db.com/exploits/35641"
-          ]
-        },
-        {
-          "edb_id": "35640",
-          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu_OCL.mafService?e1.namespace' Cross-Site Scripting (XSS)",
-          "date": "2011-04-19",
-          "date_added": "2011-04-19",
-          "date_updated": "2014-12-28",
-          "author": "Juan Manuel Garcia",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-71915"
-          ],
-          "file": "exploits/multiple/remote/35640.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/47479/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35640"
-          ]
-        },
-        {
-          "edb_id": "35639",
-          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu_Menu.mafService?e1.namespace' Cross-Site Scripting (XSS)",
-          "date": "2011-04-19",
-          "date_added": "2011-04-19",
-          "date_updated": "2014-12-28",
-          "author": "Juan Manuel Garcia",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-71914"
-          ],
-          "file": "exploits/multiple/remote/35639.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/47479/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35639"
-          ]
-        },
-        {
-          "edb_id": "35638",
-          "description": "Oracle JD Edwards EnterpriseOne 8.9x Tools Web Runtime SEC - '/jde/E1Menu.maf?jdeowpBackButtonProtect' Cross-Site Scripting (XSS)",
-          "date": "2011-04-19",
-          "date_added": "2011-04-19",
-          "date_updated": "2014-12-28",
-          "author": "Juan Manuel Garcia",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-71913"
-          ],
-          "file": "exploits/multiple/remote/35638.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/47479/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35638"
           ]
         }
       ]
@@ -3375,27 +3375,49 @@
       "exploit_count": 5,
       "exploits": [
         {
-          "edb_id": "27400",
-          "description": "HP Data Protector A.06.20 - Remote Command Execution",
-          "date": "2013-08-07",
-          "date_added": "2013-08-07",
+          "edb_id": "17614",
+          "description": "HP Data Protector (HP-UX) - Remote Shell",
+          "date": "2011-08-05",
+          "date_added": "2011-08-05",
           "date_updated": "2026-12-15",
-          "author": "Alessandro Di Pinto & Claudio Moletta",
+          "author": "Adrian Puente Z.",
           "type": "remote",
-          "platform": "windows",
+          "platform": "hp-ux",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-72526",
             "ZDI-11-055"
           ],
-          "file": "exploits/windows/remote/27400.py",
+          "file": "exploits/hp-ux/remote/17614.sh",
           "application_url": "",
           "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-055/",
           "urls": [
-            "https://www.exploit-db.com/exploits/27400"
+            "https://www.exploit-db.com/exploits/17614"
+          ]
+        },
+        {
+          "edb_id": "17648",
+          "description": "HP Data Protector (Linux) - Remote Command Execution",
+          "date": "2011-08-10",
+          "date_added": "2011-08-10",
+          "date_updated": "2026-12-15",
+          "author": "SZ",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZDI-11-055"
+          ],
+          "file": "exploits/linux/remote/17648.sh",
+          "application_url": "",
+          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-055/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17648"
           ]
         },
         {
@@ -3425,49 +3447,27 @@
           ]
         },
         {
-          "edb_id": "17648",
-          "description": "HP Data Protector (Linux) - Remote Command Execution",
-          "date": "2011-08-10",
-          "date_added": "2011-08-10",
+          "edb_id": "27400",
+          "description": "HP Data Protector A.06.20 - Remote Command Execution",
+          "date": "2013-08-07",
+          "date_added": "2013-08-07",
           "date_updated": "2026-12-15",
-          "author": "SZ",
+          "author": "Alessandro Di Pinto & Claudio Moletta",
           "type": "remote",
-          "platform": "linux",
+          "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [
+            "OSVDB-72526",
             "ZDI-11-055"
           ],
-          "file": "exploits/linux/remote/17648.sh",
+          "file": "exploits/windows/remote/27400.py",
           "application_url": "",
           "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-055/",
           "urls": [
-            "https://www.exploit-db.com/exploits/17648"
-          ]
-        },
-        {
-          "edb_id": "17614",
-          "description": "HP Data Protector (HP-UX) - Remote Shell",
-          "date": "2011-08-05",
-          "date_added": "2011-08-05",
-          "date_updated": "2026-12-15",
-          "author": "Adrian Puente Z.",
-          "type": "remote",
-          "platform": "hp-ux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "ZDI-11-055"
-          ],
-          "file": "exploits/hp-ux/remote/17614.sh",
-          "application_url": "",
-          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-055/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17614"
+            "https://www.exploit-db.com/exploits/27400"
           ]
         },
         {
@@ -3500,29 +3500,6 @@
       "exploit_count": 6,
       "exploits": [
         {
-          "edb_id": "35766",
-          "description": "Cisco Unified Operations Manager 8.5 - '/iptm/logicalTopo.do' Multiple Cross-Site Scripting (XSS)",
-          "date": "2011-06-18",
-          "date_added": "2011-06-18",
-          "date_updated": "2015-01-12",
-          "author": "Sense of Security",
-          "type": "remote",
-          "platform": "hardware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72420"
-          ],
-          "file": "exploits/hardware/remote/35766.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/47901/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35766"
-          ]
-        },
-        {
           "edb_id": "35765",
           "description": "Cisco Unified Operations Manager 8.5 - '/iptm/faultmon/ui/dojo/Main/eventmon_wrapper.jsp' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-06-18",
@@ -3546,8 +3523,8 @@
           ]
         },
         {
-          "edb_id": "35764",
-          "description": "Cisco Unified Operations Manager 8.5 - 'iptm/eventmon' Multiple Cross-Site Scripting (XSS)",
+          "edb_id": "35766",
+          "description": "Cisco Unified Operations Manager 8.5 - '/iptm/logicalTopo.do' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-06-18",
           "date_added": "2011-06-18",
           "date_updated": "2015-01-12",
@@ -3559,13 +3536,36 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-72418"
+            "OSVDB-72420"
           ],
-          "file": "exploits/hardware/remote/35764.txt",
+          "file": "exploits/hardware/remote/35766.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/47901/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/35764"
+            "https://www.exploit-db.com/exploits/35766"
+          ]
+        },
+        {
+          "edb_id": "35762",
+          "description": "Cisco Unified Operations Manager 8.5 - 'iptm/advancedfind.do?extn' Cross-Site Scripting (XSS)",
+          "date": "2011-06-18",
+          "date_added": "2011-06-18",
+          "date_updated": "2015-01-12",
+          "author": "Sense of Security",
+          "type": "remote",
+          "platform": "hardware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72416"
+          ],
+          "file": "exploits/hardware/remote/35762.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/47901/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35762"
           ]
         },
         {
@@ -3592,8 +3592,8 @@
           ]
         },
         {
-          "edb_id": "35762",
-          "description": "Cisco Unified Operations Manager 8.5 - 'iptm/advancedfind.do?extn' Cross-Site Scripting (XSS)",
+          "edb_id": "35764",
+          "description": "Cisco Unified Operations Manager 8.5 - 'iptm/eventmon' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-06-18",
           "date_added": "2011-06-18",
           "date_updated": "2015-01-12",
@@ -3605,13 +3605,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-72416"
+            "OSVDB-72418"
           ],
-          "file": "exploits/hardware/remote/35762.txt",
+          "file": "exploits/hardware/remote/35764.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/47901/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/35762"
+            "https://www.exploit-db.com/exploits/35764"
           ]
         },
         {
@@ -4167,8 +4167,8 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "35338",
-          "description": "TaskFreak! 0.6.4 - 'rss.php' HTTP Referer Header Cross-Site Scripting (XSS)",
+          "edb_id": "35336",
+          "description": "TaskFreak! 0.6.4 - 'index.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-02-12",
           "date_added": "2011-02-12",
           "date_updated": "2026-12-15",
@@ -4180,14 +4180,14 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-70932",
+            "OSVDB-70877",
             "ZSL-2011-4990"
           ],
-          "file": "exploits/php/webapps/35338.txt",
+          "file": "exploits/php/webapps/35336.html",
           "application_url": "http://www.exploit-db.comtaskfreak-multi-mysql-0.6.4.tgz",
           "source_url": "https://www.securityfocus.com/bid/46350/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/35338"
+            "https://www.exploit-db.com/exploits/35336"
           ]
         },
         {
@@ -4215,8 +4215,8 @@
           ]
         },
         {
-          "edb_id": "35336",
-          "description": "TaskFreak! 0.6.4 - 'index.php' Multiple Cross-Site Scripting (XSS)",
+          "edb_id": "35338",
+          "description": "TaskFreak! 0.6.4 - 'rss.php' HTTP Referer Header Cross-Site Scripting (XSS)",
           "date": "2011-02-12",
           "date_added": "2011-02-12",
           "date_updated": "2026-12-15",
@@ -4228,14 +4228,14 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-70877",
+            "OSVDB-70932",
             "ZSL-2011-4990"
           ],
-          "file": "exploits/php/webapps/35336.html",
+          "file": "exploits/php/webapps/35338.txt",
           "application_url": "http://www.exploit-db.comtaskfreak-multi-mysql-0.6.4.tgz",
           "source_url": "https://www.securityfocus.com/bid/46350/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/35336"
+            "https://www.exploit-db.com/exploits/35338"
           ]
         },
         {
@@ -4737,29 +4737,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "40564",
-          "description": "Microsoft Windows (x86) - 'afd.sys' Local Privilege Escalation (LPE) (MS11-046)",
-          "date": "2016-10-18",
-          "date_added": "2016-10-18",
-          "date_updated": "2017-01-31",
-          "author": "Tomislav Paskalev",
-          "type": "local",
-          "platform": "windows_x86",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS11-046"
-          ],
-          "file": "exploits/windows_x86/local/40564.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40564"
-          ]
-        },
-        {
           "edb_id": "18755",
           "description": "Microsoft Windows - 'afd.sys' Local Kernel (PoC) (MS11-046)",
           "date": "2012-04-19",
@@ -4781,6 +4758,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18755"
+          ]
+        },
+        {
+          "edb_id": "40564",
+          "description": "Microsoft Windows (x86) - 'afd.sys' Local Privilege Escalation (LPE) (MS11-046)",
+          "date": "2016-10-18",
+          "date_added": "2016-10-18",
+          "date_updated": "2017-01-31",
+          "author": "Tomislav Paskalev",
+          "type": "local",
+          "platform": "windows_x86",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS11-046"
+          ],
+          "file": "exploits/windows_x86/local/40564.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40564"
           ]
         }
       ]
@@ -5864,31 +5864,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "29129",
-          "description": "Interactive Graphical SCADA System <= 9.00.00.11059 - Remote Command Injection (Metasploit)",
-          "date": "2013-10-22",
-          "date_added": "2013-10-22",
-          "date_updated": "2013-10-22",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "12397",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-72349"
-          ],
-          "file": "exploits/windows/remote/29129.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/29129"
-          ]
-        },
-        {
           "edb_id": "17024",
           "description": "7-Technologies IGSS 9.00.00.11059 - Multiple Vulnerabilities",
           "date": "2011-03-22",
@@ -5914,6 +5889,31 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17024"
+          ]
+        },
+        {
+          "edb_id": "29129",
+          "description": "Interactive Graphical SCADA System <= 9.00.00.11059 - Remote Command Injection (Metasploit)",
+          "date": "2013-10-22",
+          "date_added": "2013-10-22",
+          "date_updated": "2013-10-22",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "12397",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-72349"
+          ],
+          "file": "exploits/windows/remote/29129.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/29129"
           ]
         }
       ]
@@ -5948,29 +5948,6 @@
           ]
         },
         {
-          "edb_id": "17300",
-          "description": "7-Technologies IGSS <= 9.00.00 b11063 - 'IGSSdataServer.exe' Remote Stack Buffer Overflow (Metasploit)",
-          "date": "2011-05-16",
-          "date_added": "2011-05-17",
-          "date_updated": "2011-05-17",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/17300.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17300"
-          ]
-        },
-        {
           "edb_id": "17024",
           "description": "7-Technologies IGSS 9.00.00.11059 - Multiple Vulnerabilities",
           "date": "2011-03-22",
@@ -5996,6 +5973,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17024"
+          ]
+        },
+        {
+          "edb_id": "17300",
+          "description": "7-Technologies IGSS <= 9.00.00 b11063 - 'IGSSdataServer.exe' Remote Stack Buffer Overflow (Metasploit)",
+          "date": "2011-05-16",
+          "date_added": "2011-05-17",
+          "date_updated": "2011-05-17",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/17300.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17300"
           ]
         }
       ]
@@ -6153,28 +6153,26 @@
           ]
         },
         {
-          "edb_id": "17195",
-          "description": "Wireshark 1.4.4 - 'packet-dect.c' Remote Stack Buffer Overflow (Metasploit)",
-          "date": "2011-04-19",
-          "date_added": "2011-04-21",
-          "date_updated": "2011-04-21",
-          "author": "Metasploit",
-          "type": "remote",
+          "edb_id": "17185",
+          "description": "Wireshark 1.4.1 < 1.4.4 - Local SEH Buffer Overflow",
+          "date": "2011-04-18",
+          "date_added": "2011-04-18",
+          "date_updated": "2011-05-09",
+          "author": "sickness",
+          "type": "local",
           "platform": "windows",
           "port": "",
           "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
+          "tags": [],
           "aliases": "",
           "references": [
             "OSVDB-71848"
           ],
-          "file": "exploits/windows/remote/17195.rb",
+          "file": "exploits/windows/local/17185.py",
           "application_url": "http://www.exploit-db.comwireshark-win32-1.4.1.exe",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/17195"
+            "https://www.exploit-db.com/exploits/17185"
           ]
         },
         {
@@ -6203,26 +6201,28 @@
           ]
         },
         {
-          "edb_id": "17185",
-          "description": "Wireshark 1.4.1 < 1.4.4 - Local SEH Buffer Overflow",
-          "date": "2011-04-18",
-          "date_added": "2011-04-18",
-          "date_updated": "2011-05-09",
-          "author": "sickness",
-          "type": "local",
+          "edb_id": "17195",
+          "description": "Wireshark 1.4.4 - 'packet-dect.c' Remote Stack Buffer Overflow (Metasploit)",
+          "date": "2011-04-19",
+          "date_added": "2011-04-21",
+          "date_updated": "2011-04-21",
+          "author": "Metasploit",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": true,
-          "tags": [],
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
           "aliases": "",
           "references": [
             "OSVDB-71848"
           ],
-          "file": "exploits/windows/local/17185.py",
+          "file": "exploits/windows/remote/17195.rb",
           "application_url": "http://www.exploit-db.comwireshark-win32-1.4.1.exe",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/17185"
+            "https://www.exploit-db.com/exploits/17195"
           ]
         }
       ]
@@ -6830,51 +6830,26 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "17490",
-          "description": "HP OmniInet.exe Opcode 20 - Remote Buffer Overflow (Metasploit)",
-          "date": "2011-07-04",
-          "date_added": "2011-07-05",
-          "date_updated": "2011-07-05",
-          "author": "Metasploit",
-          "type": "remote",
+          "edb_id": "17458",
+          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+          "date": "2011-06-29",
+          "date_added": "2011-06-29",
+          "date_updated": "2026-12-11",
+          "author": "Core Security",
+          "type": "dos",
           "platform": "windows",
           "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-73571"
-          ],
-          "file": "exploits/windows/remote/17490.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17490"
-          ]
-        },
-        {
-          "edb_id": "17468",
-          "description": "HP Data Protector 6.11 - Remote Buffer Overflow + DEP Bypass",
-          "date": "2011-07-02",
-          "date_added": "2011-07-02",
-          "date_updated": "2011-07-02",
-          "author": "muts & dookie",
-          "type": "remote",
-          "platform": "windows",
-          "port": "5555",
           "verified": true,
           "tags": [],
           "aliases": "",
           "references": [
             "OSVDB-73571"
           ],
-          "file": "exploits/windows/remote/17468.py",
+          "file": "exploits/windows/dos/17458.txt",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/17468"
+            "https://www.exploit-db.com/exploits/17458"
           ]
         },
         {
@@ -6903,26 +6878,51 @@
           ]
         },
         {
-          "edb_id": "17458",
-          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
-          "date": "2011-06-29",
-          "date_added": "2011-06-29",
-          "date_updated": "2026-12-11",
-          "author": "Core Security",
-          "type": "dos",
+          "edb_id": "17468",
+          "description": "HP Data Protector 6.11 - Remote Buffer Overflow + DEP Bypass",
+          "date": "2011-07-02",
+          "date_added": "2011-07-02",
+          "date_updated": "2011-07-02",
+          "author": "muts & dookie",
+          "type": "remote",
           "platform": "windows",
-          "port": "",
+          "port": "5555",
           "verified": true,
           "tags": [],
           "aliases": "",
           "references": [
             "OSVDB-73571"
           ],
-          "file": "exploits/windows/dos/17458.txt",
+          "file": "exploits/windows/remote/17468.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/17458"
+            "https://www.exploit-db.com/exploits/17468"
+          ]
+        },
+        {
+          "edb_id": "17490",
+          "description": "HP OmniInet.exe Opcode 20 - Remote Buffer Overflow (Metasploit)",
+          "date": "2011-07-04",
+          "date_added": "2011-07-05",
+          "date_updated": "2011-07-05",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-73571"
+          ],
+          "file": "exploits/windows/remote/17490.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17490"
           ]
         }
       ]
@@ -7050,29 +7050,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17486",
-          "description": "PHP 5.3.6 - 'socket_connect()' Local ROP Buffer Overflow",
-          "date": "2011-07-04",
-          "date_added": "2011-07-04",
-          "date_updated": "2011-07-24",
-          "author": "Jonathan Salwan",
-          "type": "local",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72644"
-          ],
-          "file": "exploits/multiple/local/17486.php",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17486"
-          ]
-        },
-        {
           "edb_id": "17318",
           "description": "PHP 5.3.5 - 'socket_connect()' Local Buffer Overflow",
           "date": "2011-05-25",
@@ -7093,6 +7070,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17318"
+          ]
+        },
+        {
+          "edb_id": "17486",
+          "description": "PHP 5.3.6 - 'socket_connect()' Local ROP Buffer Overflow",
+          "date": "2011-07-04",
+          "date_added": "2011-07-04",
+          "date_updated": "2011-07-24",
+          "author": "Jonathan Salwan",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72644"
+          ],
+          "file": "exploits/multiple/local/17486.php",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17486"
           ]
         }
       ]
@@ -7576,6 +7576,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17240",
+          "description": "ICONICS WebHMI - 'GenVersion.dll' ActiveX Stack Buffer Overflow",
+          "date": "2011-05-03",
+          "date_added": "2011-05-03",
+          "date_updated": "2011-05-04",
+          "author": "sgb & bls",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72135"
+          ],
+          "file": "exploits/windows/remote/17240.txt",
+          "application_url": "",
+          "source_url": "http://www.security-assessment.com/files/documents/advisory/ICONICS_WebHMI.pdf",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17240"
+          ]
+        },
+        {
           "edb_id": "17269",
           "description": "ICONICS WebHMI - 'SetActiveXGUID' ActiveX Buffer Overflow (Metasploit)",
           "date": "2011-05-10",
@@ -7598,29 +7621,6 @@
           "source_url": "http://www.security-assessment.com/files/documents/advisory/ICONICS_WebHMI.pdf",
           "urls": [
             "https://www.exploit-db.com/exploits/17269"
-          ]
-        },
-        {
-          "edb_id": "17240",
-          "description": "ICONICS WebHMI - 'GenVersion.dll' ActiveX Stack Buffer Overflow",
-          "date": "2011-05-03",
-          "date_added": "2011-05-03",
-          "date_updated": "2011-05-04",
-          "author": "sgb & bls",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72135"
-          ],
-          "file": "exploits/windows/remote/17240.txt",
-          "application_url": "",
-          "source_url": "http://www.security-assessment.com/files/documents/advisory/ICONICS_WebHMI.pdf",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17240"
           ]
         }
       ]
@@ -8069,30 +8069,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "18531",
-          "description": "Mozilla Firefox 4.0.1 - 'Array.reduceRight()' Remote Buffer Overflow",
-          "date": "2012-02-27",
-          "date_added": "2012-02-27",
-          "date_updated": "2026-12-15",
-          "author": "pa_kt",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73184",
-            "MFSA 2011-22"
-          ],
-          "file": "exploits/windows/remote/18531.html",
-          "application_url": "http://www.exploit-db.comFirefox_Setup_4.0.1.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18531"
-          ]
-        },
-        {
           "edb_id": "17976",
           "description": "Mozilla Firefox 3.6.16 - 'Array.reduceRight()' Integer Overflow (Metasploit)",
           "date": "2011-10-13",
@@ -8140,6 +8116,30 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17974"
+          ]
+        },
+        {
+          "edb_id": "18531",
+          "description": "Mozilla Firefox 4.0.1 - 'Array.reduceRight()' Remote Buffer Overflow",
+          "date": "2012-02-27",
+          "date_added": "2012-02-27",
+          "date_updated": "2026-12-15",
+          "author": "pa_kt",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73184",
+            "MFSA 2011-22"
+          ],
+          "file": "exploits/windows/remote/18531.html",
+          "application_url": "http://www.exploit-db.comFirefox_Setup_4.0.1.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18531"
           ]
         }
       ]
@@ -8799,29 +8799,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "35944",
-          "description": "Chyrp 2.x - '/includes/JavaScript.php?action' Cross-Site Scripting (XSS)",
-          "date": "2011-07-13",
-          "date_added": "2011-07-13",
-          "date_updated": "2015-01-29",
-          "author": "Wireghoul",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73888"
-          ],
-          "file": "exploits/php/webapps/35944.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/48672/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35944"
-          ]
-        },
-        {
           "edb_id": "35943",
           "description": "Chyrp 2.x - '/admin/help.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-07-13",
@@ -8842,6 +8819,29 @@
           "source_url": "https://www.securityfocus.com/bid/48672/info",
           "urls": [
             "https://www.exploit-db.com/exploits/35943"
+          ]
+        },
+        {
+          "edb_id": "35944",
+          "description": "Chyrp 2.x - '/includes/JavaScript.php?action' Cross-Site Scripting (XSS)",
+          "date": "2011-07-13",
+          "date_added": "2011-07-13",
+          "date_updated": "2015-01-29",
+          "author": "Wireghoul",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73888"
+          ],
+          "file": "exploits/php/webapps/35944.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/48672/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35944"
           ]
         }
       ]
@@ -8963,29 +8963,6 @@
           ]
         },
         {
-          "edb_id": "17442",
-          "description": "ManageEngine Support Center Plus 7.8 Build 7801 - 'path' Unauthenticated Directory Traversal",
-          "date": "2011-06-23",
-          "date_added": "2011-06-23",
-          "date_updated": "2016-10-27",
-          "author": "xistence",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73310"
-          ],
-          "file": "exploits/jsp/webapps/17442.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17442"
-          ]
-        },
-        {
           "edb_id": "17437",
           "description": "ManageEngine ServiceDesk Plus 8.0 - 'FILENAME' Directory Traversal",
           "date": "2011-06-23",
@@ -9006,6 +8983,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17437"
+          ]
+        },
+        {
+          "edb_id": "17442",
+          "description": "ManageEngine Support Center Plus 7.8 Build 7801 - 'path' Unauthenticated Directory Traversal",
+          "date": "2011-06-23",
+          "date_added": "2011-06-23",
+          "date_updated": "2016-10-27",
+          "author": "xistence",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73310"
+          ],
+          "file": "exploits/jsp/webapps/17442.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17442"
           ]
         }
       ]
@@ -9038,29 +9038,6 @@
           ]
         },
         {
-          "edb_id": "17442",
-          "description": "ManageEngine Support Center Plus 7.8 Build 7801 - 'path' Unauthenticated Directory Traversal",
-          "date": "2011-06-23",
-          "date_added": "2011-06-23",
-          "date_updated": "2016-10-27",
-          "author": "xistence",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73310"
-          ],
-          "file": "exploits/jsp/webapps/17442.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17442"
-          ]
-        },
-        {
           "edb_id": "17437",
           "description": "ManageEngine ServiceDesk Plus 8.0 - 'FILENAME' Directory Traversal",
           "date": "2011-06-23",
@@ -9081,6 +9058,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17437"
+          ]
+        },
+        {
+          "edb_id": "17442",
+          "description": "ManageEngine Support Center Plus 7.8 Build 7801 - 'path' Unauthenticated Directory Traversal",
+          "date": "2011-06-23",
+          "date_added": "2011-06-23",
+          "date_updated": "2016-10-27",
+          "author": "xistence",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73310"
+          ],
+          "file": "exploits/jsp/webapps/17442.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17442"
           ]
         }
       ]
@@ -9239,27 +9239,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17669",
-          "description": "Simple HTTPd 1.42 - 'PUT' Remote Buffer Overflow",
-          "date": "2011-08-15",
-          "date_added": "2011-08-15",
-          "date_updated": "2011-08-15",
-          "author": "nion",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/17669.py",
-          "application_url": "http://www.exploit-db.comshttpd-1.42.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17669"
-          ]
-        },
-        {
           "edb_id": "17658",
           "description": "Simple HTTPd 1.42 - Buffer Overflow Crash (PoC)",
           "date": "2011-08-12",
@@ -9278,6 +9257,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17658"
+          ]
+        },
+        {
+          "edb_id": "17669",
+          "description": "Simple HTTPd 1.42 - 'PUT' Remote Buffer Overflow",
+          "date": "2011-08-15",
+          "date_added": "2011-08-15",
+          "date_updated": "2011-08-15",
+          "author": "nion",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/17669.py",
+          "application_url": "http://www.exploit-db.comshttpd-1.42.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17669"
           ]
         }
       ]
@@ -9582,29 +9582,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36163",
-          "description": "TWiki 5.0.2 SlideShowPlugin - Slide Show Pages URI Cross-Site Scripting (XSS)",
-          "date": "2011-09-22",
-          "date_added": "2011-09-22",
-          "date_updated": "2015-02-24",
-          "author": "Mesut Timur",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75674"
-          ],
-          "file": "exploits/php/webapps/36163.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/49746/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36163"
-          ]
-        },
-        {
           "edb_id": "36162",
           "description": "TWiki 5.0.2 - '/bin/view/Main/Jump?newtopic' Cross-Site Scripting (XSS)",
           "date": "2011-09-22",
@@ -9625,6 +9602,29 @@
           "source_url": "https://www.securityfocus.com/bid/49746/info",
           "urls": [
             "https://www.exploit-db.com/exploits/36162"
+          ]
+        },
+        {
+          "edb_id": "36163",
+          "description": "TWiki 5.0.2 SlideShowPlugin - Slide Show Pages URI Cross-Site Scripting (XSS)",
+          "date": "2011-09-22",
+          "date_added": "2011-09-22",
+          "date_updated": "2015-02-24",
+          "author": "Mesut Timur",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75674"
+          ],
+          "file": "exploits/php/webapps/36163.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/49746/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36163"
           ]
         }
       ]
@@ -10278,30 +10278,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "38599",
-          "description": "Symantec pcAnywhere 12.5.0 (Windows x86) - Remote Code Execution (RCE)",
-          "date": "2015-11-02",
-          "date_added": "2015-11-05",
-          "date_updated": "2026-12-15",
-          "author": "Tomislav Paskalev",
-          "type": "remote",
-          "platform": "windows_x86",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-78532",
-            "ZDI-12-018"
-          ],
-          "file": "exploits/windows_x86/remote/38599.py",
-          "application_url": "",
-          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-12-018/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/38599"
-          ]
-        },
-        {
           "edb_id": "19407",
           "description": "Symantec pcAnywhere 12.5.0 - 'Login'/'Password' Remote Buffer Overflow",
           "date": "2012-06-27",
@@ -10323,6 +10299,30 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/19407"
+          ]
+        },
+        {
+          "edb_id": "38599",
+          "description": "Symantec pcAnywhere 12.5.0 (Windows x86) - Remote Code Execution (RCE)",
+          "date": "2015-11-02",
+          "date_added": "2015-11-05",
+          "date_updated": "2026-12-15",
+          "author": "Tomislav Paskalev",
+          "type": "remote",
+          "platform": "windows_x86",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-78532",
+            "ZDI-12-018"
+          ],
+          "file": "exploits/windows_x86/remote/38599.py",
+          "application_url": "",
+          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-12-018/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/38599"
           ]
         }
       ]
@@ -10527,32 +10527,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17848",
-          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
-          "date": "2011-09-16",
-          "date_added": "2011-09-16",
-          "date_updated": "2012-09-08",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-75571",
-            "OSVDB-75486"
-          ],
-          "file": "exploits/windows/remote/17848.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17848"
-          ]
-        },
-        {
           "edb_id": "17844",
           "description": "Measuresoft ScadaPro 4.0.0 - Multiple Vulnerabilities",
           "date": "2011-09-14",
@@ -10578,6 +10552,32 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17844"
+          ]
+        },
+        {
+          "edb_id": "17848",
+          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
+          "date": "2011-09-16",
+          "date_added": "2011-09-16",
+          "date_updated": "2012-09-08",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-75571",
+            "OSVDB-75486"
+          ],
+          "file": "exploits/windows/remote/17848.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17848"
           ]
         }
       ]
@@ -10619,6 +10619,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17841",
+          "description": "AzeoTech DaqFactory 5.85 build 1853 - Stack Buffer Overflow",
+          "date": "2011-09-14",
+          "date_added": "2011-09-14",
+          "date_updated": "2011-09-14",
+          "author": "Luigi Auriemma",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75496"
+          ],
+          "file": "exploits/windows/dos/17841.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17841"
+          ]
+        },
+        {
           "edb_id": "17855",
           "description": "AzeoTech DaqFactory - 'NETB' Request Stack Buffer Overflow (Metasploit)",
           "date": "2011-09-18",
@@ -10642,29 +10665,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/17855"
           ]
-        },
-        {
-          "edb_id": "17841",
-          "description": "AzeoTech DaqFactory 5.85 build 1853 - Stack Buffer Overflow",
-          "date": "2011-09-14",
-          "date_added": "2011-09-14",
-          "date_updated": "2011-09-14",
-          "author": "Luigi Auriemma",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75496"
-          ],
-          "file": "exploits/windows/dos/17841.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17841"
-          ]
         }
       ]
     },
@@ -10672,29 +10672,6 @@
       "cve_id": "CVE-2011-3493",
       "exploit_count": 2,
       "exploits": [
-        {
-          "edb_id": "17884",
-          "description": "Cogent Datahub 7.1.1.63 - Remote Unicode Buffer Overflow",
-          "date": "2011-09-22",
-          "date_added": "2011-09-22",
-          "date_updated": "2011-09-22",
-          "author": "mr_me",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75570"
-          ],
-          "file": "exploits/windows/remote/17884.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17884"
-          ]
-        },
         {
           "edb_id": "17838",
           "description": "Cogent DataHub <= 7.1.1.63 - Stack Buffer Overflow",
@@ -10717,6 +10694,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/17838"
           ]
+        },
+        {
+          "edb_id": "17884",
+          "description": "Cogent Datahub 7.1.1.63 - Remote Unicode Buffer Overflow",
+          "date": "2011-09-22",
+          "date_added": "2011-09-22",
+          "date_updated": "2011-09-22",
+          "author": "mr_me",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75570"
+          ],
+          "file": "exploits/windows/remote/17884.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17884"
+          ]
         }
       ]
     },
@@ -10724,6 +10724,29 @@
       "cve_id": "CVE-2011-3494",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "17837",
+          "description": "eSignal and eSignal Pro 10.6.2425.1208 - Multiple Vulnerabilities",
+          "date": "2011-09-14",
+          "date_added": "2011-09-14",
+          "date_updated": "2011-09-14",
+          "author": "Luigi Auriemma",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75456"
+          ],
+          "file": "exploits/windows/dos/17837.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17837"
+          ]
+        },
         {
           "edb_id": "17880",
           "description": "eSignal and eSignal Pro 10.6.2425.1208 - File Parsing Buffer Overflow in QUO (Metasploit)",
@@ -10747,29 +10770,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17880"
-          ]
-        },
-        {
-          "edb_id": "17837",
-          "description": "eSignal and eSignal Pro 10.6.2425.1208 - Multiple Vulnerabilities",
-          "date": "2011-09-14",
-          "date_added": "2011-09-14",
-          "date_updated": "2011-09-14",
-          "author": "Luigi Auriemma",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75456"
-          ],
-          "file": "exploits/windows/dos/17837.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17837"
           ]
         }
       ]
@@ -10813,32 +10813,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17848",
-          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
-          "date": "2011-09-16",
-          "date_added": "2011-09-16",
-          "date_updated": "2012-09-08",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-75571",
-            "OSVDB-75486"
-          ],
-          "file": "exploits/windows/remote/17848.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17848"
-          ]
-        },
-        {
           "edb_id": "17844",
           "description": "Measuresoft ScadaPro 4.0.0 - Multiple Vulnerabilities",
           "date": "2011-09-14",
@@ -10864,6 +10838,32 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17844"
+          ]
+        },
+        {
+          "edb_id": "17848",
+          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
+          "date": "2011-09-16",
+          "date_added": "2011-09-16",
+          "date_updated": "2012-09-08",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-75571",
+            "OSVDB-75486"
+          ],
+          "file": "exploits/windows/remote/17848.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17848"
           ]
         }
       ]
@@ -11908,6 +11908,31 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "24874",
+          "description": "Apache Struts < 2.3.1.2 - 'ParametersInterceptor' Remote Code Execution (RCE) (Metasploit)",
+          "date": "2013-03-22",
+          "date_added": "2013-03-22",
+          "date_updated": "2013-03-22",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-78501"
+          ],
+          "file": "exploits/jsp/remote/24874.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/24874"
+          ]
+        },
+        {
           "edb_id": "34062",
           "description": "Shopizer 1.1.5 - Multiple Vulnerabilities",
           "date": "2014-07-14",
@@ -11937,31 +11962,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/34062"
-          ]
-        },
-        {
-          "edb_id": "24874",
-          "description": "Apache Struts < 2.3.1.2 - 'ParametersInterceptor' Remote Code Execution (RCE) (Metasploit)",
-          "date": "2013-03-22",
-          "date_added": "2013-03-22",
-          "date_updated": "2013-03-22",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-78501"
-          ],
-          "file": "exploits/jsp/remote/24874.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/24874"
           ]
         }
       ]
@@ -12341,31 +12341,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17975",
-          "description": "PcVue 10.0 SV.UIGrdCtrl.1 - 'LoadObject()'/'SaveObject()' Trusted DWORD (Metasploit)",
-          "date": "2011-10-12",
-          "date_added": "2011-10-13",
-          "date_updated": "2011-10-13",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-77561"
-          ],
-          "file": "exploits/windows/remote/17975.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17975"
-          ]
-        },
-        {
           "edb_id": "17896",
           "description": "PcVue 10.0 - Multiple Vulnerabilities",
           "date": "2011-09-27",
@@ -12388,6 +12363,31 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17896"
+          ]
+        },
+        {
+          "edb_id": "17975",
+          "description": "PcVue 10.0 SV.UIGrdCtrl.1 - 'LoadObject()'/'SaveObject()' Trusted DWORD (Metasploit)",
+          "date": "2011-10-12",
+          "date_added": "2011-10-13",
+          "date_updated": "2011-10-13",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-77561"
+          ],
+          "file": "exploits/windows/remote/17975.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17975"
           ]
         }
       ]
@@ -12548,6 +12548,30 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "18021",
+          "description": "phpLDAPadmin 1.2.1.1 - 'query_engine' Remote PHP Code Injection",
+          "date": "2011-10-23",
+          "date_added": "2011-10-23",
+          "date_updated": "2017-01-06",
+          "author": "EgiX",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-76594",
+            "OSVDB-76593"
+          ],
+          "file": "exploits/php/webapps/18021.php",
+          "application_url": "http://www.exploit-db.comphpldapadmin-1.2.1.1.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18021"
+          ]
+        },
+        {
           "edb_id": "18031",
           "description": "phpLDAPadmin <= 1.2.1.1 - Remote PHP Code Injection (Metasploit)",
           "date": "2011-10-25",
@@ -12570,30 +12594,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18031"
-          ]
-        },
-        {
-          "edb_id": "18021",
-          "description": "phpLDAPadmin 1.2.1.1 - 'query_engine' Remote PHP Code Injection",
-          "date": "2011-10-23",
-          "date_added": "2011-10-23",
-          "date_updated": "2017-01-06",
-          "author": "EgiX",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-76594",
-            "OSVDB-76593"
-          ],
-          "file": "exploits/php/webapps/18021.php",
-          "application_url": "http://www.exploit-db.comphpldapadmin-1.2.1.1.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18021"
           ]
         }
       ]
@@ -13030,29 +13030,6 @@
           ]
         },
         {
-          "edb_id": "18328",
-          "description": "Novell NetWare 6.5 SP8 - XNFS.NLM STAT Notify Remote Code Execution (RCE)",
-          "date": "2012-01-06",
-          "date_added": "2012-01-06",
-          "date_updated": "2012-01-06",
-          "author": "Francis Provencher",
-          "type": "dos",
-          "platform": "netware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77316"
-          ],
-          "file": "exploits/netware/dos/18328.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18328"
-          ]
-        },
-        {
           "edb_id": "18327",
           "description": "Novell NetWare 6.5 SP8 - XNFS.NLM NFS Rename Remote Code Execution (RCE)",
           "date": "2012-01-06",
@@ -13073,6 +13050,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18327"
+          ]
+        },
+        {
+          "edb_id": "18328",
+          "description": "Novell NetWare 6.5 SP8 - XNFS.NLM STAT Notify Remote Code Execution (RCE)",
+          "date": "2012-01-06",
+          "date_added": "2012-01-06",
+          "date_updated": "2012-01-06",
+          "author": "Francis Provencher",
+          "type": "dos",
+          "platform": "netware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77316"
+          ],
+          "file": "exploits/netware/dos/18328.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18328"
           ]
         }
       ]
@@ -13169,8 +13169,8 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "36219",
-          "description": "GoAhead Web Server 2.18 - 'adduser.asp' Multiple Cross-Site Scripting (XSS)",
+          "edb_id": "36217",
+          "description": "GoAhead Web Server 2.18 - 'addgroup.asp?group' Cross-Site Scripting (XSS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2015-03-01",
@@ -13182,13 +13182,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-76847"
+            "OSVDB-76845"
           ],
-          "file": "exploits/windows/remote/36219.txt",
+          "file": "exploits/windows/remote/36217.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/50039/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/36219"
+            "https://www.exploit-db.com/exploits/36217"
           ]
         },
         {
@@ -13215,8 +13215,8 @@
           ]
         },
         {
-          "edb_id": "36217",
-          "description": "GoAhead Web Server 2.18 - 'addgroup.asp?group' Cross-Site Scripting (XSS)",
+          "edb_id": "36219",
+          "description": "GoAhead Web Server 2.18 - 'adduser.asp' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2015-03-01",
@@ -13228,13 +13228,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-76845"
+            "OSVDB-76847"
           ],
-          "file": "exploits/windows/remote/36217.txt",
+          "file": "exploits/windows/remote/36219.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/50039/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/36217"
+            "https://www.exploit-db.com/exploits/36219"
           ]
         }
       ]
@@ -13747,31 +13747,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "18865",
-          "description": "WikkaWiki 1.3.2 - Spam Logging PHP Injection (Metasploit)",
-          "date": "2012-05-12",
-          "date_added": "2012-05-12",
-          "date_updated": "2012-06-12",
-          "author": "Metasploit",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-77391"
-          ],
-          "file": "exploits/php/webapps/18865.rb",
-          "application_url": "http://www.exploit-db.comWikka-1.3.2.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18865"
-          ]
-        },
-        {
           "edb_id": "18177",
           "description": "WikkaWiki 1.3.2 - Multiple Vulnerabilities",
           "date": "2011-11-30",
@@ -13796,6 +13771,31 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18177"
+          ]
+        },
+        {
+          "edb_id": "18865",
+          "description": "WikkaWiki 1.3.2 - Spam Logging PHP Injection (Metasploit)",
+          "date": "2012-05-12",
+          "date_added": "2012-05-12",
+          "date_updated": "2012-06-12",
+          "author": "Metasploit",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-77391"
+          ],
+          "file": "exploits/php/webapps/18865.rb",
+          "application_url": "http://www.exploit-db.comWikka-1.3.2.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18865"
           ]
         }
       ]
@@ -13904,6 +13904,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "18149",
+          "description": "PmWiki <= 2.2.34 - 'pagelist' Remote PHP Code Injection",
+          "date": "2011-11-23",
+          "date_added": "2011-11-23",
+          "date_updated": "2011-11-23",
+          "author": "EgiX",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77261"
+          ],
+          "file": "exploits/php/webapps/18149.php",
+          "application_url": "http://www.exploit-db.compmwiki-2.2.34.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18149"
+          ]
+        },
+        {
           "edb_id": "18243",
           "description": "PmWiki <= 2.2.34 - 'pagelist' Remote PHP Code Injection (2) (Metasploit)",
           "date": "2011-12-14",
@@ -13926,29 +13949,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18243"
-          ]
-        },
-        {
-          "edb_id": "18149",
-          "description": "PmWiki <= 2.2.34 - 'pagelist' Remote PHP Code Injection",
-          "date": "2011-11-23",
-          "date_added": "2011-11-23",
-          "date_updated": "2011-11-23",
-          "author": "EgiX",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77261"
-          ],
-          "file": "exploits/php/webapps/18149.php",
-          "application_url": "http://www.exploit-db.compmwiki-2.2.34.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18149"
           ]
         }
       ]
@@ -14179,6 +14179,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17817",
+          "description": "ScadaTEC ModbusTagServer <= 4.1.1.81 & ScadaPhone <= 5.3.11.1230 - '.zip' Local Buffer Overflow",
+          "date": "2011-09-12",
+          "date_added": "2011-09-12",
+          "date_updated": "2011-09-12",
+          "author": "mr_me",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75375"
+          ],
+          "file": "exploits/windows/local/17817.php",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17817"
+          ]
+        },
+        {
           "edb_id": "17833",
           "description": "ScadaTEC ScadaPhone 5.3.11.1230 - '.zip' Local Stack Buffer Overflow (Metasploit)",
           "date": "2011-09-13",
@@ -14201,29 +14224,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17833"
-          ]
-        },
-        {
-          "edb_id": "17817",
-          "description": "ScadaTEC ModbusTagServer <= 4.1.1.81 & ScadaPhone <= 5.3.11.1230 - '.zip' Local Buffer Overflow",
-          "date": "2011-09-12",
-          "date_added": "2011-09-12",
-          "date_updated": "2011-09-12",
-          "author": "mr_me",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75375"
-          ],
-          "file": "exploits/windows/local/17817.php",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17817"
           ]
         }
       ]
@@ -14345,29 +14345,6 @@
           ]
         },
         {
-          "edb_id": "36343",
-          "description": "PrestaShop 1.4.4.1 - '/modules/mondialrelay/kit_mondialrelay/SuiviExpedition_ajax.php?Expedition' Cross-Site Scripting (XSS)",
-          "date": "2011-11-23",
-          "date_added": "2011-11-23",
-          "date_updated": "2015-03-12",
-          "author": "Prestashop",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77335"
-          ],
-          "file": "exploits/php/webapps/36343.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50784/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36343"
-          ]
-        },
-        {
           "edb_id": "36342",
           "description": "PrestaShop 1.4.4.1 - '/modules/mondialrelay/googlemap.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-11-23",
@@ -14388,6 +14365,29 @@
           "source_url": "https://www.securityfocus.com/bid/50784/info",
           "urls": [
             "https://www.exploit-db.com/exploits/36342"
+          ]
+        },
+        {
+          "edb_id": "36343",
+          "description": "PrestaShop 1.4.4.1 - '/modules/mondialrelay/kit_mondialrelay/SuiviExpedition_ajax.php?Expedition' Cross-Site Scripting (XSS)",
+          "date": "2011-11-23",
+          "date_added": "2011-11-23",
+          "date_updated": "2015-03-12",
+          "author": "Prestashop",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77335"
+          ],
+          "file": "exploits/php/webapps/36343.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50784/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36343"
           ]
         },
         {
@@ -15008,29 +15008,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36204",
-          "description": "vtiger CRM 5.2.1 - 'PHPrint.php' Multiple Cross-Site Scripting (XSS)",
-          "date": "2011-10-04",
-          "date_added": "2011-10-04",
-          "date_updated": "2017-10-04",
-          "author": "Aung Khant",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-76006"
-          ],
-          "file": "exploits/php/webapps/36204.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/49927/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36204"
-          ]
-        },
-        {
           "edb_id": "36203",
           "description": "vtiger CRM 5.2.1 - 'index.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-10-04",
@@ -15052,6 +15029,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/36203"
           ]
+        },
+        {
+          "edb_id": "36204",
+          "description": "vtiger CRM 5.2.1 - 'PHPrint.php' Multiple Cross-Site Scripting (XSS)",
+          "date": "2011-10-04",
+          "date_added": "2011-10-04",
+          "date_updated": "2017-10-04",
+          "author": "Aung Khant",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-76006"
+          ],
+          "file": "exploits/php/webapps/36204.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/49927/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36204"
+          ]
         }
       ]
     },
@@ -15059,31 +15059,6 @@
       "cve_id": "CVE-2011-4671",
       "exploit_count": 2,
       "exploits": [
-        {
-          "edb_id": "18114",
-          "description": "WordPress Plugin AdRotate <= 3.6.6 - SQL Injection (SQLi)",
-          "date": "2011-11-14",
-          "date_added": "2011-11-14",
-          "date_updated": "2011-11-14",
-          "author": "Miroslav Stampar",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "WordPress Plugin"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-77507"
-          ],
-          "file": "exploits/php/webapps/18114.txt",
-          "application_url": "http://www.exploit-db.comadrotate.3.6.5.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18114"
-          ]
-        },
         {
           "edb_id": "17888",
           "description": "WordPress Plugin AdRotate 3.6.5 - 'track' SQL Injection (SQLi)",
@@ -15107,6 +15082,31 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17888"
+          ]
+        },
+        {
+          "edb_id": "18114",
+          "description": "WordPress Plugin AdRotate <= 3.6.6 - SQL Injection (SQLi)",
+          "date": "2011-11-14",
+          "date_added": "2011-11-14",
+          "date_updated": "2011-11-14",
+          "author": "Miroslav Stampar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "WordPress Plugin"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-77507"
+          ],
+          "file": "exploits/php/webapps/18114.txt",
+          "application_url": "http://www.exploit-db.comadrotate.3.6.5.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18114"
           ]
         }
       ]
@@ -15440,29 +15440,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "36286",
-          "description": "DreamBox DM800 - 'file' Local File Disclosure",
-          "date": "2011-11-04",
-          "date_added": "2011-11-04",
-          "date_updated": "2017-07-19",
-          "author": "Todor Donev",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-73430"
-          ],
-          "file": "exploits/hardware/webapps/36286.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50520/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36286"
-          ]
-        },
-        {
           "edb_id": "18079",
           "description": "Dream Multimedia DreamBox DM800 1.5rc1 - 'file' Arbitrary File Read",
           "date": "2011-11-04",
@@ -15506,6 +15483,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17422"
+          ]
+        },
+        {
+          "edb_id": "36286",
+          "description": "DreamBox DM800 - 'file' Local File Disclosure",
+          "date": "2011-11-04",
+          "date_added": "2011-11-04",
+          "date_updated": "2017-07-19",
+          "author": "Todor Donev",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-73430"
+          ],
+          "file": "exploits/hardware/webapps/36286.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50520/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36286"
           ]
         }
       ]
@@ -15776,29 +15776,6 @@
           ]
         },
         {
-          "edb_id": "36332",
-          "description": "Dolibarr ERP/CRM 3.1.0 - '/user/info.php?id' SQL Injection (SQLi)",
-          "date": "2011-11-23",
-          "date_added": "2011-11-23",
-          "date_updated": "2018-07-13",
-          "author": "High-Tech Bridge SA",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77341"
-          ],
-          "file": "exploits/php/webapps/36332.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50777/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36332"
-          ]
-        },
-        {
           "edb_id": "36331",
           "description": "Dolibarr ERP/CRM 3.1.0 - '/user/index.php' Multiple SQL Injections (SQLi)",
           "date": "2011-11-23",
@@ -15819,6 +15796,29 @@
           "source_url": "https://www.securityfocus.com/bid/50777/info",
           "urls": [
             "https://www.exploit-db.com/exploits/36331"
+          ]
+        },
+        {
+          "edb_id": "36332",
+          "description": "Dolibarr ERP/CRM 3.1.0 - '/user/info.php?id' SQL Injection (SQLi)",
+          "date": "2011-11-23",
+          "date_added": "2011-11-23",
+          "date_updated": "2018-07-13",
+          "author": "High-Tech Bridge SA",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77341"
+          ],
+          "file": "exploits/php/webapps/36332.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50777/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36332"
           ]
         }
       ]
@@ -16159,29 +16159,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36592",
-          "description": "Joomla! Component Vik Real Estate 1.0 - Multiple SQL Injections (SQLi)",
-          "date": "2012-01-21",
-          "date_added": "2012-01-21",
-          "date_updated": "2016-12-20",
-          "author": "the_cyber_nuxbie",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-76708"
-          ],
-          "file": "exploits/php/webapps/36592.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/51617/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36592"
-          ]
-        },
-        {
           "edb_id": "18048",
           "description": "Joomla! Component Vik Real Estate 1.0 - Blind SQL Injection (SQLi)",
           "date": "2011-10-29",
@@ -16203,6 +16180,29 @@
           "urls": [
             "https://www.exploit-db.com/exploits/18048"
           ]
+        },
+        {
+          "edb_id": "36592",
+          "description": "Joomla! Component Vik Real Estate 1.0 - Multiple SQL Injections (SQLi)",
+          "date": "2012-01-21",
+          "date_added": "2012-01-21",
+          "date_updated": "2016-12-20",
+          "author": "the_cyber_nuxbie",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-76708"
+          ],
+          "file": "exploits/php/webapps/36592.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/51617/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36592"
+          ]
         }
       ]
     },
@@ -16211,28 +16211,49 @@
       "exploit_count": 6,
       "exploits": [
         {
-          "edb_id": "18975",
-          "description": "Log1 CMS 2.0 - 'writeInfo()' PHP Code Injection (Metasploit)",
-          "date": "2012-06-03",
-          "date_added": "2012-06-03",
-          "date_updated": "2012-06-03",
-          "author": "Metasploit",
+          "edb_id": "18085",
+          "description": "aidiCMS 3.55 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
+          "date": "2011-11-05",
+          "date_added": "2011-11-05",
+          "date_updated": "2011-11-05",
+          "author": "EgiX",
           "type": "webapps",
           "platform": "php",
           "port": "",
           "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
+          "tags": [],
           "aliases": "",
           "references": [
             "OSVDB-76928"
           ],
-          "file": "exploits/php/webapps/18975.rb",
+          "file": "exploits/php/webapps/18085.php",
+          "application_url": "http://www.exploit-db.comaidiCMSv3.55.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18085"
+          ]
+        },
+        {
+          "edb_id": "18075",
+          "description": "Ajax File and Image Manager 1.0 Final - 'ajax_create_folder.php' Remote Code Execution (RCE)",
+          "date": "2011-11-04",
+          "date_added": "2011-11-04",
+          "date_updated": "2011-11-19",
+          "author": "EgiX",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-76928"
+          ],
+          "file": "exploits/php/webapps/18075.txt",
           "application_url": "http://www.exploit-db.comajaxfilemanagerV1.0.Final.zip",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/18975"
+            "https://www.exploit-db.com/exploits/18075"
           ]
         },
         {
@@ -16259,26 +16280,28 @@
           ]
         },
         {
-          "edb_id": "18085",
-          "description": "aidiCMS 3.55 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
-          "date": "2011-11-05",
-          "date_added": "2011-11-05",
-          "date_updated": "2011-11-05",
-          "author": "EgiX",
+          "edb_id": "18975",
+          "description": "Log1 CMS 2.0 - 'writeInfo()' PHP Code Injection (Metasploit)",
+          "date": "2012-06-03",
+          "date_added": "2012-06-03",
+          "date_updated": "2012-06-03",
+          "author": "Metasploit",
           "type": "webapps",
           "platform": "php",
           "port": "",
           "verified": true,
-          "tags": [],
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
           "aliases": "",
           "references": [
             "OSVDB-76928"
           ],
-          "file": "exploits/php/webapps/18085.php",
-          "application_url": "http://www.exploit-db.comaidiCMSv3.55.zip",
+          "file": "exploits/php/webapps/18975.rb",
+          "application_url": "http://www.exploit-db.comajaxfilemanagerV1.0.Final.zip",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/18085"
+            "https://www.exploit-db.com/exploits/18975"
           ]
         },
         {
@@ -16326,29 +16349,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18083"
-          ]
-        },
-        {
-          "edb_id": "18075",
-          "description": "Ajax File and Image Manager 1.0 Final - 'ajax_create_folder.php' Remote Code Execution (RCE)",
-          "date": "2011-11-04",
-          "date_added": "2011-11-04",
-          "date_updated": "2011-11-19",
-          "author": "EgiX",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-76928"
-          ],
-          "file": "exploits/php/webapps/18075.txt",
-          "application_url": "http://www.exploit-db.comajaxfilemanagerV1.0.Final.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18075"
           ]
         }
       ]
@@ -17082,29 +17082,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "18305",
-          "description": "PHP Hash Table Collision - Denial of Service (DoS)",
-          "date": "2012-01-03",
-          "date_added": "2012-01-03",
-          "date_updated": "2026-12-11",
-          "author": "Christian Mehlmauer",
-          "type": "dos",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-78115"
-          ],
-          "file": "exploits/php/dos/18305.py",
-          "application_url": "",
-          "source_url": "http://www.ocert.org/advisories/ocert-2011-003.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18305"
-          ]
-        },
-        {
           "edb_id": "18296",
           "description": "PHP 5.3.8 - Hashtables Denial of Service (DoS)",
           "date": "2012-01-01",
@@ -17125,6 +17102,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18296"
+          ]
+        },
+        {
+          "edb_id": "18305",
+          "description": "PHP Hash Table Collision - Denial of Service (DoS)",
+          "date": "2012-01-03",
+          "date_added": "2012-01-03",
+          "date_updated": "2026-12-11",
+          "author": "Christian Mehlmauer",
+          "type": "dos",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-78115"
+          ],
+          "file": "exploits/php/dos/18305.py",
+          "application_url": "",
+          "source_url": "http://www.ocert.org/advisories/ocert-2011-003.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18305"
           ]
         }
       ]
@@ -17856,29 +17856,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36498",
-          "description": "Yaws-Wiki 1.88 - Multiple Cross-Site Scripting (XSS) / HTML Injection",
-          "date": "2012-01-05",
-          "date_added": "2012-01-05",
-          "date_updated": "2016-10-27",
-          "author": "SiteWatch",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-71715"
-          ],
-          "file": "exploits/php/webapps/36498.txt",
-          "application_url": "http://www.exploit-db.comyaws-1.88.tar.gz",
-          "source_url": "https://www.securityfocus.com/bid/51276/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36498"
-          ]
-        },
-        {
           "edb_id": "17111",
           "description": "Yaws-Wiki 1.88-1 (Erlang) - Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2011-04-04",
@@ -17902,6 +17879,29 @@
           "source_url": "https://sitewat.ch/en/Advisory/4",
           "urls": [
             "https://www.exploit-db.com/exploits/17111"
+          ]
+        },
+        {
+          "edb_id": "36498",
+          "description": "Yaws-Wiki 1.88 - Multiple Cross-Site Scripting (XSS) / HTML Injection",
+          "date": "2012-01-05",
+          "date_added": "2012-01-05",
+          "date_updated": "2016-10-27",
+          "author": "SiteWatch",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-71715"
+          ],
+          "file": "exploits/php/webapps/36498.txt",
+          "application_url": "http://www.exploit-db.comyaws-1.88.tar.gz",
+          "source_url": "https://www.securityfocus.com/bid/51276/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36498"
           ]
         }
       ]
@@ -18419,52 +18419,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "35988",
-          "description": "Support Incident Tracker (SiT!) 3.63 p1 - 'tasks.php?selected[]' SQL Injection (SQLi)",
-          "date": "2011-07-26",
-          "date_added": "2011-07-26",
-          "date_updated": "2015-02-04",
-          "author": "Yuri Goltsev",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-74070"
-          ],
-          "file": "exploits/php/webapps/35988.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/48896/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35988"
-          ]
-        },
-        {
-          "edb_id": "35987",
-          "description": "Support Incident Tracker (SiT!) 3.63 p1 - 'search.php?search_string' SQL Injection (SQLi)",
-          "date": "2011-07-26",
-          "date_added": "2011-07-26",
-          "date_updated": "2016-10-27",
-          "author": "Yuri Goltsev",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-74068"
-          ],
-          "file": "exploits/php/webapps/35987.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/48896/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35987"
-          ]
-        },
-        {
           "edb_id": "35986",
           "description": "Support Incident Tracker (SiT!) 3.63 p1 - 'billable_incidents.php?sites[]' SQL Injection (SQLi)",
           "date": "2011-07-26",
@@ -18508,6 +18462,52 @@
           "source_url": "https://www.securityfocus.com/bid/48896/info",
           "urls": [
             "https://www.exploit-db.com/exploits/35985"
+          ]
+        },
+        {
+          "edb_id": "35987",
+          "description": "Support Incident Tracker (SiT!) 3.63 p1 - 'search.php?search_string' SQL Injection (SQLi)",
+          "date": "2011-07-26",
+          "date_added": "2011-07-26",
+          "date_updated": "2016-10-27",
+          "author": "Yuri Goltsev",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-74068"
+          ],
+          "file": "exploits/php/webapps/35987.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/48896/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35987"
+          ]
+        },
+        {
+          "edb_id": "35988",
+          "description": "Support Incident Tracker (SiT!) 3.63 p1 - 'tasks.php?selected[]' SQL Injection (SQLi)",
+          "date": "2011-07-26",
+          "date_added": "2011-07-26",
+          "date_updated": "2015-02-04",
+          "author": "Yuri Goltsev",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-74070"
+          ],
+          "file": "exploits/php/webapps/35988.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/48896/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35988"
           ]
         }
       ]
@@ -19179,6 +19179,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "18198",
+          "description": "Family Connections CMS 2.5.0/2.7.1 - 'less.php' Remote Command Injection",
+          "date": "2011-12-04",
+          "date_added": "2011-12-04",
+          "date_updated": "2016-12-06",
+          "author": "mr_me",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77492"
+          ],
+          "file": "exploits/php/webapps/18198.php",
+          "application_url": "http://www.exploit-db.comFCMS_2.7.1.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18198"
+          ]
+        },
+        {
           "edb_id": "18208",
           "description": "Family Connections CMS 2.7.1 - 'less.php' Unauthenticated Remote Command Injection (Metasploit)",
           "date": "2011-12-07",
@@ -19201,29 +19224,6 @@
           "source_url": "http://rwx.biz.nf/advisories/fc_cms_rce_adv.html",
           "urls": [
             "https://www.exploit-db.com/exploits/18208"
-          ]
-        },
-        {
-          "edb_id": "18198",
-          "description": "Family Connections CMS 2.5.0/2.7.1 - 'less.php' Remote Command Injection",
-          "date": "2011-12-04",
-          "date_added": "2011-12-04",
-          "date_updated": "2016-12-06",
-          "author": "mr_me",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77492"
-          ],
-          "file": "exploits/php/webapps/18198.php",
-          "application_url": "http://www.exploit-db.comFCMS_2.7.1.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18198"
           ]
         }
       ]
@@ -19622,6 +19622,144 @@
       "exploit_count": 8,
       "exploits": [
         {
+          "edb_id": "11975",
+          "description": "Free MP3 CD Ripper 2.6 - '.wav' Stack Buffer Overflow Crash (PoC)",
+          "date": "2010-03-30",
+          "date_added": "2010-03-29",
+          "date_updated": "2016-12-08",
+          "author": "Richard leahy",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-63349"
+          ],
+          "file": "exploits/windows/dos/11975.rb",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/11975"
+          ]
+        },
+        {
+          "edb_id": "17727",
+          "description": "Free MP3 CD Ripper 1.1 - '.wav' Local Buffer Overflow",
+          "date": "2011-08-27",
+          "date_added": "2011-08-27",
+          "date_updated": "2011-08-28",
+          "author": "X-h4ck",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/17727.py",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17727"
+          ]
+        },
+        {
+          "edb_id": "18142",
+          "description": "Free MP3 CD Ripper 1.1 - '.wav' Local Stack Buffer Overflow (Metasploit)",
+          "date": "2011-11-22",
+          "date_added": "2011-11-22",
+          "date_updated": "2013-12-17",
+          "author": "Metasploit",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-63349"
+          ],
+          "file": "exploits/windows/local/18142.rb",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18142"
+          ]
+        },
+        {
+          "edb_id": "12012",
+          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Buffer Overflow (1)",
+          "date": "2010-04-02",
+          "date_added": "2010-04-01",
+          "date_updated": "2017-11-22",
+          "author": "Richard leahy",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-63349"
+          ],
+          "file": "exploits/windows/local/12012.rb",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/12012"
+          ]
+        },
+        {
+          "edb_id": "36465",
+          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Buffer Overflow (2)",
+          "date": "2015-03-22",
+          "date_added": "2015-03-24",
+          "date_updated": "2016-12-08",
+          "author": "TUNISIAN CYBER",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-63349"
+          ],
+          "file": "exploits/windows/local/36465.py",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36465"
+          ]
+        },
+        {
+          "edb_id": "11976",
+          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Stack Buffer Overflow",
+          "date": "2010-03-31",
+          "date_added": "2010-03-30",
+          "date_updated": "2016-12-08",
+          "author": "mr_me",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-63349"
+          ],
+          "file": "exploits/windows/local/11976.php",
+          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/11976"
+          ]
+        },
+        {
           "edb_id": "36827",
           "description": "Free MP3 CD Ripper 2.6 2.8 (Windows 7) - '.wav' File SEH Buffer Overflow + DEP Bypass",
           "date": "2015-04-24",
@@ -19664,144 +19802,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/36826"
           ]
-        },
-        {
-          "edb_id": "36465",
-          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Buffer Overflow (2)",
-          "date": "2015-03-22",
-          "date_added": "2015-03-24",
-          "date_updated": "2016-12-08",
-          "author": "TUNISIAN CYBER",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-63349"
-          ],
-          "file": "exploits/windows/local/36465.py",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36465"
-          ]
-        },
-        {
-          "edb_id": "18142",
-          "description": "Free MP3 CD Ripper 1.1 - '.wav' Local Stack Buffer Overflow (Metasploit)",
-          "date": "2011-11-22",
-          "date_added": "2011-11-22",
-          "date_updated": "2013-12-17",
-          "author": "Metasploit",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-63349"
-          ],
-          "file": "exploits/windows/local/18142.rb",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18142"
-          ]
-        },
-        {
-          "edb_id": "17727",
-          "description": "Free MP3 CD Ripper 1.1 - '.wav' Local Buffer Overflow",
-          "date": "2011-08-27",
-          "date_added": "2011-08-27",
-          "date_updated": "2011-08-28",
-          "author": "X-h4ck",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/17727.py",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17727"
-          ]
-        },
-        {
-          "edb_id": "12012",
-          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Buffer Overflow (1)",
-          "date": "2010-04-02",
-          "date_added": "2010-04-01",
-          "date_updated": "2017-11-22",
-          "author": "Richard leahy",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-63349"
-          ],
-          "file": "exploits/windows/local/12012.rb",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/12012"
-          ]
-        },
-        {
-          "edb_id": "11976",
-          "description": "Free MP3 CD Ripper 2.6 - '.wav' Local Stack Buffer Overflow",
-          "date": "2010-03-31",
-          "date_added": "2010-03-30",
-          "date_updated": "2016-12-08",
-          "author": "mr_me",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-63349"
-          ],
-          "file": "exploits/windows/local/11976.php",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/11976"
-          ]
-        },
-        {
-          "edb_id": "11975",
-          "description": "Free MP3 CD Ripper 2.6 - '.wav' Stack Buffer Overflow Crash (PoC)",
-          "date": "2010-03-30",
-          "date_added": "2010-03-29",
-          "date_updated": "2016-12-08",
-          "author": "Richard leahy",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-63349"
-          ],
-          "file": "exploits/windows/dos/11975.rb",
-          "application_url": "http://www.exploit-db.comFMCRSetup-2.6.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/11975"
-          ]
         }
       ]
     },
@@ -19809,6 +19809,29 @@
       "cve_id": "CVE-2011-5166",
       "exploit_count": 4,
       "exploits": [
+        {
+          "edb_id": "17856",
+          "description": "KnFTP 1.0.0 Server - Multiple SEH Buffer Overflow Crashes (PoC)",
+          "date": "2011-09-18",
+          "date_added": "2011-09-18",
+          "date_updated": "2011-09-18",
+          "author": "loneferret",
+          "type": "dos",
+          "platform": "windows",
+          "port": "21",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75147"
+          ],
+          "file": "exploits/windows/dos/17856.py",
+          "application_url": "http://www.exploit-db.comknftpd-1.0.0-bin.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17856"
+          ]
+        },
         {
           "edb_id": "18089",
           "description": "KnFTP 1.0 - 'USER' Remote Buffer Overflow + DEP Bypass (Metasploit)",
@@ -19855,29 +19878,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17870"
-          ]
-        },
-        {
-          "edb_id": "17856",
-          "description": "KnFTP 1.0.0 Server - Multiple SEH Buffer Overflow Crashes (PoC)",
-          "date": "2011-09-18",
-          "date_added": "2011-09-18",
-          "date_updated": "2011-09-18",
-          "author": "loneferret",
-          "type": "dos",
-          "platform": "windows",
-          "port": "21",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75147"
-          ],
-          "file": "exploits/windows/dos/17856.py",
-          "application_url": "http://www.exploit-db.comknftpd-1.0.0-bin.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17856"
           ]
         },
         {
@@ -19997,31 +19997,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "18195",
-          "description": "CCMPlayer 1.5 - '.m3u' Stack Buffer Overflow (Metasploit)",
-          "date": "2011-12-03",
-          "date_added": "2011-12-03",
-          "date_updated": "2011-12-03",
-          "author": "Metasploit",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-77453"
-          ],
-          "file": "exploits/windows/local/18195.rb",
-          "application_url": "http://www.exploit-db.comCCMPlay.EXE",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18195"
-          ]
-        },
-        {
           "edb_id": "18178",
           "description": "CCMPlayer 1.5 - '.m3u' SEH Stack Buffer Overflow (Metasploit)",
           "date": "2011-11-30",
@@ -20045,6 +20020,31 @@
           "urls": [
             "https://www.exploit-db.com/exploits/18178"
           ]
+        },
+        {
+          "edb_id": "18195",
+          "description": "CCMPlayer 1.5 - '.m3u' Stack Buffer Overflow (Metasploit)",
+          "date": "2011-12-03",
+          "date_added": "2011-12-03",
+          "date_updated": "2011-12-03",
+          "author": "Metasploit",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-77453"
+          ],
+          "file": "exploits/windows/local/18195.rb",
+          "application_url": "http://www.exploit-db.comCCMPlay.EXE",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18195"
+          ]
         }
       ]
     },
@@ -20052,6 +20052,30 @@
       "cve_id": "CVE-2011-5171",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "18220",
+          "description": "CyberLink (Multiple Products) - File Project Handling Stack Buffer Overflow Crash (PoC)",
+          "date": "2011-12-09",
+          "date_added": "2011-12-09",
+          "date_updated": "2011-12-09",
+          "author": "modpr0be",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77601",
+            "OSVDB-77600"
+          ],
+          "file": "exploits/windows/dos/18220.py",
+          "application_url": "http://www.exploit-db.comCyberLink_Power2Go_Downloader.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18220"
+          ]
+        },
         {
           "edb_id": "18747",
           "description": "CyberLink Power2Go - name Attribute (p2g) Stack Buffer Overflow (Metasploit)",
@@ -20076,30 +20100,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18747"
-          ]
-        },
-        {
-          "edb_id": "18220",
-          "description": "CyberLink (Multiple Products) - File Project Handling Stack Buffer Overflow Crash (PoC)",
-          "date": "2011-12-09",
-          "date_added": "2011-12-09",
-          "date_updated": "2011-12-09",
-          "author": "modpr0be",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77601",
-            "OSVDB-77600"
-          ],
-          "file": "exploits/windows/dos/18220.py",
-          "application_url": "http://www.exploit-db.comCyberLink_Power2Go_Downloader.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18220"
           ]
         }
       ]
@@ -20353,8 +20353,8 @@
       "exploit_count": 5,
       "exploits": [
         {
-          "edb_id": "36357",
-          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/traceroute.jsp?nodename' Cross-Site Scripting (XSS)",
+          "edb_id": "36353",
+          "description": "HP Network Node Manager (NMM) i 9.10 - '/nnm/mibdiscover?node' Cross-Site Scripting (XSS)",
           "date": "2011-11-24",
           "date_added": "2011-11-24",
           "date_updated": "2015-03-12",
@@ -20366,59 +20366,13 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-77400"
+            "OSVDB-77396"
           ],
-          "file": "exploits/jsp/webapps/36357.txt",
+          "file": "exploits/jsp/webapps/36353.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/50806/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/36357"
-          ]
-        },
-        {
-          "edb_id": "36356",
-          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/statuspoll.jsp?nodename' Cross-Site Scripting (XSS)",
-          "date": "2011-11-24",
-          "date_added": "2011-11-24",
-          "date_updated": "2015-03-12",
-          "author": "anonymous",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77399"
-          ],
-          "file": "exploits/jsp/webapps/36356.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50806/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36356"
-          ]
-        },
-        {
-          "edb_id": "36355",
-          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/ping.jsp?nodename' Cross-Site Scripting (XSS)",
-          "date": "2011-11-24",
-          "date_added": "2011-11-24",
-          "date_updated": "2015-03-12",
-          "author": "anonymous",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77398"
-          ],
-          "file": "exploits/jsp/webapps/36355.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50806/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36355"
+            "https://www.exploit-db.com/exploits/36353"
           ]
         },
         {
@@ -20445,8 +20399,8 @@
           ]
         },
         {
-          "edb_id": "36353",
-          "description": "HP Network Node Manager (NMM) i 9.10 - '/nnm/mibdiscover?node' Cross-Site Scripting (XSS)",
+          "edb_id": "36355",
+          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/ping.jsp?nodename' Cross-Site Scripting (XSS)",
           "date": "2011-11-24",
           "date_added": "2011-11-24",
           "date_updated": "2015-03-12",
@@ -20458,13 +20412,59 @@
           "tags": [],
           "aliases": "",
           "references": [
-            "OSVDB-77396"
+            "OSVDB-77398"
           ],
-          "file": "exploits/jsp/webapps/36353.txt",
+          "file": "exploits/jsp/webapps/36355.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/50806/info",
           "urls": [
-            "https://www.exploit-db.com/exploits/36353"
+            "https://www.exploit-db.com/exploits/36355"
+          ]
+        },
+        {
+          "edb_id": "36356",
+          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/statuspoll.jsp?nodename' Cross-Site Scripting (XSS)",
+          "date": "2011-11-24",
+          "date_added": "2011-11-24",
+          "date_updated": "2015-03-12",
+          "author": "anonymous",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77399"
+          ],
+          "file": "exploits/jsp/webapps/36356.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50806/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36356"
+          ]
+        },
+        {
+          "edb_id": "36357",
+          "description": "HP Network Node Manager (NMM) i 9.10 - 'nnm/protected/traceroute.jsp?nodename' Cross-Site Scripting (XSS)",
+          "date": "2011-11-24",
+          "date_added": "2011-11-24",
+          "date_updated": "2015-03-12",
+          "author": "anonymous",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77400"
+          ],
+          "file": "exploits/jsp/webapps/36357.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50806/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36357"
           ]
         }
       ]
@@ -20911,29 +20911,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "36454",
-          "description": "BrowserCRM 5.100.1 - 'login[]' Cross-Site Scripting (XSS)",
-          "date": "2011-12-14",
-          "date_added": "2011-12-14",
-          "date_updated": "2016-12-05",
-          "author": "High-Tech Bridge SA",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77732"
-          ],
-          "file": "exploits/php/webapps/36454.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/51060/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36454"
-          ]
-        },
-        {
           "edb_id": "36453",
           "description": "BrowserCRM 5.100.1 - 'clients.php' Cross-Site Scripting (XSS)",
           "date": "2011-12-14",
@@ -20977,6 +20954,29 @@
           "source_url": "https://www.securityfocus.com/bid/51060/info",
           "urls": [
             "https://www.exploit-db.com/exploits/36451"
+          ]
+        },
+        {
+          "edb_id": "36454",
+          "description": "BrowserCRM 5.100.1 - 'login[]' Cross-Site Scripting (XSS)",
+          "date": "2011-12-14",
+          "date_added": "2011-12-14",
+          "date_updated": "2016-12-05",
+          "author": "High-Tech Bridge SA",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77732"
+          ],
+          "file": "exploits/php/webapps/36454.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/51060/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36454"
           ]
         },
         {
@@ -21333,29 +21333,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36380",
-          "description": "OrangeHRM 2.6.11 - 'lib/controllers/CentralController.php' URI Cross-Site Scripting (XSS)",
-          "date": "2011-11-30",
-          "date_added": "2011-11-30",
-          "date_updated": "2015-03-16",
-          "author": "High-Tech Bridge SA",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77417"
-          ],
-          "file": "exploits/php/webapps/36380.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/50857/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36380"
-          ]
-        },
-        {
           "edb_id": "36379",
           "description": "OrangeHRM 2.6.11 - 'index.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-11-30",
@@ -21376,6 +21353,29 @@
           "source_url": "https://www.securityfocus.com/bid/50857/info",
           "urls": [
             "https://www.exploit-db.com/exploits/36379"
+          ]
+        },
+        {
+          "edb_id": "36380",
+          "description": "OrangeHRM 2.6.11 - 'lib/controllers/CentralController.php' URI Cross-Site Scripting (XSS)",
+          "date": "2011-11-30",
+          "date_added": "2011-11-30",
+          "date_updated": "2015-03-16",
+          "author": "High-Tech Bridge SA",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77417"
+          ],
+          "file": "exploits/php/webapps/36380.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/50857/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36380"
           ]
         }
       ]
@@ -21503,29 +21503,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "35436",
-          "description": "Xinha 0.96 - 'spell-check-savedicts.php' Multiple Cross-Site Scripting (XSS)",
-          "date": "2011-03-10",
-          "date_added": "2011-03-10",
-          "date_updated": "2014-12-02",
-          "author": "John Leitch",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-71070"
-          ],
-          "file": "exploits/php/webapps/35436.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/46825/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35436"
-          ]
-        },
-        {
           "edb_id": "16988",
           "description": "WikiWig 5.01 - Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2011-03-16",
@@ -21546,6 +21523,29 @@
           "source_url": "http://packetstormsecurity.org/files/view/99363/wikiwig501-xss.txt",
           "urls": [
             "https://www.exploit-db.com/exploits/16988"
+          ]
+        },
+        {
+          "edb_id": "35436",
+          "description": "Xinha 0.96 - 'spell-check-savedicts.php' Multiple Cross-Site Scripting (XSS)",
+          "date": "2011-03-10",
+          "date_added": "2011-03-10",
+          "date_updated": "2014-12-02",
+          "author": "John Leitch",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-71070"
+          ],
+          "file": "exploits/php/webapps/35436.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/46825/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35436"
           ]
         }
       ]
@@ -21934,6 +21934,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "16105",
+          "description": "quickshare file share 1.2.1 - Directory Traversal",
+          "date": "2011-02-03",
+          "date_added": "2011-02-03",
+          "date_updated": "2026-11-23",
+          "author": "modpr0be",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70776"
+          ],
+          "file": "exploits/windows/remote/16105.txt",
+          "application_url": "http://www.exploit-db.comqfssetup.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/16105"
+          ]
+        },
+        {
           "edb_id": "18933",
           "description": "quickshare file share 1.2.1 - Directory Traversal (Metasploit)",
           "date": "2012-05-27",
@@ -21956,29 +21979,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18933"
-          ]
-        },
-        {
-          "edb_id": "16105",
-          "description": "quickshare file share 1.2.1 - Directory Traversal",
-          "date": "2011-02-03",
-          "date_added": "2011-02-03",
-          "date_updated": "2026-11-23",
-          "author": "modpr0be",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70776"
-          ],
-          "file": "exploits/windows/remote/16105.txt",
-          "application_url": "http://www.exploit-db.comqfssetup.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/16105"
           ]
         }
       ]
@@ -22042,6 +22042,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17223",
+          "description": "NetOp Remote Control 8.0/9.1/9.2/9.5 - '.dws' Local Buffer Overflow",
+          "date": "2011-04-28",
+          "date_added": "2011-04-28",
+          "date_updated": "2026-11-23",
+          "author": "chap0",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72291"
+          ],
+          "file": "exploits/windows/local/17223.pl",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17223"
+          ]
+        },
+        {
           "edb_id": "18697",
           "description": "NetOp Remote Control Client 9.5 - '.dws' Stack Buffer Overflow (Metasploit)",
           "date": "2012-04-04",
@@ -22065,29 +22088,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/18697"
           ]
-        },
-        {
-          "edb_id": "17223",
-          "description": "NetOp Remote Control 8.0/9.1/9.2/9.5 - '.dws' Local Buffer Overflow",
-          "date": "2011-04-28",
-          "date_added": "2011-04-28",
-          "date_updated": "2026-11-23",
-          "author": "chap0",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72291"
-          ],
-          "file": "exploits/windows/local/17223.pl",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17223"
-          ]
         }
       ]
     },
@@ -22095,6 +22095,29 @@
       "cve_id": "CVE-2011-10013",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "18213",
+          "description": "Traq <= 2.3 - Authentication Bypass / Remote Code Execution (RCE)",
+          "date": "2011-12-07",
+          "date_added": "2011-12-07",
+          "date_updated": "2026-11-23",
+          "author": "EgiX",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-77556"
+          ],
+          "file": "exploits/php/webapps/18213.php",
+          "application_url": "http://www.exploit-db.comtraq-v2.3.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18213"
+          ]
+        },
         {
           "edb_id": "18239",
           "description": "Traq <= 2.3 - Authentication Bypass / Remote Code Execution (RCE) (Metasploit)",
@@ -22118,29 +22141,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18239"
-          ]
-        },
-        {
-          "edb_id": "18213",
-          "description": "Traq <= 2.3 - Authentication Bypass / Remote Code Execution (RCE)",
-          "date": "2011-12-07",
-          "date_added": "2011-12-07",
-          "date_updated": "2026-11-23",
-          "author": "EgiX",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-77556"
-          ],
-          "file": "exploits/php/webapps/18213.php",
-          "application_url": "http://www.exploit-db.comtraq-v2.3.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18213"
           ]
         }
       ]
@@ -22204,31 +22204,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "18027",
-          "description": "Cytel Studio <= 9.0 - '.CY3' Local Stack Buffer Overflow (Metasploit)",
-          "date": "2011-10-24",
-          "date_added": "2011-10-24",
-          "date_updated": "2026-11-23",
-          "author": "Metasploit",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-75991"
-          ],
-          "file": "exploits/windows/local/18027.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18027"
-          ]
-        },
-        {
           "edb_id": "17930",
           "description": "Cytel Studio 9.0.0 - Multiple Vulnerabilities",
           "date": "2011-10-04",
@@ -22252,6 +22227,31 @@
           "urls": [
             "https://www.exploit-db.com/exploits/17930"
           ]
+        },
+        {
+          "edb_id": "18027",
+          "description": "Cytel Studio <= 9.0 - '.CY3' Local Stack Buffer Overflow (Metasploit)",
+          "date": "2011-10-24",
+          "date_added": "2011-10-24",
+          "date_updated": "2026-11-23",
+          "author": "Metasploit",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-75991"
+          ],
+          "file": "exploits/windows/local/18027.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18027"
+          ]
         }
       ]
     },
@@ -22259,6 +22259,29 @@
       "cve_id": "CVE-2011-10016",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "16083",
+          "description": "NetZip - Classic SEH Buffer Overflow",
+          "date": "2011-01-30",
+          "date_added": "2011-01-30",
+          "date_updated": "2026-11-23",
+          "author": "C4SS!0 G0M3S",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-83436"
+          ],
+          "file": "exploits/windows/local/16083.rb",
+          "application_url": "http://www.exploit-db.comnetzip.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/16083"
+          ]
+        },
         {
           "edb_id": "17985",
           "description": "RealNetworks Netzip Classic 7.5.1 86 - '.zip' File Parsing Buffer Overflow (Metasploit)",
@@ -22282,29 +22305,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17985"
-          ]
-        },
-        {
-          "edb_id": "16083",
-          "description": "NetZip - Classic SEH Buffer Overflow",
-          "date": "2011-01-30",
-          "date_added": "2011-01-30",
-          "date_updated": "2026-11-23",
-          "author": "C4SS!0 G0M3S",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-83436"
-          ],
-          "file": "exploits/windows/local/16083.rb",
-          "application_url": "http://www.exploit-db.comnetzip.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/16083"
           ]
         }
       ]
@@ -22435,31 +22435,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "17329",
-          "description": "Magix Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Without EggHunter) (Metasploit)",
-          "date": "2011-05-27",
-          "date_added": "2011-05-27",
-          "date_updated": "2026-11-23",
-          "author": "Alexey Sintsov",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-72455"
-          ],
-          "file": "exploits/windows/local/17329.rb",
-          "application_url": "http://www.exploit-db.comSoftonicDownloader_for_magix-music-maker.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17329"
-          ]
-        },
-        {
           "edb_id": "17313",
           "description": "Magix Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Metasploit)",
           "date": "2011-05-22",
@@ -22483,6 +22458,31 @@
           "urls": [
             "https://www.exploit-db.com/exploits/17313"
           ]
+        },
+        {
+          "edb_id": "17329",
+          "description": "Magix Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Without EggHunter) (Metasploit)",
+          "date": "2011-05-27",
+          "date_added": "2011-05-27",
+          "date_updated": "2026-11-23",
+          "author": "Alexey Sintsov",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-72455"
+          ],
+          "file": "exploits/windows/local/17329.rb",
+          "application_url": "http://www.exploit-db.comSoftonicDownloader_for_magix-music-maker.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17329"
+          ]
         }
       ]
     },
@@ -22490,6 +22490,29 @@
       "cve_id": "CVE-2011-10022",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "17243",
+          "description": "SPlayer 3.7 (build 2055) - 'Content-Type' Remote Buffer Overflow",
+          "date": "2011-05-04",
+          "date_added": "2011-05-04",
+          "date_updated": "2026-11-23",
+          "author": "xsploitedsec",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72181"
+          ],
+          "file": "exploits/windows/remote/17243.py",
+          "application_url": "http://www.exploit-db.comSPlayerSetupInt.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17243"
+          ]
+        },
         {
           "edb_id": "17268",
           "description": "SPlayer 3.7 - 'Content-Type' Buffer Overflow (Metasploit)",
@@ -22513,29 +22536,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17268"
-          ]
-        },
-        {
-          "edb_id": "17243",
-          "description": "SPlayer 3.7 (build 2055) - 'Content-Type' Remote Buffer Overflow",
-          "date": "2011-05-04",
-          "date_added": "2011-05-04",
-          "date_updated": "2026-11-23",
-          "author": "xsploitedsec",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72181"
-          ],
-          "file": "exploits/windows/remote/17243.py",
-          "application_url": "http://www.exploit-db.comSPlayerSetupInt.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17243"
           ]
         }
       ]
@@ -22692,6 +22692,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "16085",
+          "description": "AOL 9.5 - '.rtx' Local Buffer Overflow",
+          "date": "2011-01-31",
+          "date_added": "2011-01-31",
+          "date_updated": "2026-11-23",
+          "author": "sup3r",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70741"
+          ],
+          "file": "exploits/windows/local/16085.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/16085"
+          ]
+        },
+        {
           "edb_id": "17150",
           "description": "AOL Desktop 9.6 - '.rtx' Buffer Overflow (Metasploit)",
           "date": "2011-04-08",
@@ -22735,29 +22758,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16107"
-          ]
-        },
-        {
-          "edb_id": "16085",
-          "description": "AOL 9.5 - '.rtx' Local Buffer Overflow",
-          "date": "2011-01-31",
-          "date_added": "2011-01-31",
-          "date_updated": "2026-11-23",
-          "author": "sup3r",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70741"
-          ],
-          "file": "exploits/windows/local/16085.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/16085"
           ]
         }
       ]

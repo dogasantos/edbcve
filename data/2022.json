@@ -979,27 +979,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52048",
-          "description": "WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
-          "date": "2024-06-14",
-          "date_added": "2024-06-14",
-          "date_updated": "2026-11-23",
-          "author": "Onur Göğebakan",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/52048.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52048"
-          ]
-        },
-        {
           "edb_id": "51020",
           "description": "WordPress Plugin WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2022-09-23",
@@ -1018,6 +997,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51020"
+          ]
+        },
+        {
+          "edb_id": "52048",
+          "description": "WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
+          "date": "2024-06-14",
+          "date_added": "2024-06-14",
+          "date_updated": "2026-11-23",
+          "author": "Onur Göğebakan",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/52048.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52048"
           ]
         }
       ]
@@ -6027,27 +6027,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52239",
-          "description": "Fortinet FortiOS/FortiProxy/FortiSwitchManager 7.2.0 - Authentication Bypass (Metasploit)",
-          "date": "2025-04-16",
-          "date_added": "2025-04-16",
-          "date_updated": "2025-04-16",
-          "author": "ub3rsick",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/52239.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52239"
-          ]
-        },
-        {
           "edb_id": "51092",
           "description": "Fortinet FortiOS/FortiProxy/FortiSwitchManager 7.2.1 - Authentication Bypass",
           "date": "2023-03-27",
@@ -6066,6 +6045,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51092"
+          ]
+        },
+        {
+          "edb_id": "52239",
+          "description": "Fortinet FortiOS/FortiProxy/FortiSwitchManager 7.2.0 - Authentication Bypass (Metasploit)",
+          "date": "2025-04-16",
+          "date_added": "2025-04-16",
+          "date_updated": "2025-04-16",
+          "author": "ub3rsick",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/52239.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52239"
           ]
         }
       ]
@@ -6642,27 +6642,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "51250",
-          "description": "Control Web Panel 7 (CWP7) 0.9.8.1147 - Remote Code Execution (RCE)",
-          "date": "2023-04-05",
-          "date_added": "2023-04-05",
-          "date_updated": "2023-04-05",
-          "author": "Mayank Deshmukh",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/51250.go",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/51250"
-          ]
-        },
-        {
           "edb_id": "51194",
           "description": "CentOS Web Panel 7 < 0.9.8.1147 - 'login' Unauthenticated Command Injection",
           "date": "2023-04-01",
@@ -6681,6 +6660,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51194"
+          ]
+        },
+        {
+          "edb_id": "51250",
+          "description": "Control Web Panel 7 (CWP7) 0.9.8.1147 - Remote Code Execution (RCE)",
+          "date": "2023-04-05",
+          "date_added": "2023-04-05",
+          "date_updated": "2023-04-05",
+          "author": "Mayank Deshmukh",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/51250.go",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/51250"
           ]
         }
       ]

@@ -61,27 +61,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "47964",
-          "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (2)",
-          "date": "2020-01-23",
-          "date_added": "2020-01-24",
-          "date_updated": "2020-01-24",
-          "author": "ollypwn",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/dos/47964.cpp",
-          "application_url": "",
-          "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47964"
-          ]
-        },
-        {
           "edb_id": "47963",
           "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (1)",
           "date": "2020-01-23",
@@ -100,6 +79,27 @@
           "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
           "urls": [
             "https://www.exploit-db.com/exploits/47963"
+          ]
+        },
+        {
+          "edb_id": "47964",
+          "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (2)",
+          "date": "2020-01-23",
+          "date_added": "2020-01-24",
+          "date_updated": "2020-01-24",
+          "author": "ollypwn",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/dos/47964.cpp",
+          "application_url": "",
+          "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47964"
           ]
         }
       ]
@@ -109,27 +109,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "47964",
-          "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (2)",
-          "date": "2020-01-23",
-          "date_added": "2020-01-24",
-          "date_updated": "2020-01-24",
-          "author": "ollypwn",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/dos/47964.cpp",
-          "application_url": "",
-          "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47964"
-          ]
-        },
-        {
           "edb_id": "47963",
           "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (1)",
           "date": "2020-01-23",
@@ -148,6 +127,27 @@
           "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
           "urls": [
             "https://www.exploit-db.com/exploits/47963"
+          ]
+        },
+        {
+          "edb_id": "47964",
+          "description": "Microsoft Remote Desktop Gateway - 'BlueGate' Denial of Service (DoS) (PoC) (2)",
+          "date": "2020-01-23",
+          "date_added": "2020-01-24",
+          "date_updated": "2020-01-24",
+          "author": "ollypwn",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/dos/47964.cpp",
+          "application_url": "",
+          "source_url": "https://github.com/ollypwn/BlueGate/tree/62416fc0b771809b46c9b8f90cc19b5b7069c66e",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47964"
           ]
         }
       ]
@@ -240,27 +240,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "49863",
-          "description": "Microsoft Internet Explorer 11/WPAD Service - 'Jscript.dll' Use-After-Free (UAF)",
-          "date": "2021-05-13",
-          "date_added": "2021-05-13",
-          "date_updated": "2021-10-29",
-          "author": "Forrest Orr",
-          "type": "local",
-          "platform": "windows_x86-64",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows_x86-64/local/49863.js",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49863"
-          ]
-        },
-        {
           "edb_id": "49541",
           "description": "Microsoft Internet Explorer 11 (32-bit) - 'jscript.dll' Use-After-Free (UAF) / Remote Code Execution (RCE)",
           "date": "2021-02-08",
@@ -300,6 +279,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49062"
+          ]
+        },
+        {
+          "edb_id": "49863",
+          "description": "Microsoft Internet Explorer 11/WPAD Service - 'Jscript.dll' Use-After-Free (UAF)",
+          "date": "2021-05-13",
+          "date_added": "2021-05-13",
+          "date_updated": "2021-10-29",
+          "author": "Forrest Orr",
+          "type": "local",
+          "platform": "windows_x86-64",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows_x86-64/local/49863.js",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49863"
           ]
         }
       ]
@@ -390,24 +390,24 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "48537",
-          "description": "Microsoft Windows - 'SMBGhost' Remote Code Execution (RCE)",
-          "date": "2020-06-02",
-          "date_added": "2020-06-02",
-          "date_updated": "2026-12-18",
-          "author": "chompie1337",
-          "type": "remote",
+          "edb_id": "48216",
+          "description": "Microsoft Windows 10 (1903/1909) - 'SMBGhost' SMB3.1.1 'SMB2_COMPRESSION_CAPABILITIES' Buffer Overflow (PoC)",
+          "date": "2020-03-14",
+          "date_added": "2020-03-14",
+          "date_updated": "2020-03-14",
+          "author": "eerykitty",
+          "type": "dos",
           "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "SMBGhost",
           "references": [],
-          "file": "exploits/windows/remote/48537.py",
+          "file": "exploits/windows/dos/48216.md",
           "application_url": "",
-          "source_url": "https://github.com/chompie1337/SMBGhost_RCE_PoC/tree/92c9f46e46334c3bc3645ace3014622efd11704a",
+          "source_url": "https://github.com/eerykitty/CVE-2020-0796-PoC/tree/5378663af950bbb24ef79d4a9050b0e008396caa",
           "urls": [
-            "https://www.exploit-db.com/exploits/48537"
+            "https://www.exploit-db.com/exploits/48216"
           ]
         },
         {
@@ -432,24 +432,24 @@
           ]
         },
         {
-          "edb_id": "48216",
-          "description": "Microsoft Windows 10 (1903/1909) - 'SMBGhost' SMB3.1.1 'SMB2_COMPRESSION_CAPABILITIES' Buffer Overflow (PoC)",
-          "date": "2020-03-14",
-          "date_added": "2020-03-14",
-          "date_updated": "2020-03-14",
-          "author": "eerykitty",
-          "type": "dos",
+          "edb_id": "48537",
+          "description": "Microsoft Windows - 'SMBGhost' Remote Code Execution (RCE)",
+          "date": "2020-06-02",
+          "date_added": "2020-06-02",
+          "date_updated": "2026-12-18",
+          "author": "chompie1337",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "SMBGhost",
           "references": [],
-          "file": "exploits/windows/dos/48216.md",
+          "file": "exploits/windows/remote/48537.py",
           "application_url": "",
-          "source_url": "https://github.com/eerykitty/CVE-2020-0796-PoC/tree/5378663af950bbb24ef79d4a9050b0e008396caa",
+          "source_url": "https://github.com/chompie1337/SMBGhost_RCE_PoC/tree/92c9f46e46334c3bc3645ace3014622efd11704a",
           "urls": [
-            "https://www.exploit-db.com/exploits/48216"
+            "https://www.exploit-db.com/exploits/48537"
           ]
         }
       ]
@@ -458,27 +458,6 @@
       "cve_id": "CVE-2020-1147",
       "exploit_count": 2,
       "exploits": [
-        {
-          "edb_id": "50151",
-          "description": "Microsoft SharePoint Server 2019 - Authenticated Remote Code Execution (RCE) (2)",
-          "date": "2021-07-23",
-          "date_added": "2021-07-23",
-          "date_updated": "2021-07-23",
-          "author": "Podalirius",
-          "type": "webapps",
-          "platform": "aspx",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/aspx/webapps/50151.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50151"
-          ]
-        },
         {
           "edb_id": "48747",
           "description": "Microsoft SharePoint Server 2019 - Authenticated Remote Code Execution (RCE) (1)",
@@ -498,6 +477,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48747"
+          ]
+        },
+        {
+          "edb_id": "50151",
+          "description": "Microsoft SharePoint Server 2019 - Authenticated Remote Code Execution (RCE) (2)",
+          "date": "2021-07-23",
+          "date_added": "2021-07-23",
+          "date_updated": "2021-07-23",
+          "author": "Podalirius",
+          "type": "webapps",
+          "platform": "aspx",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/aspx/webapps/50151.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50151"
           ]
         }
       ]
@@ -534,27 +534,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49039",
-          "description": "Apache Tomcat - AJP 'Ghostcat' File Read/Inclusion (Metasploit)",
-          "date": "2020-11-13",
-          "date_added": "2020-11-13",
-          "date_updated": "2026-12-18",
-          "author": "SunCSR",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "Ghostcat",
-          "references": [],
-          "file": "exploits/multiple/webapps/49039.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49039"
-          ]
-        },
-        {
           "edb_id": "48143",
           "description": "Apache Tomcat - AJP 'Ghostcat File Read/Inclusion",
           "date": "2020-02-20",
@@ -573,6 +552,27 @@
           "source_url": "https://github.com/YDHCUI/CNVD-2020-10487-Tomcat-Ajp-lfi/blob/8bd38f4cf22331ecf4e48096a78c5931509c26be/CNVD-2020-10487-Tomcat-Ajp-lfi.py",
           "urls": [
             "https://www.exploit-db.com/exploits/48143"
+          ]
+        },
+        {
+          "edb_id": "49039",
+          "description": "Apache Tomcat - AJP 'Ghostcat' File Read/Inclusion (Metasploit)",
+          "date": "2020-11-13",
+          "date_added": "2020-11-13",
+          "date_updated": "2026-12-18",
+          "author": "SunCSR",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "Ghostcat",
+          "references": [],
+          "file": "exploits/multiple/webapps/49039.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49039"
           ]
         }
       ]
@@ -717,6 +717,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "48320",
+          "description": "Oracle WebLogic Server 12.2.1.4.0 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2020-04-14",
+          "date_added": "2020-04-14",
+          "date_updated": "2020-04-14",
+          "author": "nu11secur1ty",
+          "type": "webapps",
+          "platform": "java",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/java/webapps/48320.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48320"
+          ]
+        },
+        {
           "edb_id": "48508",
           "description": "Oracle WebLogic Server - Deserialization Remote Code Execution (RCE) - BadAttributeValueExpException (Metasploit)",
           "date": "2020-05-22",
@@ -737,27 +758,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/misc/weblogic_deserialize_badattrval.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/48508"
-          ]
-        },
-        {
-          "edb_id": "48320",
-          "description": "Oracle WebLogic Server 12.2.1.4.0 - Unauthenticated Remote Code Execution (RCE)",
-          "date": "2020-04-14",
-          "date_added": "2020-04-14",
-          "date_updated": "2020-04-14",
-          "author": "nu11secur1ty",
-          "type": "webapps",
-          "platform": "java",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/java/webapps/48320.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48320"
           ]
         }
       ]
@@ -880,6 +880,53 @@
       "exploit_count": 4,
       "exploits": [
         {
+          "edb_id": "48722",
+          "description": "Cisco Adaptive Security Appliance Software 9.11 - Local File Inclusion (LFI)",
+          "date": "2020-07-28",
+          "date_added": "2020-07-28",
+          "date_updated": "2026-12-15",
+          "author": "0xmmnbassel",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "cisco-sa-asaftd-ro-path-KJuQhB86"
+          ],
+          "file": "exploits/hardware/webapps/48722.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48722"
+          ]
+        },
+        {
+          "edb_id": "48723",
+          "description": "Cisco Adaptive Security Appliance Software 9.7 - Unauthenticated Arbitrary File Deletion",
+          "date": "2020-07-29",
+          "date_added": "2020-07-29",
+          "date_updated": "2026-12-15",
+          "author": "0xmmnbassel",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "cisco-sa-asaftd-path-JE3azWw43",
+            "cisco-sa-asaftd-ro-path-KJuQhB86"
+          ],
+          "file": "exploits/hardware/webapps/48723.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48723"
+          ]
+        },
+        {
           "edb_id": "49262",
           "description": "Cisco ASA 9.14.1.10 and FTD 6.6.0.1 - Path Traversal",
           "date": "2020-12-15",
@@ -923,53 +970,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48871"
-          ]
-        },
-        {
-          "edb_id": "48723",
-          "description": "Cisco Adaptive Security Appliance Software 9.7 - Unauthenticated Arbitrary File Deletion",
-          "date": "2020-07-29",
-          "date_added": "2020-07-29",
-          "date_updated": "2026-12-15",
-          "author": "0xmmnbassel",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "cisco-sa-asaftd-path-JE3azWw43",
-            "cisco-sa-asaftd-ro-path-KJuQhB86"
-          ],
-          "file": "exploits/hardware/webapps/48723.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48723"
-          ]
-        },
-        {
-          "edb_id": "48722",
-          "description": "Cisco Adaptive Security Appliance Software 9.11 - Local File Inclusion (LFI)",
-          "date": "2020-07-28",
-          "date_added": "2020-07-28",
-          "date_updated": "2026-12-15",
-          "author": "0xmmnbassel",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "cisco-sa-asaftd-ro-path-KJuQhB86"
-          ],
-          "file": "exploits/hardware/webapps/48722.sh",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48722"
           ]
         }
       ]
@@ -1097,29 +1097,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48549",
-          "description": "VMware vCloud Director 9.7.0.15498291 - Remote Code Execution (RCE) (2)",
-          "date": "2020-06-04",
-          "date_added": "2020-06-04",
-          "date_updated": "2026-12-15",
-          "author": "Tomas Melicher",
-          "type": "webapps",
-          "platform": "java",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "VMSA-2020-0010"
-          ],
-          "file": "exploits/java/webapps/48549.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48549"
-          ]
-        },
-        {
           "edb_id": "48540",
           "description": "VMware vCloud Director 9.7.0.15498291 - Remote Code Execution (RCE) (1)",
           "date": "2020-06-02",
@@ -1140,6 +1117,29 @@
           "source_url": "https://github.com/aaronsvk/CVE-2020-3956/blob/da0b5c0b043f535d9de90c39f86f6825a567274a/exploit.py",
           "urls": [
             "https://www.exploit-db.com/exploits/48540"
+          ]
+        },
+        {
+          "edb_id": "48549",
+          "description": "VMware vCloud Director 9.7.0.15498291 - Remote Code Execution (RCE) (2)",
+          "date": "2020-06-04",
+          "date_added": "2020-06-04",
+          "date_updated": "2026-12-15",
+          "author": "Tomas Melicher",
+          "type": "webapps",
+          "platform": "java",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "VMSA-2020-0010"
+          ],
+          "file": "exploits/java/webapps/48549.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48549"
           ]
         }
       ]
@@ -1450,27 +1450,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48542",
-          "description": "PHPGurukul Hostel Management System 2.0 - 'id' Unauthenticated SQL Injection (SQLi)",
-          "date": "2020-06-04",
-          "date_added": "2020-06-04",
-          "date_updated": "2026-11-23",
-          "author": "Enesdex",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/48542.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48542"
-          ]
-        },
-        {
           "edb_id": "47854",
           "description": "PHPGurukul Hostel Management System 2.0 - 'id' SQL Injection (SQLi)",
           "date": "2020-01-06",
@@ -1489,6 +1468,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/47854"
+          ]
+        },
+        {
+          "edb_id": "48542",
+          "description": "PHPGurukul Hostel Management System 2.0 - 'id' Unauthenticated SQL Injection (SQLi)",
+          "date": "2020-06-04",
+          "date_added": "2020-06-04",
+          "date_updated": "2026-11-23",
+          "author": "Enesdex",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/48542.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48542"
           ]
         }
       ]
@@ -1660,27 +1660,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49211",
-          "description": "Druva inSync Windows Client 6.6.3 - Directory Traversal / Local Privilege Escalation (LPE) (PowerShell)",
-          "date": "2020-12-07",
-          "date_added": "2020-12-07",
-          "date_updated": "2020-12-07",
-          "author": "1F98D",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/49211.ps1",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49211"
-          ]
-        },
-        {
           "edb_id": "48505",
           "description": "Druva inSync Windows Client 6.6.3 - 'inSyncCPHwnet64' Directory Traversal / Local Privilege Escalation (LPE)",
           "date": "2020-05-22",
@@ -1699,6 +1678,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48505"
+          ]
+        },
+        {
+          "edb_id": "49211",
+          "description": "Druva inSync Windows Client 6.6.3 - Directory Traversal / Local Privilege Escalation (LPE) (PowerShell)",
+          "date": "2020-12-07",
+          "date_added": "2020-12-07",
+          "date_updated": "2020-12-07",
+          "author": "1F98D",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/49211.ps1",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49211"
           ]
         }
       ]
@@ -2192,27 +2192,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48363",
-          "description": "Neowise CarbonFTP 1.4 - Insecure Proprietary Password Encryption",
-          "date": "2020-04-21",
-          "date_added": "2020-04-21",
-          "date_updated": "2020-04-21",
-          "author": "hyp3rlinx",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/48363.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48363"
-          ]
-        },
-        {
           "edb_id": "47950",
           "description": "NEOWISE CARBONFTP 1.4 - Weak Password Encryption",
           "date": "2020-01-21",
@@ -2231,6 +2210,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/47950"
+          ]
+        },
+        {
+          "edb_id": "48363",
+          "description": "Neowise CarbonFTP 1.4 - Insecure Proprietary Password Encryption",
+          "date": "2020-04-21",
+          "date_added": "2020-04-21",
+          "date_updated": "2020-04-21",
+          "author": "hyp3rlinx",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/48363.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48363"
           ]
         }
       ]
@@ -2375,48 +2375,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "50944",
-          "description": "qdPM 9.1 - Authenticated Remote Code Execution (RCE) (3)",
-          "date": "2022-05-25",
-          "date_added": "2022-05-25",
-          "date_updated": "2022-05-26",
-          "author": "RedHatAugust",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50944.py",
-          "application_url": "http://www.exploit-db.comqdPM_9.1.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50944"
-          ]
-        },
-        {
-          "edb_id": "50175",
-          "description": "qdPM 9.1 - Authenticated Remote Code Execution (RCE) (2)",
-          "date": "2021-08-04",
-          "date_added": "2021-08-04",
-          "date_updated": "2022-11-16",
-          "author": "Leon Trappett",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50175.py",
-          "application_url": "http://www.exploit-db.comqdPM_9.1.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50175"
-          ]
-        },
-        {
           "edb_id": "48146",
           "description": "qdPM <= 9.1 - Remote Code Execution (RCE)",
           "date": "2020-02-28",
@@ -2457,6 +2415,48 @@
           "urls": [
             "https://www.exploit-db.com/exploits/47954"
           ]
+        },
+        {
+          "edb_id": "50175",
+          "description": "qdPM 9.1 - Authenticated Remote Code Execution (RCE) (2)",
+          "date": "2021-08-04",
+          "date_added": "2021-08-04",
+          "date_updated": "2022-11-16",
+          "author": "Leon Trappett",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50175.py",
+          "application_url": "http://www.exploit-db.comqdPM_9.1.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50175"
+          ]
+        },
+        {
+          "edb_id": "50944",
+          "description": "qdPM 9.1 - Authenticated Remote Code Execution (RCE) (3)",
+          "date": "2022-05-25",
+          "date_added": "2022-05-25",
+          "date_updated": "2022-05-26",
+          "author": "RedHatAugust",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50944.py",
+          "application_url": "http://www.exploit-db.comqdPM_9.1.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50944"
+          ]
         }
       ]
     },
@@ -2464,27 +2464,6 @@
       "cve_id": "CVE-2020-7247",
       "exploit_count": 3,
       "exploits": [
-        {
-          "edb_id": "48051",
-          "description": "OpenSMTPD 6.4.0 < 6.6.1 - 'smtp_mailaddr' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
-          "date": "2020-02-11",
-          "date_added": "2020-02-11",
-          "date_updated": "2021-04-22",
-          "author": "Marco Ivaldi",
-          "type": "remote",
-          "platform": "openbsd",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/openbsd/remote/48051.pl",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48051"
-          ]
-        },
         {
           "edb_id": "48038",
           "description": "OpenSMTPD - 'MAIL FROM' Command Injection (Metasploit)",
@@ -2527,6 +2506,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/47984"
+          ]
+        },
+        {
+          "edb_id": "48051",
+          "description": "OpenSMTPD 6.4.0 < 6.6.1 - 'smtp_mailaddr' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+          "date": "2020-02-11",
+          "date_added": "2020-02-11",
+          "date_updated": "2021-04-22",
+          "author": "Marco Ivaldi",
+          "type": "remote",
+          "platform": "openbsd",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/openbsd/remote/48051.pl",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48051"
           ]
         }
       ]
@@ -4015,12 +4015,12 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "48159",
-          "description": "Cacti 1.2.8 - 'graph_realtime.php' Unauthenticated Command Injection (Metasploit)",
-          "date": "2020-03-02",
-          "date_added": "2020-03-02",
-          "date_updated": "2026-11-23",
-          "author": "Lucas Amorim",
+          "edb_id": "48144",
+          "description": "Cacti 1.2.8 - 'graph_realtime.php' Authenticated Command Injection",
+          "date": "2020-02-03",
+          "date_added": "2020-02-27",
+          "date_updated": "2020-02-27",
+          "author": "Askar",
           "type": "webapps",
           "platform": "php",
           "port": "",
@@ -4028,11 +4028,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/php/webapps/48159.rb",
+          "file": "exploits/php/webapps/48144.py",
           "application_url": "",
-          "source_url": "",
+          "source_url": "https://github.com/mhaskar/CVE-2020-8813/blob/4877c2b2f378ce5937f56b259b69b02840514d4c/Cacti-postauth-rce.py",
           "urls": [
-            "https://www.exploit-db.com/exploits/48159"
+            "https://www.exploit-db.com/exploits/48144"
           ]
         },
         {
@@ -4057,12 +4057,12 @@
           ]
         },
         {
-          "edb_id": "48144",
-          "description": "Cacti 1.2.8 - 'graph_realtime.php' Authenticated Command Injection",
-          "date": "2020-02-03",
-          "date_added": "2020-02-27",
-          "date_updated": "2020-02-27",
-          "author": "Askar",
+          "edb_id": "48159",
+          "description": "Cacti 1.2.8 - 'graph_realtime.php' Unauthenticated Command Injection (Metasploit)",
+          "date": "2020-03-02",
+          "date_added": "2020-03-02",
+          "date_updated": "2026-11-23",
+          "author": "Lucas Amorim",
           "type": "webapps",
           "platform": "php",
           "port": "",
@@ -4070,11 +4070,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/php/webapps/48144.py",
+          "file": "exploits/php/webapps/48159.rb",
           "application_url": "",
-          "source_url": "https://github.com/mhaskar/CVE-2020-8813/blob/4877c2b2f378ce5937f56b259b69b02840514d4c/Cacti-postauth-rce.py",
+          "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/48144"
+            "https://www.exploit-db.com/exploits/48159"
           ]
         },
         {
@@ -4240,30 +4240,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48210",
-          "description": "Horde Groupware Webmail Edition 5.2.22 - Authenticated PHAR Deserialization / Remote Code Execution (RCE)",
-          "date": "2020-03-11",
-          "date_added": "2020-03-12",
-          "date_updated": "2026-12-15",
-          "author": "Andrea Cardaci",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "ZDI-20-275",
-            "ZDI-20-276"
-          ],
-          "file": "exploits/php/webapps/48210.txt",
-          "application_url": "",
-          "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48210"
-          ]
-        },
-        {
           "edb_id": "48209",
           "description": "Horde Groupware Webmail Edition 5.2.22 - 'template' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
           "date": "2020-03-11",
@@ -4285,6 +4261,30 @@
           "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
           "urls": [
             "https://www.exploit-db.com/exploits/48209"
+          ]
+        },
+        {
+          "edb_id": "48210",
+          "description": "Horde Groupware Webmail Edition 5.2.22 - Authenticated PHAR Deserialization / Remote Code Execution (RCE)",
+          "date": "2020-03-11",
+          "date_added": "2020-03-12",
+          "date_updated": "2026-12-15",
+          "author": "Andrea Cardaci",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZDI-20-275",
+            "ZDI-20-276"
+          ],
+          "file": "exploits/php/webapps/48210.txt",
+          "application_url": "",
+          "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48210"
           ]
         }
       ]
@@ -4294,30 +4294,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48210",
-          "description": "Horde Groupware Webmail Edition 5.2.22 - Authenticated PHAR Deserialization / Remote Code Execution (RCE)",
-          "date": "2020-03-11",
-          "date_added": "2020-03-12",
-          "date_updated": "2026-12-15",
-          "author": "Andrea Cardaci",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "ZDI-20-275",
-            "ZDI-20-276"
-          ],
-          "file": "exploits/php/webapps/48210.txt",
-          "application_url": "",
-          "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48210"
-          ]
-        },
-        {
           "edb_id": "48209",
           "description": "Horde Groupware Webmail Edition 5.2.22 - 'template' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
           "date": "2020-03-11",
@@ -4339,6 +4315,30 @@
           "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
           "urls": [
             "https://www.exploit-db.com/exploits/48209"
+          ]
+        },
+        {
+          "edb_id": "48210",
+          "description": "Horde Groupware Webmail Edition 5.2.22 - Authenticated PHAR Deserialization / Remote Code Execution (RCE)",
+          "date": "2020-03-11",
+          "date_added": "2020-03-12",
+          "date_updated": "2026-12-15",
+          "author": "Andrea Cardaci",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZDI-20-275",
+            "ZDI-20-276"
+          ],
+          "file": "exploits/php/webapps/48210.txt",
+          "application_url": "",
+          "source_url": "https://cardaci.xyz/advisories/2020/03/11/horde-groupware-webmail-edition-5.2.22-multiple-vulnerabilities-promote-file-upload-in-temp-folder-to-rce/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48210"
           ]
         }
       ]
@@ -4778,27 +4778,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "48261",
-          "description": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
-          "date": "2020-03-27",
-          "date_added": "2020-03-27",
-          "date_updated": "2026-12-11",
-          "author": "vikingfr",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/48261.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48261"
-          ]
-        },
-        {
           "edb_id": "48223",
           "description": "Rconfig 3.x - Chained Remote Code Execution (RCE) (Metasploit)",
           "date": "2020-03-17",
@@ -4840,6 +4819,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48208"
+          ]
+        },
+        {
+          "edb_id": "48261",
+          "description": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+          "date": "2020-03-27",
+          "date_added": "2020-03-27",
+          "date_updated": "2026-12-11",
+          "author": "vikingfr",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/48261.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48261"
           ]
         }
       ]
@@ -5494,29 +5494,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "51726",
-          "description": "GLPI GZIP(Py3) 9.4.5 - Authenticated Remote Code Execution (RCE)",
-          "date": "2023-10-09",
-          "date_added": "2023-10-09",
-          "date_updated": "2026-12-15",
-          "author": "Brian Peters",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "GHSA-cvvq-3fww-5v6f"
-          ],
-          "file": "exploits/php/webapps/51726.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/51726"
-          ]
-        },
-        {
           "edb_id": "49992",
           "description": "GLPI 9.4.5 - Remote Code Execution (RCE)",
           "date": "2021-06-14",
@@ -5537,6 +5514,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49992"
+          ]
+        },
+        {
+          "edb_id": "51726",
+          "description": "GLPI GZIP(Py3) 9.4.5 - Authenticated Remote Code Execution (RCE)",
+          "date": "2023-10-09",
+          "date_added": "2023-10-09",
+          "date_updated": "2026-12-15",
+          "author": "Brian Peters",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-cvvq-3fww-5v6f"
+          ],
+          "file": "exploits/php/webapps/51726.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/51726"
           ]
         }
       ]
@@ -5594,26 +5594,24 @@
           ]
         },
         {
-          "edb_id": "48491",
-          "description": "Pi-hole <= 4.4 - heisenbergCompensator Blocklist OS Command Execution (Metasploit)",
-          "date": "2020-05-19",
-          "date_added": "2020-05-19",
-          "date_updated": "2020-05-19",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "php",
+          "edb_id": "48442",
+          "description": "Pi-hole <= 4.4 - Authenticated Remote Code Execution (RCE)",
+          "date": "2020-05-10",
+          "date_added": "2020-05-11",
+          "date_updated": "2020-05-11",
+          "author": "Nick Frichette",
+          "type": "webapps",
+          "platform": "linux",
           "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
+          "verified": false,
+          "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/php/remote/48491.rb",
+          "file": "exploits/linux/webapps/48442.py",
           "application_url": "",
-          "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/unix/http/pihole_blocklist_exec.rb",
+          "source_url": "https://github.com/Frichetten/CVE-2020-11108-PoC/blob/16cca4100e4e15f903d6cf08afec028bb12cf115/cve-2020-11108-rce.py",
           "urls": [
-            "https://www.exploit-db.com/exploits/48491"
+            "https://www.exploit-db.com/exploits/48442"
           ]
         },
         {
@@ -5638,24 +5636,26 @@
           ]
         },
         {
-          "edb_id": "48442",
-          "description": "Pi-hole <= 4.4 - Authenticated Remote Code Execution (RCE)",
-          "date": "2020-05-10",
-          "date_added": "2020-05-11",
-          "date_updated": "2020-05-11",
-          "author": "Nick Frichette",
-          "type": "webapps",
-          "platform": "linux",
+          "edb_id": "48491",
+          "description": "Pi-hole <= 4.4 - heisenbergCompensator Blocklist OS Command Execution (Metasploit)",
+          "date": "2020-05-19",
+          "date_added": "2020-05-19",
+          "date_updated": "2020-05-19",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "php",
           "port": "",
-          "verified": false,
-          "tags": [],
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
           "aliases": "",
           "references": [],
-          "file": "exploits/linux/webapps/48442.py",
+          "file": "exploits/php/remote/48491.rb",
           "application_url": "",
-          "source_url": "https://github.com/Frichetten/CVE-2020-11108-PoC/blob/16cca4100e4e15f903d6cf08afec028bb12cf115/cve-2020-11108-rce.py",
+          "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/unix/http/pihole_blocklist_exec.rb",
           "urls": [
-            "https://www.exploit-db.com/exploits/48442"
+            "https://www.exploit-db.com/exploits/48491"
           ]
         }
       ]
@@ -7817,12 +7817,12 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "50039",
-          "description": "Oracle Solaris SunSSH 11.0 (x86) - 'libpam' Unauthenticated Remote Stack Buffer Overflow (3)",
-          "date": "2021-06-21",
-          "date_added": "2021-06-21",
-          "date_updated": "2021-06-21",
-          "author": "Nathaniel Singer",
+          "edb_id": "49261",
+          "description": "Oracle Solaris SunSSH 11.0 (x86) - 'libpam' Unauthenticated Remote Stack Buffer Overflow (1)",
+          "date": "2020-12-15",
+          "date_added": "2020-12-15",
+          "date_updated": "2020-12-15",
+          "author": "Hacker Fantastic",
           "type": "remote",
           "platform": "solaris",
           "port": "",
@@ -7830,11 +7830,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/solaris/remote/50039.py",
+          "file": "exploits/solaris/remote/49261.c",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/50039"
+            "https://www.exploit-db.com/exploits/49261"
           ]
         },
         {
@@ -7859,12 +7859,12 @@
           ]
         },
         {
-          "edb_id": "49261",
-          "description": "Oracle Solaris SunSSH 11.0 (x86) - 'libpam' Unauthenticated Remote Stack Buffer Overflow (1)",
-          "date": "2020-12-15",
-          "date_added": "2020-12-15",
-          "date_updated": "2020-12-15",
-          "author": "Hacker Fantastic",
+          "edb_id": "50039",
+          "description": "Oracle Solaris SunSSH 11.0 (x86) - 'libpam' Unauthenticated Remote Stack Buffer Overflow (3)",
+          "date": "2021-06-21",
+          "date_added": "2021-06-21",
+          "date_updated": "2021-06-21",
+          "author": "Nathaniel Singer",
           "type": "remote",
           "platform": "solaris",
           "port": "",
@@ -7872,11 +7872,11 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/solaris/remote/49261.c",
+          "file": "exploits/solaris/remote/50039.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/49261"
+            "https://www.exploit-db.com/exploits/50039"
           ]
         }
       ]
@@ -7885,27 +7885,6 @@
       "cve_id": "CVE-2020-14882",
       "exploit_count": 2,
       "exploits": [
-        {
-          "edb_id": "49479",
-          "description": "Oracle WebLogic Server 12.2.1.0 - Unauthenticated Remote Code Execution (RCE)",
-          "date": "2021-01-26",
-          "date_added": "2021-01-26",
-          "date_updated": "2021-01-27",
-          "author": "CHackA0101",
-          "type": "webapps",
-          "platform": "java",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/java/webapps/49479.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49479"
-          ]
-        },
         {
           "edb_id": "48971",
           "description": "Oracle WebLogic Server 10.3.6.0.0/12.1.3.0.0/12.2.1.3.0/12.2.1.4.0/14.1.1.0.0 - Unauthenticated Remote Code Execution (RCE) via GET Request",
@@ -7925,6 +7904,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48971"
+          ]
+        },
+        {
+          "edb_id": "49479",
+          "description": "Oracle WebLogic Server 12.2.1.0 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2021-01-26",
+          "date_added": "2021-01-26",
+          "date_updated": "2021-01-27",
+          "author": "CHackA0101",
+          "type": "webapps",
+          "platform": "java",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/java/webapps/49479.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49479"
           ]
         }
       ]
@@ -8177,27 +8177,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48668",
-          "description": "SuperMicro IPMI WebInterface 03.40 - Cross-Site Request Forgery (CSRF) (Add Admin)",
-          "date": "2020-07-15",
-          "date_added": "2020-07-15",
-          "date_updated": "2020-07-15",
-          "author": "Metin Yunus Kandemir",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/cgi/webapps/48668.html",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48668"
-          ]
-        },
-        {
           "edb_id": "48652",
           "description": "SuperMicro IPMI 03.40 - Cross-Site Request Forgery (CSRF) (Add Admin)",
           "date": "2020-07-08",
@@ -8216,6 +8195,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48652"
+          ]
+        },
+        {
+          "edb_id": "48668",
+          "description": "SuperMicro IPMI WebInterface 03.40 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "date": "2020-07-15",
+          "date_added": "2020-07-15",
+          "date_updated": "2020-07-15",
+          "author": "Metin Yunus Kandemir",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/webapps/48668.html",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48668"
           ]
         }
       ]
@@ -8397,29 +8397,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49925",
-          "description": "Veyon 4.4.1 - 'VeyonService' Unquoted Service Path",
-          "date": "2021-06-01",
-          "date_added": "2021-06-01",
-          "date_updated": "2026-12-15",
-          "author": "Víctor García",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "GHSA-c8cc-x786-hqqp"
-          ],
-          "file": "exploits/windows/local/49925.txt",
-          "application_url": "http://www.exploit-db.comveyon-4.4.1.0-win64-setup.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49925"
-          ]
-        },
-        {
           "edb_id": "48246",
           "description": "Veyon 4.3.4 - 'VeyonService' Unquoted Service Path",
           "date": "2020-03-24",
@@ -8440,6 +8417,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48246"
+          ]
+        },
+        {
+          "edb_id": "49925",
+          "description": "Veyon 4.4.1 - 'VeyonService' Unquoted Service Path",
+          "date": "2021-06-01",
+          "date_added": "2021-06-01",
+          "date_updated": "2026-12-15",
+          "author": "Víctor García",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "GHSA-c8cc-x786-hqqp"
+          ],
+          "file": "exploits/windows/local/49925.txt",
+          "application_url": "http://www.exploit-db.comveyon-4.4.1.0-win64-setup.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49925"
           ]
         }
       ]
@@ -10465,27 +10465,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49967",
-          "description": "WordPress Plugin wpDiscuz 7.0.4 - Unauthenticated Remote Code Execution (RCE)",
-          "date": "2021-06-08",
-          "date_added": "2021-06-08",
-          "date_updated": "2021-06-08",
-          "author": "Fellipe Oliveira",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49967.py",
-          "application_url": "http://www.exploit-db.comwpdiscuz.7.0.4.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49967"
-          ]
-        },
-        {
           "edb_id": "49962",
           "description": "Wordpress Plugin wpDiscuz 7.0.4 - Unauthenticated Arbitrary File Upload",
           "date": "2021-06-07",
@@ -10504,6 +10483,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49962"
+          ]
+        },
+        {
+          "edb_id": "49967",
+          "description": "WordPress Plugin wpDiscuz 7.0.4 - Unauthenticated Remote Code Execution (RCE)",
+          "date": "2021-06-08",
+          "date_added": "2021-06-08",
+          "date_updated": "2021-06-08",
+          "author": "Fellipe Oliveira",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49967.py",
+          "application_url": "http://www.exploit-db.comwpdiscuz.7.0.4.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49967"
           ]
         }
       ]
@@ -10621,27 +10621,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48901",
-          "description": "HiSilicon video encoders - Remote Code Execution (RCE) via Unauthenticated Upload of malicious firmware",
-          "date": "2020-10-19",
-          "date_added": "2020-10-19",
-          "date_updated": "2020-10-19",
-          "author": "Alexei Kojenov",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/webapps/48901.sh",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48901"
-          ]
-        },
-        {
           "edb_id": "48900",
           "description": "HiSilicon Video Encoders - Remote Code Execution (RCE) via Unauthenticated Command Injection",
           "date": "2020-10-19",
@@ -10660,6 +10639,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48900"
+          ]
+        },
+        {
+          "edb_id": "48901",
+          "description": "HiSilicon video encoders - Remote Code Execution (RCE) via Unauthenticated Upload of malicious firmware",
+          "date": "2020-10-19",
+          "date_added": "2020-10-19",
+          "date_updated": "2020-10-19",
+          "author": "Alexei Kojenov",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/webapps/48901.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48901"
           ]
         }
       ]
@@ -10831,27 +10831,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48785",
-          "description": "Savsoft Quiz Enterprise 5.5 - Stored Cross-Site Scripting (XSS)",
-          "date": "2020-09-03",
-          "date_added": "2020-09-03",
-          "date_updated": "2020-12-03",
-          "author": "Hemant Patidar",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/48785.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48785"
-          ]
-        },
-        {
           "edb_id": "48753",
           "description": "Savsoft Quiz 5 - Stored Cross-Site Scripting (XSS) (2)",
           "date": "2020-08-18",
@@ -10870,6 +10849,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48753"
+          ]
+        },
+        {
+          "edb_id": "48785",
+          "description": "Savsoft Quiz Enterprise 5.5 - Stored Cross-Site Scripting (XSS)",
+          "date": "2020-09-03",
+          "date_added": "2020-09-03",
+          "date_updated": "2020-12-03",
+          "author": "Hemant Patidar",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/48785.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48785"
           ]
         }
       ]
@@ -12956,27 +12956,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50531",
-          "description": "SuiteCRM 7.11.18 - Authenticated Remote Code Execution (RCE) (Metasploit)",
-          "date": "2021-11-17",
-          "date_added": "2021-11-17",
-          "date_updated": "2026-11-23",
-          "author": "M. Cory Billington",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50531.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50531"
-          ]
-        },
-        {
           "edb_id": "49001",
           "description": "SuiteCRM 7.11.15 - 'last_name' Authenticated Remote Code Execution (RCE)",
           "date": "2020-11-09",
@@ -12995,6 +12974,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49001"
+          ]
+        },
+        {
+          "edb_id": "50531",
+          "description": "SuiteCRM 7.11.18 - Authenticated Remote Code Execution (RCE) (Metasploit)",
+          "date": "2021-11-17",
+          "date_added": "2021-11-17",
+          "date_updated": "2026-11-23",
+          "author": "M. Cory Billington",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50531.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50531"
           ]
         }
       ]
@@ -15245,27 +15245,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49474",
-          "description": "Klog Server 2.4.1 - Unauthenticated Command Injection (Metasploit)",
-          "date": "2021-01-25",
-          "date_added": "2021-01-25",
-          "date_updated": "2021-01-25",
-          "author": "Metin Yunus Kandemir",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49474.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49474"
-          ]
-        },
-        {
           "edb_id": "49366",
           "description": "Klog Server 2.4.1 - 'user' Unauthenticated Command Injection",
           "date": "2021-01-05",
@@ -15284,6 +15263,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49366"
+          ]
+        },
+        {
+          "edb_id": "49474",
+          "description": "Klog Server 2.4.1 - Unauthenticated Command Injection (Metasploit)",
+          "date": "2021-01-25",
+          "date_added": "2021-01-25",
+          "date_updated": "2021-01-25",
+          "author": "Metin Yunus Kandemir",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49474.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49474"
           ]
         }
       ]
@@ -15347,27 +15347,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "50721",
-          "description": "WordPress Plugin Simple Job Board 2.9.3 - Local File Inclusion (LFI)",
-          "date": "2022-02-08",
-          "date_added": "2022-02-08",
-          "date_updated": "2022-02-08",
-          "author": "Ven3xy",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/50721.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/50721"
-          ]
-        },
-        {
           "edb_id": "49450",
           "description": "WordPress Plugin Simple Job Board 2.9.3 - Authenticated File Read (Metasploit)",
           "date": "2021-01-21",
@@ -15386,6 +15365,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49450"
+          ]
+        },
+        {
+          "edb_id": "50721",
+          "description": "WordPress Plugin Simple Job Board 2.9.3 - Local File Inclusion (LFI)",
+          "date": "2022-02-08",
+          "date_added": "2022-02-08",
+          "date_updated": "2022-02-08",
+          "author": "Ven3xy",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/50721.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/50721"
           ]
         }
       ]
@@ -18572,27 +18572,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49013",
-          "description": "Filehorse Motorola Device Manager 2.5.4 - 'ForwardDaemon.exe' Unquoted Service Path",
-          "date": "2020-11-09",
-          "date_added": "2020-11-09",
-          "date_updated": "2026-11-23",
-          "author": "Angel Canseco",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/49013.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49013"
-          ]
-        },
-        {
           "edb_id": "49011",
           "description": "Filehorse Motorola Device Manager 2.4.5 - 'ForwardDaemon.exe' Unquoted Service Path",
           "date": "2020-11-09",
@@ -18611,6 +18590,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49011"
+          ]
+        },
+        {
+          "edb_id": "49013",
+          "description": "Filehorse Motorola Device Manager 2.5.4 - 'ForwardDaemon.exe' Unquoted Service Path",
+          "date": "2020-11-09",
+          "date_added": "2020-11-09",
+          "date_updated": "2026-11-23",
+          "author": "Angel Canseco",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/49013.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49013"
           ]
         }
       ]

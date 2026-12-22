@@ -358,27 +358,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "51292",
-          "description": "Simple Food Ordering System 1.0 - Cross-Site Scripting (XSS)",
-          "date": "2023-04-06",
-          "date_added": "2023-04-06",
-          "date_updated": "2023-05-18",
-          "author": "Muhammad Navaid Zafar Ansari",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/51292.md",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/51292"
-          ]
-        },
-        {
           "edb_id": "51287",
           "description": "Employee Task Management System 1.0 - 'edit-task.php' Authenticated SQL Injection (SQLi)",
           "date": "2023-04-06",
@@ -397,6 +376,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51287"
+          ]
+        },
+        {
+          "edb_id": "51292",
+          "description": "Simple Food Ordering System 1.0 - Cross-Site Scripting (XSS)",
+          "date": "2023-04-06",
+          "date_added": "2023-04-06",
+          "date_updated": "2023-05-18",
+          "author": "Muhammad Navaid Zafar Ansari",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/51292.md",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/51292"
           ]
         }
       ]
@@ -1326,27 +1326,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52482",
-          "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
-          "date": "2026-03-03",
-          "date_added": "2026-03-03",
-          "date_updated": "2026-03-03",
-          "author": "andersoncezar048",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/webapps/52482.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52482"
-          ]
-        },
-        {
           "edb_id": "51848",
           "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (1)",
           "date": "2024-03-03",
@@ -1365,6 +1344,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51848"
+          ]
+        },
+        {
+          "edb_id": "52482",
+          "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
+          "date": "2026-03-03",
+          "date_added": "2026-03-03",
+          "date_updated": "2026-03-03",
+          "author": "andersoncezar048",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/52482.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52482"
           ]
         }
       ]
@@ -4032,29 +4032,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "51452",
-          "description": "PaperCut NG/MG 22.0.4 - Remote Code Execution (RCE)",
-          "date": "2023-05-23",
-          "date_added": "2023-05-23",
-          "date_updated": "2026-12-15",
-          "author": "MaanVader",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "ZDI-23-233"
-          ],
-          "file": "exploits/multiple/webapps/51452.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/51452"
-          ]
-        },
-        {
           "edb_id": "51391",
           "description": "PaperCut NG/MG 22.0.4 - Authentication Bypass",
           "date": "2023-04-25",
@@ -4075,6 +4052,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/51391"
+          ]
+        },
+        {
+          "edb_id": "51452",
+          "description": "PaperCut NG/MG 22.0.4 - Remote Code Execution (RCE)",
+          "date": "2023-05-23",
+          "date_added": "2023-05-23",
+          "date_updated": "2026-12-15",
+          "author": "MaanVader",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "ZDI-23-233"
+          ],
+          "file": "exploits/multiple/webapps/51452.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/51452"
           ]
         }
       ]
@@ -6088,24 +6088,24 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "52439",
-          "description": "Casdoor 2.95.0 - '/api/set-password' Cross-Site Request Forgery (CSRF)",
-          "date": "2025-10-29",
-          "date_added": "2025-10-29",
-          "date_updated": "2025-10-29",
+          "edb_id": "51961",
+          "description": "Casdoor <= 1.331.0 - '/api/set-password' Cross-Site Request Forgery (CSRF)",
+          "date": "2024-04-02",
+          "date_added": "2024-04-02",
+          "date_updated": "2024-04-02",
           "author": "Van Lam Nguyen",
           "type": "webapps",
-          "platform": "multiple",
+          "platform": "go",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/multiple/webapps/52439.txt",
+          "file": "exploits/go/webapps/51961.txt",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/52439"
+            "https://www.exploit-db.com/exploits/51961"
           ]
         },
         {
@@ -6130,24 +6130,24 @@
           ]
         },
         {
-          "edb_id": "51961",
-          "description": "Casdoor <= 1.331.0 - '/api/set-password' Cross-Site Request Forgery (CSRF)",
-          "date": "2024-04-02",
-          "date_added": "2024-04-02",
-          "date_updated": "2024-04-02",
+          "edb_id": "52439",
+          "description": "Casdoor 2.95.0 - '/api/set-password' Cross-Site Request Forgery (CSRF)",
+          "date": "2025-10-29",
+          "date_added": "2025-10-29",
+          "date_updated": "2025-10-29",
           "author": "Van Lam Nguyen",
           "type": "webapps",
-          "platform": "go",
+          "platform": "multiple",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/go/webapps/51961.txt",
+          "file": "exploits/multiple/webapps/52439.txt",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/51961"
+            "https://www.exploit-db.com/exploits/52439"
           ]
         }
       ]

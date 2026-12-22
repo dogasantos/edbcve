@@ -7,6 +7,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "41454",
+          "description": "Microsoft Edge/Internet Explorer - 'HandleColumnBreakOnColumnSpanningElement' Type Confusion Crash (PoC)",
+          "date": "2017-02-24",
+          "date_added": "2017-02-24",
+          "date_updated": "2017-08-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/dos/41454.html",
+          "application_url": "",
+          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1011",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41454"
+          ]
+        },
+        {
           "edb_id": "43125",
           "description": "Microsoft Internet Explorer 11 (Windows 7 x86) - 'mshtml.dll' Remote Code Execution (MS17-007)",
           "date": "2017-10-17",
@@ -46,27 +67,6 @@
           "source_url": "https://redr2e.com/cve-to-exploit-cve-2017-0037-and-0059/",
           "urls": [
             "https://www.exploit-db.com/exploits/42354"
-          ]
-        },
-        {
-          "edb_id": "41454",
-          "description": "Microsoft Edge/Internet Explorer - 'HandleColumnBreakOnColumnSpanningElement' Type Confusion Crash (PoC)",
-          "date": "2017-02-24",
-          "date_added": "2017-02-24",
-          "date_updated": "2017-08-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/dos/41454.html",
-          "application_url": "",
-          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1011",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41454"
           ]
         }
       ]
@@ -163,6 +163,31 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "41661",
+          "description": "Microsoft Internet Explorer 11 - 'MS17-006'/'textarea.defaultValue' Use-After-Free (UAF) Crash / Memory Disclosure (PoC)",
+          "date": "2017-03-20",
+          "date_added": "2017-03-20",
+          "date_updated": "2017-08-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Denial of Service (DoS)"
+          ],
+          "aliases": "",
+          "references": [
+            "MS17-006"
+          ],
+          "file": "exploits/windows/dos/41661.html",
+          "application_url": "",
+          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1076",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41661"
+          ]
+        },
+        {
           "edb_id": "43125",
           "description": "Microsoft Internet Explorer 11 (Windows 7 x86) - 'mshtml.dll' Remote Code Execution (MS17-007)",
           "date": "2017-10-17",
@@ -202,31 +227,6 @@
           "source_url": "https://redr2e.com/cve-to-exploit-cve-2017-0037-and-0059/",
           "urls": [
             "https://www.exploit-db.com/exploits/42354"
-          ]
-        },
-        {
-          "edb_id": "41661",
-          "description": "Microsoft Internet Explorer 11 - 'MS17-006'/'textarea.defaultValue' Use-After-Free (UAF) Crash / Memory Disclosure (PoC)",
-          "date": "2017-03-20",
-          "date_added": "2017-03-20",
-          "date_updated": "2017-08-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Denial of Service (DoS)"
-          ],
-          "aliases": "",
-          "references": [
-            "MS17-006"
-          ],
-          "file": "exploits/windows/dos/41661.html",
-          "application_url": "",
-          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1076",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41661"
           ]
         }
       ]
@@ -1402,6 +1402,31 @@
       "exploit_count": 4,
       "exploits": [
         {
+          "edb_id": "41891",
+          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
+          "date": "2017-04-17",
+          "date_added": "2017-04-17",
+          "date_updated": "2017-05-19",
+          "author": "Sean Dillon",
+          "type": "dos",
+          "platform": "windows",
+          "port": "445",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "MS17-010"
+          ],
+          "file": "exploits/windows/dos/41891.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41891"
+          ]
+        },
+        {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
           "date": "2019-10-02",
@@ -1468,7 +1493,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2017-0144": {
+      "cve_id": "CVE-2017-0144",
+      "exploit_count": 6,
+      "exploits": [
         {
           "edb_id": "41891",
           "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
@@ -1493,13 +1524,7 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41891"
           ]
-        }
-      ]
-    },
-    "CVE-2017-0144": {
-      "cve_id": "CVE-2017-0144",
-      "exploit_count": 6,
-      "exploits": [
+        },
         {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
@@ -1525,27 +1550,6 @@
           ]
         },
         {
-          "edb_id": "42315",
-          "description": "Microsoft Windows 7/8.1/2008 R2/2012 R2/2016 R2 - 'EternalBlue' SMB Remote Code Execution (RCE) (MS17-010)",
-          "date": "2017-07-11",
-          "date_added": "2017-07-11",
-          "date_updated": "2019-03-28",
-          "author": "sleepya",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "EternalBlue",
-          "references": [],
-          "file": "exploits/windows/remote/42315.py",
-          "application_url": "",
-          "source_url": "https://github.com/worawit/MS17-010/blob/20301cc5a96fa367d46d88291637247cc6252488/zzz_exploit.py",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42315"
-          ]
-        },
-        {
           "edb_id": "42031",
           "description": "Microsoft Windows 7/2008 R2 - 'EternalBlue'/'MS17-010' SMB Remote Code Execution (RCE)",
           "date": "2017-05-17",
@@ -1564,6 +1568,27 @@
           "source_url": "https://github.com/worawit/MS17-010/blob/eafb47d715fe38045c9ea6dc4cb75ca0ef5487ce/eternalblue_exploit7.py",
           "urls": [
             "https://www.exploit-db.com/exploits/42031"
+          ]
+        },
+        {
+          "edb_id": "42315",
+          "description": "Microsoft Windows 7/8.1/2008 R2/2012 R2/2016 R2 - 'EternalBlue' SMB Remote Code Execution (RCE) (MS17-010)",
+          "date": "2017-07-11",
+          "date_added": "2017-07-11",
+          "date_updated": "2019-03-28",
+          "author": "sleepya",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "EternalBlue",
+          "references": [],
+          "file": "exploits/windows/remote/42315.py",
+          "application_url": "",
+          "source_url": "https://github.com/worawit/MS17-010/blob/20301cc5a96fa367d46d88291637247cc6252488/zzz_exploit.py",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42315"
           ]
         },
         {
@@ -1607,7 +1632,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2017-0145": {
+      "cve_id": "CVE-2017-0145",
+      "exploit_count": 3,
+      "exploits": [
         {
           "edb_id": "41891",
           "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
@@ -1632,13 +1663,7 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41891"
           ]
-        }
-      ]
-    },
-    "CVE-2017-0145": {
-      "cve_id": "CVE-2017-0145",
-      "exploit_count": 3,
-      "exploits": [
+        },
         {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
@@ -1682,31 +1707,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
-          ]
-        },
-        {
-          "edb_id": "41891",
-          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
-          "date": "2017-04-17",
-          "date_added": "2017-04-17",
-          "date_updated": "2017-05-19",
-          "author": "Sean Dillon",
-          "type": "dos",
-          "platform": "windows",
-          "port": "445",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "MS17-010"
-          ],
-          "file": "exploits/windows/dos/41891.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41891"
           ]
         }
       ]
@@ -1716,6 +1716,31 @@
       "exploit_count": 4,
       "exploits": [
         {
+          "edb_id": "41891",
+          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
+          "date": "2017-04-17",
+          "date_added": "2017-04-17",
+          "date_updated": "2017-05-19",
+          "author": "Sean Dillon",
+          "type": "dos",
+          "platform": "windows",
+          "port": "445",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "MS17-010"
+          ],
+          "file": "exploits/windows/dos/41891.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41891"
+          ]
+        },
+        {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
           "date": "2019-10-02",
@@ -1781,31 +1806,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
-          ]
-        },
-        {
-          "edb_id": "41891",
-          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
-          "date": "2017-04-17",
-          "date_added": "2017-04-17",
-          "date_updated": "2017-05-19",
-          "author": "Sean Dillon",
-          "type": "dos",
-          "platform": "windows",
-          "port": "445",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "MS17-010"
-          ],
-          "file": "exploits/windows/dos/41891.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41891"
           ]
         }
       ]
@@ -1815,6 +1815,31 @@
       "exploit_count": 4,
       "exploits": [
         {
+          "edb_id": "41891",
+          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
+          "date": "2017-04-17",
+          "date_added": "2017-04-17",
+          "date_updated": "2017-05-19",
+          "author": "Sean Dillon",
+          "type": "dos",
+          "platform": "windows",
+          "port": "445",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "MS17-010"
+          ],
+          "file": "exploits/windows/dos/41891.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41891"
+          ]
+        },
+        {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
           "date": "2019-10-02",
@@ -1881,7 +1906,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2017-0148": {
+      "cve_id": "CVE-2017-0148",
+      "exploit_count": 3,
+      "exploits": [
         {
           "edb_id": "41891",
           "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
@@ -1906,13 +1937,7 @@
           "urls": [
             "https://www.exploit-db.com/exploits/41891"
           ]
-        }
-      ]
-    },
-    "CVE-2017-0148": {
-      "cve_id": "CVE-2017-0148",
-      "exploit_count": 3,
-      "exploits": [
+        },
         {
           "edb_id": "47456",
           "description": "DOUBLEPULSAR - Payload Execution and Neutralization (Metasploit)",
@@ -1956,31 +1981,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41987"
-          ]
-        },
-        {
-          "edb_id": "41891",
-          "description": "Microsoft Windows - 'MS17-010' SMB Remote Code Execution (RCE) Scanner (Metasploit)",
-          "date": "2017-04-17",
-          "date_added": "2017-04-17",
-          "date_updated": "2017-05-19",
-          "author": "Sean Dillon",
-          "type": "dos",
-          "platform": "windows",
-          "port": "445",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "MS17-010"
-          ],
-          "file": "exploits/windows/dos/41891.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/942959f7e8b3dee0031726d166002acae115694e/modules/auxiliary/scanner/smb/smb_ms17_010.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41891"
           ]
         }
       ]
@@ -2777,6 +2777,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "41240",
+          "description": "ntfs-3g (Debian 9) - Local Privilege Escalation (LPE)",
+          "date": "2017-02-03",
+          "date_added": "2017-02-03",
+          "date_updated": "2017-02-04",
+          "author": "Kristian Erik Hermansen",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/41240.sh",
+          "application_url": "",
+          "source_url": "http://www.openwall.com/lists/oss-security/2017/02/04/1",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41240"
+          ]
+        },
+        {
           "edb_id": "41356",
           "description": "ntfs-3g - Unsanitized modprobe Environment Local Privilege Escalation (LPE)",
           "date": "2017-02-14",
@@ -2797,27 +2818,6 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1072",
           "urls": [
             "https://www.exploit-db.com/exploits/41356"
-          ]
-        },
-        {
-          "edb_id": "41240",
-          "description": "ntfs-3g (Debian 9) - Local Privilege Escalation (LPE)",
-          "date": "2017-02-03",
-          "date_added": "2017-02-03",
-          "date_updated": "2017-02-04",
-          "author": "Kristian Erik Hermansen",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/41240.sh",
-          "application_url": "",
-          "source_url": "http://www.openwall.com/lists/oss-security/2017/02/04/1",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41240"
           ]
         }
       ]
@@ -3189,27 +3189,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "42969",
-          "description": "IBM Notes 8.5.x/9.0.x - 'encodeURI' Denial of Service (DoS) (Metasploit)",
-          "date": "2017-08-31",
-          "date_added": "2017-10-10",
-          "date_updated": "2017-10-10",
-          "author": "Dhiraj Mishra",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/dos/42969.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42969"
-          ]
-        },
-        {
           "edb_id": "42602",
           "description": "IBM Notes 8.5.x/9.0.x - 'encodeURI' Denial of Service (DoS)",
           "date": "2017-09-02",
@@ -3228,6 +3207,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42602"
+          ]
+        },
+        {
+          "edb_id": "42969",
+          "description": "IBM Notes 8.5.x/9.0.x - 'encodeURI' Denial of Service (DoS) (Metasploit)",
+          "date": "2017-08-31",
+          "date_added": "2017-10-10",
+          "date_updated": "2017-10-10",
+          "author": "Dhiraj Mishra",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/dos/42969.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42969"
           ]
         }
       ]
@@ -3824,31 +3824,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "41742",
-          "description": "Apple Safari - Builtin JavaScript Allows Function.caller to be Used in Strict Mode",
-          "date": "2017-03-27",
-          "date_added": "2017-03-27",
-          "date_updated": "2026-12-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "HT207617",
-            "HT207601",
-            "HT207600"
-          ],
-          "file": "exploits/multiple/dos/41742.html",
-          "application_url": "",
-          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1032",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41742"
-          ]
-        },
-        {
           "edb_id": "41741",
           "description": "Apple Safari - 'DateTimeFormat.format' Type Confusion Crash (PoC)",
           "date": "2017-03-27",
@@ -3871,6 +3846,31 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1036",
           "urls": [
             "https://www.exploit-db.com/exploits/41741"
+          ]
+        },
+        {
+          "edb_id": "41742",
+          "description": "Apple Safari - Builtin JavaScript Allows Function.caller to be Used in Strict Mode",
+          "date": "2017-03-27",
+          "date_added": "2017-03-27",
+          "date_updated": "2026-12-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "HT207617",
+            "HT207601",
+            "HT207600"
+          ],
+          "file": "exploits/multiple/dos/41742.html",
+          "application_url": "",
+          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1032",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41742"
           ]
         }
       ]
@@ -5356,6 +5356,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42176",
+          "description": "HP PageWide Printers/HP OfficeJet Pro Printers (OfficeJet Pro 8210) - Directory Traversal / Remote Code Execution (RCE)",
+          "date": "2017-06-14",
+          "date_added": "2017-06-14",
+          "date_updated": "2017-06-14",
+          "author": "Jacob Baines",
+          "type": "remote",
+          "platform": "hardware",
+          "port": "9100",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/remote/42176.py",
+          "application_url": "",
+          "source_url": "https://www.tenable.com/blog/rooting-a-printer-from-security-bulletin-to-remote-code-execution",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42176"
+          ]
+        },
+        {
           "edb_id": "45273",
           "description": "HP Jetdirect - Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-08-27",
@@ -5377,27 +5398,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/672dbb7acb89ec7a2d00d19bec4af8b85b1221ba/modules/exploits/linux/misc/hp_jetdirect_path_traversal.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/45273"
-          ]
-        },
-        {
-          "edb_id": "42176",
-          "description": "HP PageWide Printers/HP OfficeJet Pro Printers (OfficeJet Pro 8210) - Directory Traversal / Remote Code Execution (RCE)",
-          "date": "2017-06-14",
-          "date_added": "2017-06-14",
-          "date_updated": "2017-06-14",
-          "author": "Jacob Baines",
-          "type": "remote",
-          "platform": "hardware",
-          "port": "9100",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/remote/42176.py",
-          "application_url": "",
-          "source_url": "https://www.tenable.com/blog/rooting-a-printer-from-security-bulletin-to-remote-code-execution",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42176"
           ]
         }
       ]
@@ -5463,31 +5463,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "41012",
-          "description": "Adobe Flash Player <= 24.0.0.186 - 'ActionGetURL2' Out-of-Bounds Memory Corruption (2)",
-          "date": "2017-01-11",
-          "date_added": "2017-01-11",
-          "date_updated": "2017-01-11",
-          "author": "COSIG",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Denial of Service (DoS)"
-          ],
-          "aliases": "",
-          "references": [
-            "APSB17-02"
-          ],
-          "file": "exploits/multiple/dos/41012.txt",
-          "application_url": "",
-          "source_url": "https://cosig.gouv.qc.ca/en/cosig-2017-01-en/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41012"
-          ]
-        },
-        {
           "edb_id": "41008",
           "description": "Adobe Flash Player <= 24.0.0.186 - 'ActionGetURL2' Out-of-Bounds Memory Corruption (1)",
           "date": "2017-01-11",
@@ -5510,6 +5485,31 @@
           "source_url": "https://cosig.gouv.qc.ca/en/cosig-2017-01-en/",
           "urls": [
             "https://www.exploit-db.com/exploits/41008"
+          ]
+        },
+        {
+          "edb_id": "41012",
+          "description": "Adobe Flash Player <= 24.0.0.186 - 'ActionGetURL2' Out-of-Bounds Memory Corruption (2)",
+          "date": "2017-01-11",
+          "date_added": "2017-01-11",
+          "date_updated": "2017-01-11",
+          "author": "COSIG",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Denial of Service (DoS)"
+          ],
+          "aliases": "",
+          "references": [
+            "APSB17-02"
+          ],
+          "file": "exploits/multiple/dos/41012.txt",
+          "application_url": "",
+          "source_url": "https://cosig.gouv.qc.ca/en/cosig-2017-01-en/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41012"
           ]
         }
       ]
@@ -7107,29 +7107,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "47171",
-          "description": "VMware Workstation/Player < 12.5.5 - Local Privilege Escalation (LPE)",
-          "date": "2018-12-30",
-          "date_added": "2019-07-26",
-          "date_updated": "2026-12-15",
-          "author": "bcoles",
-          "type": "local",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "VMSA-2017-0009"
-          ],
-          "file": "exploits/multiple/local/47171.sh",
-          "application_url": "",
-          "source_url": "https://github.com/bcoles/local-exploits/blob/b7da37d557636fdad1974dd407b9ff15139cd271/CVE-2017-4915/cve-2017-4915.sh",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47171"
-          ]
-        },
-        {
           "edb_id": "43449",
           "description": "VMware Workstation - ALSA Config File Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-01-05",
@@ -7177,6 +7154,29 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1142",
           "urls": [
             "https://www.exploit-db.com/exploits/42045"
+          ]
+        },
+        {
+          "edb_id": "47171",
+          "description": "VMware Workstation/Player < 12.5.5 - Local Privilege Escalation (LPE)",
+          "date": "2018-12-30",
+          "date_added": "2019-07-26",
+          "date_updated": "2026-12-15",
+          "author": "bcoles",
+          "type": "local",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "VMSA-2017-0009"
+          ],
+          "file": "exploits/multiple/local/47171.sh",
+          "application_url": "",
+          "source_url": "https://github.com/bcoles/local-exploits/blob/b7da37d557636fdad1974dd407b9ff15139cd271/CVE-2017-4915/cve-2017-4915.sh",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47171"
           ]
         }
       ]
@@ -8186,6 +8186,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "41570",
+          "description": "Apache Struts 2.3.5 < 2.3.31 / 2.5 < 2.5.10 - 'Content-Type' Remote Code Execution (RCE)",
+          "date": "2017-03-07",
+          "date_added": "2017-03-09",
+          "date_updated": "2018-09-11",
+          "author": "Vex Woo",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/jsp/webapps/41570.py",
+          "application_url": "",
+          "source_url": "https://github.com/nixawk/labs/tree/17cf725d64f33ef51b820dea4fc1e6133f579d64/CVE-2017-5638",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41570"
+          ]
+        },
+        {
           "edb_id": "41614",
           "description": "Apache Struts 2.3.5 < 2.3.31 / 2.5 < 2.5.10 - 'Jakarta' Multipart Parser OGNL Injection (Metasploit)",
           "date": "2017-03-15",
@@ -8206,27 +8227,6 @@
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/173633263853c7717caa658a9b98350b985cda02/modules/exploits/multi/http/struts2_content_type_ognl.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/41614"
-          ]
-        },
-        {
-          "edb_id": "41570",
-          "description": "Apache Struts 2.3.5 < 2.3.31 / 2.5 < 2.5.10 - 'Content-Type' Remote Code Execution (RCE)",
-          "date": "2017-03-07",
-          "date_added": "2017-03-09",
-          "date_updated": "2018-09-11",
-          "author": "Vex Woo",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/jsp/webapps/41570.py",
-          "application_url": "",
-          "source_url": "https://github.com/nixawk/labs/tree/17cf725d64f33ef51b820dea4fc1e6133f579d64/CVE-2017-5638",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41570"
           ]
         }
       ]
@@ -8487,6 +8487,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "43198",
+          "description": "HP iMC Plat 7.2 - 'dbman Opcode 10008' Remote Code Execution (RCE)",
+          "date": "2017-11-29",
+          "date_added": "2017-11-30",
+          "date_updated": "2018-01-10",
+          "author": "Chris Lyne",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/43198.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43198"
+          ]
+        },
+        {
           "edb_id": "43493",
           "description": "HPE iMC < 7.3 E0504P04 - dbman 'RestartDB' Remote Command Execution (Metasploit)",
           "date": "2018-01-10",
@@ -8508,11 +8529,17 @@
           "urls": [
             "https://www.exploit-db.com/exploits/43493"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2017-5817": {
+      "cve_id": "CVE-2017-5817",
+      "exploit_count": 2,
+      "exploits": [
         {
-          "edb_id": "43198",
-          "description": "HP iMC Plat 7.2 - 'dbman Opcode 10008' Remote Code Execution (RCE)",
-          "date": "2017-11-29",
+          "edb_id": "43195",
+          "description": "HP iMC Plat 7.2 - 'dbman Opcode 10007' Remote Code Execution (RCE)",
+          "date": "2017-11-28",
           "date_added": "2017-11-30",
           "date_updated": "2018-01-10",
           "author": "Chris Lyne",
@@ -8523,19 +8550,13 @@
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/remote/43198.py",
+          "file": "exploits/windows/remote/43195.py",
           "application_url": "",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/43198"
+            "https://www.exploit-db.com/exploits/43195"
           ]
-        }
-      ]
-    },
-    "CVE-2017-5817": {
-      "cve_id": "CVE-2017-5817",
-      "exploit_count": 2,
-      "exploits": [
+        },
         {
           "edb_id": "43492",
           "description": "HPE iMC < 7.3 E0504P04 - dbman 'RestoreDBase' Remote Command Execution (Metasploit)",
@@ -8557,27 +8578,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/777e3835688b8e584203e0de568081bfa29236cf/modules/exploits/windows/misc/hp_imc_dbman_restoredbase_unauth_rce.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43492"
-          ]
-        },
-        {
-          "edb_id": "43195",
-          "description": "HP iMC Plat 7.2 - 'dbman Opcode 10007' Remote Code Execution (RCE)",
-          "date": "2017-11-28",
-          "date_added": "2017-11-30",
-          "date_updated": "2018-01-10",
-          "author": "Chris Lyne",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/43195.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43195"
           ]
         }
       ]
@@ -8724,24 +8724,24 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "50036",
-          "description": "Node.JS - 'node-serialize' Remote Code Execution (RCE) (3)",
-          "date": "2021-06-18",
-          "date_added": "2021-06-18",
-          "date_updated": "2021-06-18",
-          "author": "Beren Kuday GÖRÜN",
-          "type": "webapps",
-          "platform": "nodejs",
+          "edb_id": "45265",
+          "description": "Node.JS - 'node-serialize' Remote Code Execution (RCE) (1)",
+          "date": "2017-02-08",
+          "date_added": "2018-08-27",
+          "date_updated": "2018-08-27",
+          "author": "OpSecX",
+          "type": "remote",
+          "platform": "linux",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/nodejs/webapps/50036.js",
+          "file": "exploits/linux/remote/45265.js",
           "application_url": "",
-          "source_url": "",
+          "source_url": "https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/",
           "urls": [
-            "https://www.exploit-db.com/exploits/50036"
+            "https://www.exploit-db.com/exploits/45265"
           ]
         },
         {
@@ -8766,24 +8766,24 @@
           ]
         },
         {
-          "edb_id": "45265",
-          "description": "Node.JS - 'node-serialize' Remote Code Execution (RCE) (1)",
-          "date": "2017-02-08",
-          "date_added": "2018-08-27",
-          "date_updated": "2018-08-27",
-          "author": "OpSecX",
-          "type": "remote",
-          "platform": "linux",
+          "edb_id": "50036",
+          "description": "Node.JS - 'node-serialize' Remote Code Execution (RCE) (3)",
+          "date": "2021-06-18",
+          "date_added": "2021-06-18",
+          "date_updated": "2021-06-18",
+          "author": "Beren Kuday GÖRÜN",
+          "type": "webapps",
+          "platform": "nodejs",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/linux/remote/45265.js",
+          "file": "exploits/nodejs/webapps/50036.js",
           "application_url": "",
-          "source_url": "https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/",
+          "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/45265"
+            "https://www.exploit-db.com/exploits/50036"
           ]
         }
       ]
@@ -9038,27 +9038,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "41458",
-          "description": "Linux Kernel 4.4.0 (Ubuntu) - DCCP Double-Free Local Privilege Escalation (LPE)",
-          "date": "2017-02-26",
-          "date_added": "2017-02-26",
-          "date_updated": "2017-02-26",
-          "author": "Andrey Konovalov",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/41458.c",
-          "application_url": "",
-          "source_url": "https://github.com/xairy/kernel-exploits/blob/0c3cef1d8aea824d07978fc71bfaa4b1d3bea267/CVE-2017-6074/poc.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41458"
-          ]
-        },
-        {
           "edb_id": "41457",
           "description": "Linux Kernel 4.4.0 (Ubuntu) - DCCP Double-Free Crash (PoC)",
           "date": "2017-02-26",
@@ -9077,6 +9056,27 @@
           "source_url": "https://github.com/xairy/kernel-exploits/blob/0c3cef1d8aea824d07978fc71bfaa4b1d3bea267/CVE-2017-6074/trigger.c",
           "urls": [
             "https://www.exploit-db.com/exploits/41457"
+          ]
+        },
+        {
+          "edb_id": "41458",
+          "description": "Linux Kernel 4.4.0 (Ubuntu) - DCCP Double-Free Local Privilege Escalation (LPE)",
+          "date": "2017-02-26",
+          "date_added": "2017-02-26",
+          "date_updated": "2017-02-26",
+          "author": "Andrey Konovalov",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/41458.c",
+          "application_url": "",
+          "source_url": "https://github.com/xairy/kernel-exploits/blob/0c3cef1d8aea824d07978fc71bfaa4b1d3bea267/CVE-2017-6074/poc.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41458"
           ]
         }
       ]
@@ -9861,27 +9861,6 @@
           ]
         },
         {
-          "edb_id": "41472",
-          "description": "Netgear DGN2200v1/v2/v3/v4 - Cross-Site Request Forgery (CSRF)",
-          "date": "2017-02-28",
-          "date_added": "2017-02-28",
-          "date_updated": "2017-02-28",
-          "author": "SivertPL",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/cgi/webapps/41472.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41472"
-          ]
-        },
-        {
           "edb_id": "41459",
           "description": "Netgear DGN2200v1/v2/v3/v4 - 'dnslookup.cgi' Remote Command Execution",
           "date": "2017-02-25",
@@ -9900,6 +9879,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41459"
+          ]
+        },
+        {
+          "edb_id": "41472",
+          "description": "Netgear DGN2200v1/v2/v3/v4 - Cross-Site Request Forgery (CSRF)",
+          "date": "2017-02-28",
+          "date_added": "2017-02-28",
+          "date_updated": "2017-02-28",
+          "author": "SivertPL",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/cgi/webapps/41472.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41472"
           ]
         }
       ]
@@ -12492,6 +12492,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "41738",
+          "description": "Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow",
+          "date": "2017-03-27",
+          "date_added": "2017-03-27",
+          "date_updated": "2017-03-31",
+          "author": "Zhiniang Peng & Chen Wu",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/41738.py",
+          "application_url": "",
+          "source_url": "https://github.com/edwardz246003/IIS_exploit/blob/153460c909a6799c9b4d369517d224fecd414695/exploit.py",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41738"
+          ]
+        },
+        {
           "edb_id": "41992",
           "description": "Microsoft IIS 6.0 WebDAV - WebDav 'ScStoragePathFromUrl' Remote Buffer Overflow (Metasploit)",
           "date": "2017-05-11",
@@ -12512,27 +12533,6 @@
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/72388a957fefd8b00ec173509691e8321d7c0cb5/modules/exploits/windows/iis/iis_webdav_scstoragepathfromurl.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/41992"
-          ]
-        },
-        {
-          "edb_id": "41738",
-          "description": "Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow",
-          "date": "2017-03-27",
-          "date_added": "2017-03-27",
-          "date_updated": "2017-03-31",
-          "author": "Zhiniang Peng & Chen Wu",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/41738.py",
-          "application_url": "",
-          "source_url": "https://github.com/edwardz246003/IIS_exploit/blob/153460c909a6799c9b4d369517d224fecd414695/exploit.py",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41738"
           ]
         }
       ]
@@ -12596,27 +12596,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "47168",
-          "description": "Linux Kernel 4.8.0-34 < 4.8.0-45 (Ubuntu/Linux Mint) - Packet Socket Local Privilege Escalation (LPE)",
-          "date": "2018-12-29",
-          "date_added": "2019-07-26",
-          "date_updated": "2019-07-26",
-          "author": "bcoles",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/47168.c",
-          "application_url": "",
-          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2017-7308/poc.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47168"
-          ]
-        },
-        {
           "edb_id": "44654",
           "description": "Linux 4.8.0 < 4.8.0-46 - AF_PACKET 'packet_set_ring' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-05-18",
@@ -12638,6 +12617,27 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/6594cbb5ccd3f0b6a3db4300a01491f972ef01c0/modules/exploits/linux/local/af_packet_packet_set_ring_priv_esc.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44654"
+          ]
+        },
+        {
+          "edb_id": "47168",
+          "description": "Linux Kernel 4.8.0-34 < 4.8.0-45 (Ubuntu/Linux Mint) - Packet Socket Local Privilege Escalation (LPE)",
+          "date": "2018-12-29",
+          "date_added": "2019-07-26",
+          "date_updated": "2019-07-26",
+          "author": "bcoles",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/47168.c",
+          "application_url": "",
+          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2017-7308/poc.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47168"
           ]
         },
         {
@@ -12670,24 +12670,45 @@
       "exploit_count": 5,
       "exploits": [
         {
-          "edb_id": "44157",
-          "description": "Disk Pulse Enterprise 10.4.18 - 'Import Command' SEH Buffer Overflow",
-          "date": "2018-02-21",
-          "date_added": "2018-02-21",
-          "date_updated": "2018-02-21",
+          "edb_id": "41771",
+          "description": "Disk Sorter Enterprise 9.5.12 - 'Import Command' Local SEH Buffer Overflow",
+          "date": "2017-03-29",
+          "date_added": "2017-03-29",
+          "date_updated": "2026-12-11",
           "author": "Daniel Teixeira",
-          "type": "remote",
+          "type": "local",
           "platform": "windows",
           "port": "",
-          "verified": false,
+          "verified": true,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/remote/44157.py",
-          "application_url": "http://www.exploit-db.comdiskpulseent_setup_v10.4.18.exe",
+          "file": "exploits/windows/local/41771.py",
+          "application_url": "http://www.exploit-db.comdisksorterent_setup_v9.5.12.exe",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/44157"
+            "https://www.exploit-db.com/exploits/41771"
+          ]
+        },
+        {
+          "edb_id": "41772",
+          "description": "DiskBoss Enterprise 7.8.16 - 'Import Command' Local Buffer Overflow",
+          "date": "2017-03-29",
+          "date_added": "2017-03-29",
+          "date_updated": "2026-12-11",
+          "author": "Daniel Teixeira",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/local/41772.py",
+          "application_url": "http://www.exploit-db.comdiskbossent_setup_v7.8.16.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41772"
           ]
         },
         {
@@ -12735,45 +12756,24 @@
           ]
         },
         {
-          "edb_id": "41772",
-          "description": "DiskBoss Enterprise 7.8.16 - 'Import Command' Local Buffer Overflow",
-          "date": "2017-03-29",
-          "date_added": "2017-03-29",
-          "date_updated": "2026-12-11",
+          "edb_id": "44157",
+          "description": "Disk Pulse Enterprise 10.4.18 - 'Import Command' SEH Buffer Overflow",
+          "date": "2018-02-21",
+          "date_added": "2018-02-21",
+          "date_updated": "2018-02-21",
           "author": "Daniel Teixeira",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
-          "verified": true,
+          "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/local/41772.py",
-          "application_url": "http://www.exploit-db.comdiskbossent_setup_v7.8.16.exe",
+          "file": "exploits/windows/remote/44157.py",
+          "application_url": "http://www.exploit-db.comdiskpulseent_setup_v10.4.18.exe",
           "source_url": "",
           "urls": [
-            "https://www.exploit-db.com/exploits/41772"
-          ]
-        },
-        {
-          "edb_id": "41771",
-          "description": "Disk Sorter Enterprise 9.5.12 - 'Import Command' Local SEH Buffer Overflow",
-          "date": "2017-03-29",
-          "date_added": "2017-03-29",
-          "date_updated": "2026-12-11",
-          "author": "Daniel Teixeira",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/41771.py",
-          "application_url": "http://www.exploit-db.comdisksorterent_setup_v9.5.12.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41771"
+            "https://www.exploit-db.com/exploits/44157"
           ]
         }
       ]
@@ -13280,6 +13280,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42060",
+          "description": "Samba 3.5.0 - Remote Code Execution (RCE)",
+          "date": "2017-05-24",
+          "date_added": "2017-05-25",
+          "date_updated": "2017-07-04",
+          "author": "steelo",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "ETERNALRED;SambaCry",
+          "references": [],
+          "file": "exploits/linux/remote/42060.py",
+          "application_url": "http://www.exploit-db.comsamba-3.5.0.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42060"
+          ]
+        },
+        {
           "edb_id": "42084",
           "description": "Samba 3.5.0 < 4.4.14/4.5.10/4.6.4 - 'SambaCry' 'is_known_pipename()' Arbitrary Module Load (Metasploit)",
           "date": "2017-05-29",
@@ -13300,27 +13321,6 @@
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/ae22b4ccf4a3dde77ec339d83091b057aa7e9a77/modules/exploits/linux/samba/is_known_pipename.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/42084"
-          ]
-        },
-        {
-          "edb_id": "42060",
-          "description": "Samba 3.5.0 - Remote Code Execution (RCE)",
-          "date": "2017-05-24",
-          "date_added": "2017-05-25",
-          "date_updated": "2017-07-04",
-          "author": "steelo",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "ETERNALRED;SambaCry",
-          "references": [],
-          "file": "exploits/linux/remote/42060.py",
-          "application_url": "http://www.exploit-db.comsamba-3.5.0.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42060"
           ]
         }
       ]
@@ -13438,27 +13438,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48818",
-          "description": "Mantis Bug Tracker 2.3.0 - Unauthenticated Password Reset / 'dot_tool' Command Injection / Remote Code Execution (RCE)",
-          "date": "2020-09-18",
-          "date_added": "2020-09-18",
-          "date_updated": "2020-09-18",
-          "author": "Nikolas Geiselman",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/48818.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48818"
-          ]
-        },
-        {
           "edb_id": "41890",
           "description": "Mantis Bug Tracker 1.3.0/2.3.0 - 'verify.php' Unauthenticated Remote Password Reset",
           "date": "2017-04-16",
@@ -13477,6 +13456,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/41890"
+          ]
+        },
+        {
+          "edb_id": "48818",
+          "description": "Mantis Bug Tracker 2.3.0 - Unauthenticated Password Reset / 'dot_tool' Command Injection / Remote Code Execution (RCE)",
+          "date": "2020-09-18",
+          "date_added": "2020-09-18",
+          "date_updated": "2020-09-18",
+          "author": "Nikolas Geiselman",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/48818.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48818"
           ]
         }
       ]
@@ -15366,6 +15366,27 @@
           ]
         },
         {
+          "edb_id": "42466",
+          "description": "Microsoft Edge Chakra - Buffer Overflow Crash (PoC)",
+          "date": "2017-08-17",
+          "date_added": "2017-08-17",
+          "date_updated": "2017-08-17",
+          "author": "Huang Anwen",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/dos/42466.html",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42466"
+          ]
+        },
+        {
           "edb_id": "42468",
           "description": "Microsoft Edge Chakra - Heap Buffer Overflow Crash (PoC)",
           "date": "2017-08-17",
@@ -15405,27 +15426,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42467"
-          ]
-        },
-        {
-          "edb_id": "42466",
-          "description": "Microsoft Edge Chakra - Buffer Overflow Crash (PoC)",
-          "date": "2017-08-17",
-          "date_added": "2017-08-17",
-          "date_updated": "2017-08-17",
-          "author": "Huang Anwen",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/dos/42466.html",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42466"
           ]
         }
       ]
@@ -16663,6 +16663,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42033",
+          "description": "Joomla! 3.7.0 - 'com_fields' SQL Injection (SQLi)",
+          "date": "2017-05-19",
+          "date_added": "2017-05-19",
+          "date_updated": "2017-05-22",
+          "author": "Mateus Lino",
+          "type": "webapps",
+          "platform": "php",
+          "port": "80",
+          "verified": false,
+          "tags": [
+            "SQL Injection (SQLi)"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/42033.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42033"
+          ]
+        },
+        {
           "edb_id": "44358",
           "description": "Joomla! Component Fields - 'list[fullordering]' SQL Injection (SQLi) / Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-03-29",
@@ -16684,29 +16707,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/a1fff486bcffc0868b0a26b62d6ca0e390c38d33/modules/exploits/unix/webapp/joomla_comfields_sqli_rce.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44358"
-          ]
-        },
-        {
-          "edb_id": "42033",
-          "description": "Joomla! 3.7.0 - 'com_fields' SQL Injection (SQLi)",
-          "date": "2017-05-19",
-          "date_added": "2017-05-19",
-          "date_updated": "2017-05-22",
-          "author": "Mateus Lino",
-          "type": "webapps",
-          "platform": "php",
-          "port": "80",
-          "verified": false,
-          "tags": [
-            "SQL Injection (SQLi)"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/42033.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42033"
           ]
         }
       ]
@@ -17952,27 +17952,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "42424",
-          "description": "DNSTracer 1.9 - Local Buffer Overflow",
-          "date": "2017-08-03",
-          "date_added": "2017-08-03",
-          "date_updated": "2017-08-03",
-          "author": "j0lama",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/42424.py",
-          "application_url": "http://www.exploit-db.comdnstracer-1.9.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42424"
-          ]
-        },
-        {
           "edb_id": "42115",
           "description": "DNSTracer 1.8.1 - Buffer Overflow Crash (PoC)",
           "date": "2017-06-05",
@@ -17991,6 +17970,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42115"
+          ]
+        },
+        {
+          "edb_id": "42424",
+          "description": "DNSTracer 1.9 - Local Buffer Overflow",
+          "date": "2017-08-03",
+          "date_added": "2017-08-03",
+          "date_updated": "2017-08-03",
+          "author": "j0lama",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/42424.py",
+          "application_url": "http://www.exploit-db.comdnstracer-1.9.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42424"
           ]
         }
       ]
@@ -19821,31 +19821,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "42782",
-          "description": "Adobe Flash - Out-of-Bounds Write in MP4 Edge Processing",
-          "date": "2017-09-25",
-          "date_added": "2017-09-25",
-          "date_updated": "2026-12-15",
-          "author": "Google Security Research",
-          "type": "dos",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Out Of Bounds"
-          ],
-          "aliases": "",
-          "references": [
-            "APSB17-28"
-          ],
-          "file": "exploits/multiple/dos/42782.txt",
-          "application_url": "",
-          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1322",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42782"
-          ]
-        },
-        {
           "edb_id": "42781",
           "description": "Adobe Flash - Out-of-Bounds Memory Read in MP4 Parsing",
           "date": "2017-09-25",
@@ -19868,6 +19843,31 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1321",
           "urls": [
             "https://www.exploit-db.com/exploits/42781"
+          ]
+        },
+        {
+          "edb_id": "42782",
+          "description": "Adobe Flash - Out-of-Bounds Write in MP4 Edge Processing",
+          "date": "2017-09-25",
+          "date_added": "2017-09-25",
+          "date_updated": "2026-12-15",
+          "author": "Google Security Research",
+          "type": "dos",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Out Of Bounds"
+          ],
+          "aliases": "",
+          "references": [
+            "APSB17-28"
+          ],
+          "file": "exploits/multiple/dos/42782.txt",
+          "application_url": "",
+          "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1322",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42782"
           ]
         }
       ]
@@ -21833,6 +21833,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42957",
+          "description": "Unitrends UEB 9.1 - 'bpserverd' Unauthenticated Remote Command Execution",
+          "date": "2017-08-08",
+          "date_added": "2017-10-06",
+          "date_updated": "2017-10-06",
+          "author": "Jared Arave",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/remote/42957.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42957"
+          ]
+        },
+        {
           "edb_id": "43031",
           "description": "Unitrends UEB 9 - 'bpserverd' Authentication Bypass / Remote Command Execution (Metasploit)",
           "date": "2017-10-23",
@@ -21853,27 +21874,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/5a6da487ab5bdb3fdcf0020e70deab0a2421931d/modules/exploits/linux/misc/ueb9_bpserverd.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43031"
-          ]
-        },
-        {
-          "edb_id": "42957",
-          "description": "Unitrends UEB 9.1 - 'bpserverd' Unauthenticated Remote Command Execution",
-          "date": "2017-08-08",
-          "date_added": "2017-10-06",
-          "date_updated": "2017-10-06",
-          "author": "Jared Arave",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/remote/42957.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42957"
           ]
         }
       ]
@@ -21907,6 +21907,27 @@
           ]
         },
         {
+          "edb_id": "42958",
+          "description": "Unitrends UEB 9.1 - Authentication Bypass / Remote Command Execution",
+          "date": "2017-08-08",
+          "date_added": "2017-10-06",
+          "date_updated": "2017-10-06",
+          "author": "Jared Arave",
+          "type": "remote",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/remote/42958.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42958"
+          ]
+        },
+        {
           "edb_id": "43030",
           "description": "Unitrends UEB 9 - http api/storage Remote Root (Metasploit)",
           "date": "2017-10-23",
@@ -21927,27 +21948,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/5a6da487ab5bdb3fdcf0020e70deab0a2421931d/modules/exploits/linux/http/ueb9_api_storage.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43030"
-          ]
-        },
-        {
-          "edb_id": "42958",
-          "description": "Unitrends UEB 9.1 - Authentication Bypass / Remote Command Execution",
-          "date": "2017-08-08",
-          "date_added": "2017-10-06",
-          "date_updated": "2017-10-06",
-          "author": "Jared Arave",
-          "type": "remote",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/remote/42958.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42958"
           ]
         }
       ]
@@ -22273,27 +22273,6 @@
           ]
         },
         {
-          "edb_id": "44913",
-          "description": "Apache CouchDB < 2.1.0 - Privilege Escalation / Remote Code Execution (RCE)",
-          "date": "2018-06-20",
-          "date_added": "2018-06-20",
-          "date_updated": "2026-12-11",
-          "author": "Cody Zacharias",
-          "type": "webapps",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/webapps/44913.py",
-          "application_url": "http://www.exploit-db.comapache-couchdb-1.6.0.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44913"
-          ]
-        },
-        {
           "edb_id": "44498",
           "description": "Apache CouchDB 1.7.0 / 2.x < 2.1.1 - Unauthenticated Remote Privilege Escalation",
           "date": "2018-04-23",
@@ -22312,6 +22291,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/44498"
+          ]
+        },
+        {
+          "edb_id": "44913",
+          "description": "Apache CouchDB < 2.1.0 - Privilege Escalation / Remote Code Execution (RCE)",
+          "date": "2018-06-20",
+          "date_added": "2018-06-20",
+          "date_updated": "2026-12-11",
+          "author": "Cody Zacharias",
+          "type": "webapps",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/webapps/44913.py",
+          "application_url": "http://www.exploit-db.comapache-couchdb-1.6.0.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44913"
           ]
         }
       ]
@@ -22750,6 +22750,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "42753",
+          "description": "Tecnovision DLX Spot - SSH Backdoor Access",
+          "date": "2017-05-19",
+          "date_added": "2017-09-19",
+          "date_updated": "2026-12-11",
+          "author": "Simon Brannstrom",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/remote/42753.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42753"
+          ]
+        },
+        {
           "edb_id": "42755",
           "description": "Tecnovision DLX Spot - Arbitrary File Upload",
           "date": "2017-05-19",
@@ -22769,7 +22790,13 @@
           "urls": [
             "https://www.exploit-db.com/exploits/42755"
           ]
-        },
+        }
+      ]
+    },
+    "CVE-2017-12930": {
+      "cve_id": "CVE-2017-12930",
+      "exploit_count": 2,
+      "exploits": [
         {
           "edb_id": "42753",
           "description": "Tecnovision DLX Spot - SSH Backdoor Access",
@@ -22790,13 +22817,7 @@
           "urls": [
             "https://www.exploit-db.com/exploits/42753"
           ]
-        }
-      ]
-    },
-    "CVE-2017-12930": {
-      "cve_id": "CVE-2017-12930",
-      "exploit_count": 2,
-      "exploits": [
+        },
         {
           "edb_id": "42754",
           "description": "Tecnovision DLX Spot - Authentication Bypass",
@@ -22816,27 +22837,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42754"
-          ]
-        },
-        {
-          "edb_id": "42753",
-          "description": "Tecnovision DLX Spot - SSH Backdoor Access",
-          "date": "2017-05-19",
-          "date_added": "2017-09-19",
-          "date_updated": "2026-12-11",
-          "author": "Simon Brannstrom",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/remote/42753.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42753"
           ]
         }
       ]
@@ -23426,27 +23426,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "44327",
-          "description": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
-          "date": "2018-03-23",
-          "date_added": "2018-03-23",
-          "date_updated": "2018-03-23",
-          "author": "QuarksLab",
-          "type": "dos",
-          "platform": "android",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/android/dos/44327.py",
-          "application_url": "",
-          "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44327"
-          ]
-        },
-        {
           "edb_id": "44326",
           "description": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
           "date": "2018-03-23",
@@ -23465,6 +23444,27 @@
           "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
           "urls": [
             "https://www.exploit-db.com/exploits/44326"
+          ]
+        },
+        {
+          "edb_id": "44327",
+          "description": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
+          "date": "2018-03-23",
+          "date_added": "2018-03-23",
+          "date_updated": "2018-03-23",
+          "author": "QuarksLab",
+          "type": "dos",
+          "platform": "android",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/android/dos/44327.py",
+          "application_url": "",
+          "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44327"
           ]
         }
       ]
@@ -23501,27 +23501,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "44327",
-          "description": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
-          "date": "2018-03-23",
-          "date_added": "2018-03-23",
-          "date_updated": "2018-03-23",
-          "author": "QuarksLab",
-          "type": "dos",
-          "platform": "android",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/android/dos/44327.py",
-          "application_url": "",
-          "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44327"
-          ]
-        },
-        {
           "edb_id": "44326",
           "description": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
           "date": "2018-03-23",
@@ -23540,6 +23519,27 @@
           "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
           "urls": [
             "https://www.exploit-db.com/exploits/44326"
+          ]
+        },
+        {
+          "edb_id": "44327",
+          "description": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
+          "date": "2018-03-23",
+          "date_added": "2018-03-23",
+          "date_updated": "2018-03-23",
+          "author": "QuarksLab",
+          "type": "dos",
+          "platform": "android",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/android/dos/44327.py",
+          "application_url": "",
+          "source_url": "https://blog.quarkslab.com/android-bluetooth-vulnerabilities-in-the-march-2018-security-bulletin.html",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44327"
           ]
         }
       ]
@@ -23567,27 +23567,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42560"
-          ]
-        },
-        {
-          "edb_id": "42559",
-          "description": "SyncBreeze Enterprise 9.9.16 - Remote SEH Buffer Overflow",
-          "date": "2017-08-25",
-          "date_added": "2017-08-28",
-          "date_updated": "2026-11-23",
-          "author": "Nipun Jaswal",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/42559.py",
-          "application_url": "http://www.exploit-db.comsyncbreezeent_setup_v9.9.16.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42559"
           ]
         },
         {
@@ -23630,6 +23609,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42557"
+          ]
+        },
+        {
+          "edb_id": "42559",
+          "description": "SyncBreeze Enterprise 9.9.16 - Remote SEH Buffer Overflow",
+          "date": "2017-08-25",
+          "date_added": "2017-08-28",
+          "date_updated": "2026-11-23",
+          "author": "Nipun Jaswal",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/42559.py",
+          "application_url": "http://www.exploit-db.comsyncbreezeent_setup_v9.9.16.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42559"
           ]
         }
       ]
@@ -26903,30 +26903,6 @@
           ]
         },
         {
-          "edb_id": "46070",
-          "description": "Ayukov NFTP FTP Client 2.0 - Buffer Overflow",
-          "date": "2019-01-02",
-          "date_added": "2019-01-02",
-          "date_updated": "2019-01-02",
-          "author": "Uday Mittal",
-          "type": "local",
-          "platform": "windows_x86",
-          "port": "",
-          "verified": false,
-          "tags": [
-            "Buffer Overflow",
-            "Local"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows_x86/local/46070.py",
-          "application_url": "http://www.exploit-db.comnftp-1.72.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/46070"
-          ]
-        },
-        {
           "edb_id": "43448",
           "description": "Ayukov NFTP FTP Client 2.0 - 'SYST' Remote Buffer Overflow (Metasploit)",
           "date": "2018-01-05",
@@ -26968,6 +26944,30 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43025"
+          ]
+        },
+        {
+          "edb_id": "46070",
+          "description": "Ayukov NFTP FTP Client 2.0 - Buffer Overflow",
+          "date": "2019-01-02",
+          "date_added": "2019-01-02",
+          "date_updated": "2019-01-02",
+          "author": "Uday Mittal",
+          "type": "local",
+          "platform": "windows_x86",
+          "port": "",
+          "verified": false,
+          "tags": [
+            "Buffer Overflow",
+            "Local"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows_x86/local/46070.py",
+          "application_url": "http://www.exploit-db.comnftp-1.72.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/46070"
           ]
         }
       ]
@@ -27874,27 +27874,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "43589",
-          "description": "Flexense Disk Pulse Enterprise 10.1.18 - Remote Buffer Overflow",
-          "date": "2018-01-15",
-          "date_added": "2018-01-15",
-          "date_updated": "2018-01-15",
-          "author": "Ahmad Mahfouz",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/43589.py",
-          "application_url": "http://www.exploit-db.comdiskpulsesrv_setup_v10.1.18.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43589"
-          ]
-        },
-        {
           "edb_id": "43452",
           "description": "Disk Pulse Enterprise 10.1.18 - Denial of Service (DoS)",
           "date": "2018-01-08",
@@ -27913,6 +27892,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43452"
+          ]
+        },
+        {
+          "edb_id": "43589",
+          "description": "Flexense Disk Pulse Enterprise 10.1.18 - Remote Buffer Overflow",
+          "date": "2018-01-15",
+          "date_added": "2018-01-15",
+          "date_updated": "2018-01-15",
+          "author": "Ahmad Mahfouz",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/43589.py",
+          "application_url": "http://www.exploit-db.comdiskpulsesrv_setup_v10.1.18.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43589"
           ]
         }
       ]
@@ -28387,6 +28387,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "43342",
+          "description": "Palo Alto Networks PAN-OS <= 6.1.18 / <= 7.0.18 / <= 7.1.13 / <= 8.0.5 - Root Remote Code Execution (RCE)",
+          "date": "2017-12-14",
+          "date_added": "2017-12-14",
+          "date_updated": "2018-05-08",
+          "author": "Philip Pettersson",
+          "type": "remote",
+          "platform": "hardware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/remote/43342.txt",
+          "application_url": "",
+          "source_url": "http://seclists.org/fulldisclosure/2017/Dec/38",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43342"
+          ]
+        },
+        {
           "edb_id": "44597",
           "description": "Palo Alto Networks < 6.1.19 / < 7.0.19 / < 7.1.14 / < 8.0.6 - 'readSessionVarsFromFile()' Session Corruption (Metasploit)",
           "date": "2018-05-08",
@@ -28407,27 +28428,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/0240c3f010785192c131ec9a7bcc5fd167e2eb77/modules/exploits/linux/http/panos_readsessionvars.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/44597"
-          ]
-        },
-        {
-          "edb_id": "43342",
-          "description": "Palo Alto Networks PAN-OS <= 6.1.18 / <= 7.0.18 / <= 7.1.13 / <= 8.0.5 - Root Remote Code Execution (RCE)",
-          "date": "2017-12-14",
-          "date_added": "2017-12-14",
-          "date_updated": "2018-05-08",
-          "author": "Philip Pettersson",
-          "type": "remote",
-          "platform": "hardware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/remote/43342.txt",
-          "application_url": "",
-          "source_url": "http://seclists.org/fulldisclosure/2017/Dec/38",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43342"
           ]
         }
       ]
@@ -30675,27 +30675,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49794",
-          "description": "OTRS 6.0.1 - Authenticated Remote Command Execution",
-          "date": "2021-04-22",
-          "date_added": "2021-04-22",
-          "date_updated": "2026-11-23",
-          "author": "Hex_26",
-          "type": "webapps",
-          "platform": "perl",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/perl/webapps/49794.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49794"
-          ]
-        },
-        {
           "edb_id": "43853",
           "description": "OTRS 5.0.x/6.0.x - Remote Command Execution",
           "date": "2018-01-21",
@@ -30714,6 +30693,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43853"
+          ]
+        },
+        {
+          "edb_id": "49794",
+          "description": "OTRS 6.0.1 - Authenticated Remote Command Execution",
+          "date": "2021-04-22",
+          "date_added": "2021-04-22",
+          "date_updated": "2026-11-23",
+          "author": "Hex_26",
+          "type": "webapps",
+          "platform": "perl",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/perl/webapps/49794.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49794"
           ]
         }
       ]
@@ -31101,27 +31101,6 @@
           ]
         },
         {
-          "edb_id": "44303",
-          "description": "Linux Kernel 4.13 (Debian 9) - 'waitid()' Local Privilege Escalation (LPE)",
-          "date": "2017-12-11",
-          "date_added": "2018-03-19",
-          "date_updated": "2018-03-19",
-          "author": "anonymous",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/44303.txt",
-          "application_url": "",
-          "source_url": "https://github.com/hardenedlinux/offensive_poc/tree/99c6b0b540d5550d757315aa0cb8f8edf0c41e2f/CVE-2017-5123",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44303"
-          ]
-        },
-        {
           "edb_id": "43178",
           "description": "Linux Kernel - 'mincore()' Uninitialized Kernel Heap Page Disclosure",
           "date": "2017-11-24",
@@ -31140,6 +31119,27 @@
           "source_url": "https://bugs.chromium.org/p/project-zero/issues/detail?id=1431",
           "urls": [
             "https://www.exploit-db.com/exploits/43178"
+          ]
+        },
+        {
+          "edb_id": "44303",
+          "description": "Linux Kernel 4.13 (Debian 9) - 'waitid()' Local Privilege Escalation (LPE)",
+          "date": "2017-12-11",
+          "date_added": "2018-03-19",
+          "date_updated": "2018-03-19",
+          "author": "anonymous",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/44303.txt",
+          "application_url": "",
+          "source_url": "https://github.com/hardenedlinux/offensive_poc/tree/99c6b0b540d5550d757315aa0cb8f8edf0c41e2f/CVE-2017-5123",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44303"
           ]
         }
       ]
@@ -31805,6 +31805,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "43360",
+          "description": "Embedthis Software GoAhead Web Server 2.5 < 3.6.5 - HTTPd 'LD_PRELOAD' Remote Code Execution (RCE)",
+          "date": "2017-12-18",
+          "date_added": "2017-12-18",
+          "date_updated": "2018-01-25",
+          "author": "Daniel Hodson",
+          "type": "remote",
+          "platform": "linux",
+          "port": "80",
+          "verified": true,
+          "tags": [],
+          "aliases": "makemyday.py",
+          "references": [],
+          "file": "exploits/linux/remote/43360.py",
+          "application_url": "",
+          "source_url": "https://github.com/elttam/advisories/blob/c778394dfe454083ebdfb52f660fd3414ee8adb8/CVE-2017-17562/makemyday.py",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43360"
+          ]
+        },
+        {
           "edb_id": "43877",
           "description": "Embedthis Software GoAhead Web Server 2.5 < 3.6.5 - HTTPd 'LD_PRELOAD' Arbitrary Module Load (Metasploit)",
           "date": "2018-01-24",
@@ -31825,27 +31846,6 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/aae77fc1a47149d43747ad9513e6f778553ab82c/modules/exploits/linux/http/goahead_ldpreload.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/43877"
-          ]
-        },
-        {
-          "edb_id": "43360",
-          "description": "Embedthis Software GoAhead Web Server 2.5 < 3.6.5 - HTTPd 'LD_PRELOAD' Remote Code Execution (RCE)",
-          "date": "2017-12-18",
-          "date_added": "2017-12-18",
-          "date_updated": "2018-01-25",
-          "author": "Daniel Hodson",
-          "type": "remote",
-          "platform": "linux",
-          "port": "80",
-          "verified": true,
-          "tags": [],
-          "aliases": "makemyday.py",
-          "references": [],
-          "file": "exploits/linux/remote/43360.py",
-          "application_url": "",
-          "source_url": "https://github.com/elttam/advisories/blob/c778394dfe454083ebdfb52f660fd3414ee8adb8/CVE-2017-17562/makemyday.py",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43360"
           ]
         }
       ]
@@ -34614,6 +34614,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "43406",
+          "description": "ALLMediaServer 0.95 - Buffer Overflow Crash (PoC)",
+          "date": "2017-12-27",
+          "date_added": "2017-12-27",
+          "date_updated": "2017-12-28",
+          "author": "Aloyce J. Makalanga",
+          "type": "dos",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/dos/43406.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/43406"
+          ]
+        },
+        {
           "edb_id": "43523",
           "description": "ALLMediaServer 0.95 - Remote Buffer Overflow",
           "date": "2018-01-11",
@@ -34653,27 +34674,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43407"
-          ]
-        },
-        {
-          "edb_id": "43406",
-          "description": "ALLMediaServer 0.95 - Buffer Overflow Crash (PoC)",
-          "date": "2017-12-27",
-          "date_added": "2017-12-27",
-          "date_updated": "2017-12-28",
-          "author": "Aloyce J. Makalanga",
-          "type": "dos",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/dos/43406.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/43406"
           ]
         }
       ]
@@ -34899,6 +34899,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "42011",
+          "description": "LabF nfsAxe 3.7 FTP Client - Remote SEH Buffer Overflow",
+          "date": "2017-05-15",
+          "date_added": "2017-05-16",
+          "date_updated": "2026-11-23",
+          "author": "Tulpa",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/42011.py",
+          "application_url": "http://www.exploit-db.comnfsaxe.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42011"
+          ]
+        },
+        {
           "edb_id": "43518",
           "description": "LabF nfsAxe 3.7 FTP Client - Stack Buffer Overflow (Metasploit)",
           "date": "2018-01-11",
@@ -34940,27 +34961,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/43236"
-          ]
-        },
-        {
-          "edb_id": "42011",
-          "description": "LabF nfsAxe 3.7 FTP Client - Remote SEH Buffer Overflow",
-          "date": "2017-05-15",
-          "date_added": "2017-05-16",
-          "date_updated": "2026-11-23",
-          "author": "Tulpa",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/42011.py",
-          "application_url": "http://www.exploit-db.comnfsaxe.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42011"
           ]
         }
       ]
@@ -38163,6 +38163,29 @@
           ]
         },
         {
+          "edb_id": "39441",
+          "description": "Oracle GlassFish Server 4.1 - Directory Traversal",
+          "date": "2015-08-27",
+          "date_added": "2016-02-12",
+          "date_updated": "2018-08-14",
+          "author": "Trustwave's SpiderLabs",
+          "type": "webapps",
+          "platform": "multiple",
+          "port": "4848",
+          "verified": true,
+          "tags": [
+            "Traversal"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/multiple/webapps/39441.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/39441"
+          ]
+        },
+        {
           "edb_id": "45196",
           "description": "Oracle GlassFish Server Open Source Edition 4.1 - Path Traversal (Metasploit)",
           "date": "2018-08-14",
@@ -38185,29 +38208,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/45196"
           ]
-        },
-        {
-          "edb_id": "39441",
-          "description": "Oracle GlassFish Server 4.1 - Directory Traversal",
-          "date": "2015-08-27",
-          "date_added": "2016-02-12",
-          "date_updated": "2018-08-14",
-          "author": "Trustwave's SpiderLabs",
-          "type": "webapps",
-          "platform": "multiple",
-          "port": "4848",
-          "verified": true,
-          "tags": [
-            "Traversal"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/multiple/webapps/39441.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/39441"
-          ]
         }
       ]
     },
@@ -38215,6 +38215,29 @@
       "cve_id": "CVE-2017-1000083",
       "exploit_count": 2,
       "exploits": [
+        {
+          "edb_id": "45824",
+          "description": "GNOME Evince 3.24.0 - Command Injection",
+          "date": "2018-11-13",
+          "date_added": "2018-11-13",
+          "date_updated": "2019-02-11",
+          "author": "Matlink",
+          "type": "dos",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Denial of Service (DoS)"
+          ],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/dos/45824.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/45824"
+          ]
+        },
         {
           "edb_id": "46341",
           "description": "GNOME Evince < 3.24.1 - CBT File Command Injection (Metasploit)",
@@ -38238,29 +38261,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/46341"
           ]
-        },
-        {
-          "edb_id": "45824",
-          "description": "GNOME Evince 3.24.0 - Command Injection",
-          "date": "2018-11-13",
-          "date_added": "2018-11-13",
-          "date_updated": "2019-02-11",
-          "author": "Matlink",
-          "type": "dos",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Denial of Service (DoS)"
-          ],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/dos/45824.sh",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/45824"
-          ]
         }
       ]
     },
@@ -38268,27 +38268,6 @@
       "cve_id": "CVE-2017-1000112",
       "exploit_count": 3,
       "exploits": [
-        {
-          "edb_id": "47169",
-          "description": "Linux Kernel < 4.4.0 / < 4.8.0 (Ubuntu 14.04/16.04/Linux Mint 17/18/Zorin) - Local Privilege Escalation (LPE) + KASLR/SMEP Bypass",
-          "date": "2018-12-29",
-          "date_added": "2019-07-26",
-          "date_updated": "2019-07-26",
-          "author": "bcoles",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/47169.c",
-          "application_url": "",
-          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2017-1000112/poc.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47169"
-          ]
-        },
         {
           "edb_id": "45147",
           "description": "Linux Kernel - UDP Fragmentation Offset (UFO) Local Privilege Escalation (LPE) (Metasploit)",
@@ -38311,6 +38290,27 @@
           "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/8785ec21b6f2090f49086e15ac4248efe556bf1d/modules/exploits/linux/local/ufo_privilege_escalation.rb",
           "urls": [
             "https://www.exploit-db.com/exploits/45147"
+          ]
+        },
+        {
+          "edb_id": "47169",
+          "description": "Linux Kernel < 4.4.0 / < 4.8.0 (Ubuntu 14.04/16.04/Linux Mint 17/18/Zorin) - Local Privilege Escalation (LPE) + KASLR/SMEP Bypass",
+          "date": "2018-12-29",
+          "date_added": "2019-07-26",
+          "date_updated": "2019-07-26",
+          "author": "bcoles",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/47169.c",
+          "application_url": "",
+          "source_url": "https://github.com/bcoles/kernel-exploits/blob/4a20cca563620340e7abc2bd1e7dca15d5d82e67/CVE-2017-1000112/poc.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47169"
           ]
         },
         {
@@ -38509,6 +38509,27 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "42274",
+          "description": "Linux Kernel (Debian 7/8/9/10 / Fedora 23/24/25 / CentOS 5.3/5.11/6.0/6.8/7.2.1511) - 'ldso_hwcap Stack Clash' Local Privilege Escalation (LPE)",
+          "date": "2017-06-28",
+          "date_added": "2017-06-28",
+          "date_updated": "2017-07-19",
+          "author": "Qualys Corporation",
+          "type": "local",
+          "platform": "linux_x86",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "Stack Clash",
+          "references": [],
+          "file": "exploits/linux_x86/local/42274.c",
+          "application_url": "",
+          "source_url": "https://www.qualys.com/2017/06/19/stack-clash/linux_ldso_hwcap.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42274"
+          ]
+        },
+        {
           "edb_id": "42276",
           "description": "Linux Kernel (Debian 9/10 / Ubuntu 14.04.5/16.04.2/17.04 / Fedora 23/24/25) - 'ldso_dynamic Stack Clash' Local Privilege Escalation (LPE)",
           "date": "2017-06-28",
@@ -38548,27 +38569,6 @@
           "source_url": "https://www.qualys.com/2017/06/19/stack-clash/linux_ldso_hwcap_64.c",
           "urls": [
             "https://www.exploit-db.com/exploits/42275"
-          ]
-        },
-        {
-          "edb_id": "42274",
-          "description": "Linux Kernel (Debian 7/8/9/10 / Fedora 23/24/25 / CentOS 5.3/5.11/6.0/6.8/7.2.1511) - 'ldso_hwcap Stack Clash' Local Privilege Escalation (LPE)",
-          "date": "2017-06-28",
-          "date_added": "2017-06-28",
-          "date_updated": "2017-07-19",
-          "author": "Qualys Corporation",
-          "type": "local",
-          "platform": "linux_x86",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "Stack Clash",
-          "references": [],
-          "file": "exploits/linux_x86/local/42274.c",
-          "application_url": "",
-          "source_url": "https://www.qualys.com/2017/06/19/stack-clash/linux_ldso_hwcap.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42274"
           ]
         }
       ]
@@ -38809,27 +38809,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "44305",
-          "description": "Linux Kernel - 'The Huge Dirty Cow' Overwriting the Huge Zero Page (2)",
-          "date": "2017-12-11",
-          "date_added": "2018-03-19",
-          "date_updated": "2018-03-19",
-          "author": "anonymous",
-          "type": "dos",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/dos/44305.c",
-          "application_url": "",
-          "source_url": "https://github.com/hardenedlinux/offensive_poc/blob/99c6b0b540d5550d757315aa0cb8f8edf0c41e2f/CVE-2017-1000405/huge_dirty_cow.c",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44305"
-          ]
-        },
-        {
           "edb_id": "43199",
           "description": "Linux Kernel - 'The Huge Dirty Cow' Overwriting the Huge Zero Page (1)",
           "date": "2017-11-30",
@@ -38848,6 +38827,27 @@
           "source_url": "https://github.com/bindecy/HugeDirtyCowPOC/blob/ee7476d9a2049d7ac2e0d05b5d1e68930305c8ae/main.c",
           "urls": [
             "https://www.exploit-db.com/exploits/43199"
+          ]
+        },
+        {
+          "edb_id": "44305",
+          "description": "Linux Kernel - 'The Huge Dirty Cow' Overwriting the Huge Zero Page (2)",
+          "date": "2017-12-11",
+          "date_added": "2018-03-19",
+          "date_updated": "2018-03-19",
+          "author": "anonymous",
+          "type": "dos",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/dos/44305.c",
+          "application_url": "",
+          "source_url": "https://github.com/hardenedlinux/offensive_poc/blob/99c6b0b540d5550d757315aa0cb8f8edf0c41e2f/CVE-2017-1000405/huge_dirty_cow.c",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44305"
           ]
         }
       ]

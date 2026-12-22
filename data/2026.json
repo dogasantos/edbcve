@@ -2194,27 +2194,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52591",
-          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
-          "date": "2026-05-29",
-          "date_added": "2026-05-29",
-          "date_updated": "2026-05-29",
-          "author": "nu11secur1ty",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/52591.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52591"
-          ]
-        },
-        {
           "edb_id": "52585",
           "description": "Linux Kernel - Local Privilege Escalation (LPE) (1)",
           "date": "2026-05-27",
@@ -2233,6 +2212,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52585"
+          ]
+        },
+        {
+          "edb_id": "52591",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52591.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52591"
           ]
         }
       ]
@@ -2242,27 +2242,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52591",
-          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
-          "date": "2026-05-29",
-          "date_added": "2026-05-29",
-          "date_updated": "2026-05-29",
-          "author": "nu11secur1ty",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/linux/local/52591.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52591"
-          ]
-        },
-        {
           "edb_id": "52585",
           "description": "Linux Kernel - Local Privilege Escalation (LPE) (1)",
           "date": "2026-05-27",
@@ -2281,6 +2260,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52585"
+          ]
+        },
+        {
+          "edb_id": "52591",
+          "description": "Linux Kernel - Local Privilege Escalation (LPE) (2)",
+          "date": "2026-05-29",
+          "date_added": "2026-05-29",
+          "date_updated": "2026-05-29",
+          "author": "nu11secur1ty",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/linux/local/52591.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52591"
           ]
         }
       ]
