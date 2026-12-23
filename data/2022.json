@@ -4461,7 +4461,7 @@
       "exploits": [
         {
           "edb_id": "51001",
-          "description": "Prestashop blockwishlist module 2.1.0 - SQL Injection (SQLi)",
+          "description": "PrestaShop blockwishlist module 2.1.0 - SQL Injection (SQLi)",
           "date": "2022-08-09",
           "date_added": "2022-08-09",
           "date_updated": "2026-12-15",
@@ -4687,7 +4687,7 @@
       "exploits": [
         {
           "edb_id": "50978",
-          "description": "CodoForum 5.1 - 'forum_logo' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+          "description": "Codoforum 5.1 - 'forum_logo' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2022-07-21",
           "date_added": "2022-07-21",
           "date_updated": "2022-07-21",

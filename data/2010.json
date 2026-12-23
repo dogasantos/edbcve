@@ -221,7 +221,7 @@
       "exploits": [
         {
           "edb_id": "12425",
-          "description": "Apple Webkit (Apple Safari 4.0.5) - Blink Tag Stack Exhaustion Denial of Service (DoS)",
+          "description": "Apple WebKit (Apple Safari 4.0.5) - Blink Tag Stack Exhaustion Denial of Service (DoS)",
           "date": "2010-04-27",
           "date_added": "2010-04-26",
           "date_updated": "2026-12-15",
@@ -3279,7 +3279,7 @@
       "exploits": [
         {
           "edb_id": "11278",
-          "description": "Novaboard 1.1.2 - SQL Injection (SQLi)",
+          "description": "NovaBoard 1.1.2 - SQL Injection (SQLi)",
           "date": "2010-01-28",
           "date_added": "2010-01-27",
           "date_updated": "",
@@ -11784,7 +11784,7 @@
       "exploits": [
         {
           "edb_id": "33487",
-          "description": "PHPepperShop 2.5 - 'USER_ARTIKEL_HANDLING_AUFRUF.php' Cross-Site Scripting (XSS)",
+          "description": "PhPepperShop 2.5 - 'USER_ARTIKEL_HANDLING_AUFRUF.php' Cross-Site Scripting (XSS)",
           "date": "2010-01-12",
           "date_added": "2010-01-12",
           "date_updated": "2014-05-23",
@@ -12236,7 +12236,7 @@
       "exploits": [
         {
           "edb_id": "12252",
-          "description": "IBM Bladecenter Management Module < BPET50G - Denial of Service (DoS)",
+          "description": "IBM BladeCenter Management Module < BPET50G - Denial of Service (DoS)",
           "date": "2010-04-15",
           "date_added": "2010-04-14",
           "date_updated": "",
@@ -15836,7 +15836,7 @@
       "exploits": [
         {
           "edb_id": "18446",
-          "description": "Webkit Normalize Bug - Android 2.2",
+          "description": "WebKit Normalize Bug - Android 2.2",
           "date": "2012-02-01",
           "date_added": "2012-02-01",
           "date_updated": "2026-12-15",
@@ -16006,7 +16006,7 @@
       "exploits": [
         {
           "edb_id": "14967",
-          "description": "Apple Webkit (Apple Safari < 4.1.2/5.0.2 / Google Chrome < 5.0.375.125) - Memory Corruption Crash (PoC)",
+          "description": "Apple WebKit (Apple Safari < 4.1.2/5.0.2 / Google Chrome < 5.0.375.125) - Memory Corruption Crash (PoC)",
           "date": "2010-09-10",
           "date_added": "2010-09-10",
           "date_updated": "2026-12-15",
@@ -20840,7 +20840,7 @@
       "exploits": [
         {
           "edb_id": "18446",
-          "description": "Webkit Normalize Bug - Android 2.2",
+          "description": "WebKit Normalize Bug - Android 2.2",
           "date": "2012-02-01",
           "date_added": "2012-02-01",
           "date_updated": "2026-12-15",
@@ -23951,7 +23951,7 @@
       "exploits": [
         {
           "edb_id": "14237",
-          "description": "IBM Bladecenter Management BPET48L - Multiple Web Application Vulnerabilities",
+          "description": "IBM BladeCenter Management BPET48L - Multiple Web Application Vulnerabilities",
           "date": "2010-07-06",
           "date_added": "2010-07-06",
           "date_updated": "2010-07-06",
@@ -23987,7 +23987,7 @@
       "exploits": [
         {
           "edb_id": "14237",
-          "description": "IBM Bladecenter Management BPET48L - Multiple Web Application Vulnerabilities",
+          "description": "IBM BladeCenter Management BPET48L - Multiple Web Application Vulnerabilities",
           "date": "2010-07-06",
           "date_added": "2010-07-06",
           "date_updated": "2010-07-06",
@@ -24023,7 +24023,7 @@
       "exploits": [
         {
           "edb_id": "14237",
-          "description": "IBM Bladecenter Management BPET48L - Multiple Web Application Vulnerabilities",
+          "description": "IBM BladeCenter Management BPET48L - Multiple Web Application Vulnerabilities",
           "date": "2010-07-06",
           "date_added": "2010-07-06",
           "date_updated": "2010-07-06",
@@ -26850,7 +26850,7 @@
         },
         {
           "edb_id": "14519",
-          "description": "Barcodewiz Barcode ActiveX Control 3.29 - Remote HeapSpray (Internet Explorer 6/7)",
+          "description": "BarCodeWiz Barcode ActiveX Control 3.29 - Remote HeapSpray (Internet Explorer 6/7)",
           "date": "2010-07-31",
           "date_added": "2010-07-31",
           "date_updated": "2016-10-27",
@@ -26873,7 +26873,7 @@
         },
         {
           "edb_id": "14505",
-          "description": "Barcodewiz Barcode ActiveX Control 3.29 - Remote SEH Buffer Overflow",
+          "description": "BarCodeWiz Barcode ActiveX Control 3.29 - Remote SEH Buffer Overflow",
           "date": "2010-07-30",
           "date_added": "2010-07-30",
           "date_updated": "2010-07-30",
@@ -29657,7 +29657,7 @@
       "exploits": [
         {
           "edb_id": "15014",
-          "description": "PixelPost 1.7.3 - Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+          "description": "Pixelpost 1.7.3 - Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
           "date": "2010-09-15",
           "date_added": "2010-09-15",
           "date_updated": "2026-12-11",
@@ -39937,7 +39937,7 @@
       "exploits": [
         {
           "edb_id": "34785",
-          "description": "PHPMyFAQ 2.6.x - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "phpMyFAQ 2.6.x - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2010-09-28",
           "date_added": "2010-09-28",
           "date_updated": "2016-09-27",
@@ -41348,7 +41348,7 @@
       "exploits": [
         {
           "edb_id": "14897",
-          "description": "ChillyCMS 1.1.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
+          "description": "chillyCMS 1.1.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
           "date": "2010-09-05",
           "date_added": "2010-09-05",
           "date_updated": "2010-09-05",
@@ -41378,7 +41378,7 @@
       "exploits": [
         {
           "edb_id": "14897",
-          "description": "ChillyCMS 1.1.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
+          "description": "chillyCMS 1.1.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
           "date": "2010-09-05",
           "date_added": "2010-09-05",
           "date_updated": "2010-09-05",
@@ -42330,7 +42330,7 @@
       "exploits": [
         {
           "edb_id": "15091",
-          "description": "GeekLog 1.3.8 (filemgmt) - SQL Injection (SQLi)",
+          "description": "Geeklog 1.3.8 (filemgmt) - SQL Injection (SQLi)",
           "date": "2010-09-23",
           "date_added": "2010-09-23",
           "date_updated": "2015-07-12",
@@ -45214,7 +45214,7 @@
       "exploits": [
         {
           "edb_id": "34040",
-          "description": "RazorCMS 1.0 - '/admin/index.php' HTML Injection",
+          "description": "razorCMS 1.0 - '/admin/index.php' HTML Injection",
           "date": "2010-05-24",
           "date_added": "2010-05-24",
           "date_updated": "2014-07-12",

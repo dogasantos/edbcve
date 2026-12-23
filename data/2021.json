@@ -89,7 +89,7 @@
       "exploits": [
         {
           "edb_id": "49410",
-          "description": "Prestashop 1.7.7.0 - 'id_product' Time Based Blind SQL Injection (SQLi)",
+          "description": "PrestaShop 1.7.7.0 - 'id_product' Time Based Blind SQL Injection (SQLi)",
           "date": "2021-01-11",
           "date_added": "2021-01-11",
           "date_updated": "2026-12-11",
@@ -3394,7 +3394,7 @@
       "exploits": [
         {
           "edb_id": "49556",
-          "description": "Openlitespeed WebServer 1.7.8 - Authenticated Command Injection",
+          "description": "OpenLiteSpeed WebServer 1.7.8 - Authenticated Command Injection",
           "date": "2021-02-11",
           "date_added": "2021-02-11",
           "date_updated": "2026-11-23",
@@ -3889,7 +3889,7 @@
       "exploits": [
         {
           "edb_id": "49942",
-          "description": "FUDForum 3.1.0 - 'srch' Reflected Cross-Site Scripting (XSS)",
+          "description": "FUDforum 3.1.0 - 'srch' Reflected Cross-Site Scripting (XSS)",
           "date": "2021-06-03",
           "date_added": "2021-06-03",
           "date_updated": "2021-06-03",
@@ -3916,7 +3916,7 @@
       "exploits": [
         {
           "edb_id": "49943",
-          "description": "FUDForum 3.1.0 - 'author' Reflected Cross-Site Scripting (XSS)",
+          "description": "FUDforum 3.1.0 - 'author' Reflected Cross-Site Scripting (XSS)",
           "date": "2021-06-03",
           "date_added": "2021-06-03",
           "date_updated": "2021-06-03",
@@ -8003,7 +8003,7 @@
       "exploits": [
         {
           "edb_id": "50249",
-          "description": "OS4ED OpenSIS Community 8.0 - 'cp_id_miss_attn' Authenticated SQL Injection (SQLi)",
+          "description": "OS4Ed OpenSIS Community 8.0 - 'cp_id_miss_attn' Authenticated SQL Injection (SQLi)",
           "date": "2021-09-02",
           "date_added": "2021-09-02",
           "date_updated": "2026-11-23",
@@ -8030,7 +8030,7 @@
       "exploits": [
         {
           "edb_id": "50352",
-          "description": "OS4ED OpenSIS 8.0 - 'cp_id_miss_attn' Authenticated Reflected Cross-Site Scripting (XSS)",
+          "description": "OS4Ed OpenSIS 8.0 - 'cp_id_miss_attn' Authenticated Reflected Cross-Site Scripting (XSS)",
           "date": "2021-09-29",
           "date_added": "2021-09-29",
           "date_updated": "2026-11-23",
@@ -8246,7 +8246,7 @@
       "exploits": [
         {
           "edb_id": "52447",
-          "description": "OS4ED openSIS Community Edition 8.0 - 'u' SQL Injection (SQLi)",
+          "description": "OS4Ed openSIS Community Edition 8.0 - 'u' SQL Injection (SQLi)",
           "date": "2025-12-03",
           "date_added": "2025-12-03",
           "date_updated": "2025-12-03",
@@ -8273,7 +8273,7 @@
       "exploits": [
         {
           "edb_id": "50259",
-          "description": "OS4ED OpenSIS 8.0 'modname' - Directory Traversal",
+          "description": "OS4Ed OpenSIS 8.0 'modname' - Directory Traversal",
           "date": "2021-09-03",
           "date_added": "2021-09-03",
           "date_updated": "2021-10-22",
@@ -14121,7 +14121,7 @@
       "exploits": [
         {
           "edb_id": "50363",
-          "description": "PHPWCMS 1.9.30 - Authenticated Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
+          "description": "phpwcms 1.9.30 - Authenticated Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
           "date": "2021-10-01",
           "date_added": "2021-10-01",
           "date_updated": "2026-11-23",
@@ -16032,7 +16032,7 @@
       "exploits": [
         {
           "edb_id": "49727",
-          "description": "Openlitespeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
+          "description": "OpenLiteSpeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
           "date": "2021-03-30",
           "date_added": "2021-03-30",
           "date_updated": "2026-11-23",
@@ -17322,7 +17322,7 @@
       "exploits": [
         {
           "edb_id": "46645",
-          "description": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
+          "description": "PhreeSoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
           "date": "2019-04-03",
           "date_added": "2019-04-03",
           "date_updated": "2026-11-23",
@@ -17343,7 +17343,7 @@
         },
         {
           "edb_id": "49524",
-          "description": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
+          "description": "PhreeSoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
           "date": "2021-02-05",
           "date_added": "2021-02-05",
           "date_updated": "2026-11-23",
@@ -17505,7 +17505,7 @@
       "exploits": [
         {
           "edb_id": "50555",
-          "description": "opencart 3.0.3.8 - Session Injection",
+          "description": "OpenCart 3.0.3.8 - Session Injection",
           "date": "2021-11-29",
           "date_added": "2021-11-29",
           "date_updated": "2026-11-23",
@@ -17613,7 +17613,7 @@
       "exploits": [
         {
           "edb_id": "50493",
-          "description": "Opencart 3 Extension TMD Vendor System - Blind SQL Injection (SQLi)",
+          "description": "OpenCart 3 Extension TMD Vendor System - Blind SQL Injection (SQLi)",
           "date": "2021-11-04",
           "date_added": "2021-11-04",
           "date_updated": "2026-11-23",
@@ -18984,7 +18984,7 @@
       "exploits": [
         {
           "edb_id": "50523",
-          "description": "Fuel CMS 1.4.13 - 'col' Authenticated Blind SQL Injection (SQLi)",
+          "description": "FUEL CMS 1.4.13 - 'col' Authenticated Blind SQL Injection (SQLi)",
           "date": "2021-11-15",
           "date_added": "2021-11-15",
           "date_updated": "2026-11-23",

@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "32741",
-          "description": "Apache JackRabbit 1.4/1.5 Content Repository (JCR) - 'search.jsp?q' Cross-Site Scripting (XSS)",
+          "description": "Apache Jackrabbit 1.4/1.5 Content Repository (JCR) - 'search.jsp?q' Cross-Site Scripting (XSS)",
           "date": "2009-01-20",
           "date_added": "2009-01-20",
           "date_updated": "2014-04-08",
@@ -31,7 +31,7 @@
         },
         {
           "edb_id": "32742",
-          "description": "Apache JackRabbit 1.4/1.5 Content Repository (JCR) - 'swr.jsp?q' Cross-Site Scripting (XSS)",
+          "description": "Apache Jackrabbit 1.4/1.5 Content Repository (JCR) - 'swr.jsp?q' Cross-Site Scripting (XSS)",
           "date": "2009-01-20",
           "date_added": "2009-01-20",
           "date_updated": "2014-04-08",
@@ -15007,7 +15007,7 @@
       "exploits": [
         {
           "edb_id": "32895",
-          "description": "IBM Bladecenter Advanced Management Module 1.42 - '/private/file_Management.ssi?PATH' Cross-Site Scripting (XSS)",
+          "description": "IBM BladeCenter Advanced Management Module 1.42 - '/private/file_Management.ssi?PATH' Cross-Site Scripting (XSS)",
           "date": "2009-04-09",
           "date_added": "2009-04-09",
           "date_updated": "2014-04-16",
@@ -15030,7 +15030,7 @@
         },
         {
           "edb_id": "32894",
-          "description": "IBM Bladecenter Advanced Management Module 1.42 - Login 'Username' Cross-Site Scripting (XSS)",
+          "description": "IBM BladeCenter Advanced Management Module 1.42 - Login 'Username' Cross-Site Scripting (XSS)",
           "date": "2009-04-09",
           "date_added": "2009-04-09",
           "date_updated": "2014-04-16",
@@ -15059,7 +15059,7 @@
       "exploits": [
         {
           "edb_id": "32896",
-          "description": "IBM Bladecenter Advanced Management Module 1.42 - Cross-Site Request Forgery (CSRF)",
+          "description": "IBM BladeCenter Advanced Management Module 1.42 - Cross-Site Request Forgery (CSRF)",
           "date": "2009-04-09",
           "date_added": "2009-04-09",
           "date_updated": "2014-04-16",
@@ -16183,7 +16183,7 @@
       "exploits": [
         {
           "edb_id": "8455",
-          "description": "CPCommerce 1.2.8 - 'id_document' Blind SQL Injection (SQLi)",
+          "description": "cpCommerce 1.2.8 - 'id_document' Blind SQL Injection (SQLi)",
           "date": "2009-04-16",
           "date_added": "2009-04-15",
           "date_updated": "2016-11-21",
@@ -17778,7 +17778,7 @@
       "exploits": [
         {
           "edb_id": "32924",
-          "description": "RazorCMS 0.3RC2 - Multiple Vulnerabilities",
+          "description": "razorCMS 0.3RC2 - Multiple Vulnerabilities",
           "date": "2009-04-16",
           "date_added": "2009-04-16",
           "date_updated": "2014-04-18",
@@ -20422,7 +20422,7 @@
       "exploits": [
         {
           "edb_id": "8539",
-          "description": "Opencart 1.1.8 - 'route' Local File Inclusion (LFI)",
+          "description": "OpenCart 1.1.8 - 'route' Local File Inclusion (LFI)",
           "date": "2009-04-27",
           "date_added": "2009-04-26",
           "date_updated": "2016-11-22",
@@ -22274,7 +22274,7 @@
       "exploits": [
         {
           "edb_id": "20392",
-          "description": "Netmechanica NetDecision 4.2 - TFTP Server Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
+          "description": "NetMechanica NetDecision 4.2 - TFTP Server Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2012-08-10",
           "date_added": "2012-08-10",
           "date_updated": "2012-08-10",
@@ -25260,7 +25260,7 @@
       "exploits": [
         {
           "edb_id": "8790",
-          "description": "CPCommerce 1.2.x - 'GLOBALS[prefix]' Arbitrary File Inclusion",
+          "description": "cpCommerce 1.2.x - 'GLOBALS[prefix]' Arbitrary File Inclusion",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "2016-11-21",
@@ -26427,7 +26427,7 @@
       "exploits": [
         {
           "edb_id": "8890",
-          "description": "FipsCMS Light 2.1 - 'db.mdb' Remote Database Disclosure",
+          "description": "fipsCMS Light 2.1 - 'db.mdb' Remote Database Disclosure",
           "date": "2009-06-08",
           "date_added": "2009-06-07",
           "date_updated": "",
@@ -26779,7 +26779,7 @@
       "exploits": [
         {
           "edb_id": "8928",
-          "description": "PHPWebThings 1.5.2 - 'help.php?module' Local File Inclusion (LFI)",
+          "description": "phpWebThings 1.5.2 - 'help.php?module' Local File Inclusion (LFI)",
           "date": "2009-06-11",
           "date_added": "2009-06-10",
           "date_updated": "",
@@ -58738,7 +58738,7 @@
       "exploits": [
         {
           "edb_id": "10688",
-          "description": "Flatpress - Cross-Site Scripting (XSS)",
+          "description": "FlatPress - Cross-Site Scripting (XSS)",
           "date": "2009-12-26",
           "date_added": "2009-12-25",
           "date_updated": "",

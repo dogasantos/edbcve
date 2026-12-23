@@ -18898,7 +18898,7 @@
       "exploits": [
         {
           "edb_id": "47331",
-          "description": "Opencart 3.x - Cross-Site Scripting (XSS)",
+          "description": "OpenCart 3.x - Cross-Site Scripting (XSS)",
           "date": "2019-09-02",
           "date_added": "2019-09-02",
           "date_updated": "2019-09-02",
@@ -22237,7 +22237,7 @@
       "exploits": [
         {
           "edb_id": "47650",
-          "description": "FUDForum 3.0.9 - Remote Code Execution (RCE)",
+          "description": "FUDforum 3.0.9 - Remote Code Execution (RCE)",
           "date": "2019-11-13",
           "date_added": "2019-11-13",
           "date_updated": "2019-11-13",
@@ -30526,7 +30526,7 @@
       "exploits": [
         {
           "edb_id": "47394",
-          "description": "Verypdf docPrint Pro 8.0 - 'User/Master Password' SEH Buffer Overflow",
+          "description": "VeryPDF docPrint Pro 8.0 - 'User/Master Password' SEH Buffer Overflow",
           "date": "2019-09-16",
           "date_added": "2019-09-16",
           "date_updated": "2026-11-23",
@@ -32773,7 +32773,7 @@
       "exploits": [
         {
           "edb_id": "46911",
-          "description": "Lizardsystems Terminal Services Manager 3.2.1 - Buffer Overflow Crash (PoC)",
+          "description": "LizardSystems Terminal Services Manager 3.2.1 - Buffer Overflow Crash (PoC)",
           "date": "2019-05-23",
           "date_added": "2019-05-23",
           "date_updated": "2026-11-23",
@@ -32881,7 +32881,7 @@
       "exploits": [
         {
           "edb_id": "46872",
-          "description": "Verypdf PCL Converter 2.7 - 'User Password'/'Master Password' Buffer Overflow Crash (PoC)",
+          "description": "VeryPDF PCL Converter 2.7 - 'User Password'/'Master Password' Buffer Overflow Crash (PoC)",
           "date": "2019-05-20",
           "date_added": "2019-05-20",
           "date_updated": "2026-11-23",
@@ -32908,7 +32908,7 @@
       "exploits": [
         {
           "edb_id": "46871",
-          "description": "Verypdf Encrypt PDF 2.3 - 'User Password'/'Master Password' Buffer Overflow Crash (PoC)",
+          "description": "VeryPDF Encrypt PDF 2.3 - 'User Password'/'Master Password' Buffer Overflow Crash (PoC)",
           "date": "2019-05-20",
           "date_added": "2019-05-20",
           "date_updated": "2026-11-23",
@@ -35274,7 +35274,7 @@
       "exploits": [
         {
           "edb_id": "46644",
-          "description": "Phreesoft PhreeBooks ERP 5.2.3 - Arbitrary File Upload",
+          "description": "PhreeSoft PhreeBooks ERP 5.2.3 - Arbitrary File Upload",
           "date": "2019-04-03",
           "date_added": "2019-04-03",
           "date_updated": "2026-11-23",
@@ -35767,7 +35767,7 @@
       "exploits": [
         {
           "edb_id": "46645",
-          "description": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
+          "description": "PhreeSoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
           "date": "2019-04-03",
           "date_added": "2019-04-03",
           "date_updated": "2026-11-23",
@@ -39008,7 +39008,7 @@
       "exploits": [
         {
           "edb_id": "43208",
-          "description": "SocuSoft Photo 2 Video Converter 8.0.0 - 'TempFolder' Local Buffer Overflow Crash (PoC)",
+          "description": "Socusoft Photo 2 Video Converter 8.0.0 - 'TempFolder' Local Buffer Overflow Crash (PoC)",
           "date": "2017-12-01",
           "date_added": "2017-12-01",
           "date_updated": "2026-11-23",

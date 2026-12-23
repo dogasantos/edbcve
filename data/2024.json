@@ -4984,7 +4984,7 @@
       "exploits": [
         {
           "edb_id": "52080",
-          "description": "OS4ED openSIS 9.1 - 'X-Forwarded-For' Authenticated SQL Injection (SQLi)",
+          "description": "OS4Ed openSIS 9.1 - 'X-Forwarded-For' Authenticated SQL Injection (SQLi)",
           "date": "2024-10-01",
           "date_added": "2024-10-01",
           "date_updated": "2025-04-03",

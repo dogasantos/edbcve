@@ -4386,7 +4386,7 @@
       "exploits": [
         {
           "edb_id": "35125",
-          "description": "OpenFiler - 'device' Cross-Site Scripting (XSS)",
+          "description": "Openfiler - 'device' Cross-Site Scripting (XSS)",
           "date": "2010-12-21",
           "date_added": "2010-12-21",
           "date_updated": "2026-12-11",
@@ -4471,7 +4471,7 @@
       "exploits": [
         {
           "edb_id": "16160",
-          "description": "PixelPost 1.7.3 - Multiple POST SQL Injections",
+          "description": "Pixelpost 1.7.3 - Multiple POST SQL Injections",
           "date": "2011-02-12",
           "date_added": "2011-02-12",
           "date_updated": "2026-12-15",
@@ -5031,7 +5031,7 @@
       "exploits": [
         {
           "edb_id": "17993",
-          "description": "Apple Safari Webkit - libxslt Arbitrary File Creation (Metasploit)",
+          "description": "Apple Safari WebKit - libxslt Arbitrary File Creation (Metasploit)",
           "date": "2011-10-18",
           "date_added": "2011-10-18",
           "date_updated": "2026-12-15",
@@ -6767,7 +6767,7 @@
       "exploits": [
         {
           "edb_id": "17993",
-          "description": "Apple Safari Webkit - libxslt Arbitrary File Creation (Metasploit)",
+          "description": "Apple Safari WebKit - libxslt Arbitrary File Creation (Metasploit)",
           "date": "2011-10-18",
           "date_added": "2011-10-18",
           "date_updated": "2026-12-15",
@@ -7778,7 +7778,7 @@
       "exploits": [
         {
           "edb_id": "37440",
-          "description": "Watchguard XCS 10.0 - Multiple Vulnerabilities",
+          "description": "WatchGuard XCS 10.0 - Multiple Vulnerabilities",
           "date": "2015-06-30",
           "date_added": "2015-06-30",
           "date_updated": "2015-06-30",
@@ -14421,7 +14421,7 @@
       "exploits": [
         {
           "edb_id": "36345",
-          "description": "Prestashop 1.4.4.1 - 'displayImage.php' HTTP Response Splitting",
+          "description": "PrestaShop 1.4.4.1 - 'displayImage.php' HTTP Response Splitting",
           "date": "2011-11-23",
           "date_added": "2011-11-23",
           "date_updated": "2015-03-12",
@@ -14801,7 +14801,7 @@
       "exploits": [
         {
           "edb_id": "18308",
-          "description": "Typo3 4.5 < 4.7 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / Remote File Inclusion (RFI)",
+          "description": "TYPO3 4.5 < 4.7 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / Remote File Inclusion (RFI)",
           "date": "2012-01-04",
           "date_added": "2012-01-04",
           "date_updated": "2012-01-04",
@@ -16306,7 +16306,7 @@
         },
         {
           "edb_id": "18084",
-          "description": "PHPMyFAQ 2.7.0 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
+          "description": "phpMyFAQ 2.7.0 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
           "date": "2011-11-05",
           "date_added": "2011-11-05",
           "date_updated": "2011-11-05",

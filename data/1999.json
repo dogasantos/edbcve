@@ -2280,7 +2280,7 @@
       "exploits": [
         {
           "edb_id": "20561",
-          "description": "Dan Bernstein QMail 1.0 3 - RCPT Denial of Service (DoS) (1)",
+          "description": "Dan Bernstein qmail 1.0 3 - RCPT Denial of Service (DoS) (1)",
           "date": "1997-06-12",
           "date_added": "1997-06-12",
           "date_updated": "2012-08-16",
@@ -2303,7 +2303,7 @@
         },
         {
           "edb_id": "20562",
-          "description": "Dan Bernstein QMail 1.0 3 - RCPT Denial of Service (DoS) (2)",
+          "description": "Dan Bernstein qmail 1.0 3 - RCPT Denial of Service (DoS) (2)",
           "date": "1997-06-12",
           "date_added": "1997-06-12",
           "date_updated": "2012-08-16",

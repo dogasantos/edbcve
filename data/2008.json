@@ -1282,7 +1282,7 @@
       "exploits": [
         {
           "edb_id": "4849",
-          "description": "LoudBlog 0.6.1 - 'parsedpage' Code Injection",
+          "description": "Loudblog 0.6.1 - 'parsedpage' Code Injection",
           "date": "2008-01-06",
           "date_added": "2008-01-05",
           "date_updated": "2016-11-08",
@@ -1753,7 +1753,7 @@
       "exploits": [
         {
           "edb_id": "4860",
-          "description": "EggBlog <= 3.1.0 - 'eggblogpassword' Cookie SQL Injection (SQLi)",
+          "description": "eggBlog <= 3.1.0 - 'eggblogpassword' Cookie SQL Injection (SQLi)",
           "date": "2008-01-07",
           "date_added": "2008-01-06",
           "date_updated": "2017-01-11",
@@ -4638,7 +4638,7 @@
       "exploits": [
         {
           "edb_id": "4924",
-          "description": "PixelPost 1.7 - 'parent_id' Blind SQL Injection (SQLi)",
+          "description": "Pixelpost 1.7 - 'parent_id' Blind SQL Injection (SQLi)",
           "date": "2008-01-16",
           "date_added": "2008-01-15",
           "date_updated": "",
@@ -5701,7 +5701,7 @@
       "exploits": [
         {
           "edb_id": "4952",
-          "description": "BoastMachine <= 3.1 - 'mail.php' id SQL Injection (SQLi)",
+          "description": "boastMachine <= 3.1 - 'mail.php' id SQL Injection (SQLi)",
           "date": "2008-01-21",
           "date_added": "2008-01-20",
           "date_updated": "",
@@ -17762,7 +17762,7 @@
       "exploits": [
         {
           "edb_id": "31396",
-          "description": "Lighttpd 1.4.x - mod_userdir Information Disclosure",
+          "description": "lighttpd 1.4.x - mod_userdir Information Disclosure",
           "date": "2008-03-12",
           "date_added": "2008-03-12",
           "date_updated": "2014-02-04",
@@ -21159,7 +21159,7 @@
       "exploits": [
         {
           "edb_id": "31462",
-          "description": "Xine-Lib 1.1.11 - Multiple Heap Remote Buffer Overflows",
+          "description": "xine-lib 1.1.11 - Multiple Heap Remote Buffer Overflows",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2016-11-24",
@@ -24951,7 +24951,7 @@
       "exploits": [
         {
           "edb_id": "31538",
-          "description": "BlackBoard Academic Suite 6/7 - '/bin/common/announcement.pl?data__announcements___pk1_pk2__subject' Cross-Site Scripting (XSS)",
+          "description": "Blackboard Academic Suite 6/7 - '/bin/common/announcement.pl?data__announcements___pk1_pk2__subject' Cross-Site Scripting (XSS)",
           "date": "2008-03-26",
           "date_added": "2008-03-26",
           "date_updated": "2014-02-10",
@@ -24974,7 +24974,7 @@
         },
         {
           "edb_id": "31537",
-          "description": "BlackBoard Academic Suite 6/7 - '/webapps/BlackBoard/execute/viewCatalog?searchText' Cross-Site Scripting (XSS)",
+          "description": "Blackboard Academic Suite 6/7 - '/webapps/BlackBoard/execute/viewCatalog?searchText' Cross-Site Scripting (XSS)",
           "date": "2008-03-26",
           "date_added": "2008-03-26",
           "date_updated": "2014-02-10",
@@ -26038,7 +26038,7 @@
       "exploits": [
         {
           "edb_id": "5458",
-          "description": "Xine-Lib 1.1.12 - NSF demuxer Stack Buffer Overflow Crash (PoC)",
+          "description": "xine-lib 1.1.12 - NSF demuxer Stack Buffer Overflow Crash (PoC)",
           "date": "2008-04-16",
           "date_added": "2008-04-15",
           "date_updated": "2016-11-24",
@@ -26463,7 +26463,7 @@
       "exploits": [
         {
           "edb_id": "5437",
-          "description": "CPCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
+          "description": "cpCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
           "date": "2008-04-13",
           "date_added": "2008-04-12",
           "date_updated": "2016-11-21",
@@ -26495,7 +26495,7 @@
       "exploits": [
         {
           "edb_id": "5437",
-          "description": "CPCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
+          "description": "cpCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
           "date": "2008-04-13",
           "date_added": "2008-04-12",
           "date_updated": "2016-11-21",
@@ -26527,7 +26527,7 @@
       "exploits": [
         {
           "edb_id": "5437",
-          "description": "CPCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
+          "description": "cpCommerce 1.1.0 - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
           "date": "2008-04-13",
           "date_added": "2008-04-12",
           "date_updated": "2016-11-21",
@@ -30016,7 +30016,7 @@
       "exploits": [
         {
           "edb_id": "5553",
-          "description": "FipsCMS 2.1 - 'print.asp' SQL Injection (SQLi)",
+          "description": "fipsCMS 2.1 - 'print.asp' SQL Injection (SQLi)",
           "date": "2008-05-07",
           "date_added": "2008-05-06",
           "date_updated": "2016-11-28",
@@ -48891,7 +48891,7 @@
       "exploits": [
         {
           "edb_id": "6150",
-          "description": "PixelPost 1.7.1 - 'language_full' Local File Inclusion (LFI)",
+          "description": "Pixelpost 1.7.1 - 'language_full' Local File Inclusion (LFI)",
           "date": "2008-07-28",
           "date_added": "2008-07-27",
           "date_updated": "2016-12-14",
@@ -50151,7 +50151,7 @@
       "exploits": [
         {
           "edb_id": "6135",
-          "description": "FipsCMS Light 2.1 - 'r' SQL Injection (SQLi)",
+          "description": "fipsCMS Light 2.1 - 'r' SQL Injection (SQLi)",
           "date": "2008-07-26",
           "date_added": "2008-07-25",
           "date_updated": "2016-11-28",
@@ -54562,7 +54562,7 @@
       "exploits": [
         {
           "edb_id": "32255",
-          "description": "FipsCMS 2.1 - 'neu.asp' SQL Injection (SQLi)",
+          "description": "fipsCMS 2.1 - 'neu.asp' SQL Injection (SQLi)",
           "date": "2008-08-15",
           "date_added": "2008-08-15",
           "date_updated": "2016-11-28",
@@ -54787,7 +54787,7 @@
       "exploits": [
         {
           "edb_id": "6277",
-          "description": "Active PHP BookMarks 1.1.02 - SQL Injection (SQLi)",
+          "description": "Active PHP Bookmarks 1.1.02 - SQL Injection (SQLi)",
           "date": "2008-08-19",
           "date_added": "2008-08-18",
           "date_updated": "",
@@ -54810,7 +54810,7 @@
         },
         {
           "edb_id": "10597",
-          "description": "Active PHP BookMarks 1.3 - SQL Injection (SQLi)",
+          "description": "Active PHP Bookmarks 1.3 - SQL Injection (SQLi)",
           "date": "2009-12-22",
           "date_added": "2009-12-21",
           "date_updated": "",
@@ -58908,7 +58908,7 @@
       "exploits": [
         {
           "edb_id": "32421",
-          "description": "Flatpress 0.804 - Multiple Cross-Site Scripting (XSS)",
+          "description": "FlatPress 0.804 - Multiple Cross-Site Scripting (XSS)",
           "date": "2008-09-25",
           "date_added": "2008-09-25",
           "date_updated": "2014-03-21",
@@ -78404,7 +78404,7 @@
       "exploits": [
         {
           "edb_id": "32649",
-          "description": "PHPepperShop 1.4 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "PhPepperShop 1.4 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2008-12-08",
           "date_added": "2008-12-08",
           "date_updated": "2014-04-02",
@@ -78427,7 +78427,7 @@
         },
         {
           "edb_id": "32652",
-          "description": "PHPepperShop 1.4 - 'shop/Admin/SHOP_KONFIGURATION.php' Cross-Site Scripting (XSS)",
+          "description": "PhPepperShop 1.4 - 'shop/Admin/SHOP_KONFIGURATION.php' Cross-Site Scripting (XSS)",
           "date": "2008-12-08",
           "date_added": "2008-12-08",
           "date_updated": "2014-04-02",
@@ -78450,7 +78450,7 @@
         },
         {
           "edb_id": "32651",
-          "description": "PHPepperShop 1.4 - 'shop/Admin/shop_kunden_mgmt.php' Cross-Site Scripting (XSS)",
+          "description": "PhPepperShop 1.4 - 'shop/Admin/shop_kunden_mgmt.php' Cross-Site Scripting (XSS)",
           "date": "2008-12-08",
           "date_added": "2008-12-08",
           "date_updated": "2014-04-02",
@@ -78473,7 +78473,7 @@
         },
         {
           "edb_id": "32650",
-          "description": "PHPepperShop 1.4 - 'shop/kontakt.php' Cross-Site Scripting (XSS)",
+          "description": "PhPepperShop 1.4 - 'shop/kontakt.php' Cross-Site Scripting (XSS)",
           "date": "2008-12-08",
           "date_added": "2008-12-08",
           "date_updated": "2014-04-02",
@@ -89162,7 +89162,7 @@
       "exploits": [
         {
           "edb_id": "6808",
-          "description": "LoudBlog 0.8.0a - 'ajax.php' Authenticated SQL Injection (SQLi)",
+          "description": "Loudblog 0.8.0a - 'ajax.php' Authenticated SQL Injection (SQLi)",
           "date": "2008-10-22",
           "date_added": "2008-10-21",
           "date_updated": "2017-01-02",
@@ -92245,7 +92245,7 @@
       "exploits": [
         {
           "edb_id": "31659",
-          "description": "PHP-Stats 0.1.9.1 - 'admin.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "Php-Stats 0.1.9.1 - 'admin.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2008-04-17",
           "date_added": "2008-04-17",
           "date_updated": "2014-02-14",
@@ -94128,7 +94128,7 @@
       "exploits": [
         {
           "edb_id": "7280",
-          "description": "Active NewsLetter 4.3 - SQL Injection (SQLi) / Authentication Bypass",
+          "description": "Active Newsletter 4.3 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2008-11-29",
           "date_added": "2008-11-28",
           "date_updated": "2017-01-04",
@@ -106498,7 +106498,7 @@
       "exploits": [
         {
           "edb_id": "6867",
-          "description": "WordPress Plugin E-Commerce 3.4 - Arbitrary File Upload",
+          "description": "WordPress Plugin e-Commerce 3.4 - Arbitrary File Upload",
           "date": "2008-10-29",
           "date_added": "2008-10-28",
           "date_updated": "",
@@ -107430,7 +107430,7 @@
       "exploits": [
         {
           "edb_id": "7406",
-          "description": "EZ Publish < 3.9.5 / < 3.10.1 / < 4.0.1 - Privilege Escalation",
+          "description": "eZ Publish < 3.9.5 / < 3.10.1 / < 4.0.1 - Privilege Escalation",
           "date": "2008-12-10",
           "date_added": "2008-12-09",
           "date_updated": "2017-01-04",

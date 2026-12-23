@@ -2720,7 +2720,7 @@
       "exploits": [
         {
           "edb_id": "30471",
-          "description": "OS4ED OpenSIS 'modname' - PHP Code Execution (Metasploit)",
+          "description": "OS4Ed OpenSIS 'modname' - PHP Code Execution (Metasploit)",
           "date": "2013-12-24",
           "date_added": "2013-12-24",
           "date_updated": "2013-12-24",
@@ -14639,7 +14639,7 @@
       "exploits": [
         {
           "edb_id": "28655",
-          "description": "Node.JS - 'js-yaml load()' Code Exec (Metasploit)",
+          "description": "Node.js - 'js-yaml load()' Code Exec (Metasploit)",
           "date": "2013-09-30",
           "date_added": "2013-09-30",
           "date_updated": "2013-09-30",
@@ -18795,7 +18795,7 @@
       "exploits": [
         {
           "edb_id": "27875",
-          "description": "libtiff 3.9.5 - Integer Overflow Crash (PoC)",
+          "description": "LibTIFF 3.9.5 - Integer Overflow Crash (PoC)",
           "date": "2013-08-26",
           "date_added": "2013-08-26",
           "date_updated": "2019-03-07",
@@ -20913,7 +20913,7 @@
       "exploits": [
         {
           "edb_id": "29273",
-          "description": "Watchguard Firewall XTM 11.7.4u1 - Remote Buffer Overflow",
+          "description": "WatchGuard Firewall XTM 11.7.4u1 - Remote Buffer Overflow",
           "date": "2013-10-29",
           "date_added": "2013-10-29",
           "date_updated": "2013-10-29",

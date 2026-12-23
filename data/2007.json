@@ -5898,7 +5898,7 @@
       "exploits": [
         {
           "edb_id": "3204",
-          "description": "Citrix Metaframe Presentation Server Print Provider - 'EnumPrinterW()' Buffer Overflow Crash (PoC)",
+          "description": "Citrix MetaFrame Presentation Server Print Provider - 'EnumPrinterW()' Buffer Overflow Crash (PoC)",
           "date": "2007-01-26",
           "date_added": "2007-01-25",
           "date_updated": "2026-12-15",
@@ -8638,7 +8638,7 @@
       "exploits": [
         {
           "edb_id": "3239",
-          "description": "Extcalendar 2 - 'profile.php' Remote User Pass Change",
+          "description": "ExtCalendar 2 - 'profile.php' Remote User Pass Change",
           "date": "2007-01-31",
           "date_added": "2007-01-30",
           "date_updated": "2016-09-27",
@@ -22742,7 +22742,7 @@
       "exploits": [
         {
           "edb_id": "3556",
-          "description": "Active NewsLetter 4.3 - 'ViewNewspapers.asp' SQL Injection (SQLi)",
+          "description": "Active Newsletter 4.3 - 'ViewNewspapers.asp' SQL Injection (SQLi)",
           "date": "2007-03-23",
           "date_added": "2007-03-22",
           "date_updated": "2017-01-04",
@@ -25602,7 +25602,7 @@
       "exploits": [
         {
           "edb_id": "29849",
-          "description": "ToendaCMS 1.5.3 - 'searchword' Cross-Site Scripting (XSS)",
+          "description": "toendaCMS 1.5.3 - 'searchword' Cross-Site Scripting (XSS)",
           "date": "2007-04-12",
           "date_added": "2007-04-12",
           "date_updated": "2013-11-27",
@@ -35130,7 +35130,7 @@
       "exploits": [
         {
           "edb_id": "29958",
-          "description": "FipsCMS 2.1 - 'pid' SQL Injection (SQLi)",
+          "description": "fipsCMS 2.1 - 'pid' SQL Injection (SQLi)",
           "date": "2007-05-07",
           "date_added": "2007-05-07",
           "date_updated": "2016-11-28",
@@ -35645,7 +35645,7 @@
       "exploits": [
         {
           "edb_id": "3883",
-          "description": "Barcodewiz ActiveX Control 2.0 - 'Barcodewiz.dll' Remote Buffer Overflow Crash (PoC)",
+          "description": "BarCodeWiz ActiveX Control 2.0 - 'Barcodewiz.dll' Remote Buffer Overflow Crash (PoC)",
           "date": "2007-05-09",
           "date_added": "2007-05-08",
           "date_updated": "2016-09-29",
@@ -35666,7 +35666,7 @@
         },
         {
           "edb_id": "3882",
-          "description": "Barcodewiz ActiveX Control 2.52 - 'Barcodewiz.dll' SEH Overwrite",
+          "description": "BarCodeWiz ActiveX Control 2.52 - 'Barcodewiz.dll' SEH Overwrite",
           "date": "2007-05-09",
           "date_added": "2007-05-08",
           "date_updated": "",
@@ -38874,7 +38874,7 @@
       "exploits": [
         {
           "edb_id": "3946",
-          "description": "GeekLog 2.x - 'ImageImageMagick.php' Remote File Inclusion (RFI)",
+          "description": "Geeklog 2.x - 'ImageImageMagick.php' Remote File Inclusion (RFI)",
           "date": "2007-05-17",
           "date_added": "2007-05-16",
           "date_updated": "",
@@ -40102,7 +40102,7 @@
       "exploits": [
         {
           "edb_id": "3981",
-          "description": "CPCommerce <= 1.1.0 - 'id_category' SQL Injection (SQLi)",
+          "description": "cpCommerce <= 1.1.0 - 'id_category' SQL Injection (SQLi)",
           "date": "2007-05-24",
           "date_added": "2007-05-23",
           "date_updated": "2016-11-21",
@@ -40621,7 +40621,7 @@
       "exploits": [
         {
           "edb_id": "30086",
-          "description": "BoastMachine 3.1 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "boastMachine 3.1 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2007-05-25",
           "date_added": "2007-05-25",
           "date_updated": "2013-12-07",
@@ -41035,7 +41035,7 @@
       "exploits": [
         {
           "edb_id": "30101",
-          "description": "CPCommerce 1.1 - 'manufacturer.php' SQL Injection (SQLi)",
+          "description": "cpCommerce 1.1 - 'manufacturer.php' SQL Injection (SQLi)",
           "date": "2007-05-29",
           "date_added": "2007-05-29",
           "date_updated": "2016-11-21",
@@ -43386,7 +43386,7 @@
       "exploits": [
         {
           "edb_id": "2811",
-          "description": "PHPWebThings 1.5.2 - 'editor.php' Remote File Inclusion (RFI)",
+          "description": "phpWebThings 1.5.2 - 'editor.php' Remote File Inclusion (RFI)",
           "date": "2006-11-18",
           "date_added": "2006-11-17",
           "date_updated": "2016-09-16",
@@ -44087,7 +44087,7 @@
       "exploits": [
         {
           "edb_id": "30172",
-          "description": "JFFNms 0.8.3 - 'auth.php?user' Cross-Site Scripting (XSS)",
+          "description": "JFFNMS 0.8.3 - 'auth.php?user' Cross-Site Scripting (XSS)",
           "date": "2007-06-11",
           "date_added": "2007-06-11",
           "date_updated": "2013-12-10",
@@ -44116,7 +44116,7 @@
       "exploits": [
         {
           "edb_id": "30171",
-          "description": "JFFNms 0.8.3 - 'auth.php' Multiple SQL Injections (SQLi)",
+          "description": "JFFNMS 0.8.3 - 'auth.php' Multiple SQL Injections (SQLi)",
           "date": "2007-06-11",
           "date_added": "2007-06-11",
           "date_updated": "2013-12-10",
@@ -44145,7 +44145,7 @@
       "exploits": [
         {
           "edb_id": "30173",
-          "description": "JFFNms 0.8.3 - 'admin/adm/test.php' PHP Information Disclosure",
+          "description": "JFFNMS 0.8.3 - 'admin/adm/test.php' PHP Information Disclosure",
           "date": "2007-06-11",
           "date_added": "2007-06-11",
           "date_updated": "2013-12-10",
@@ -44174,7 +44174,7 @@
       "exploits": [
         {
           "edb_id": "30174",
-          "description": "JFFNms 0.8.3 - 'admin/setup.php' Direct Request Authentication Bypass",
+          "description": "JFFNMS 0.8.3 - 'admin/setup.php' Direct Request Authentication Bypass",
           "date": "2007-06-11",
           "date_added": "2007-06-11",
           "date_updated": "2013-12-10",
@@ -51961,7 +51961,7 @@
       "exploits": [
         {
           "edb_id": "30322",
-          "description": "Lighttpd 1.4.15 - Multiple Code Execution / Denial of Service (DoS) / Information Disclosure (Metasploit)",
+          "description": "lighttpd 1.4.15 - Multiple Code Execution / Denial of Service (DoS) / Information Disclosure (Metasploit)",
           "date": "2007-04-16",
           "date_added": "2007-04-16",
           "date_updated": "2013-12-16",
@@ -56034,7 +56034,7 @@
       "exploits": [
         {
           "edb_id": "30487",
-          "description": "PHP-Stats 0.1.9.2 - 'WhoIs.php' Cross-Site Scripting (XSS)",
+          "description": "Php-Stats 0.1.9.2 - 'WhoIs.php' Cross-Site Scripting (XSS)",
           "date": "2007-08-11",
           "date_added": "2007-08-11",
           "date_updated": "2013-12-25",
@@ -62292,7 +62292,7 @@
       "exploits": [
         {
           "edb_id": "30583",
-          "description": "PHP-Stats 0.1.9.2 - 'Tracking.php' Cross-Site Scripting (XSS)",
+          "description": "Php-Stats 0.1.9.2 - 'Tracking.php' Cross-Site Scripting (XSS)",
           "date": "2007-09-14",
           "date_added": "2007-09-14",
           "date_updated": "2013-12-30",
@@ -67323,7 +67323,7 @@
       "exploits": [
         {
           "edb_id": "4498",
-          "description": "WzdFTPD 0.8.0 - 'USER' Remote Buffer Overflow Crash (PoC)",
+          "description": "wzdftpd 0.8.0 - 'USER' Remote Buffer Overflow Crash (PoC)",
           "date": "2007-10-07",
           "date_added": "2007-10-06",
           "date_updated": "2017-10-07",
@@ -68444,7 +68444,7 @@
       "exploits": [
         {
           "edb_id": "30656",
-          "description": "BoastMachine 2.8 - 'index.php' Local File Inclusion (LFI)",
+          "description": "boastMachine 2.8 - 'index.php' Local File Inclusion (LFI)",
           "date": "2007-10-11",
           "date_added": "2007-10-11",
           "date_updated": "2014-01-02",
@@ -68892,7 +68892,7 @@
       "exploits": [
         {
           "edb_id": "4513",
-          "description": "PHP-Stats 0.1.9.2 - Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Php-Stats 0.1.9.2 - Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2007-10-10",
           "date_added": "2007-10-09",
           "date_updated": "",
@@ -68922,7 +68922,7 @@
       "exploits": [
         {
           "edb_id": "4513",
-          "description": "PHP-Stats 0.1.9.2 - Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Php-Stats 0.1.9.2 - Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2007-10-10",
           "date_added": "2007-10-09",
           "date_updated": "",
@@ -70945,7 +70945,7 @@
       "exploits": [
         {
           "edb_id": "16602",
-          "description": "Macrovision Installshield Update Service - ActiveX Unsafe Method (Metasploit)",
+          "description": "Macrovision InstallShield Update Service - ActiveX Unsafe Method (Metasploit)",
           "date": "2010-09-20",
           "date_added": "2010-09-20",
           "date_updated": "2011-03-10",
@@ -70970,7 +70970,7 @@
         },
         {
           "edb_id": "16573",
-          "description": "Macrovision Installshield Update Service - Remote Buffer Overflow (Metasploit)",
+          "description": "Macrovision InstallShield Update Service - Remote Buffer Overflow (Metasploit)",
           "date": "2010-05-09",
           "date_added": "2010-05-09",
           "date_updated": "2011-03-10",
@@ -74594,7 +74594,7 @@
       "exploits": [
         {
           "edb_id": "30777",
-          "description": "Citrix Netscaler 8.0 build 47.8 - Generic_API_Call.pl Cross-Site Scripting (XSS)",
+          "description": "Citrix NetScaler 8.0 build 47.8 - Generic_API_Call.pl Cross-Site Scripting (XSS)",
           "date": "2007-11-19",
           "date_added": "2007-11-19",
           "date_updated": "2014-01-07",
@@ -84215,7 +84215,7 @@
       "exploits": [
         {
           "edb_id": "4819",
-          "description": "Macrovision Installshield - 'isusweb.dll' SEH Buffer Overflow",
+          "description": "Macrovision InstallShield - 'isusweb.dll' SEH Buffer Overflow",
           "date": "2007-12-30",
           "date_added": "2007-12-29",
           "date_updated": "",

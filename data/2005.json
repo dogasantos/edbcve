@@ -3124,7 +3124,7 @@
       "exploits": [
         {
           "edb_id": "25115",
-          "description": "paFaq beta4 - 'answer.php?offset' SQL Injection (SQLi)",
+          "description": "paFAQ beta4 - 'answer.php?offset' SQL Injection (SQLi)",
           "date": "2005-02-17",
           "date_added": "2005-02-17",
           "date_updated": "2013-05-01",
@@ -3147,7 +3147,7 @@
         },
         {
           "edb_id": "25117",
-          "description": "paFaq beta4 - 'comment.php' Multiple SQL Injections (SQLi)",
+          "description": "paFAQ beta4 - 'comment.php' Multiple SQL Injections (SQLi)",
           "date": "2005-02-17",
           "date_added": "2005-02-17",
           "date_updated": "2013-05-01",
@@ -3170,7 +3170,7 @@
         },
         {
           "edb_id": "25114",
-          "description": "paFaq beta4 - 'question.php' Multiple SQL Injections (SQLi)",
+          "description": "paFAQ beta4 - 'question.php' Multiple SQL Injections (SQLi)",
           "date": "2005-02-17",
           "date_added": "2005-02-17",
           "date_updated": "2013-05-01",
@@ -3193,7 +3193,7 @@
         },
         {
           "edb_id": "25116",
-          "description": "paFaq beta4 - 'search.php?search_item' SQL Injection (SQLi)",
+          "description": "paFAQ beta4 - 'search.php?search_item' SQL Injection (SQLi)",
           "date": "2005-02-17",
           "date_added": "2005-02-17",
           "date_updated": "2013-05-01",
@@ -12485,7 +12485,7 @@
       "exploits": [
         {
           "edb_id": "1037",
-          "description": "Tcpdump - bgp_update_print Remote Denial of Service (DoS)",
+          "description": "tcpdump - bgp_update_print Remote Denial of Service (DoS)",
           "date": "2005-06-09",
           "date_added": "2005-06-08",
           "date_updated": "2016-05-13",
@@ -12597,7 +12597,7 @@
       "exploits": [
         {
           "edb_id": "959",
-          "description": "Tcpdump 3.8.x/3.9.1 - 'isis_print' Infinite Loop Denial of Service (DoS)",
+          "description": "tcpdump 3.8.x/3.9.1 - 'isis_print' Infinite Loop Denial of Service (DoS)",
           "date": "2005-04-26",
           "date_added": "2005-04-25",
           "date_updated": "2016-05-13",
@@ -12626,7 +12626,7 @@
       "exploits": [
         {
           "edb_id": "957",
-          "description": "Tcpdump 3.8.x - 'ldp_print' Infinite Loop Denial of Service (DoS)",
+          "description": "tcpdump 3.8.x - 'ldp_print' Infinite Loop Denial of Service (DoS)",
           "date": "2005-04-26",
           "date_added": "2005-04-25",
           "date_updated": "2016-05-13",
@@ -12649,7 +12649,7 @@
         },
         {
           "edb_id": "958",
-          "description": "Tcpdump 3.8.x - 'rt_routing_info' Infinite Loop Denial of Service (DoS)",
+          "description": "tcpdump 3.8.x - 'rt_routing_info' Infinite Loop Denial of Service (DoS)",
           "date": "2005-04-26",
           "date_added": "2005-04-25",
           "date_updated": "2016-05-13",
@@ -13273,7 +13273,7 @@
       "exploits": [
         {
           "edb_id": "25669",
-          "description": "pserv 3.2 - Directory Traversal",
+          "description": "pServ 3.2 - Directory Traversal",
           "date": "2005-05-16",
           "date_added": "2005-05-16",
           "date_updated": "2013-05-23",
@@ -13302,7 +13302,7 @@
       "exploits": [
         {
           "edb_id": "25666",
-          "description": "PServ 3.2 - Source Code Disclosure",
+          "description": "pServ 3.2 - Source Code Disclosure",
           "date": "2005-05-16",
           "date_added": "2005-05-16",
           "date_updated": "2013-05-23",
@@ -15419,7 +15419,7 @@
       "exploits": [
         {
           "edb_id": "1554",
-          "description": "LibTiff 3.7.1 - BitsPerSample Tag Local Buffer Overflow",
+          "description": "LibTIFF 3.7.1 - BitsPerSample Tag Local Buffer Overflow",
           "date": "2006-03-05",
           "date_added": "2006-03-04",
           "date_updated": "2016-06-29",
@@ -16134,7 +16134,7 @@
       "exploits": [
         {
           "edb_id": "25659",
-          "description": "phpHeaven PHPMyChat 0.14.5 - 'Start-Page.CSS.php3' Cross-Site Scripting (XSS)",
+          "description": "phpHeaven phpMyChat 0.14.5 - 'Start-Page.CSS.php3' Cross-Site Scripting (XSS)",
           "date": "2005-05-13",
           "date_added": "2005-05-13",
           "date_updated": "2013-05-23",
@@ -16157,7 +16157,7 @@
         },
         {
           "edb_id": "25660",
-          "description": "phpHeaven PHPMyChat 0.14.5 - 'Style.CSS.php3' Cross-Site Scripting (XSS)",
+          "description": "phpHeaven phpMyChat 0.14.5 - 'Style.CSS.php3' Cross-Site Scripting (XSS)",
           "date": "2005-05-13",
           "date_added": "2005-05-13",
           "date_updated": "2013-05-23",
@@ -20196,7 +20196,7 @@
       "exploits": [
         {
           "edb_id": "25854",
-          "description": "PAFaq - Question Cross-Site Scripting (XSS)",
+          "description": "paFAQ - Question Cross-Site Scripting (XSS)",
           "date": "2005-06-20",
           "date_added": "2005-06-20",
           "date_updated": "2018-01-05",
@@ -20227,7 +20227,7 @@
       "exploits": [
         {
           "edb_id": "25856",
-          "description": "PAFaq - Administrator 'Username' SQL Injection (SQLi)",
+          "description": "paFAQ - Administrator 'Username' SQL Injection (SQLi)",
           "date": "2005-06-20",
           "date_added": "2005-06-20",
           "date_updated": "2018-01-05",
@@ -28573,7 +28573,7 @@
       "exploits": [
         {
           "edb_id": "1242",
-          "description": "Xine-Lib 1.1 - 'Media Player Library' Remote Format String",
+          "description": "xine-lib 1.1 - 'Media Player Library' Remote Format String",
           "date": "2005-10-10",
           "date_added": "2005-10-09",
           "date_updated": "2017-10-10",
@@ -29518,7 +29518,7 @@
       "exploits": [
         {
           "edb_id": "1231",
-          "description": "WzdFTPD 0.5.4 - Remote Command Execution",
+          "description": "wzdftpd 0.5.4 - Remote Command Execution",
           "date": "2005-09-24",
           "date_added": "2005-09-23",
           "date_updated": "2016-06-07",
@@ -29541,7 +29541,7 @@
         },
         {
           "edb_id": "1292",
-          "description": "WzdFTPD 0.5.4 - 'SITE' Authenticated Remote Command Injection (Metasploit)",
+          "description": "wzdftpd 0.5.4 - 'SITE' Authenticated Remote Command Injection (Metasploit)",
           "date": "2005-11-04",
           "date_added": "2005-11-03",
           "date_updated": "2018-01-18",
@@ -33747,7 +33747,7 @@
       "exploits": [
         {
           "edb_id": "26480",
-          "description": "ToendaCMS 0.6.1 - 'admin.php' Directory Traversal",
+          "description": "toendaCMS 0.6.1 - 'admin.php' Directory Traversal",
           "date": "2005-11-07",
           "date_added": "2005-11-07",
           "date_updated": "2013-06-30",
@@ -34216,7 +34216,7 @@
       "exploits": [
         {
           "edb_id": "26459",
-          "description": "PHPWebThings 0.4.4 - 'forum.php' Cross-Site Scripting (XSS)",
+          "description": "phpWebThings 0.4.4 - 'forum.php' Cross-Site Scripting (XSS)",
           "date": "2005-11-02",
           "date_added": "2005-11-02",
           "date_updated": "2013-06-26",
@@ -34535,7 +34535,7 @@
       "exploits": [
         {
           "edb_id": "26500",
-          "description": "PHPWebThings 1.4 - 'download.php?File' SQL Injection (SQLi)",
+          "description": "phpWebThings 1.4 - 'download.php?File' SQL Injection (SQLi)",
           "date": "2005-11-12",
           "date_added": "2005-11-12",
           "date_updated": "2013-07-01",
@@ -35437,7 +35437,7 @@
       "exploits": [
         {
           "edb_id": "26513",
-          "description": "PHPWCMS 1.2.5 -DEV - 'imgdir' Traversal Arbitrary File Access",
+          "description": "phpwcms 1.2.5 -DEV - 'imgdir' Traversal Arbitrary File Access",
           "date": "2005-11-15",
           "date_added": "2005-11-15",
           "date_updated": "2016-12-22",
@@ -35460,7 +35460,7 @@
         },
         {
           "edb_id": "26512",
-          "description": "PHPWCMS 1.2.5 -DEV - 'login.php?form_lang' Traversal Arbitrary File Access",
+          "description": "phpwcms 1.2.5 -DEV - 'login.php?form_lang' Traversal Arbitrary File Access",
           "date": "2005-11-15",
           "date_added": "2005-11-15",
           "date_updated": "2013-07-01",
@@ -35489,7 +35489,7 @@
       "exploits": [
         {
           "edb_id": "26514",
-          "description": "PHPWCMS 1.2.5 -DEV - Multiple Cross-Site Scripting (XSS)",
+          "description": "phpwcms 1.2.5 -DEV - Multiple Cross-Site Scripting (XSS)",
           "date": "2005-11-15",
           "date_added": "2005-11-15",
           "date_updated": "2013-07-01",
@@ -37915,7 +37915,7 @@
       "exploits": [
         {
           "edb_id": "10656",
-          "description": "Softbiz B2B trading Marketplace Script - SQL Injection (SQLi)",
+          "description": "Softbiz B2B Trading Marketplace Script - SQL Injection (SQLi)",
           "date": "2009-12-25",
           "date_added": "2009-12-24",
           "date_updated": "2016-10-27",
@@ -37938,7 +37938,7 @@
         },
         {
           "edb_id": "26670",
-          "description": "Softbiz B2B trading Marketplace Script <= 1.1 - 'buyoffers.php?cid' SQL Injection (SQLi)",
+          "description": "Softbiz B2B Trading Marketplace Script <= 1.1 - 'buyoffers.php?cid' SQL Injection (SQLi)",
           "date": "2005-11-30",
           "date_added": "2005-11-30",
           "date_updated": "2013-07-07",
@@ -37961,7 +37961,7 @@
         },
         {
           "edb_id": "26671",
-          "description": "Softbiz B2B trading Marketplace Script <= 1.1 - 'products.php?cid' SQL Injection (SQLi)",
+          "description": "Softbiz B2B Trading Marketplace Script <= 1.1 - 'products.php?cid' SQL Injection (SQLi)",
           "date": "2005-11-30",
           "date_added": "2005-11-30",
           "date_updated": "2013-07-07",
@@ -37984,7 +37984,7 @@
         },
         {
           "edb_id": "26672",
-          "description": "Softbiz B2B trading Marketplace Script <= 1.1 - 'profiles.php?cid' SQL Injection (SQLi)",
+          "description": "Softbiz B2B Trading Marketplace Script <= 1.1 - 'profiles.php?cid' SQL Injection (SQLi)",
           "date": "2005-11-30",
           "date_added": "2005-11-30",
           "date_updated": "2013-07-07",
@@ -38007,7 +38007,7 @@
         },
         {
           "edb_id": "26669",
-          "description": "Softbiz B2B trading Marketplace Script <= 1.1 - 'selloffers.php?cid' SQL Injection (SQLi)",
+          "description": "Softbiz B2B Trading Marketplace Script <= 1.1 - 'selloffers.php?cid' SQL Injection (SQLi)",
           "date": "2005-11-30",
           "date_added": "2005-11-30",
           "date_updated": "2013-07-07",
@@ -39115,7 +39115,7 @@
       "exploits": [
         {
           "edb_id": "26694",
-          "description": "PHPMyChat 0.14.6 - 'start_page.css.php?medium' Cross-Site Scripting (XSS)",
+          "description": "phpMyChat 0.14.6 - 'start_page.css.php?medium' Cross-Site Scripting (XSS)",
           "date": "2005-12-01",
           "date_added": "2005-12-01",
           "date_updated": "2013-07-08",
@@ -39138,7 +39138,7 @@
         },
         {
           "edb_id": "26695",
-          "description": "PHPMyChat 0.14.6 - 'style.css.php?medium' Cross-Site Scripting (XSS)",
+          "description": "phpMyChat 0.14.6 - 'style.css.php?medium' Cross-Site Scripting (XSS)",
           "date": "2005-12-01",
           "date_added": "2005-12-01",
           "date_updated": "2013-07-08",
@@ -39161,7 +39161,7 @@
         },
         {
           "edb_id": "26696",
-          "description": "PHPMyChat 0.14.6 - 'users_popupL.php?From' Cross-Site Scripting (XSS)",
+          "description": "phpMyChat 0.14.6 - 'users_popupL.php?From' Cross-Site Scripting (XSS)",
           "date": "2005-12-01",
           "date_added": "2005-12-01",
           "date_updated": "2013-07-08",
@@ -40717,7 +40717,7 @@
       "exploits": [
         {
           "edb_id": "26758",
-          "description": "DRZES Hms 3.2 - 'login.php' Cross-Site Scripting (XSS)",
+          "description": "DRZES HMS 3.2 - 'login.php' Cross-Site Scripting (XSS)",
           "date": "2005-12-07",
           "date_added": "2005-12-07",
           "date_updated": "2013-07-11",
@@ -41155,7 +41155,7 @@
       "exploits": [
         {
           "edb_id": "26591",
-          "description": "efiction 1.0/1.1/2.0 - 'titles.php' Cross-Site Scripting (XSS)",
+          "description": "eFiction 1.0/1.1/2.0 - 'titles.php' Cross-Site Scripting (XSS)",
           "date": "2005-11-25",
           "date_added": "2005-11-25",
           "date_updated": "2016-12-05",
@@ -41184,7 +41184,7 @@
       "exploits": [
         {
           "edb_id": "26592",
-          "description": "efiction 1.0/1.1/2.0 - 'titles.php' SQL Injection (SQLi)",
+          "description": "eFiction 1.0/1.1/2.0 - 'titles.php' SQL Injection (SQLi)",
           "date": "2005-11-25",
           "date_added": "2005-11-25",
           "date_updated": "2016-12-05",
@@ -41213,7 +41213,7 @@
       "exploits": [
         {
           "edb_id": "26593",
-          "description": "efiction 1.0/1.1/2.0 - 'sid' SQL Injection (SQLi)",
+          "description": "eFiction 1.0/1.1/2.0 - 'sid' SQL Injection (SQLi)",
           "date": "2005-11-25",
           "date_added": "2005-11-25",
           "date_updated": "2016-12-05",
@@ -41242,7 +41242,7 @@
       "exploits": [
         {
           "edb_id": "26594",
-          "description": "efiction 1.0/1.1/2.0 - 'uid' SQL Injection (SQLi)",
+          "description": "eFiction 1.0/1.1/2.0 - 'uid' SQL Injection (SQLi)",
           "date": "2005-11-25",
           "date_added": "2005-11-25",
           "date_updated": "2016-12-05",
@@ -41697,7 +41697,7 @@
       "exploits": [
         {
           "edb_id": "26778",
-          "description": "BlackBoard Academic Suite 6.2.3.23 - Frameset.jsp Cross-Domain Frameset Loading",
+          "description": "Blackboard Academic Suite 6.2.3.23 - Frameset.jsp Cross-Domain Frameset Loading",
           "date": "2005-12-12",
           "date_added": "2005-12-12",
           "date_updated": "2013-07-12",
@@ -41954,7 +41954,7 @@
       "exploits": [
         {
           "edb_id": "1325",
-          "description": "PHPWebThings 1.4 - 'forum' SQL Injection (SQLi)",
+          "description": "phpWebThings 1.4 - 'forum' SQL Injection (SQLi)",
           "date": "2005-11-16",
           "date_added": "2005-11-15",
           "date_updated": "2016-09-14",
@@ -41983,7 +41983,7 @@
         },
         {
           "edb_id": "1324",
-          "description": "PHPWebThings 1.4 - 'msg'/'forum' SQL Injection (SQLi) / Full Path Disclosure / Remote Code Execution (RCE)",
+          "description": "phpWebThings 1.4 - 'msg'/'forum' SQL Injection (SQLi) / Full Path Disclosure / Remote Code Execution (RCE)",
           "date": "2005-11-16",
           "date_added": "2005-11-15",
           "date_updated": "2016-06-13",
@@ -42047,7 +42047,7 @@
       "exploits": [
         {
           "edb_id": "1325",
-          "description": "PHPWebThings 1.4 - 'forum' SQL Injection (SQLi)",
+          "description": "phpWebThings 1.4 - 'forum' SQL Injection (SQLi)",
           "date": "2005-11-16",
           "date_added": "2005-11-15",
           "date_updated": "2016-09-14",
@@ -42076,7 +42076,7 @@
         },
         {
           "edb_id": "1324",
-          "description": "PHPWebThings 1.4 - 'msg'/'forum' SQL Injection (SQLi) / Full Path Disclosure / Remote Code Execution (RCE)",
+          "description": "phpWebThings 1.4 - 'msg'/'forum' SQL Injection (SQLi) / Full Path Disclosure / Remote Code Execution (RCE)",
           "date": "2005-11-16",
           "date_added": "2005-11-15",
           "date_updated": "2016-06-13",

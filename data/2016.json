@@ -12669,7 +12669,7 @@
       "exploits": [
         {
           "edb_id": "40270",
-          "description": "Watchguard Firewalls - 'ESCALATEPLOWMAN' ifconfig Local Privilege Escalation (LPE)",
+          "description": "WatchGuard Firewalls - 'ESCALATEPLOWMAN' ifconfig Local Privilege Escalation (LPE)",
           "date": "2016-08-19",
           "date_added": "2016-08-19",
           "date_updated": "2016-09-15",

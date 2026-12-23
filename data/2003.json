@@ -856,7 +856,7 @@
       "exploits": [
         {
           "edb_id": "22294",
-          "description": "TCPDump 3.x - Malformed ISAKMP Packet Denial of Service (DoS)",
+          "description": "tcpdump 3.x - Malformed ISAKMP Packet Denial of Service (DoS)",
           "date": "2003-03-01",
           "date_added": "2003-03-01",
           "date_updated": "2012-10-28",
@@ -1803,7 +1803,7 @@
       "exploits": [
         {
           "edb_id": "22376",
-          "description": "GNOME Eye Of GNOME 1.0.x/1.1.x/2.2 - Format String",
+          "description": "GNOME Eye of GNOME 1.0.x/1.1.x/2.2 - Format String",
           "date": "2003-03-28",
           "date_added": "2003-03-28",
           "date_updated": "2012-10-31",
@@ -3909,7 +3909,7 @@
       "exploits": [
         {
           "edb_id": "22607",
-          "description": "EZ Publish 2.2 - 'index.php' IMG Tag Cross-Site Scripting (XSS)",
+          "description": "eZ Publish 2.2 - 'index.php' IMG Tag Cross-Site Scripting (XSS)",
           "date": "2003-05-16",
           "date_added": "2003-05-16",
           "date_updated": "2012-11-10",
@@ -5257,7 +5257,7 @@
       "exploits": [
         {
           "edb_id": "22650",
-          "description": "BRS Webweaver 1.0 4 - POST / HEAD Buffer Overflow Crash (PoC)",
+          "description": "BRS WebWeaver 1.0 4 - POST / HEAD Buffer Overflow Crash (PoC)",
           "date": "2003-05-26",
           "date_added": "2003-05-26",
           "date_updated": "2012-11-12",
@@ -9604,7 +9604,7 @@
       "exploits": [
         {
           "edb_id": "22499",
-          "description": "IkonBoard 3.1 - Lang Cookie Arbitrary Command Execution (1)",
+          "description": "Ikonboard 3.1 - Lang Cookie Arbitrary Command Execution (1)",
           "date": "2003-04-15",
           "date_added": "2003-04-15",
           "date_updated": "2012-11-05",
@@ -9627,7 +9627,7 @@
         },
         {
           "edb_id": "22500",
-          "description": "IkonBoard 3.1 - Lang Cookie Arbitrary Command Execution (2)",
+          "description": "Ikonboard 3.1 - Lang Cookie Arbitrary Command Execution (2)",
           "date": "2003-05-05",
           "date_added": "2003-05-05",
           "date_updated": "2012-11-05",
@@ -11806,7 +11806,7 @@
       "exploits": [
         {
           "edb_id": "23452",
-          "description": "Tcpdump 3.x - L2TP Parser Remote Denial of Service (DoS)",
+          "description": "tcpdump 3.x - L2TP Parser Remote Denial of Service (DoS)",
           "date": "2003-12-20",
           "date_added": "2003-12-20",
           "date_updated": "2012-12-17",
@@ -13159,7 +13159,7 @@
       "exploits": [
         {
           "edb_id": "23316",
-          "description": "Citrix Metaframe XP - Cross-Site Scripting (XSS)",
+          "description": "Citrix MetaFrame XP - Cross-Site Scripting (XSS)",
           "date": "2003-10-31",
           "date_added": "2003-10-31",
           "date_updated": "2012-12-12",
@@ -13304,7 +13304,7 @@
       "exploits": [
         {
           "edb_id": "23325",
-          "description": "BRS Webweaver <= 1.06 - HTTPd 'User-Agent' Remote Buffer Overflow Crash (PoC)",
+          "description": "BRS WebWeaver <= 1.06 - HTTPd 'User-Agent' Remote Buffer Overflow Crash (PoC)",
           "date": "2003-11-01",
           "date_added": "2003-11-01",
           "date_updated": "2012-12-12",
@@ -13733,7 +13733,7 @@
       "exploits": [
         {
           "edb_id": "23311",
-          "description": "E107 0.545/0.603 - 'Chatbox.php' Denial of Service (DoS)",
+          "description": "e107 0.545/0.603 - 'Chatbox.php' Denial of Service (DoS)",
           "date": "2003-10-29",
           "date_added": "2003-10-29",
           "date_updated": "2012-12-11",

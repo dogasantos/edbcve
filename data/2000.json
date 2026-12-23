@@ -3519,7 +3519,7 @@
       "exploits": [
         {
           "edb_id": "19821",
-          "description": "Citrix Metaframe 1.0/1.8 - Weak Encryption",
+          "description": "Citrix MetaFrame 1.0/1.8 - Weak Encryption",
           "date": "2000-03-29",
           "date_added": "2000-03-29",
           "date_updated": "2012-07-14",

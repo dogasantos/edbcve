@@ -5367,7 +5367,7 @@
       "exploits": [
         {
           "edb_id": "43456",
-          "description": "BarcodeWiz ActiveX Control < 6.7 - Buffer Overflow Crash (PoC)",
+          "description": "BarCodeWiz ActiveX Control < 6.7 - Buffer Overflow Crash (PoC)",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2026-11-23",
@@ -14343,7 +14343,7 @@
       "exploits": [
         {
           "edb_id": "44986",
-          "description": "Airties AIR5444TT - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5444TT - Cross-Site Scripting (XSS)",
           "date": "2018-07-06",
           "date_added": "2018-07-06",
           "date_updated": "2018-07-06",
@@ -17602,7 +17602,7 @@
       "exploits": [
         {
           "edb_id": "45409",
-          "description": "Watchguard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
+          "description": "WatchGuard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-09-14",
           "date_added": "2018-09-14",
           "date_updated": "2018-09-14",
@@ -17632,7 +17632,7 @@
       "exploits": [
         {
           "edb_id": "45409",
-          "description": "Watchguard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
+          "description": "WatchGuard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-09-14",
           "date_added": "2018-09-14",
           "date_updated": "2018-09-14",
@@ -17662,7 +17662,7 @@
       "exploits": [
         {
           "edb_id": "45409",
-          "description": "Watchguard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
+          "description": "WatchGuard AP100 AP102 AP200 1.2.9.15 - Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-09-14",
           "date_added": "2018-09-14",
           "date_updated": "2018-09-14",
@@ -26749,7 +26749,7 @@
       "exploits": [
         {
           "edb_id": "49487",
-          "description": "Fuel CMS 1.4.1 - Remote Code Execution (RCE) (2)",
+          "description": "FUEL CMS 1.4.1 - Remote Code Execution (RCE) (2)",
           "date": "2021-01-28",
           "date_added": "2021-01-28",
           "date_updated": "2021-01-28",
@@ -26770,7 +26770,7 @@
         },
         {
           "edb_id": "50477",
-          "description": "Fuel CMS 1.4.1 - Remote Code Execution (RCE) (3)",
+          "description": "FUEL CMS 1.4.1 - Remote Code Execution (RCE) (3)",
           "date": "2021-11-03",
           "date_added": "2021-11-03",
           "date_updated": "2021-11-03",
@@ -26791,7 +26791,7 @@
         },
         {
           "edb_id": "47138",
-          "description": "fuel CMS <= 1.4.1 - Remote Code Execution (RCE) (1)",
+          "description": "FUEL CMS <= 1.4.1 - Remote Code Execution (RCE) (1)",
           "date": "2019-07-19",
           "date_added": "2019-07-19",
           "date_updated": "2021-01-28",
@@ -28313,7 +28313,7 @@
       "exploits": [
         {
           "edb_id": "45525",
-          "description": "Airties AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
           "date": "2018-10-03",
           "date_added": "2018-10-03",
           "date_updated": "2018-10-03",
@@ -28342,7 +28342,7 @@
       "exploits": [
         {
           "edb_id": "45525",
-          "description": "Airties AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
           "date": "2018-10-03",
           "date_added": "2018-10-03",
           "date_updated": "2018-10-03",
@@ -28371,7 +28371,7 @@
       "exploits": [
         {
           "edb_id": "45525",
-          "description": "Airties AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
           "date": "2018-10-03",
           "date_added": "2018-10-03",
           "date_updated": "2018-10-03",
@@ -28400,7 +28400,7 @@
       "exploits": [
         {
           "edb_id": "45525",
-          "description": "Airties AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
           "date": "2018-10-03",
           "date_added": "2018-10-03",
           "date_updated": "2018-10-03",
@@ -28429,7 +28429,7 @@
       "exploits": [
         {
           "edb_id": "45525",
-          "description": "Airties AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
+          "description": "AirTies AIR5342 1.0.0.18 - Cross-Site Scripting (XSS)",
           "date": "2018-10-03",
           "date_added": "2018-10-03",
           "date_updated": "2018-10-03",
@@ -29486,7 +29486,7 @@
       "exploits": [
         {
           "edb_id": "45694",
-          "description": "libtiff 4.0.9 - Decodes Arbitrarily Sized JBIG into a Target Buffer",
+          "description": "LibTIFF 4.0.9 - Decodes Arbitrarily Sized JBIG into a Target Buffer",
           "date": "2018-10-25",
           "date_added": "2018-10-25",
           "date_updated": "2018-10-25",
@@ -37688,7 +37688,7 @@
       "exploits": [
         {
           "edb_id": "46058",
-          "description": "Lizardsystems Terminal Services Manager 3.1 - Local SEH Buffer Overflow",
+          "description": "LizardSystems Terminal Services Manager 3.1 - Local SEH Buffer Overflow",
           "date": "2018-12-27",
           "date_added": "2018-12-27",
           "date_updated": "2026-11-23",
@@ -37862,7 +37862,7 @@
       "exploits": [
         {
           "edb_id": "46018",
-          "description": "Lizardsystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
+          "description": "LizardSystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
           "date": "2018-12-20",
           "date_added": "2018-12-20",
           "date_updated": "2026-11-23",
@@ -37946,7 +37946,7 @@
       "exploits": [
         {
           "edb_id": "45968",
-          "description": "Lizardsystems LanSpy 2.0.1.159 - Local Buffer Overflow Crash (PoC)",
+          "description": "LizardSystems LanSpy 2.0.1.159 - Local Buffer Overflow Crash (PoC)",
           "date": "2018-12-11",
           "date_added": "2018-12-11",
           "date_updated": "2026-11-23",
@@ -40866,7 +40866,7 @@
       "exploits": [
         {
           "edb_id": "45346",
-          "description": "SocuSoft DVD Photo Slideshow Professional 8.07 - SEH Buffer Overflow",
+          "description": "Socusoft DVD Photo Slideshow Professional 8.07 - SEH Buffer Overflow",
           "date": "2018-09-07",
           "date_added": "2018-09-07",
           "date_updated": "2026-11-23",
@@ -40920,7 +40920,7 @@
       "exploits": [
         {
           "edb_id": "45350",
-          "description": "SocuSoft iPod Photo Slideshow 8.05 - SEH Buffer Overflow",
+          "description": "Socusoft iPod Photo Slideshow 8.05 - SEH Buffer Overflow",
           "date": "2018-09-10",
           "date_added": "2018-09-10",
           "date_updated": "2026-11-23",
@@ -40947,7 +40947,7 @@
       "exploits": [
         {
           "edb_id": "45352",
-          "description": "SocuSoft 3GP Photo Slideshow 8.05 - SEH Buffer Overflow",
+          "description": "Socusoft 3GP Photo Slideshow 8.05 - SEH Buffer Overflow",
           "date": "2018-09-10",
           "date_added": "2018-09-10",
           "date_updated": "2026-11-23",

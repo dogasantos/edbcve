@@ -9200,7 +9200,7 @@
       "exploits": [
         {
           "edb_id": "48741",
-          "description": "Fuel CMS 1.4.7 - 'col' Authenticated SQL Injection (SQLi)",
+          "description": "FUEL CMS 1.4.7 - 'col' Authenticated SQL Injection (SQLi)",
           "date": "2020-08-11",
           "date_added": "2020-08-11",
           "date_updated": "2026-11-23",
@@ -10880,7 +10880,7 @@
       "exploits": [
         {
           "edb_id": "48778",
-          "description": "Fuel CMS 1.4.8 - 'fuel_replace_id' Authenticated SQL Injection (SQLi)",
+          "description": "FUEL CMS 1.4.8 - 'fuel_replace_id' Authenticated SQL Injection (SQLi)",
           "date": "2020-08-31",
           "date_added": "2020-08-31",
           "date_updated": "2026-11-23",
@@ -14301,7 +14301,7 @@
       "exploits": [
         {
           "edb_id": "48826",
-          "description": "Flatpress Add Blog 1.0.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "FlatPress Add Blog 1.0.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-09-22",
           "date_added": "2020-09-22",
           "date_updated": "2021-01-05",
@@ -18141,7 +18141,7 @@
       "exploits": [
         {
           "edb_id": "49100",
-          "description": "Verypdf docPrint Pro 8.0 - 'Add URL' SEH Egghunter Buffer Overflow",
+          "description": "VeryPDF docPrint Pro 8.0 - 'Add URL' SEH Egghunter Buffer Overflow",
           "date": "2020-11-24",
           "date_added": "2020-11-24",
           "date_updated": "2026-11-23",
@@ -19863,7 +19863,7 @@
       "exploits": [
         {
           "edb_id": "48691",
-          "description": "SocuSoft Photo to Video Converter Professional 8.07 - 'Output Folder' SEH Egghunter Buffer Overflow",
+          "description": "Socusoft Photo to Video Converter Professional 8.07 - 'Output Folder' SEH Egghunter Buffer Overflow",
           "date": "2020-07-26",
           "date_added": "2020-07-26",
           "date_updated": "2026-11-23",

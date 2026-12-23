@@ -11525,7 +11525,7 @@
       "exploits": [
         {
           "edb_id": "33330",
-          "description": "SpiceWorks 7.2.00174 - Multiple Stored Cross-Site Scripting (XSS)",
+          "description": "Spiceworks 7.2.00174 - Multiple Stored Cross-Site Scripting (XSS)",
           "date": "2014-05-12",
           "date_added": "2014-05-13",
           "date_updated": "2014-05-13",
@@ -19094,7 +19094,7 @@
         },
         {
           "edb_id": "42938",
-          "description": "Qmail SMTP - 'Shellshock' Bash Environment Variable Injection (Metasploit)",
+          "description": "qmail SMTP - 'Shellshock' Bash Environment Variable Injection (Metasploit)",
           "date": "2017-10-02",
           "date_added": "2017-10-02",
           "date_updated": "2026-12-18",
@@ -19119,7 +19119,7 @@
         },
         {
           "edb_id": "48651",
-          "description": "Qmail SMTP 1.03 - 'Shellshock' Bash Environment Variable Injection",
+          "description": "qmail SMTP 1.03 - 'Shellshock' Bash Environment Variable Injection",
           "date": "2020-07-08",
           "date_added": "2020-07-08",
           "date_updated": "2026-12-18",
@@ -19416,7 +19416,7 @@
       "exploits": [
         {
           "edb_id": "34763",
-          "description": "OSClass 3.4.1 - 'index.php' Local File Inclusion (LFI)",
+          "description": "Osclass 3.4.1 - 'index.php' Local File Inclusion (LFI)",
           "date": "2014-09-25",
           "date_added": "2014-09-25",
           "date_updated": "2016-10-24",
@@ -20218,7 +20218,7 @@
       "exploits": [
         {
           "edb_id": "35180",
-          "description": "Citrix Netscaler SOAP Handler - Remote Code Execution (RCE) (Metasploit)",
+          "description": "Citrix NetScaler SOAP Handler - Remote Code Execution (RCE) (Metasploit)",
           "date": "2014-11-06",
           "date_added": "2014-11-06",
           "date_updated": "2014-11-06",
@@ -20498,7 +20498,7 @@
       "exploits": [
         {
           "edb_id": "34818",
-          "description": "OpenFiler 2.99.1 - Cross-Site Request Forgery (CSRF)",
+          "description": "Openfiler 2.99.1 - Cross-Site Request Forgery (CSRF)",
           "date": "2014-09-29",
           "date_added": "2014-09-29",
           "date_updated": "2014-09-29",
@@ -20932,7 +20932,7 @@
       "exploits": [
         {
           "edb_id": "34800",
-          "description": "Typo3 Extension JobControl 2.14.0 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "TYPO3 Extension JobControl 2.14.0 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2014-09-27",
           "date_added": "2014-10-20",
           "date_updated": "2017-10-13",
@@ -20962,7 +20962,7 @@
       "exploits": [
         {
           "edb_id": "34800",
-          "description": "Typo3 Extension JobControl 2.14.0 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "TYPO3 Extension JobControl 2.14.0 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2014-09-27",
           "date_added": "2014-10-20",
           "date_updated": "2017-10-13",
@@ -26792,7 +26792,7 @@
       "exploits": [
         {
           "edb_id": "36320",
-          "description": "CodoForum 2.5.1 - Arbitrary File Download",
+          "description": "Codoforum 2.5.1 - Arbitrary File Download",
           "date": "2015-03-10",
           "date_added": "2015-03-10",
           "date_updated": "2015-03-10",

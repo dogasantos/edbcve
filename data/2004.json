@@ -3172,7 +3172,7 @@
       "exploits": [
         {
           "edb_id": "23710",
-          "description": "YABB SE 1.5 - 'Quote' SQL Injection (SQLi)",
+          "description": "YaBB SE 1.5 - 'Quote' SQL Injection (SQLi)",
           "date": "2004-02-16",
           "date_added": "2004-02-16",
           "date_updated": "2012-12-27",
@@ -11982,7 +11982,7 @@
       "exploits": [
         {
           "edb_id": "24978",
-          "description": "Xine-Lib 0.9/1 - 'demux_aiff.c' Remote Client-Side Buffer Overflow",
+          "description": "xine-lib 0.9/1 - 'demux_aiff.c' Remote Client-Side Buffer Overflow",
           "date": "2004-12-16",
           "date_added": "2004-12-16",
           "date_updated": "2013-04-30",
@@ -13125,7 +13125,7 @@
       "exploits": [
         {
           "edb_id": "24986",
-          "description": "IkonBoard 3.x - Multiple SQL Injections (SQLi)",
+          "description": "Ikonboard 3.x - Multiple SQL Injections (SQLi)",
           "date": "2004-12-16",
           "date_added": "2004-12-16",
           "date_updated": "2013-04-25",
@@ -13640,7 +13640,7 @@
       "exploits": [
         {
           "edb_id": "24358",
-          "description": "Xine-Lib 0.99 - 'vcd://' Remote Buffer Overflow Crash (PoC)",
+          "description": "xine-lib 0.99 - 'vcd://' Remote Buffer Overflow Crash (PoC)",
           "date": "2004-07-08",
           "date_added": "2004-07-08",
           "date_updated": "2026-12-09",
@@ -18655,7 +18655,7 @@
       "exploits": [
         {
           "edb_id": "23812",
-          "description": "YABB SE 1.5.1 - Multiple Cross-Site Scripting (XSS)",
+          "description": "YaBB SE 1.5.1 - Multiple Cross-Site Scripting (XSS)",
           "date": "2004-03-15",
           "date_added": "2004-03-15",
           "date_updated": "2013-01-02",
@@ -21679,7 +21679,7 @@
       "exploits": [
         {
           "edb_id": "24038",
-          "description": "Xine 0.9.x and Xine-Lib 1 - Multiple Remote File Overwrite Vulnerabilities",
+          "description": "Xine 0.9.x and xine-lib 1 - Multiple Remote File Overwrite Vulnerabilities",
           "date": "2004-04-22",
           "date_added": "2004-04-22",
           "date_updated": "2016-11-24",
@@ -24811,7 +24811,7 @@
       "exploits": [
         {
           "edb_id": "23612",
-          "description": "BRS Webweaver 1.0.7 - 'ISAPISkeleton.dll' Cross-Site Scripting (XSS)",
+          "description": "BRS WebWeaver 1.0.7 - 'ISAPISkeleton.dll' Cross-Site Scripting (XSS)",
           "date": "2004-01-28",
           "date_added": "2004-01-28",
           "date_updated": "2016-09-27",
@@ -28467,7 +28467,7 @@
       "exploits": [
         {
           "edb_id": "24600",
-          "description": "myserver 0.7 - Directory Traversal",
+          "description": "MyServer 0.7 - Directory Traversal",
           "date": "2004-09-15",
           "date_added": "2004-09-15",
           "date_updated": "2013-03-05",
@@ -30529,7 +30529,7 @@
       "exploits": [
         {
           "edb_id": "23554",
-          "description": "YABB SE 1.x - 'SSI.php' ID_MEMBER SQL Injection (SQLi)",
+          "description": "YaBB SE 1.x - 'SSI.php' ID_MEMBER SQL Injection (SQLi)",
           "date": "2004-01-19",
           "date_added": "2004-01-19",
           "date_updated": "2012-12-20",

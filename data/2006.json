@@ -3025,7 +3025,7 @@
       "exploits": [
         {
           "edb_id": "1424",
-          "description": "TFTPD32 2.81 - GET Format String Crash (PoC)",
+          "description": "Tftpd32 2.81 - GET Format String Crash (PoC)",
           "date": "2006-01-19",
           "date_added": "2006-01-18",
           "date_updated": "2016-09-29",
@@ -3141,7 +3141,7 @@
       "exploits": [
         {
           "edb_id": "27110",
-          "description": "EggBlog 2.0 - 'id' SQL Injection (SQLi)",
+          "description": "eggBlog 2.0 - 'id' SQL Injection (SQLi)",
           "date": "2006-01-18",
           "date_added": "2006-01-18",
           "date_updated": "2017-01-11",
@@ -3170,7 +3170,7 @@
       "exploits": [
         {
           "edb_id": "27111",
-          "description": "EggBlog 2.0 - 'message' Stored Cross-Site Scripting (XSS)",
+          "description": "eggBlog 2.0 - 'message' Stored Cross-Site Scripting (XSS)",
           "date": "2006-01-18",
           "date_added": "2006-01-18",
           "date_updated": "2017-01-11",
@@ -3592,7 +3592,7 @@
       "exploits": [
         {
           "edb_id": "27123",
-          "description": "PixelPost 1.4.3 - User Comment HTML Injection",
+          "description": "Pixelpost 1.4.3 - User Comment HTML Injection",
           "date": "2006-01-24",
           "date_added": "2006-01-24",
           "date_updated": "2013-07-27",
@@ -4497,7 +4497,7 @@
       "exploits": [
         {
           "edb_id": "27154",
-          "description": "Farsinews 2.1 - 'Loginout.php' Remote File Inclusion (RFI)",
+          "description": "FarsiNews 2.1 - 'Loginout.php' Remote File Inclusion (RFI)",
           "date": "2006-01-31",
           "date_added": "2006-01-31",
           "date_updated": "2013-07-28",
@@ -5207,7 +5207,7 @@
       "exploits": [
         {
           "edb_id": "1467",
-          "description": "LoudBlog 0.4 - 'path' Remote File Inclusion (RFI)",
+          "description": "Loudblog 0.4 - 'path' Remote File Inclusion (RFI)",
           "date": "2006-02-03",
           "date_added": "2006-02-02",
           "date_updated": "2016-12-29",
@@ -5655,7 +5655,7 @@
       "exploits": [
         {
           "edb_id": "1484",
-          "description": "FCKEditor 2.0 < 2.2 - 'FileManager connector.php' Arbitrary File Upload",
+          "description": "FCKeditor 2.0 < 2.2 - 'FileManager connector.php' Arbitrary File Upload",
           "date": "2006-02-09",
           "date_added": "2006-02-08",
           "date_updated": "",
@@ -5740,7 +5740,7 @@
       "exploits": [
         {
           "edb_id": "27183",
-          "description": "Farsinews 2.1/2.5 - 'show_archives.php?template' Traversal Arbitrary File Access",
+          "description": "FarsiNews 2.1/2.5 - 'show_archives.php?template' Traversal Arbitrary File Access",
           "date": "2006-02-10",
           "date_added": "2006-02-10",
           "date_updated": "2013-07-29",
@@ -5763,7 +5763,7 @@
         },
         {
           "edb_id": "1538",
-          "description": "Farsinews 2.5 - Directory Traversal Arbitrary 'users.db' Access",
+          "description": "FarsiNews 2.5 - Directory Traversal Arbitrary 'users.db' Access",
           "date": "2006-02-28",
           "date_added": "2006-02-27",
           "date_updated": "",
@@ -8151,7 +8151,7 @@
       "exploits": [
         {
           "edb_id": "27247",
-          "description": "E107 Website System 0.7.2 Chatbox Plugin - HTML Injection",
+          "description": "e107 Website System 0.7.2 Chatbox Plugin - HTML Injection",
           "date": "2006-02-18",
           "date_added": "2006-02-18",
           "date_updated": "2013-08-02",
@@ -11184,7 +11184,7 @@
       "exploits": [
         {
           "edb_id": "27368",
-          "description": "LoudBlog 0.41 - 'podcast.php' SQL Injection (SQLi)",
+          "description": "Loudblog 0.41 - 'podcast.php' SQL Injection (SQLi)",
           "date": "2006-03-07",
           "date_added": "2006-03-07",
           "date_updated": "2017-01-02",
@@ -11213,7 +11213,7 @@
       "exploits": [
         {
           "edb_id": "27370",
-          "description": "LoudBlog 0.41 - 'backend_settings.php' Traversal Arbitrary File Access",
+          "description": "Loudblog 0.41 - 'backend_settings.php' Traversal Arbitrary File Access",
           "date": "2006-03-07",
           "date_added": "2006-03-07",
           "date_updated": "2017-01-02",
@@ -11236,7 +11236,7 @@
         },
         {
           "edb_id": "27369",
-          "description": "LoudBlog 0.41 - 'index.php?template' Traversal Arbitrary File Access",
+          "description": "Loudblog 0.41 - 'index.php?template' Traversal Arbitrary File Access",
           "date": "2006-03-07",
           "date_added": "2006-03-07",
           "date_updated": "2017-01-02",
@@ -14239,7 +14239,7 @@
       "exploits": [
         {
           "edb_id": "27443",
-          "description": "Extcalendar 1.0 - Cross-Site Scripting (XSS)",
+          "description": "ExtCalendar 1.0 - Cross-Site Scripting (XSS)",
           "date": "2006-03-18",
           "date_added": "2006-03-18",
           "date_updated": "2013-08-09",
@@ -15669,7 +15669,7 @@
       "exploits": [
         {
           "edb_id": "27498",
-          "description": "CONTROLzx Hms 3.3.4 - 'dedicated_order.php?dedicatedPlanID' Cross-Site Scripting (XSS)",
+          "description": "CONTROLzx HMS 3.3.4 - 'dedicated_order.php?dedicatedPlanID' Cross-Site Scripting (XSS)",
           "date": "2006-03-28",
           "date_added": "2006-03-28",
           "date_updated": "2013-08-11",
@@ -15692,7 +15692,7 @@
         },
         {
           "edb_id": "27499",
-          "description": "CONTROLzx Hms 3.3.4 - 'server_management.php?plan_id' Cross-Site Scripting (XSS)",
+          "description": "CONTROLzx HMS 3.3.4 - 'server_management.php?plan_id' Cross-Site Scripting (XSS)",
           "date": "2006-03-28",
           "date_added": "2006-03-28",
           "date_updated": "2013-08-11",
@@ -15715,7 +15715,7 @@
         },
         {
           "edb_id": "27497",
-          "description": "CONTROLzx Hms 3.3.4 - 'shared_order.php?sharedPlanID' Cross-Site Scripting (XSS)",
+          "description": "CONTROLzx HMS 3.3.4 - 'shared_order.php?sharedPlanID' Cross-Site Scripting (XSS)",
           "date": "2006-03-28",
           "date_added": "2006-03-28",
           "date_updated": "2013-08-11",
@@ -16065,7 +16065,7 @@
       "exploits": [
         {
           "edb_id": "1617",
-          "description": "PHPCollab 2.x/NetOffice 2.x - 'sendpassword.php' SQL Injection (SQLi)",
+          "description": "phpCollab 2.x/NetOffice 2.x - 'sendpassword.php' SQL Injection (SQLi)",
           "date": "2006-03-28",
           "date_added": "2006-03-27",
           "date_updated": "2016-06-30",
@@ -20199,7 +20199,7 @@
       "exploits": [
         {
           "edb_id": "27650",
-          "description": "Farsinews 2.1/2.5 - 'search.php' Cross-Site Scripting (XSS)",
+          "description": "FarsiNews 2.1/2.5 - 'search.php' Cross-Site Scripting (XSS)",
           "date": "2006-04-14",
           "date_added": "2006-04-14",
           "date_updated": "2013-08-17",
@@ -22475,7 +22475,7 @@
       "exploits": [
         {
           "edb_id": "27762",
-          "description": "LibTiff 3.x - Multiple Denial of Service (DoS)",
+          "description": "LibTIFF 3.x - Multiple Denial of Service (DoS)",
           "date": "2006-04-28",
           "date_added": "2006-04-28",
           "date_updated": "2013-08-27",
@@ -22504,7 +22504,7 @@
       "exploits": [
         {
           "edb_id": "27764",
-          "description": "LibTiff 3.x - TIFFFetchData Integer Overflow",
+          "description": "LibTIFF 3.x - TIFFFetchData Integer Overflow",
           "date": "2006-04-28",
           "date_added": "2006-04-28",
           "date_updated": "2013-08-27",
@@ -22533,7 +22533,7 @@
       "exploits": [
         {
           "edb_id": "27765",
-          "description": "LibTiff 3.x - Double-Free Memory Corruption",
+          "description": "LibTIFF 3.x - Double-Free Memory Corruption",
           "date": "2008-04-28",
           "date_added": "2008-04-28",
           "date_updated": "2013-08-27",
@@ -28883,7 +28883,7 @@
       "exploits": [
         {
           "edb_id": "27889",
-          "description": "BoastMachine 3.1 - 'admin.php' Cross-Site Scripting (XSS)",
+          "description": "boastMachine 3.1 - 'admin.php' Cross-Site Scripting (XSS)",
           "date": "2006-05-17",
           "date_added": "2006-05-17",
           "date_updated": "2013-08-27",
@@ -30806,7 +30806,7 @@
       "exploits": [
         {
           "edb_id": "1842",
-          "description": "EggBlog < 3.07 - 'id' Remote SQL Injection (SQLi) / 'register.php' Remote Privilege Escalation",
+          "description": "eggBlog < 3.07 - 'id' Remote SQL Injection (SQLi) / 'register.php' Remote Privilege Escalation",
           "date": "2006-05-28",
           "date_added": "2006-05-27",
           "date_updated": "2017-01-11",
@@ -33429,7 +33429,7 @@
       "exploits": [
         {
           "edb_id": "1868",
-          "description": "PixelPost 1-5rc1-2 - Privilege Escalation",
+          "description": "Pixelpost 1-5rc1-2 - Privilege Escalation",
           "date": "2006-06-03",
           "date_added": "2006-06-02",
           "date_updated": "",
@@ -38102,7 +38102,7 @@
       "exploits": [
         {
           "edb_id": "1964",
-          "description": "GeekLog 1.4.0sr3 - 'f(u)ckeditor' Remote Code Execution (RCE)",
+          "description": "Geeklog 1.4.0sr3 - 'f(u)ckeditor' Remote Code Execution (RCE)",
           "date": "2006-06-29",
           "date_added": "2006-06-28",
           "date_updated": "2016-08-24",
@@ -38125,7 +38125,7 @@
         },
         {
           "edb_id": "2035",
-          "description": "ToendaCMS 1.0.0 - 'FCKeditor' Arbitrary File Upload / Remote Code Execution (RCE)",
+          "description": "toendaCMS 1.0.0 - 'FCKeditor' Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2006-07-18",
           "date_added": "2006-07-17",
           "date_updated": "2026-12-11",
@@ -40521,7 +40521,7 @@
       "exploits": [
         {
           "edb_id": "28190",
-          "description": "Extcalendar 2.0 - 'Extcalendar.php' Remote File Inclusion (RFI)",
+          "description": "ExtCalendar 2.0 - 'Extcalendar.php' Remote File Inclusion (RFI)",
           "date": "2006-07-07",
           "date_added": "2006-07-07",
           "date_updated": "2013-09-10",
@@ -40948,7 +40948,7 @@
       "exploits": [
         {
           "edb_id": "28200",
-          "description": "Farsinews 3.0 - 'tiny_mce_gzip.php' Directory Traversal",
+          "description": "FarsiNews 3.0 - 'tiny_mce_gzip.php' Directory Traversal",
           "date": "2006-07-10",
           "date_added": "2006-07-10",
           "date_updated": "2013-09-10",
@@ -43349,7 +43349,7 @@
       "exploits": [
         {
           "edb_id": "2050",
-          "description": "LoudBlog <= 0.5 - 'id' SQL Injection (SQLi) / Admin Credentials Disclosure",
+          "description": "Loudblog <= 0.5 - 'id' SQL Injection (SQLi) / Admin Credentials Disclosure",
           "date": "2006-07-21",
           "date_added": "2006-07-20",
           "date_updated": "2016-12-29",
@@ -50222,7 +50222,7 @@
       "exploits": [
         {
           "edb_id": "28324",
-          "description": "BlackBoard Products 6 - Multiple HTML Injection",
+          "description": "Blackboard Products 6 - Multiple HTML Injection",
           "date": "2006-08-24",
           "date_added": "2006-08-24",
           "date_updated": "2013-09-17",
@@ -50501,7 +50501,7 @@
       "exploits": [
         {
           "edb_id": "28417",
-          "description": "ToendaCMS 0.x/1.0.x - 'TCMS_Administer' Remote File Inclusion (RFI)",
+          "description": "toendaCMS 0.x/1.0.x - 'TCMS_Administer' Remote File Inclusion (RFI)",
           "date": "2006-08-21",
           "date_added": "2006-08-21",
           "date_updated": "2013-09-21",
@@ -77494,7 +77494,7 @@
       "exploits": [
         {
           "edb_id": "2811",
-          "description": "PHPWebThings 1.5.2 - 'editor.php' Remote File Inclusion (RFI)",
+          "description": "phpWebThings 1.5.2 - 'editor.php' Remote File Inclusion (RFI)",
           "date": "2006-11-18",
           "date_added": "2006-11-17",
           "date_updated": "2016-09-16",
@@ -78675,7 +78675,7 @@
       "exploits": [
         {
           "edb_id": "2828",
-          "description": "FipsCMS 4.5 - 'index.asp' SQL Injection (SQLi)",
+          "description": "fipsCMS 4.5 - 'index.asp' SQL Injection (SQLi)",
           "date": "2006-11-22",
           "date_added": "2006-11-21",
           "date_updated": "2016-11-28",
@@ -81015,7 +81015,7 @@
       "exploits": [
         {
           "edb_id": "1963",
-          "description": "GeekLog 1.4.0sr3 - '_CONF[path]' Remote File Inclusion (RFI)",
+          "description": "Geeklog 1.4.0sr3 - '_CONF[path]' Remote File Inclusion (RFI)",
           "date": "2006-06-29",
           "date_added": "2006-06-28",
           "date_updated": "2016-08-24",
@@ -86553,7 +86553,7 @@
       "exploits": [
         {
           "edb_id": "29300",
-          "description": "Typo3 3.7/3.8/4.0 - 'Class.TX_RTEHTMLArea_PI1.php' Multiple Remote Command Execution",
+          "description": "TYPO3 3.7/3.8/4.0 - 'Class.TX_RTEHTMLArea_PI1.php' Multiple Remote Command Execution",
           "date": "2006-12-20",
           "date_added": "2006-12-20",
           "date_updated": "2013-10-30",
@@ -94340,7 +94340,7 @@
       "exploits": [
         {
           "edb_id": "3497",
-          "description": "PHP-Stats 0.1.9.1b - 'ip' SQL Injection (SQLi)",
+          "description": "Php-Stats 0.1.9.1b - 'ip' SQL Injection (SQLi)",
           "date": "2007-03-16",
           "date_added": "2007-03-15",
           "date_updated": "",
@@ -94363,7 +94363,7 @@
         },
         {
           "edb_id": "3496",
-          "description": "PHP-Stats 0.1.9.1b - 'PC-REMOTE-ADDR' Unauthenticated SQL Injection (SQLi)",
+          "description": "Php-Stats 0.1.9.1b - 'PC-REMOTE-ADDR' Unauthenticated SQL Injection (SQLi)",
           "date": "2007-03-16",
           "date_added": "2007-03-15",
           "date_updated": "",
@@ -94392,7 +94392,7 @@
       "exploits": [
         {
           "edb_id": "3502",
-          "description": "PHP-Stats 0.1.9.1b - 'php-stats-options.php' Authenticated Code Injection / Remote Code Execution (RCE)",
+          "description": "Php-Stats 0.1.9.1b - 'php-stats-options.php' Authenticated Code Injection / Remote Code Execution (RCE)",
           "date": "2007-03-17",
           "date_added": "2007-03-16",
           "date_updated": "2017-11-22",

@@ -4402,7 +4402,7 @@
       "exploits": [
         {
           "edb_id": "37110",
-          "description": "Apache JackRabbit - WebDAV XML External Entity (XXE)",
+          "description": "Apache Jackrabbit - WebDAV XML External Entity (XXE)",
           "date": "2015-05-26",
           "date_added": "2015-05-26",
           "date_updated": "2017-11-02",
@@ -5437,7 +5437,7 @@
       "exploits": [
         {
           "edb_id": "37663",
-          "description": "TcpDump - rpki_rtr_pdu_print Out-of-Bounds Write Crash (PoC)",
+          "description": "tcpdump - rpki_rtr_pdu_print Out-of-Bounds Write Crash (PoC)",
           "date": "2015-07-20",
           "date_added": "2015-07-20",
           "date_updated": "2015-07-20",
@@ -8089,7 +8089,7 @@
       "exploits": [
         {
           "edb_id": "37170",
-          "description": "Airties - login-cgi Buffer Overflow (Metasploit)",
+          "description": "AirTies - login-cgi Buffer Overflow (Metasploit)",
           "date": "2015-06-01",
           "date_added": "2015-06-01",
           "date_updated": "2015-06-01",
@@ -8114,7 +8114,7 @@
         },
         {
           "edb_id": "36577",
-          "description": "Airties Air5650TT - Remote Stack Buffer Overflow",
+          "description": "AirTies Air5650TT - Remote Stack Buffer Overflow",
           "date": "2015-03-31",
           "date_added": "2015-04-02",
           "date_updated": "2015-04-02",
@@ -8349,7 +8349,7 @@
       "exploits": [
         {
           "edb_id": "36369",
-          "description": "Citrix Netscaler NS10.5 - WAF Bypass (Via HTTP Header Pollution)",
+          "description": "Citrix NetScaler NS10.5 - WAF Bypass (Via HTTP Header Pollution)",
           "date": "2015-03-12",
           "date_added": "2015-03-16",
           "date_updated": "2015-03-16",
@@ -14327,7 +14327,7 @@
         },
         {
           "edb_id": "37440",
-          "description": "Watchguard XCS 10.0 - Multiple Vulnerabilities",
+          "description": "WatchGuard XCS 10.0 - Multiple Vulnerabilities",
           "date": "2015-06-30",
           "date_added": "2015-06-30",
           "date_updated": "2015-06-30",
@@ -14685,7 +14685,7 @@
       "exploits": [
         {
           "edb_id": "37707",
-          "description": "WordPress Plugin Count Per Day 3.4 - 'cpd_keep_month' SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
+          "description": "WordPress Plugin Count per Day 3.4 - 'cpd_keep_month' SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
           "date": "2015-07-27",
           "date_added": "2015-07-27",
           "date_updated": "2015-07-27",

@@ -3042,7 +3042,7 @@
       "exploits": [
         {
           "edb_id": "18355",
-          "description": "WordPress Plugin Count Per Day - Multiple Vulnerabilities",
+          "description": "WordPress Plugin Count per Day - Multiple Vulnerabilities",
           "date": "2012-01-12",
           "date_added": "2012-01-12",
           "date_updated": "2016-10-30",
@@ -3074,7 +3074,7 @@
       "exploits": [
         {
           "edb_id": "18355",
-          "description": "WordPress Plugin Count Per Day - Multiple Vulnerabilities",
+          "description": "WordPress Plugin Count per Day - Multiple Vulnerabilities",
           "date": "2012-01-12",
           "date_added": "2012-01-12",
           "date_updated": "2016-10-30",
@@ -3633,7 +3633,7 @@
       "exploits": [
         {
           "edb_id": "36625",
-          "description": "OSClass 2.3.3 - 'index.php?sCategory' SQL Injection (SQLi)",
+          "description": "Osclass 2.3.3 - 'index.php?sCategory' SQL Injection (SQLi)",
           "date": "2012-01-25",
           "date_added": "2012-01-25",
           "date_updated": "2015-04-03",
@@ -3662,7 +3662,7 @@
       "exploits": [
         {
           "edb_id": "36626",
-          "description": "OSClass 2.3.3 - 'index.php?getParam()' Multiple Cross-Site Scripting (XSS)",
+          "description": "Osclass 2.3.3 - 'index.php?getParam()' Multiple Cross-Site Scripting (XSS)",
           "date": "2012-01-25",
           "date_added": "2012-01-25",
           "date_updated": "2015-04-03",
@@ -7725,7 +7725,7 @@
       "exploits": [
         {
           "edb_id": "18543",
-          "description": "Netmechanica NetDecision Dashboard Server 1.0 - Information Disclosure",
+          "description": "NetMechanica NetDecision Dashboard Server 1.0 - Information Disclosure",
           "date": "2012-02-29",
           "date_added": "2012-02-29",
           "date_updated": "2012-02-29",
@@ -7754,7 +7754,7 @@
       "exploits": [
         {
           "edb_id": "18541",
-          "description": "Netmechanica NetDecision HTTP Server - Buffer Overflow Crash (PoC)",
+          "description": "NetMechanica NetDecision HTTP Server - Buffer Overflow Crash (PoC)",
           "date": "2012-02-29",
           "date_added": "2012-02-29",
           "date_updated": "2016-10-27",
@@ -7777,7 +7777,7 @@
         },
         {
           "edb_id": "18604",
-          "description": "Netmechanica NetDecision HTTP Server 4.5.1 - Remote Buffer Overflow (Metasploit)",
+          "description": "NetMechanica NetDecision HTTP Server 4.5.1 - Remote Buffer Overflow (Metasploit)",
           "date": "2012-03-15",
           "date_added": "2012-03-15",
           "date_updated": "2016-10-27",
@@ -7808,7 +7808,7 @@
       "exploits": [
         {
           "edb_id": "18542",
-          "description": "Netmechanica NetDecision Traffic Grapher Server 4.5.1 - Information Disclosure",
+          "description": "NetMechanica NetDecision Traffic Grapher Server 4.5.1 - Information Disclosure",
           "date": "2012-02-29",
           "date_added": "2012-02-29",
           "date_updated": "2012-02-29",
@@ -8715,7 +8715,7 @@
       "exploits": [
         {
           "edb_id": "36917",
-          "description": "OSClass 2.3.x - 'combine.php' Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
+          "description": "Osclass 2.3.x - 'combine.php' Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2012-03-07",
           "date_added": "2012-03-07",
           "date_updated": "2015-05-06",
@@ -10172,7 +10172,7 @@
       "exploits": [
         {
           "edb_id": "18575",
-          "description": "RazorCMS <= 1.2.1 Stable - Cross-Site Request Forgery (CSRF) (Delete Web Pages)",
+          "description": "razorCMS <= 1.2.1 Stable - Cross-Site Request Forgery (CSRF) (Delete Web Pages)",
           "date": "2012-03-08",
           "date_added": "2012-03-08",
           "date_updated": "2012-03-10",
@@ -15252,7 +15252,7 @@
       "exploits": [
         {
           "edb_id": "20063",
-          "description": "SpiceWorks 5.3.75941 - Authenticated Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "Spiceworks 5.3.75941 - Authenticated Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2012-07-23",
           "date_added": "2012-07-23",
           "date_updated": "2012-07-23",
@@ -28075,7 +28075,7 @@
       "exploits": [
         {
           "edb_id": "18344",
-          "description": "RazorCMS 1.2 - Directory Traversal",
+          "description": "razorCMS 1.2 - Directory Traversal",
           "date": "2012-01-10",
           "date_added": "2012-01-10",
           "date_updated": "2012-01-10",
@@ -28656,7 +28656,7 @@
       "exploits": [
         {
           "edb_id": "18344",
-          "description": "RazorCMS 1.2 - Directory Traversal",
+          "description": "razorCMS 1.2 - Directory Traversal",
           "date": "2012-01-10",
           "date_added": "2012-01-10",
           "date_updated": "2012-01-10",
@@ -31615,7 +31615,7 @@
       "exploits": [
         {
           "edb_id": "20063",
-          "description": "SpiceWorks 5.3.75941 - Authenticated Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "Spiceworks 5.3.75941 - Authenticated Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2012-07-23",
           "date_added": "2012-07-23",
           "date_updated": "2012-07-23",
@@ -32648,7 +32648,7 @@
       "exploits": [
         {
           "edb_id": "21191",
-          "description": "OpenFiler 2.x - NetworkCard Command Execution (Metasploit)",
+          "description": "Openfiler 2.x - NetworkCard Command Execution (Metasploit)",
           "date": "2012-09-10",
           "date_added": "2012-09-10",
           "date_updated": "2026-11-23",
@@ -33792,7 +33792,7 @@
       "exploits": [
         {
           "edb_id": "38039",
-          "description": "OS4ED openSIS 5.1 - 'ajax.php' Local File Inclusion (LFI)",
+          "description": "OS4Ed openSIS 5.1 - 'ajax.php' Local File Inclusion (LFI)",
           "date": "2012-11-20",
           "date_added": "2012-11-20",
           "date_updated": "2026-11-23",

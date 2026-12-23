@@ -2283,7 +2283,7 @@
       "exploits": [
         {
           "edb_id": "52369",
-          "description": "Node.JS 24.x - Path Traversal",
+          "description": "Node.js 24.x - Path Traversal",
           "date": "2025-07-16",
           "date_added": "2025-07-16",
           "date_updated": "2025-07-16",
