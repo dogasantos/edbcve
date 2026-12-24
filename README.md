@@ -17,7 +17,7 @@
 |:---:|:---:|:---:|:---:|
 | **28,160** | **30,250** | **76%** | **1999–2026** |
 
-<sub>Data last changed on 2026-12-23.</sub>
+<sub>Data last changed on 2026-12-24.</sub>
 <!-- summary:end -->
 
 <img alt="Column chart of CVEs with a public exploit in Exploit-DB, by CVE year. The counts are in data/stats.json." src="assets/cves-by-year.svg" width="100%">

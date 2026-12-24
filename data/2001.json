@@ -5599,7 +5599,7 @@
       "exploits": [
         {
           "edb_id": "20646",
-          "description": "LICQ 0.85/1.0.1/1.0.2 - Remote Buffer Overflow",
+          "description": "Licq 0.85/1.0.1/1.0.2 - Remote Buffer Overflow",
           "date": "2000-12-26",
           "date_added": "2000-12-26",
           "date_updated": "2012-08-20",
@@ -12088,7 +12088,7 @@
       "exploits": [
         {
           "edb_id": "21088",
-          "description": "AOLServer 3 - 'Authentication String' Remote Buffer Overflow (1)",
+          "description": "AOLserver 3 - 'Authentication String' Remote Buffer Overflow (1)",
           "date": "2001-08-22",
           "date_added": "2001-08-22",
           "date_updated": "2012-09-05",
@@ -12111,7 +12111,7 @@
         },
         {
           "edb_id": "21089",
-          "description": "AOLServer 3 - 'Authentication String' Remote Buffer Overflow (2)",
+          "description": "AOLserver 3 - 'Authentication String' Remote Buffer Overflow (2)",
           "date": "2001-09-05",
           "date_added": "2001-09-05",
           "date_updated": "2012-09-05",

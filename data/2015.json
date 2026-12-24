@@ -2697,7 +2697,7 @@
         },
         {
           "edb_id": "36337",
-          "description": "ElasticSearch - Remote Code Execution (RCE) (2)",
+          "description": "Elasticsearch - Remote Code Execution (RCE) (2)",
           "date": "2015-03-11",
           "date_added": "2015-03-11",
           "date_updated": "2015-03-11",
@@ -3323,7 +3323,7 @@
       "exploits": [
         {
           "edb_id": "36023",
-          "description": "RedaxScript CMS 2.2.0 - SQL Injection (SQLi)",
+          "description": "Redaxscript CMS 2.2.0 - SQL Injection (SQLi)",
           "date": "2015-02-09",
           "date_added": "2015-02-09",
           "date_updated": "2015-02-09",
@@ -8320,7 +8320,7 @@
       "exploits": [
         {
           "edb_id": "36442",
-          "description": "Citrix Nitro SDK - Command Injection",
+          "description": "Citrix NITRO SDK - Command Injection",
           "date": "2015-03-19",
           "date_added": "2015-03-19",
           "date_updated": "2015-03-19",
@@ -10072,7 +10072,7 @@
       "exploits": [
         {
           "edb_id": "37706",
-          "description": "Libuser Library - Denial of Service (DoS) / Local Privilege Escalation (LPE)",
+          "description": "libuser Library - Denial of Service (DoS) / Local Privilege Escalation (LPE)",
           "date": "2015-07-27",
           "date_added": "2015-07-27",
           "date_updated": "2018-05-16",
@@ -10096,7 +10096,7 @@
         },
         {
           "edb_id": "44633",
-          "description": "Libuser < 0.56.13-8 / 0.60 < 0.60-7 - 'roothelper' Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "libuser < 0.56.13-8 / 0.60 < 0.60-7 - 'roothelper' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-05-16",
           "date_added": "2018-05-16",
           "date_updated": "2018-11-15",
@@ -10126,7 +10126,7 @@
       "exploits": [
         {
           "edb_id": "37706",
-          "description": "Libuser Library - Denial of Service (DoS) / Local Privilege Escalation (LPE)",
+          "description": "libuser Library - Denial of Service (DoS) / Local Privilege Escalation (LPE)",
           "date": "2015-07-27",
           "date_added": "2015-07-27",
           "date_updated": "2018-05-16",
@@ -10150,7 +10150,7 @@
         },
         {
           "edb_id": "44633",
-          "description": "Libuser < 0.56.13-8 / 0.60 < 0.60-7 - 'roothelper' Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "libuser < 0.56.13-8 / 0.60 < 0.60-7 - 'roothelper' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-05-16",
           "date_added": "2018-05-16",
           "date_updated": "2018-11-15",
@@ -15535,7 +15535,7 @@
       "exploits": [
         {
           "edb_id": "45547",
-          "description": "net-snmp 5.7.3 - Authenticated Denial of Service (DoS)",
+          "description": "Net-SNMP 5.7.3 - Authenticated Denial of Service (DoS)",
           "date": "2018-10-08",
           "date_added": "2018-10-08",
           "date_updated": "2019-03-17",
@@ -15564,7 +15564,7 @@
       "exploits": [
         {
           "edb_id": "37739",
-          "description": "Dell Netvault Backup 10.0.1.24 - Memory Corruption Crash (PoC)",
+          "description": "Dell NetVault Backup 10.0.1.24 - Memory Corruption Crash (PoC)",
           "date": "2015-08-07",
           "date_added": "2015-08-07",
           "date_updated": "2015-08-07",
@@ -17574,7 +17574,7 @@
       "exploits": [
         {
           "edb_id": "38051",
-          "description": "Bedita 3.5.1 - Cross-Site Scripting (XSS)",
+          "description": "BEdita 3.5.1 - Cross-Site Scripting (XSS)",
           "date": "2015-09-01",
           "date_added": "2015-09-01",
           "date_updated": "2015-09-01",
@@ -17692,7 +17692,7 @@
       "exploits": [
         {
           "edb_id": "52414",
-          "description": "PHPMyAdmin 3.0 - Bruteforce Authentication Bypass",
+          "description": "phpMyAdmin 3.0 - Bruteforce Authentication Bypass",
           "date": "2025-08-18",
           "date_added": "2025-08-18",
           "date_updated": "2025-08-18",

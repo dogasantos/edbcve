@@ -116,7 +116,7 @@
       "exploits": [
         {
           "edb_id": "50706",
-          "description": "WordPress Plugin Learnpress 4.1.4.1 - Arbitrary Image Renaming",
+          "description": "WordPress Plugin LearnPress 4.1.4.1 - Arbitrary Image Renaming",
           "date": "2022-02-02",
           "date_added": "2022-02-02",
           "date_updated": "2022-02-02",
@@ -305,7 +305,7 @@
       "exploits": [
         {
           "edb_id": "50800",
-          "description": "part-db 0.5.11 - Remote Code Execution (RCE)",
+          "description": "Part-DB 0.5.11 - Remote Code Execution (RCE)",
           "date": "2022-03-07",
           "date_added": "2022-03-07",
           "date_updated": "2022-03-07",
@@ -2288,7 +2288,7 @@
       "exploits": [
         {
           "edb_id": "50974",
-          "description": "IOBit IOTransfer 4.0 - Remote Code Execution (RCE)",
+          "description": "IObit IOTransfer 4.0 - Remote Code Execution (RCE)",
           "date": "2022-07-21",
           "date_added": "2022-07-21",
           "date_updated": "2022-07-21",
@@ -3620,7 +3620,7 @@
       "exploits": [
         {
           "edb_id": "51607",
-          "description": "Hikvision Hybrid SAN Ds-a71024 Firmware - Multiple Remote Code Execution (RCE)",
+          "description": "Hikvision Hybrid SAN DS-A71024 Firmware - Multiple Remote Code Execution (RCE)",
           "date": "2023-07-19",
           "date_added": "2023-07-19",
           "date_updated": "2023-07-19",
@@ -5364,7 +5364,7 @@
       "exploits": [
         {
           "edb_id": "51734",
-          "description": "Minio 2022-07-29T19-40-48Z - Path Traversal",
+          "description": "MinIO 2022-07-29T19-40-48Z - Path Traversal",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2026-12-15",
@@ -6616,7 +6616,7 @@
       "exploits": [
         {
           "edb_id": "49783",
-          "description": "rconfig 3.9.6 - Arbitrary File Upload",
+          "description": "rConfig 3.9.6 - Arbitrary File Upload",
           "date": "2021-04-21",
           "date_added": "2021-04-21",
           "date_updated": "2026-12-11",
@@ -6691,7 +6691,7 @@
       "exploits": [
         {
           "edb_id": "51163",
-          "description": "rconfig 3.9.7 - Authenticated SQL Injection (SQLi)",
+          "description": "rConfig 3.9.7 - Authenticated SQL Injection (SQLi)",
           "date": "2023-03-31",
           "date_added": "2023-03-31",
           "date_updated": "2023-03-31",
@@ -7966,7 +7966,7 @@
       "exploits": [
         {
           "edb_id": "50982",
-          "description": "Geonetwork 4.2.0 - XML External Entity (XXE)",
+          "description": "GeoNetwork 4.2.0 - XML External Entity (XXE)",
           "date": "2022-07-29",
           "date_added": "2022-07-29",
           "date_updated": "2026-12-11",
@@ -8209,7 +8209,7 @@
       "exploits": [
         {
           "edb_id": "50971",
-          "description": "Mailhog 1.0.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "MailHog 1.0.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2022-06-27",
           "date_added": "2022-06-27",
           "date_updated": "2026-12-11",
@@ -9154,7 +9154,7 @@
       "exploits": [
         {
           "edb_id": "50951",
-          "description": "WordPress Plugin Motopress Hotel Booking Lite 4.2.4 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin MotoPress Hotel Booking Lite 4.2.4 - Stored Cross-Site Scripting (XSS)",
           "date": "2022-06-10",
           "date_added": "2022-06-10",
           "date_updated": "2026-11-23",

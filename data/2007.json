@@ -830,7 +830,7 @@
       "exploits": [
         {
           "edb_id": "30281",
-          "description": "Microsoft .Net Framework 2.0 - Multiple Null Byte Injection",
+          "description": "Microsoft .NET Framework 2.0 - Multiple Null Byte Injection",
           "date": "2007-07-06",
           "date_added": "2007-07-06",
           "date_updated": "2026-12-15",
@@ -13798,7 +13798,7 @@
       "exploits": [
         {
           "edb_id": "29644",
-          "description": "Pickle 0.3 - 'download.php' Local File Inclusion (LFI)",
+          "description": "picKLE 0.3 - 'download.php' Local File Inclusion (LFI)",
           "date": "2007-02-24",
           "date_added": "2007-02-24",
           "date_updated": "2013-11-17",
@@ -20637,7 +20637,7 @@
       "exploits": [
         {
           "edb_id": "29768",
-          "description": "Mozilla FireFox 1.5.x/2.0 - FTP PASV Port-Scanning",
+          "description": "Mozilla Firefox 1.5.x/2.0 - FTP PASV Port-Scanning",
           "date": "2007-03-21",
           "date_added": "2007-03-21",
           "date_updated": "2026-12-15",
@@ -27506,7 +27506,7 @@
       "exploits": [
         {
           "edb_id": "29828",
-          "description": "DeskPro 2.0.1 - 'login.php' HTML Injection",
+          "description": "DeskPRO 2.0.1 - 'login.php' HTML Injection",
           "date": "2007-04-09",
           "date_added": "2007-04-09",
           "date_updated": "2013-11-26",
@@ -27929,7 +27929,7 @@
       "exploits": [
         {
           "edb_id": "3724",
-          "description": "Aircrack-NG 0.7 - 'Specially Crafted 802.11 Packets' Remote Buffer Overflow",
+          "description": "Aircrack-ng 0.7 - 'Specially Crafted 802.11 Packets' Remote Buffer Overflow",
           "date": "2007-04-12",
           "date_added": "2007-04-11",
           "date_updated": "",
@@ -36499,7 +36499,7 @@
       "exploits": [
         {
           "edb_id": "30024",
-          "description": "LibEXIF 0.6.x - Exif_Data_Load_Data_Entry Remote Integer Overflow",
+          "description": "libexif 0.6.x - Exif_Data_Load_Data_Entry Remote Integer Overflow",
           "date": "2007-05-11",
           "date_added": "2007-05-11",
           "date_updated": "2013-12-07",
@@ -38934,7 +38934,7 @@
       "exploits": [
         {
           "edb_id": "30253",
-          "description": "ETicket 1.5.5 - 'Open.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "eTicket 1.5.5 - 'Open.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2007-06-27",
           "date_added": "2007-06-27",
           "date_updated": "2013-12-13",
@@ -42819,7 +42819,7 @@
       "exploits": [
         {
           "edb_id": "4035",
-          "description": "Comicsense 0.2 - 'index.php?epi' SQL Injection (SQLi) (1)",
+          "description": "ComicSense 0.2 - 'index.php?epi' SQL Injection (SQLi) (1)",
           "date": "2007-06-05",
           "date_added": "2007-06-04",
           "date_updated": "",
@@ -42842,7 +42842,7 @@
         },
         {
           "edb_id": "4037",
-          "description": "Comicsense 0.2 - 'index.php?epi' SQL Injection (SQLi) (2)",
+          "description": "ComicSense 0.2 - 'index.php?epi' SQL Injection (SQLi) (2)",
           "date": "2007-06-06",
           "date_added": "2007-06-05",
           "date_updated": "2016-10-05",
@@ -43184,7 +43184,7 @@
       "exploits": [
         {
           "edb_id": "30161",
-          "description": "Atom Photoblog 1.0.1/1.0.9 - 'AtomPhotoblog.php' Multiple Input Validation Vulnerabilities",
+          "description": "Atom PhotoBlog 1.0.1/1.0.9 - 'AtomPhotoblog.php' Multiple Input Validation Vulnerabilities",
           "date": "2007-06-07",
           "date_added": "2007-06-07",
           "date_updated": "2016-12-21",
@@ -43242,7 +43242,7 @@
       "exploits": [
         {
           "edb_id": "13739",
-          "description": "WmsCMS - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "WmsCms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2010-06-06",
           "date_added": "2010-06-05",
           "date_updated": "",
@@ -43268,7 +43268,7 @@
         },
         {
           "edb_id": "30162",
-          "description": "WMSCMS 2.0 - Multiple Cross-Site Scripting (XSS)",
+          "description": "WmsCms 2.0 - Multiple Cross-Site Scripting (XSS)",
           "date": "2007-06-07",
           "date_added": "2007-06-07",
           "date_updated": "2013-12-10",
@@ -46638,7 +46638,7 @@
       "exploits": [
         {
           "edb_id": "4102",
-          "description": "b1gbb 2.24.0 - 'footer.inc.php?tfooter' Remote File Inclusion (RFI)",
+          "description": "b1gBB 2.24.0 - 'footer.inc.php?tfooter' Remote File Inclusion (RFI)",
           "date": "2007-06-25",
           "date_added": "2007-06-24",
           "date_updated": "2016-10-05",
@@ -48802,7 +48802,7 @@
       "exploits": [
         {
           "edb_id": "4122",
-          "description": "b1gbb 2.24.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "b1gBB 2.24.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2007-06-28",
           "date_added": "2007-06-27",
           "date_updated": "2016-10-05",
@@ -48833,7 +48833,7 @@
       "exploits": [
         {
           "edb_id": "4122",
-          "description": "b1gbb 2.24.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "b1gBB 2.24.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2007-06-28",
           "date_added": "2007-06-27",
           "date_updated": "2016-10-05",
@@ -53582,7 +53582,7 @@
       "exploits": [
         {
           "edb_id": "30368",
-          "description": "AlstraSoft Sms Text Messaging Enterprise 2.0 - '/admin/edituser.php?userid' Cross-Site Scripting (XSS)",
+          "description": "AlstraSoft SMS Text Messaging Enterprise 2.0 - '/admin/edituser.php?userid' Cross-Site Scripting (XSS)",
           "date": "2007-07-23",
           "date_added": "2007-07-23",
           "date_updated": "2013-12-16",
@@ -53605,7 +53605,7 @@
         },
         {
           "edb_id": "30367",
-          "description": "AlstraSoft Sms Text Messaging Enterprise 2.0 - '/admin/membersearch.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "AlstraSoft SMS Text Messaging Enterprise 2.0 - '/admin/membersearch.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2007-07-23",
           "date_added": "2007-07-23",
           "date_updated": "2013-12-16",
@@ -54766,7 +54766,7 @@
       "exploits": [
         {
           "edb_id": "4257",
-          "description": "Panda AntiVirus 2008 - Local Privilege Escalation (LPE)",
+          "description": "Panda Antivirus 2008 - Local Privilege Escalation (LPE)",
           "date": "2007-08-05",
           "date_added": "2007-08-04",
           "date_updated": "2016-10-12",
@@ -60517,7 +60517,7 @@
       "exploits": [
         {
           "edb_id": "4368",
-          "description": "PHPMytourney - 'functions_file' Remote File Inclusion (RFI)",
+          "description": "phpMyTourney - 'functions_file' Remote File Inclusion (RFI)",
           "date": "2007-09-06",
           "date_added": "2007-09-05",
           "date_updated": "2016-10-12",
@@ -63172,7 +63172,7 @@
       "exploits": [
         {
           "edb_id": "30592",
-          "description": "Python 2.2 ImageOP Module - Multiple Integer Overflow Crashes (PoC)",
+          "description": "Python 2.2 imageop Module - Multiple Integer Overflow Crashes (PoC)",
           "date": "2007-09-17",
           "date_added": "2007-09-17",
           "date_updated": "2013-12-30",
@@ -65908,7 +65908,7 @@
       "exploits": [
         {
           "edb_id": "30691",
-          "description": "Alcatel Lucent Omnivista 4760 - Multiple Cross-Site Scripting (XSS)",
+          "description": "Alcatel Lucent OmniVista 4760 - Multiple Cross-Site Scripting (XSS)",
           "date": "2007-10-18",
           "date_added": "2007-10-18",
           "date_updated": "2016-12-04",
@@ -80469,7 +80469,7 @@
       "exploits": [
         {
           "edb_id": "4750",
-          "description": "PHPMyRealty 1.0.x - 'search.php' SQL Injection (SQLi)",
+          "description": "phpMyRealty 1.0.x - 'search.php' SQL Injection (SQLi)",
           "date": "2007-12-18",
           "date_added": "2007-12-17",
           "date_updated": "2016-12-15",
@@ -83170,7 +83170,7 @@
       "exploits": [
         {
           "edb_id": "30940",
-          "description": "IPortalX - '/forum/login_user.asp' Multiple Cross-Site Scripting (XSS)",
+          "description": "iPortalX - '/forum/login_user.asp' Multiple Cross-Site Scripting (XSS)",
           "date": "2007-12-27",
           "date_added": "2007-12-27",
           "date_updated": "2014-01-15",
@@ -83193,7 +83193,7 @@
         },
         {
           "edb_id": "30941",
-          "description": "IPortalX - 'blogs.asp?Date' Cross-Site Scripting (XSS)",
+          "description": "iPortalX - 'blogs.asp?Date' Cross-Site Scripting (XSS)",
           "date": "2007-12-27",
           "date_added": "2007-12-27",
           "date_updated": "2014-01-15",

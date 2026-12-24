@@ -3854,7 +3854,7 @@
         },
         {
           "edb_id": "31183",
-          "description": "Skybluecanvas CMS 1.1 r248-03 - Remote Command Execution",
+          "description": "SkyBlueCanvas CMS 1.1 r248-03 - Remote Command Execution",
           "date": "2014-01-24",
           "date_added": "2014-01-24",
           "date_updated": "2014-01-25",
@@ -9721,7 +9721,7 @@
         },
         {
           "edb_id": "33370",
-          "description": "ElasticSearch - Remote Code Execution (RCE) (1)",
+          "description": "Elasticsearch - Remote Code Execution (RCE) (1)",
           "date": "2014-05-15",
           "date_added": "2014-05-15",
           "date_updated": "2014-05-30",
@@ -10834,7 +10834,7 @@
         },
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -11185,7 +11185,7 @@
         },
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -17722,7 +17722,7 @@
       "exploits": [
         {
           "edb_id": "43895",
-          "description": "ManageEngine Netflow Analyzer/IT360 - Arbitrary File Download",
+          "description": "ManageEngine NetFlow Analyzer/IT360 - Arbitrary File Download",
           "date": "2014-12-03",
           "date_added": "2018-01-25",
           "date_updated": "2018-01-25",
@@ -17749,7 +17749,7 @@
       "exploits": [
         {
           "edb_id": "43895",
-          "description": "ManageEngine Netflow Analyzer/IT360 - Arbitrary File Download",
+          "description": "ManageEngine NetFlow Analyzer/IT360 - Arbitrary File Download",
           "date": "2014-12-03",
           "date_added": "2018-01-25",
           "date_updated": "2018-01-25",
@@ -18144,7 +18144,7 @@
       "exploits": [
         {
           "edb_id": "34452",
-          "description": "XRms - Blind SQL Injection (SQLi) / Command Execution",
+          "description": "XRMS - Blind SQL Injection (SQLi) / Command Execution",
           "date": "2014-08-28",
           "date_added": "2014-08-28",
           "date_updated": "2014-08-28",
@@ -18174,7 +18174,7 @@
       "exploits": [
         {
           "edb_id": "34452",
-          "description": "XRms - Blind SQL Injection (SQLi) / Command Execution",
+          "description": "XRMS - Blind SQL Injection (SQLi) / Command Execution",
           "date": "2014-08-28",
           "date_added": "2014-08-28",
           "date_updated": "2014-08-28",
@@ -18340,7 +18340,7 @@
       "exploits": [
         {
           "edb_id": "34670",
-          "description": "ManageEngine Eventlog Analyzer - Arbitrary File Upload (Metasploit)",
+          "description": "ManageEngine EventLog Analyzer - Arbitrary File Upload (Metasploit)",
           "date": "2014-09-15",
           "date_added": "2014-09-15",
           "date_updated": "2014-09-15",
@@ -18975,7 +18975,7 @@
         },
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -20330,7 +20330,7 @@
       "exploits": [
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -20775,7 +20775,7 @@
         },
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -21331,7 +21331,7 @@
         },
         {
           "edb_id": "34860",
-          "description": "GNU bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
+          "description": "GNU Bash 4.3.11 - 'Shellshock' Environment Variable dhclient",
           "date": "2014-10-02",
           "date_added": "2014-10-02",
           "date_updated": "2026-12-18",
@@ -25090,7 +25090,7 @@
       "exploits": [
         {
           "edb_id": "35079",
-          "description": "Mulesoft ESB Runtime 3.5.1 - Privilege Escalation",
+          "description": "MuleSoft ESB Runtime 3.5.1 - Privilege Escalation",
           "date": "2014-10-27",
           "date_added": "2014-10-27",
           "date_updated": "2014-10-27",
@@ -27305,7 +27305,7 @@
       "exploits": [
         {
           "edb_id": "35365",
-          "description": "PHPMyRecipes 1.2.2 - 'dosearch.php?words_exact' SQL Injection (SQLi)",
+          "description": "phpMyRecipes 1.2.2 - 'dosearch.php?words_exact' SQL Injection (SQLi)",
           "date": "2014-11-25",
           "date_added": "2014-11-25",
           "date_updated": "2014-11-25",
@@ -27831,7 +27831,7 @@
       "exploits": [
         {
           "edb_id": "35591",
-          "description": "PHPMyRecipes 1.2.2 - 'browse.php?category' SQL Injection (SQLi)",
+          "description": "phpMyRecipes 1.2.2 - 'browse.php?category' SQL Injection (SQLi)",
           "date": "2014-12-23",
           "date_added": "2014-12-23",
           "date_updated": "2014-12-30",

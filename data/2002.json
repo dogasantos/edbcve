@@ -715,7 +715,7 @@
       "exploits": [
         {
           "edb_id": "21212",
-          "description": "Cacheflow CacheOS 3.1/4.0 Web Administration - Arbitrary Cached Page Code Leakage",
+          "description": "CacheFlow CacheOS 3.1/4.0 Web Administration - Arbitrary Cached Page Code Leakage",
           "date": "2002-01-08",
           "date_added": "2002-01-08",
           "date_updated": "2012-09-09",
@@ -9067,7 +9067,7 @@
       "exploits": [
         {
           "edb_id": "21649",
-          "description": "Cacheflow CacheOS 3.1.x/4.0.x/4.1 - Unresolved Domain Cross-Site Scripting (XSS)",
+          "description": "CacheFlow CacheOS 3.1.x/4.0.x/4.1 - Unresolved Domain Cross-Site Scripting (XSS)",
           "date": "2002-07-24",
           "date_added": "2002-07-24",
           "date_updated": "2012-10-01",
@@ -12168,7 +12168,7 @@
       "exploits": [
         {
           "edb_id": "21732",
-          "description": "SCPOnly 2.3/2.4 - SSH Environment Shell Escaping",
+          "description": "scponly 2.3/2.4 - SSH Environment Shell Escaping",
           "date": "2002-08-20",
           "date_added": "2002-08-20",
           "date_updated": "2012-10-04",

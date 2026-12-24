@@ -14587,7 +14587,7 @@
       "exploits": [
         {
           "edb_id": "37207",
-          "description": "SiliSoftware PHPThumb() 1.7.11-201108081537 - '/demo/PHPThumb.demo.random.php?dir' Cross-Site Scripting (XSS)",
+          "description": "SiliSoftware phpThumb() 1.7.11-201108081537 - '/demo/PHPThumb.demo.random.php?dir' Cross-Site Scripting (XSS)",
           "date": "2012-05-16",
           "date_added": "2012-05-16",
           "date_updated": "2026-12-15",
@@ -14611,7 +14611,7 @@
         },
         {
           "edb_id": "37206",
-          "description": "SiliSoftware PHPThumb() 1.7.11-201108081537 - '/demo/PHPThumb.demo.showpic.php?title' Cross-Site Scripting (XSS)",
+          "description": "SiliSoftware phpThumb() 1.7.11-201108081537 - '/demo/PHPThumb.demo.showpic.php?title' Cross-Site Scripting (XSS)",
           "date": "2012-05-16",
           "date_added": "2012-05-16",
           "date_updated": "2026-12-15",
@@ -20629,7 +20629,7 @@
       "exploits": [
         {
           "edb_id": "20759",
-          "description": "letodms 3.3.6 - Reflected Cross-Site Scripting (XSS) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+          "description": "LetoDMS 3.3.6 - Reflected Cross-Site Scripting (XSS) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
           "date": "2012-08-23",
           "date_added": "2012-08-23",
           "date_updated": "2012-08-23",
@@ -20665,7 +20665,7 @@
       "exploits": [
         {
           "edb_id": "20759",
-          "description": "letodms 3.3.6 - Reflected Cross-Site Scripting (XSS) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+          "description": "LetoDMS 3.3.6 - Reflected Cross-Site Scripting (XSS) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
           "date": "2012-08-23",
           "date_added": "2012-08-23",
           "date_updated": "2012-08-23",

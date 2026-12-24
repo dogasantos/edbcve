@@ -3440,7 +3440,7 @@
       "exploits": [
         {
           "edb_id": "20462",
-          "description": "Hylafax 4.0 pl2 Faxsurvey - Remote Command Execution",
+          "description": "HylaFAX 4.0 pl2 Faxsurvey - Remote Command Execution",
           "date": "1998-08-04",
           "date_added": "1998-08-04",
           "date_updated": "2012-08-12",
@@ -5300,7 +5300,7 @@
       "exploits": [
         {
           "edb_id": "19095",
-          "description": "GNU GNU bash 1.14 - Path Embedded Code Execution",
+          "description": "GNU GNU Bash 1.14 - Path Embedded Code Execution",
           "date": "1999-04-20",
           "date_added": "1999-04-20",
           "date_updated": "2012-06-12",
@@ -14016,7 +14016,7 @@
       "exploits": [
         {
           "edb_id": "21012",
-          "description": "ID Software Quake 1.9 - Denial of Service (DoS)",
+          "description": "id Software Quake 1.9 - Denial of Service (DoS)",
           "date": "2001-07-17",
           "date_added": "2001-07-17",
           "date_updated": "2012-09-02",

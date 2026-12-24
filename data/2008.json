@@ -4853,7 +4853,7 @@
       "exploits": [
         {
           "edb_id": "31031",
-          "description": "8E6 R3000 Internet Filter 2.0.5.33 - URI SecURIty Bypass",
+          "description": "8e6 R3000 Internet Filter 2.0.5.33 - URI SecURIty Bypass",
           "date": "2008-01-16",
           "date_added": "2008-01-16",
           "date_updated": "2014-01-19",
@@ -10378,7 +10378,7 @@
       "exploits": [
         {
           "edb_id": "31094",
-          "description": "ITechClassifieds - 'viewcat.php?CatID' Cross-Site Scripting (XSS)",
+          "description": "iTechClassifieds - 'viewcat.php?CatID' Cross-Site Scripting (XSS)",
           "date": "2008-02-02",
           "date_added": "2008-02-02",
           "date_updated": "2014-01-21",
@@ -10407,7 +10407,7 @@
       "exploits": [
         {
           "edb_id": "31093",
-          "description": "ITechClassifieds - 'viewcat.php?CatID' SQL Injection (SQLi)",
+          "description": "iTechClassifieds - 'viewcat.php?CatID' SQL Injection (SQLi)",
           "date": "2008-02-02",
           "date_added": "2008-02-02",
           "date_updated": "2014-01-21",
@@ -12590,7 +12590,7 @@
       "exploits": [
         {
           "edb_id": "31217",
-          "description": "BanPro Dms 1.0 - 'index.php' Local File Inclusion (LFI)",
+          "description": "BanPro DMS 1.0 - 'index.php' Local File Inclusion (LFI)",
           "date": "2008-02-16",
           "date_added": "2008-02-16",
           "date_updated": "2014-01-26",
@@ -16584,7 +16584,7 @@
       "exploits": [
         {
           "edb_id": "31320",
-          "description": "PHPMyTourney 2 - '/tourney/index.php' Remote File Inclusion (RFI)",
+          "description": "phpMyTourney 2 - '/tourney/index.php' Remote File Inclusion (RFI)",
           "date": "2008-02-29",
           "date_added": "2008-02-29",
           "date_updated": "2014-01-31",
@@ -17472,7 +17472,7 @@
       "exploits": [
         {
           "edb_id": "31345",
-          "description": "Microworld eScan Server 9.0.742 - Directory Traversal",
+          "description": "MicroWorld eScan Server 9.0.742 - Directory Traversal",
           "date": "2008-03-06",
           "date_added": "2008-03-06",
           "date_updated": "2014-02-02",
@@ -23907,7 +23907,7 @@
       "exploits": [
         {
           "edb_id": "5341",
-          "description": "Noticeware Email Server 4.6.1.0 - Buffer Overflow Crash (PoC)",
+          "description": "NoticeWare Email Server 4.6.1.0 - Buffer Overflow Crash (PoC)",
           "date": "2008-04-01",
           "date_added": "2008-03-31",
           "date_updated": "",
@@ -24601,7 +24601,7 @@
       "exploits": [
         {
           "edb_id": "5402",
-          "description": "iScripts Socialware - 'id' SQL Injection (SQLi)",
+          "description": "iScripts SocialWare - 'id' SQL Injection (SQLi)",
           "date": "2008-04-07",
           "date_added": "2008-04-06",
           "date_updated": "",
@@ -25517,7 +25517,7 @@
       "exploits": [
         {
           "edb_id": "5402",
-          "description": "iScripts Socialware - 'id' SQL Injection (SQLi)",
+          "description": "iScripts SocialWare - 'id' SQL Injection (SQLi)",
           "date": "2008-04-07",
           "date_added": "2008-04-06",
           "date_updated": "",
@@ -28142,7 +28142,7 @@
       "exploits": [
         {
           "edb_id": "31627",
-          "description": "LICQ 1.3.5 - File Descriptor Remote Denial of Service (DoS)",
+          "description": "Licq 1.3.5 - File Descriptor Remote Denial of Service (DoS)",
           "date": "2008-04-08",
           "date_added": "2008-04-08",
           "date_updated": "2014-02-12",
@@ -28837,7 +28837,7 @@
       "exploits": [
         {
           "edb_id": "31317",
-          "description": "NetOffice Dwins 1.3 - Authentication Bypass / Arbitrary File Upload",
+          "description": "netOffice Dwins 1.3 - Authentication Bypass / Arbitrary File Upload",
           "date": "2008-02-29",
           "date_added": "2008-02-29",
           "date_updated": "2014-01-31",
@@ -30631,7 +30631,7 @@
       "exploits": [
         {
           "edb_id": "31727",
-          "description": "Chicomas 2.0.4 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "ChiCoMaS 2.0.4 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2008-05-02",
           "date_added": "2008-05-02",
           "date_updated": "2017-01-05",
@@ -30654,7 +30654,7 @@
         },
         {
           "edb_id": "7532",
-          "description": "Chicomas 2.0.4 - Database Backup / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "ChiCoMaS 2.0.4 - Database Backup / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2008-12-21",
           "date_added": "2008-12-20",
           "date_updated": "2026-12-11",
@@ -48490,7 +48490,7 @@
       "exploits": [
         {
           "edb_id": "6125",
-          "description": "Atom Photoblog 1.1.5b1 - 'photoId' SQL Injection (SQLi)",
+          "description": "Atom PhotoBlog 1.1.5b1 - 'photoId' SQL Injection (SQLi)",
           "date": "2008-07-24",
           "date_added": "2008-07-23",
           "date_updated": "2016-12-21",
@@ -49603,7 +49603,7 @@
       "exploits": [
         {
           "edb_id": "6131",
-          "description": "XRms 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
+          "description": "XRMS 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
           "date": "2008-07-25",
           "date_added": "2008-07-24",
           "date_updated": "2016-12-21",
@@ -49634,7 +49634,7 @@
       "exploits": [
         {
           "edb_id": "6131",
-          "description": "XRms 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
+          "description": "XRMS 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
           "date": "2008-07-25",
           "date_added": "2008-07-24",
           "date_updated": "2016-12-21",
@@ -49665,7 +49665,7 @@
       "exploits": [
         {
           "edb_id": "6131",
-          "description": "XRms 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
+          "description": "XRMS 1.99.2 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS) / Information Gathering",
           "date": "2008-07-25",
           "date_added": "2008-07-24",
           "date_updated": "2016-12-21",
@@ -53852,7 +53852,7 @@
       "exploits": [
         {
           "edb_id": "32229",
-          "description": "hMAilServer 4.4.1 - IMAP Command Remote Denial of Service (DoS)",
+          "description": "hMailServer 4.4.1 - IMAP Command Remote Denial of Service (DoS)",
           "date": "2008-08-12",
           "date_added": "2008-08-12",
           "date_updated": "2017-01-06",
@@ -54649,7 +54649,7 @@
       "exploits": [
         {
           "edb_id": "6407",
-          "description": "Microworld Mailscan 5.6.a - Password Reveal",
+          "description": "MicroWorld Mailscan 5.6.a - Password Reveal",
           "date": "2008-09-09",
           "date_added": "2008-09-08",
           "date_updated": "2026-11-23",
@@ -55617,7 +55617,7 @@
       "exploits": [
         {
           "edb_id": "32281",
-          "description": "Newsoftwares Folder Lock <= 5.9.5 - Weak Password Encryption Local Information Disclosure",
+          "description": "NewSoftwares Folder Lock <= 5.9.5 - Weak Password Encryption Local Information Disclosure",
           "date": "2008-06-19",
           "date_added": "2008-06-19",
           "date_updated": "2026-12-11",
@@ -56290,7 +56290,7 @@
       "exploits": [
         {
           "edb_id": "6320",
-          "description": "PHPMyRealty 1.0.9 - Multiple SQL Injections (SQLi)",
+          "description": "phpMyRealty 1.0.9 - Multiple SQL Injections (SQLi)",
           "date": "2008-08-27",
           "date_added": "2008-08-26",
           "date_updated": "2016-12-20",
@@ -56839,7 +56839,7 @@
       "exploits": [
         {
           "edb_id": "32314",
-          "description": "OpenDB 1.0.6 - 'listings.php?title' Cross-Site Scripting (XSS)",
+          "description": "OpenDb 1.0.6 - 'listings.php?title' Cross-Site Scripting (XSS)",
           "date": "2008-08-28",
           "date_added": "2008-08-28",
           "date_updated": "2014-03-17",
@@ -56862,7 +56862,7 @@
         },
         {
           "edb_id": "32313",
-          "description": "OpenDB 1.0.6 - 'user_admin.php?user_id' Cross-Site Scripting (XSS)",
+          "description": "OpenDb 1.0.6 - 'user_admin.php?user_id' Cross-Site Scripting (XSS)",
           "date": "2008-08-28",
           "date_added": "2008-08-28",
           "date_updated": "2014-03-17",
@@ -56885,7 +56885,7 @@
         },
         {
           "edb_id": "32315",
-          "description": "OpenDB 1.0.6 - 'user_profile.php?redirect_url' Cross-Site Scripting (XSS)",
+          "description": "OpenDb 1.0.6 - 'user_profile.php?redirect_url' Cross-Site Scripting (XSS)",
           "date": "2008-08-28",
           "date_added": "2008-08-28",
           "date_updated": "2014-03-17",
@@ -70514,7 +70514,7 @@
       "exploits": [
         {
           "edb_id": "6560",
-          "description": "Microsoft Windows Wordpad - '.doc' File Local Denial of Service (DoS) (PoC)",
+          "description": "Microsoft Windows WordPad - '.doc' File Local Denial of Service (DoS) (PoC)",
           "date": "2008-09-25",
           "date_added": "2008-09-24",
           "date_updated": "2026-12-15",
@@ -70672,7 +70672,7 @@
       "exploits": [
         {
           "edb_id": "10229",
-          "description": "Python < 2.5.2 Imageop Module - 'imageop.crop()' Buffer Overflow Crash (PoC)",
+          "description": "Python < 2.5.2 imageop Module - 'imageop.crop()' Buffer Overflow Crash (PoC)",
           "date": "2009-11-24",
           "date_added": "2009-11-23",
           "date_updated": "",
@@ -79032,7 +79032,7 @@
       "exploits": [
         {
           "edb_id": "7350",
-          "description": "Rankem - Authentication Bypass",
+          "description": "RankEm - Authentication Bypass",
           "date": "2008-12-05",
           "date_added": "2008-12-04",
           "date_updated": "2017-01-04",
@@ -84359,7 +84359,7 @@
       "exploits": [
         {
           "edb_id": "7532",
-          "description": "Chicomas 2.0.4 - Database Backup / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "ChiCoMaS 2.0.4 - Database Backup / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2008-12-21",
           "date_added": "2008-12-20",
           "date_updated": "2026-12-11",
@@ -91390,7 +91390,7 @@
       "exploits": [
         {
           "edb_id": "6719",
-          "description": "Noticeware E-mail Server 5.1.2.2 - 'POP3' Denial of Service (DoS)",
+          "description": "NoticeWare E-mail Server 5.1.2.2 - 'POP3' Denial of Service (DoS)",
           "date": "2008-10-10",
           "date_added": "2008-10-09",
           "date_updated": "",
@@ -97924,7 +97924,7 @@
       "exploits": [
         {
           "edb_id": "31822",
-          "description": "PHPFreeForum 1.0 rc2 - '/part/menu.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "phpFreeForum 1.0 rc2 - '/part/menu.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2008-05-22",
           "date_added": "2008-05-22",
           "date_updated": "2014-02-22",
@@ -97947,7 +97947,7 @@
         },
         {
           "edb_id": "31821",
-          "description": "PHPFreeForum 1.0 rc2 - 'error.php?message' Cross-Site Scripting (XSS)",
+          "description": "phpFreeForum 1.0 rc2 - 'error.php?message' Cross-Site Scripting (XSS)",
           "date": "2008-05-22",
           "date_added": "2008-05-22",
           "date_updated": "2014-04-17",
@@ -98130,7 +98130,7 @@
       "exploits": [
         {
           "edb_id": "32093",
-          "description": "PHPKF - 'forum_duzen.php' SQL Injection (SQLi)",
+          "description": "phpKF - 'forum_duzen.php' SQL Injection (SQLi)",
           "date": "2008-07-21",
           "date_added": "2008-07-21",
           "date_updated": "2014-03-06",
@@ -99708,7 +99708,7 @@
       "exploits": [
         {
           "edb_id": "32183",
-          "description": "PHPKF-Portal 1.10 - 'anket_yonetim.php?portal_ayarlarportal_dili' Traversal Local File Inclusion (LFI)",
+          "description": "phpKF-Portal 1.10 - 'anket_yonetim.php?portal_ayarlarportal_dili' Traversal Local File Inclusion (LFI)",
           "date": "2008-08-06",
           "date_added": "2008-08-06",
           "date_updated": "2014-03-11",
@@ -99731,7 +99731,7 @@
         },
         {
           "edb_id": "32182",
-          "description": "PHPKF-Portal 1.10 - 'baslik.php?tema_dizin' Traversal Local File Inclusion (LFI)",
+          "description": "phpKF-Portal 1.10 - 'baslik.php?tema_dizin' Traversal Local File Inclusion (LFI)",
           "date": "2008-08-06",
           "date_added": "2008-08-06",
           "date_updated": "2014-03-11",

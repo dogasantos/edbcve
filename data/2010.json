@@ -9107,7 +9107,7 @@
       "exploits": [
         {
           "edb_id": "12217",
-          "description": "Aircrack-NG Tools svn r1675 - Remote Heap Buffer Overflow Crash (PoC)",
+          "description": "Aircrack-ng Tools svn r1675 - Remote Heap Buffer Overflow Crash (PoC)",
           "date": "2010-04-14",
           "date_added": "2010-04-13",
           "date_updated": "2017-11-16",
@@ -18617,7 +18617,7 @@
       "exploits": [
         {
           "edb_id": "33530",
-          "description": "LetoDms 1.4.x - 'lang' Local File Inclusion (LFI)",
+          "description": "LetoDMS 1.4.x - 'lang' Local File Inclusion (LFI)",
           "date": "2010-01-15",
           "date_added": "2010-01-15",
           "date_updated": "2014-05-27",
@@ -21181,7 +21181,7 @@
       "exploits": [
         {
           "edb_id": "13739",
-          "description": "WmsCMS - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "WmsCms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2010-06-06",
           "date_added": "2010-06-05",
           "date_updated": "",
@@ -21213,7 +21213,7 @@
       "exploits": [
         {
           "edb_id": "13739",
-          "description": "WmsCMS - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "WmsCms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2010-06-06",
           "date_added": "2010-06-05",
           "date_updated": "",

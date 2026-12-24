@@ -2645,7 +2645,7 @@
       "exploits": [
         {
           "edb_id": "49091",
-          "description": "LifeRay 7.2.1 GA2 - Stored Cross-Site Scripting (XSS)",
+          "description": "Liferay 7.2.1 GA2 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-11-23",
           "date_added": "2020-11-23",
           "date_updated": "2020-11-23",
@@ -4779,7 +4779,7 @@
       "exploits": [
         {
           "edb_id": "48223",
-          "description": "Rconfig 3.x - Chained Remote Code Execution (RCE) (Metasploit)",
+          "description": "rConfig 3.x - Chained Remote Code Execution (RCE) (Metasploit)",
           "date": "2020-03-17",
           "date_added": "2020-03-17",
           "date_updated": "2020-03-17",
@@ -7303,7 +7303,7 @@
       "exploits": [
         {
           "edb_id": "48534",
-          "description": "WordPress Plugin BBPress 2.5 - Unauthenticated Privilege Escalation",
+          "description": "WordPress Plugin bbPress 2.5 - Unauthenticated Privilege Escalation",
           "date": "2020-06-01",
           "date_added": "2020-06-01",
           "date_updated": "2020-06-01",
@@ -9308,7 +9308,7 @@
       "exploits": [
         {
           "edb_id": "49537",
-          "description": "Alt-N MDaemon webmail 20.0.0 - 'file name' Stored Cross-Site Scripting (XSS)",
+          "description": "Alt-N MDaemon Webmail 20.0.0 - 'file name' Stored Cross-Site Scripting (XSS)",
           "date": "2021-02-08",
           "date_added": "2021-02-08",
           "date_updated": "2021-02-08",
@@ -9335,7 +9335,7 @@
       "exploits": [
         {
           "edb_id": "49536",
-          "description": "Alt-N MDaemon webmail 20.0.0 - 'Contact name' Stored Cross-Site Scripting (XSS)",
+          "description": "Alt-N MDaemon Webmail 20.0.0 - 'Contact name' Stored Cross-Site Scripting (XSS)",
           "date": "2021-02-08",
           "date_added": "2021-02-08",
           "date_updated": "2021-02-08",
@@ -11387,7 +11387,7 @@
       "exploits": [
         {
           "edb_id": "49301",
-          "description": "SCO Openserver 5.0.7 - 'outputform' Command Injection",
+          "description": "SCO OpenServer 5.0.7 - 'outputform' Command Injection",
           "date": "2020-12-21",
           "date_added": "2020-12-21",
           "date_updated": "2020-12-21",
@@ -11414,7 +11414,7 @@
       "exploits": [
         {
           "edb_id": "49300",
-          "description": "SCO Openserver 5.0.7 - 'section' Reflected Cross-Site Scripting (XSS)",
+          "description": "SCO OpenServer 5.0.7 - 'section' Reflected Cross-Site Scripting (XSS)",
           "date": "2020-12-21",
           "date_added": "2020-12-21",
           "date_updated": "2020-12-21",
@@ -15003,7 +15003,7 @@
       "exploits": [
         {
           "edb_id": "49283",
-          "description": "Nxlog Community Edition 2.10.2150 - Denial of Service (DoS)",
+          "description": "NXLog Community Edition 2.10.2150 - Denial of Service (DoS)",
           "date": "2020-12-17",
           "date_added": "2020-12-17",
           "date_updated": "2021-01-11",
@@ -15693,7 +15693,7 @@
       "exploits": [
         {
           "edb_id": "49143",
-          "description": "Pearson Vue VTS 2.3.1911 Installer - VUEApplicationWrapper Unquoted Service Path",
+          "description": "Pearson VUE VTS 2.3.1911 Installer - VUEApplicationWrapper Unquoted Service Path",
           "date": "2020-12-01",
           "date_added": "2020-12-01",
           "date_updated": "2026-11-23",
@@ -17250,7 +17250,7 @@
       "exploits": [
         {
           "edb_id": "49251",
-          "description": "Seacms 11.1 - 'checkuser' Stored Cross-Site Scripting (XSS)",
+          "description": "SEACMS 11.1 - 'checkuser' Stored Cross-Site Scripting (XSS)",
           "date": "2020-12-14",
           "date_added": "2020-12-14",
           "date_updated": "2026-11-23",
@@ -20403,7 +20403,7 @@
       "exploits": [
         {
           "edb_id": "48171",
-          "description": "Iskysoft Application Framework Service 2.4.3.241 - 'IsAppService' Unquoted Service Path",
+          "description": "iSkysoft Application Framework Service 2.4.3.241 - 'IsAppService' Unquoted Service Path",
           "date": "2020-03-06",
           "date_added": "2020-03-06",
           "date_updated": "2026-11-23",
@@ -22569,7 +22569,7 @@
       "exploits": [
         {
           "edb_id": "48283",
-          "description": "Microvirt Memu Play 7.1.3 - 'MemuService.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
+          "description": "Microvirt MEmu Play 7.1.3 - 'MemuService.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
           "date": "2020-04-06",
           "date_added": "2020-04-06",
           "date_updated": "2026-11-23",
@@ -25336,7 +25336,7 @@
       "exploits": [
         {
           "edb_id": "49061",
-          "description": "WordPress Plugin Buddypress 6.2.0 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin BuddyPress 6.2.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-11-17",
           "date_added": "2020-11-17",
           "date_updated": "2026-11-23",

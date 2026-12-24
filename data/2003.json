@@ -4383,7 +4383,7 @@
       "exploits": [
         {
           "edb_id": "23094",
-          "description": "Microsoft Visual Basic For Applications SDK 5.0/6.0/6.2/6.3 - Document Handling Buffer Overrun",
+          "description": "Microsoft Visual Basic for Applications SDK 5.0/6.0/6.2/6.3 - Document Handling Buffer Overrun",
           "date": "2003-09-03",
           "date_added": "2003-09-03",
           "date_updated": "2026-12-15",
@@ -4597,7 +4597,7 @@
       "exploits": [
         {
           "edb_id": "22233",
-          "description": "Nethack 3 - Local Buffer Overflow (1)",
+          "description": "NetHack 3 - Local Buffer Overflow (1)",
           "date": "2003-02-10",
           "date_added": "2003-02-10",
           "date_updated": "2012-10-25",
@@ -4620,7 +4620,7 @@
         },
         {
           "edb_id": "22234",
-          "description": "Nethack 3 - Local Buffer Overflow (2)",
+          "description": "NetHack 3 - Local Buffer Overflow (2)",
           "date": "2003-02-10",
           "date_added": "2003-02-10",
           "date_updated": "2012-10-25",
@@ -4643,7 +4643,7 @@
         },
         {
           "edb_id": "22235",
-          "description": "Nethack 3 - Local Buffer Overflow (3)",
+          "description": "NetHack 3 - Local Buffer Overflow (3)",
           "date": "2003-02-10",
           "date_added": "2003-02-10",
           "date_updated": "2012-10-25",
@@ -5402,7 +5402,7 @@
       "exploits": [
         {
           "edb_id": "22753",
-          "description": "MNOGoSearch 3.1.20 - 'search.cgi?UL' Remote Buffer Overflow (1)",
+          "description": "mnoGoSearch 3.1.20 - 'search.cgi?UL' Remote Buffer Overflow (1)",
           "date": "2003-06-10",
           "date_added": "2003-06-10",
           "date_updated": "2012-11-16",
@@ -5425,7 +5425,7 @@
         },
         {
           "edb_id": "22754",
-          "description": "MNOGoSearch 3.1.20 - 'search.cgi?UL' Remote Buffer Overflow (2)",
+          "description": "mnoGoSearch 3.1.20 - 'search.cgi?UL' Remote Buffer Overflow (2)",
           "date": "2003-06-10",
           "date_added": "2003-06-10",
           "date_updated": "2012-11-16",
@@ -6506,7 +6506,7 @@
         },
         {
           "edb_id": "25922",
-          "description": "CyberStrong EShop 4.2 - '20review.asp' SQL Injection (SQLi)",
+          "description": "CyberStrong eShop 4.2 - '20review.asp' SQL Injection (SQLi)",
           "date": "2005-06-30",
           "date_added": "2005-06-30",
           "date_updated": "2013-06-03",
@@ -8701,7 +8701,7 @@
       "exploits": [
         {
           "edb_id": "22831",
-          "description": "Gkrellmd 2.1 - Remote Buffer Overflow Crash (PoC) (1)",
+          "description": "gkrellmd 2.1 - Remote Buffer Overflow Crash (PoC) (1)",
           "date": "2003-06-24",
           "date_added": "2003-06-24",
           "date_updated": "2012-11-20",
@@ -8724,7 +8724,7 @@
         },
         {
           "edb_id": "22832",
-          "description": "Gkrellmd 2.1 - Remote Buffer Overflow (2)",
+          "description": "gkrellmd 2.1 - Remote Buffer Overflow (2)",
           "date": "2003-06-24",
           "date_added": "2003-06-24",
           "date_updated": "2012-11-20",
@@ -10465,7 +10465,7 @@
       "exploits": [
         {
           "edb_id": "713",
-          "description": "Sun Solaris 7/8/9 CDE LibDTHelp - Local Buffer Overflow (1)",
+          "description": "Sun Solaris 7/8/9 CDE libDtHelp - Local Buffer Overflow (1)",
           "date": "2004-12-24",
           "date_added": "2004-12-23",
           "date_updated": "2016-11-14",
@@ -10486,7 +10486,7 @@
         },
         {
           "edb_id": "714",
-          "description": "Sun Solaris 7/8/9 CDE LibDTHelp - Local Buffer Overflow (2)",
+          "description": "Sun Solaris 7/8/9 CDE libDtHelp - Local Buffer Overflow (2)",
           "date": "2004-12-24",
           "date_added": "2004-12-23",
           "date_updated": "2016-11-14",
@@ -10931,7 +10931,7 @@
       "exploits": [
         {
           "edb_id": "23171",
-          "description": "MPG123 0.59 - Remote File Play Heap Corruption",
+          "description": "mpg123 0.59 - Remote File Play Heap Corruption",
           "date": "2003-09-23",
           "date_added": "2003-09-23",
           "date_updated": "2012-12-05",
@@ -11018,7 +11018,7 @@
       "exploits": [
         {
           "edb_id": "23371",
-          "description": "Hylafax 4.1.x - HFaxD Format String",
+          "description": "HylaFAX 4.1.x - HFaxD Format String",
           "date": "2003-11-10",
           "date_added": "2003-11-10",
           "date_updated": "2012-12-13",
@@ -11477,7 +11477,7 @@
       "exploits": [
         {
           "edb_id": "23391",
-          "description": "FreeRadius 0.x/1.1.x - Tag Field Heap Corruption Crash (PoC)",
+          "description": "FreeRADIUS 0.x/1.1.x - Tag Field Heap Corruption Crash (PoC)",
           "date": "2003-11-20",
           "date_added": "2003-11-20",
           "date_updated": "2012-12-14",
@@ -12374,7 +12374,7 @@
       "exploits": [
         {
           "edb_id": "22776",
-          "description": "PMachine 2.2.1 - '/Lib.Inc.php' Remote File Inclusion (RFI) / Command Execution",
+          "description": "pMachine 2.2.1 - '/Lib.Inc.php' Remote File Inclusion (RFI) / Command Execution",
           "date": "2003-06-15",
           "date_added": "2003-06-15",
           "date_updated": "2012-11-17",

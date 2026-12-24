@@ -5448,7 +5448,7 @@
       "exploits": [
         {
           "edb_id": "43488",
-          "description": "Joomla! Component Easydiscuss < 4.0.21 - Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component EasyDiscuss < 4.0.21 - Cross-Site Scripting (XSS)",
           "date": "2018-01-10",
           "date_added": "2018-01-10",
           "date_updated": "2018-01-10",
@@ -6657,7 +6657,7 @@
       "exploits": [
         {
           "edb_id": "44116",
-          "description": "Joomla! Component jGive 2.0.9 - SQL Injection (SQLi)",
+          "description": "Joomla! Component JGive 2.0.9 - SQL Injection (SQLi)",
           "date": "2018-02-16",
           "date_added": "2018-02-16",
           "date_updated": "2018-02-16",
@@ -15104,7 +15104,7 @@
       "exploits": [
         {
           "edb_id": "44369",
-          "description": "Joomla! Component Acymailing Starter 5.9.5 - CSV Macro Injection",
+          "description": "Joomla! Component AcyMailing Starter 5.9.5 - CSV Macro Injection",
           "date": "2018-03-30",
           "date_added": "2018-03-30",
           "date_updated": "2018-03-30",
@@ -15688,7 +15688,7 @@
       "exploits": [
         {
           "edb_id": "44436",
-          "description": "iScripts Easycreate 3.2.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "iScripts EasyCreate 3.2.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-04-10",
           "date_added": "2018-04-10",
           "date_updated": "2018-04-10",
@@ -15715,7 +15715,7 @@
       "exploits": [
         {
           "edb_id": "44436",
-          "description": "iScripts Easycreate 3.2.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "iScripts EasyCreate 3.2.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-04-10",
           "date_added": "2018-04-10",
           "date_updated": "2018-04-10",
@@ -16921,7 +16921,7 @@
       "exploits": [
         {
           "edb_id": "44497",
-          "description": "Ncomputing vSpace Pro 10/11 - Directory Traversal",
+          "description": "NComputing vSpace Pro 10/11 - Directory Traversal",
           "date": "2018-04-23",
           "date_added": "2018-04-23",
           "date_updated": "2018-05-11",
@@ -19040,7 +19040,7 @@
       "exploits": [
         {
           "edb_id": "44782",
-          "description": "DomainMod 4.09.03 - 'oid' Authenticated Reflected Cross-Site Scripting (XSS)",
+          "description": "DomainMOD 4.09.03 - 'oid' Authenticated Reflected Cross-Site Scripting (XSS)",
           "date": "2018-05-28",
           "date_added": "2018-05-28",
           "date_updated": "2018-05-28",
@@ -19067,7 +19067,7 @@
       "exploits": [
         {
           "edb_id": "44783",
-          "description": "DomainMod 4.09.03 - 'sslpaid' Authenticated Reflected Cross-Site Scripting (XSS)",
+          "description": "DomainMOD 4.09.03 - 'sslpaid' Authenticated Reflected Cross-Site Scripting (XSS)",
           "date": "2018-05-28",
           "date_added": "2018-05-28",
           "date_updated": "2018-05-28",
@@ -20104,7 +20104,7 @@
       "exploits": [
         {
           "edb_id": "46528",
-          "description": "Flexpaper PHP Publish Service 2.3.6 - Remote Code Execution (RCE)",
+          "description": "FlexPaper PHP Publish Service 2.3.6 - Remote Code Execution (RCE)",
           "date": "2019-03-11",
           "date_added": "2019-03-11",
           "date_updated": "2019-03-11",
@@ -24670,7 +24670,7 @@
       "exploits": [
         {
           "edb_id": "45829",
-          "description": "Cisco Immunet < 6.2.0 / Cisco AMP For Endpoints 6.2.0 - Denial of Service (DoS)",
+          "description": "Cisco Immunet < 6.2.0 / Cisco AMP for Endpoints 6.2.0 - Denial of Service (DoS)",
           "date": "2018-11-13",
           "date_added": "2018-11-13",
           "date_updated": "2026-12-15",
@@ -28858,7 +28858,7 @@
       "exploits": [
         {
           "edb_id": "45547",
-          "description": "net-snmp 5.7.3 - Authenticated Denial of Service (DoS)",
+          "description": "Net-SNMP 5.7.3 - Authenticated Denial of Service (DoS)",
           "date": "2018-10-08",
           "date_added": "2018-10-08",
           "date_updated": "2019-03-17",
@@ -29941,7 +29941,7 @@
       "exploits": [
         {
           "edb_id": "45755",
-          "description": "Microstrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
+          "description": "MicroStrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2018-10-30",
           "date_added": "2018-10-30",
           "date_updated": "2018-10-30",
@@ -29971,7 +29971,7 @@
       "exploits": [
         {
           "edb_id": "45755",
-          "description": "Microstrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
+          "description": "MicroStrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2018-10-30",
           "date_added": "2018-10-30",
           "date_updated": "2018-10-30",
@@ -30001,7 +30001,7 @@
       "exploits": [
         {
           "edb_id": "45755",
-          "description": "Microstrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
+          "description": "MicroStrategy Web 7 - Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2018-10-30",
           "date_added": "2018-10-30",
           "date_updated": "2018-10-30",
@@ -30629,7 +30629,7 @@
       "exploits": [
         {
           "edb_id": "45892",
-          "description": "AbiSoft Ticketly 1.0 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Abisoft Ticketly 1.0 - Cross-Site Request Forgery (CSRF) (Add Admin)",
           "date": "2018-11-20",
           "date_added": "2018-11-20",
           "date_updated": "2026-11-23",
@@ -30658,7 +30658,7 @@
       "exploits": [
         {
           "edb_id": "45902",
-          "description": "AbiSoft Ticketly 1.0 - 'kind_id' SQL Injection (SQLi)",
+          "description": "Abisoft Ticketly 1.0 - 'kind_id' SQL Injection (SQLi)",
           "date": "2018-11-26",
           "date_added": "2018-11-26",
           "date_updated": "2018-11-26",
@@ -30681,7 +30681,7 @@
         },
         {
           "edb_id": "45895",
-          "description": "AbiSoft Ticketly 1.0 - 'name' SQL Injection (SQLi)",
+          "description": "Abisoft Ticketly 1.0 - 'name' SQL Injection (SQLi)",
           "date": "2018-11-21",
           "date_added": "2018-11-21",
           "date_updated": "2026-11-23",
@@ -33686,7 +33686,7 @@
       "exploits": [
         {
           "edb_id": "46143",
-          "description": "Hootoo HT-05 - Remote Code Execution (RCE) (Metasploit)",
+          "description": "HooToo HT-05 - Remote Code Execution (RCE) (Metasploit)",
           "date": "2019-01-14",
           "date_added": "2019-01-14",
           "date_updated": "2026-12-11",
@@ -37513,7 +37513,7 @@
       "exploits": [
         {
           "edb_id": "45453",
-          "description": "Compuphase Termite 3.4 - Buffer Overflow Crash (PoC)",
+          "description": "CompuPhase Termite 3.4 - Buffer Overflow Crash (PoC)",
           "date": "2018-09-24",
           "date_added": "2018-09-24",
           "date_updated": "2026-11-23",
@@ -40692,7 +40692,7 @@
       "exploits": [
         {
           "edb_id": "45281",
-          "description": "NASA openVSP 3.16.1 - Buffer Overflow Crash (PoC)",
+          "description": "NASA OpenVSP 3.16.1 - Buffer Overflow Crash (PoC)",
           "date": "2018-08-29",
           "date_added": "2018-08-29",
           "date_updated": "2026-11-23",
@@ -42519,7 +42519,7 @@
       "exploits": [
         {
           "edb_id": "45903",
-          "description": "No-Cms 1.0 - 'order_by' SQL Injection (SQLi)",
+          "description": "No-CMS 1.0 - 'order_by' SQL Injection (SQLi)",
           "date": "2018-11-26",
           "date_added": "2018-11-26",
           "date_updated": "2026-11-23",

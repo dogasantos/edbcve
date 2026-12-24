@@ -5213,7 +5213,7 @@
       "exploits": [
         {
           "edb_id": "39656",
-          "description": "Hexchat IRC Client 2.11.0 - Directory Traversal",
+          "description": "HexChat IRC Client 2.11.0 - Directory Traversal",
           "date": "2016-04-04",
           "date_added": "2016-04-04",
           "date_updated": "2016-04-04",
@@ -5541,7 +5541,7 @@
       "exploits": [
         {
           "edb_id": "39657",
-          "description": "Hexchat IRC Client 2.11.0 - CAP LS Handling Buffer Overflow Crash (PoC)",
+          "description": "HexChat IRC Client 2.11.0 - CAP LS Handling Buffer Overflow Crash (PoC)",
           "date": "2016-04-04",
           "date_added": "2016-04-04",
           "date_updated": "2016-04-04",
@@ -6046,7 +6046,7 @@
       "exploits": [
         {
           "edb_id": "39551",
-          "description": "Putty pscp 0.66 - Stack Buffer Overwrite",
+          "description": "PuTTY pscp 0.66 - Stack Buffer Overwrite",
           "date": "2016-03-10",
           "date_added": "2016-03-10",
           "date_updated": "2018-01-11",
@@ -10529,7 +10529,7 @@
       "exploits": [
         {
           "edb_id": "40588",
-          "description": "Oracle Netbeans IDE 8.1 - Directory Traversal",
+          "description": "Oracle NetBeans IDE 8.1 - Directory Traversal",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2026-11-23",
@@ -11389,7 +11389,7 @@
       "exploits": [
         {
           "edb_id": "44098",
-          "description": "EPIC MyChart - X-Path Injection",
+          "description": "Epic MyChart - X-Path Injection",
           "date": "2018-02-16",
           "date_added": "2018-02-16",
           "date_updated": "2018-02-28",
@@ -16823,7 +16823,7 @@
       "exploits": [
         {
           "edb_id": "44543",
-          "description": "Jfrog Artifactory < 4.16 - Arbitrary File Upload / Remote Command Execution",
+          "description": "JFrog Artifactory < 4.16 - Arbitrary File Upload / Remote Command Execution",
           "date": "2018-04-26",
           "date_added": "2018-04-26",
           "date_updated": "2018-04-26",
@@ -19679,7 +19679,7 @@
       "exploits": [
         {
           "edb_id": "40461",
-          "description": "Networkdls Fortitude HTTP 1.0.4.0 - Unquoted Service Path Local Privilege Escalation (LPE)",
+          "description": "NetworkDLS Fortitude HTTP 1.0.4.0 - Unquoted Service Path Local Privilege Escalation (LPE)",
           "date": "2016-10-05",
           "date_added": "2016-10-05",
           "date_updated": "2026-11-23",

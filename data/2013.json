@@ -22597,7 +22597,7 @@
       "exploits": [
         {
           "edb_id": "29279",
-          "description": "Olat CMS 7.8.0.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "OLAT CMS 7.8.0.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2013-10-29",
           "date_added": "2013-10-31",
           "date_updated": "2013-10-31",
@@ -22626,7 +22626,7 @@
       "exploits": [
         {
           "edb_id": "29279",
-          "description": "Olat CMS 7.8.0.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "OLAT CMS 7.8.0.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2013-10-29",
           "date_added": "2013-10-31",
           "date_updated": "2013-10-31",
@@ -26883,7 +26883,7 @@
       "exploits": [
         {
           "edb_id": "24547",
-          "description": "Kordil EDms 2.2.60rc3 - Arbitrary File Upload (Metasploit)",
+          "description": "Kordil EDMS 2.2.60rc3 - Arbitrary File Upload (Metasploit)",
           "date": "2013-02-26",
           "date_added": "2013-02-26",
           "date_updated": "2026-11-23",

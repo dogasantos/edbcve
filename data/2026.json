@@ -1562,7 +1562,7 @@
       "exploits": [
         {
           "edb_id": "52559",
-          "description": "glances 4.5.2 - Command Injection",
+          "description": "Glances 4.5.2 - Command Injection",
           "date": "2026-05-13",
           "date_added": "2026-05-13",
           "date_updated": "2026-12-15",

@@ -1356,7 +1356,7 @@
       "exploits": [
         {
           "edb_id": "50149",
-          "description": "ElasticSearch 7.13.3 - Memory Disclosure",
+          "description": "Elasticsearch 7.13.3 - Memory Disclosure",
           "date": "2021-07-23",
           "date_added": "2021-07-23",
           "date_updated": "2021-07-23",
@@ -5550,7 +5550,7 @@
       "exploits": [
         {
           "edb_id": "49772",
-          "description": "htmly 2.8.0 - 'description' Stored Cross-Site Scripting (XSS)",
+          "description": "HTMLy 2.8.0 - 'description' Stored Cross-Site Scripting (XSS)",
           "date": "2021-04-15",
           "date_added": "2021-04-15",
           "date_updated": "2021-04-15",
@@ -7949,7 +7949,7 @@
       "exploits": [
         {
           "edb_id": "50262",
-          "description": "FlatCore CMS 2.0.7 - 'files.upload-script.php' Authenticated Remote Code Execution (RCE)",
+          "description": "flatCore CMS 2.0.7 - 'files.upload-script.php' Authenticated Remote Code Execution (RCE)",
           "date": "2021-09-06",
           "date_added": "2021-09-06",
           "date_updated": "2021-09-06",
@@ -8651,7 +8651,7 @@
       "exploits": [
         {
           "edb_id": "48528",
-          "description": "NOKIA VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
+          "description": "Nokia VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
           "date": "2020-05-28",
           "date_added": "2020-05-28",
           "date_updated": "2026-11-23",
@@ -9038,7 +9038,7 @@
       "exploits": [
         {
           "edb_id": "50351",
-          "description": "Mitrastar GPT-2541GNAC-N1 - Privilege Escalation",
+          "description": "MitraStar GPT-2541GNAC-N1 - Privilege Escalation",
           "date": "2021-09-29",
           "date_added": "2021-09-29",
           "date_updated": "2022-05-17",
@@ -9578,7 +9578,7 @@
       "exploits": [
         {
           "edb_id": "50857",
-          "description": "OpServices Opmon 9.11 - 'search' Reflected Cross-Site Scripting (XSS)",
+          "description": "OpServices OpMon 9.11 - 'search' Reflected Cross-Site Scripting (XSS)",
           "date": "2022-04-07",
           "date_added": "2022-04-07",
           "date_updated": "2022-04-07",
@@ -9605,7 +9605,7 @@
       "exploits": [
         {
           "edb_id": "50759",
-          "description": "Fortinet Fortimail 7.0.1 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Fortinet FortiMail 7.0.1 - Reflected Cross-Site Scripting (XSS)",
           "date": "2022-02-18",
           "date_added": "2022-02-18",
           "date_updated": "2022-02-18",
@@ -13338,7 +13338,7 @@
       "exploits": [
         {
           "edb_id": "50610",
-          "description": "PHPKF CMS 3.00 Beta y6 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "phpKF CMS 3.00 Beta y6 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2021-12-20",
           "date_added": "2021-12-20",
           "date_updated": "2026-11-23",
@@ -14877,7 +14877,7 @@
       "exploits": [
         {
           "edb_id": "49985",
-          "description": "Grocery crud 1.6.4 - 'order_by' SQL Injection (SQLi)",
+          "description": "Grocery CRUD 1.6.4 - 'order_by' SQL Injection (SQLi)",
           "date": "2021-06-11",
           "date_added": "2021-06-11",
           "date_updated": "2026-11-23",
@@ -17187,7 +17187,7 @@
       "exploits": [
         {
           "edb_id": "49534",
-          "description": "Mfscripts YetiShare File Hosting Script 5.1.0 - 'url' Server-Side Request Forgery (SSRF)",
+          "description": "MFScripts YetiShare File Hosting Script 5.1.0 - 'url' Server-Side Request Forgery (SSRF)",
           "date": "2021-02-08",
           "date_added": "2021-02-08",
           "date_updated": "2026-11-23",

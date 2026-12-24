@@ -9466,7 +9466,7 @@
       "exploits": [
         {
           "edb_id": "36007",
-          "description": "AzeoTech DaqFactory - Denial of Service (DoS)",
+          "description": "AzeoTech DAQFactory - Denial of Service (DoS)",
           "date": "2011-06-24",
           "date_added": "2011-06-24",
           "date_updated": "2015-02-07",
@@ -10620,7 +10620,7 @@
       "exploits": [
         {
           "edb_id": "17841",
-          "description": "AzeoTech DaqFactory 5.85 build 1853 - Stack Buffer Overflow",
+          "description": "AzeoTech DAQFactory 5.85 build 1853 - Stack Buffer Overflow",
           "date": "2011-09-14",
           "date_added": "2011-09-14",
           "date_updated": "2011-09-14",
@@ -10643,7 +10643,7 @@
         },
         {
           "edb_id": "17855",
-          "description": "AzeoTech DaqFactory - 'NETB' Request Stack Buffer Overflow (Metasploit)",
+          "description": "AzeoTech DAQFactory - 'NETB' Request Stack Buffer Overflow (Metasploit)",
           "date": "2011-09-18",
           "date_added": "2011-09-19",
           "date_updated": "2011-09-19",
@@ -21734,7 +21734,7 @@
       "exploits": [
         {
           "edb_id": "16096",
-          "description": "RedaxScript 0.3.2 - SQL Injection (SQLi) / Full Path Disclosure",
+          "description": "Redaxscript 0.3.2 - SQL Injection (SQLi) / Full Path Disclosure",
           "date": "2011-02-02",
           "date_added": "2011-02-02",
           "date_updated": "2011-02-02",

@@ -89,7 +89,7 @@
       "exploits": [
         {
           "edb_id": "51532",
-          "description": "PyLoad 0.5.0 - 'jk' Unauthenticated Code Injection / Remote Code Execution (RCE)",
+          "description": "pyLoad 0.5.0 - 'jk' Unauthenticated Code Injection / Remote Code Execution (RCE)",
           "date": "2023-06-14",
           "date_added": "2023-06-20",
           "date_updated": "2023-06-20",
@@ -305,7 +305,7 @@
       "exploits": [
         {
           "edb_id": "51276",
-          "description": "modoboa 2.0.4 - Admin TakeOver",
+          "description": "Modoboa 2.0.4 - Admin TakeOver",
           "date": "2023-04-06",
           "date_added": "2023-04-06",
           "date_updated": "2023-04-06",
@@ -1915,7 +1915,7 @@
       "exploits": [
         {
           "edb_id": "51735",
-          "description": "WordPress Plugin Masterstudy LMS 3.0.17 - Unauthenticated Instructor Account Creation",
+          "description": "WordPress Plugin MasterStudy LMS 3.0.17 - Unauthenticated Instructor Account Creation",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2023-10-09",
@@ -11089,7 +11089,7 @@
       "exploits": [
         {
           "edb_id": "51393",
-          "description": "Arcsoft PhotoStudio 6.0.0.172 - Unquoted Service Path",
+          "description": "ArcSoft PhotoStudio 6.0.0.172 - Unquoted Service Path",
           "date": "2023-04-25",
           "date_added": "2023-04-25",
           "date_updated": "2026-11-23",
@@ -11251,7 +11251,7 @@
       "exploits": [
         {
           "edb_id": "51353",
-          "description": "dotclear 2.25.3 - Authenticated Remote Code Execution (RCE)",
+          "description": "Dotclear 2.25.3 - Authenticated Remote Code Execution (RCE)",
           "date": "2023-04-08",
           "date_added": "2023-04-08",
           "date_updated": "2026-12-11",

@@ -2378,7 +2378,7 @@
       "exploits": [
         {
           "edb_id": "27097",
-          "description": "PHPXplorer 0.9.33 - 'Workspaces.php' Directory Traversal",
+          "description": "phpXplorer 0.9.33 - 'Workspaces.php' Directory Traversal",
           "date": "2006-01-16",
           "date_added": "2006-01-16",
           "date_updated": "2013-07-26",
@@ -4074,7 +4074,7 @@
       "exploits": [
         {
           "edb_id": "27127",
-          "description": "PMachine ExpressionEngine 1.4.1 - 'Referer' HTML Injection",
+          "description": "pMachine ExpressionEngine 1.4.1 - 'Referer' HTML Injection",
           "date": "2006-01-25",
           "date_added": "2006-01-25",
           "date_updated": "2013-07-27",
@@ -6571,7 +6571,7 @@
       "exploits": [
         {
           "edb_id": "1494",
-          "description": "FlySpray 0.9.7 - 'install-0.9.7.php' Remote File Inclusion (RFI) / Remote Code Execution (RCE)",
+          "description": "Flyspray 0.9.7 - 'install-0.9.7.php' Remote File Inclusion (RFI) / Remote Code Execution (RCE)",
           "date": "2006-02-13",
           "date_added": "2006-02-12",
           "date_updated": "2016-06-21",
@@ -13059,7 +13059,7 @@
       "exploits": [
         {
           "edb_id": "1573",
-          "description": "Guppy 4.5.11 - Delete Databases Remote Denial of Service (DoS)",
+          "description": "GuppY 4.5.11 - Delete Databases Remote Denial of Service (DoS)",
           "date": "2006-03-10",
           "date_added": "2006-03-09",
           "date_updated": "",
@@ -18749,7 +18749,7 @@
       "exploits": [
         {
           "edb_id": "27585",
-          "description": "PHPMyForum 4.0 - 'page' Cross-Site Scripting (XSS)",
+          "description": "phpMyForum 4.0 - 'page' Cross-Site Scripting (XSS)",
           "date": "2006-04-10",
           "date_added": "2006-04-10",
           "date_updated": "2016-12-30",
@@ -18778,7 +18778,7 @@
       "exploits": [
         {
           "edb_id": "27586",
-          "description": "PHPMyForum 4.0 - 'index.php?type' CRLF Injection",
+          "description": "phpMyForum 4.0 - 'index.php?type' CRLF Injection",
           "date": "2006-04-10",
           "date_added": "2006-04-10",
           "date_updated": "2013-08-14",
@@ -20228,7 +20228,7 @@
       "exploits": [
         {
           "edb_id": "27673",
-          "description": "PHPLinks 2.1.2/2.1.3 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "phpLinks 2.1.2/2.1.3 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2006-04-18",
           "date_added": "2006-04-18",
           "date_updated": "2013-08-18",
@@ -20464,7 +20464,7 @@
       "exploits": [
         {
           "edb_id": "27643",
-          "description": "PHPAlbum 0.2.2/0.2.3/4.1 - 'Language.php' File Inclusion",
+          "description": "phpAlbum 0.2.2/0.2.3/4.1 - 'Language.php' File Inclusion",
           "date": "2006-04-15",
           "date_added": "2006-04-15",
           "date_updated": "2013-08-17",
@@ -20777,7 +20777,7 @@
       "exploits": [
         {
           "edb_id": "27670",
-          "description": "Xine 0.9/1.0 - Playlist Handling Remote Format String Crash (PoC)",
+          "description": "xine 0.9/1.0 - Playlist Handling Remote Format String Crash (PoC)",
           "date": "2006-04-18",
           "date_added": "2006-04-18",
           "date_updated": "2013-08-18",
@@ -25090,7 +25090,7 @@
       "exploits": [
         {
           "edb_id": "27791",
-          "description": "Xine 0.99.x - Filename Handling Remote Format String (PoC)",
+          "description": "xine 0.99.x - Filename Handling Remote Format String (PoC)",
           "date": "2006-05-01",
           "date_added": "2006-05-01",
           "date_updated": "2013-08-23",
@@ -37961,7 +37961,7 @@
       "exploits": [
         {
           "edb_id": "28160",
-          "description": "Gentoo-Specific MPG123 - URI Remote Buffer Overflow Crash (PoC)",
+          "description": "Gentoo-Specific mpg123 - URI Remote Buffer Overflow Crash (PoC)",
           "date": "2006-07-03",
           "date_added": "2006-07-03",
           "date_updated": "2013-09-09",
@@ -48839,7 +48839,7 @@
       "exploits": [
         {
           "edb_id": "2181",
-          "description": "PHPay 2.02 - 'nu_mail.inc.php?mail()' Remote Injection",
+          "description": "phPay 2.02 - 'nu_mail.inc.php?mail()' Remote Injection",
           "date": "2006-08-14",
           "date_added": "2006-08-13",
           "date_updated": "2016-09-01",
@@ -85409,7 +85409,7 @@
       "exploits": [
         {
           "edb_id": "29281",
-          "description": "Hilgraeve HyperAccess 8.4 - Multiple Remote Command Execution",
+          "description": "Hilgraeve HyperACCESS 8.4 - Multiple Remote Command Execution",
           "date": "2006-12-14",
           "date_added": "2006-12-14",
           "date_updated": "2013-10-29",
@@ -85664,7 +85664,7 @@
       "exploits": [
         {
           "edb_id": "2913",
-          "description": "PHPAlbum 0.4.1 Beta 6 - 'language.php' Local File Inclusion (LFI)",
+          "description": "phpAlbum 0.4.1 Beta 6 - 'language.php' Local File Inclusion (LFI)",
           "date": "2006-12-10",
           "date_added": "2006-12-09",
           "date_updated": "",

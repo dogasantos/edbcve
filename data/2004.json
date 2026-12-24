@@ -11646,7 +11646,7 @@
       "exploits": [
         {
           "edb_id": "24852",
-          "description": "MPG123 0.59 - Find Next File Remote Client-Side Buffer Overflow",
+          "description": "mpg123 0.59 - Find Next File Remote Client-Side Buffer Overflow",
           "date": "2004-12-15",
           "date_added": "2004-12-15",
           "date_updated": "2013-04-24",
@@ -19784,7 +19784,7 @@
       "exploits": [
         {
           "edb_id": "23906",
-          "description": "ADA IMGSVR 0.4 - Arbitrary File Download",
+          "description": "ADA ImgSvr 0.4 - Arbitrary File Download",
           "date": "2004-04-01",
           "date_added": "2004-04-01",
           "date_updated": "2016-11-03",
@@ -19807,7 +19807,7 @@
         },
         {
           "edb_id": "23905",
-          "description": "ADA IMGSVR 0.4 - Remote Directory Listing",
+          "description": "ADA ImgSvr 0.4 - Remote Directory Listing",
           "date": "2004-04-01",
           "date_added": "2004-04-01",
           "date_updated": "2013-01-06",
@@ -21679,7 +21679,7 @@
       "exploits": [
         {
           "edb_id": "24038",
-          "description": "Xine 0.9.x and xine-lib 1 - Multiple Remote File Overwrite Vulnerabilities",
+          "description": "xine 0.9.x and xine-lib 1 - Multiple Remote File Overwrite Vulnerabilities",
           "date": "2004-04-22",
           "date_added": "2004-04-22",
           "date_updated": "2016-11-24",
@@ -27200,7 +27200,7 @@
         },
         {
           "edb_id": "4360",
-          "description": "YoungZSoft CCProxy 6.2 - Telnet Proxy Ping Overflow (Metasploit)",
+          "description": "Youngzsoft CCProxy 6.2 - Telnet Proxy Ping Overflow (Metasploit)",
           "date": "2007-09-03",
           "date_added": "2007-09-02",
           "date_updated": "2026-11-23",
@@ -27665,7 +27665,7 @@
       "exploits": [
         {
           "edb_id": "23909",
-          "description": "ada imgsvr 0.4 - Directory Traversal",
+          "description": "ada ImgSvr 0.4 - Directory Traversal",
           "date": "2004-04-05",
           "date_added": "2004-04-05",
           "date_updated": "2013-01-06",
@@ -29261,7 +29261,7 @@
       "exploits": [
         {
           "edb_id": "24710",
-          "description": "ID Software Quake II Server 3.2 - Multiple Vulnerabilities",
+          "description": "id Software Quake II Server 3.2 - Multiple Vulnerabilities",
           "date": "2004-10-27",
           "date_added": "2004-10-27",
           "date_updated": "2017-10-27",
@@ -29777,7 +29777,7 @@
       "exploits": [
         {
           "edb_id": "621",
-          "description": "YoungZSoft CCProxy 6.2 - 'ping' Remote Buffer Overflow",
+          "description": "Youngzsoft CCProxy 6.2 - 'ping' Remote Buffer Overflow",
           "date": "2004-11-10",
           "date_added": "2004-11-09",
           "date_updated": "2019-03-07",
@@ -29800,7 +29800,7 @@
         },
         {
           "edb_id": "4360",
-          "description": "YoungZSoft CCProxy 6.2 - Telnet Proxy Ping Overflow (Metasploit)",
+          "description": "Youngzsoft CCProxy 6.2 - Telnet Proxy Ping Overflow (Metasploit)",
           "date": "2007-09-03",
           "date_added": "2007-09-02",
           "date_updated": "2026-11-23",

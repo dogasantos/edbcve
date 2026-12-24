@@ -4416,7 +4416,7 @@
       "exploits": [
         {
           "edb_id": "47470",
-          "description": "IBM Bigfix Platform 9.5.9.62 - Arbitrary File Upload",
+          "description": "IBM BigFix Platform 9.5.9.62 - Arbitrary File Upload",
           "date": "2019-10-07",
           "date_added": "2019-10-07",
           "date_updated": "2019-10-07",
@@ -5585,7 +5585,7 @@
       "exploits": [
         {
           "edb_id": "46149",
-          "description": "Hucart CMS 5.7.4 - Cross-Site Request Forgery (CSRF) (Add Administrator Account)",
+          "description": "HuCart CMS 5.7.4 - Cross-Site Request Forgery (CSRF) (Add Administrator Account)",
           "date": "2019-01-14",
           "date_added": "2019-01-14",
           "date_updated": "2019-01-14",
@@ -9824,7 +9824,7 @@
       "exploits": [
         {
           "edb_id": "46425",
-          "description": "Zoho ManageEngine Netflow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
+          "description": "Zoho ManageEngine NetFlow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
           "date": "2019-02-19",
           "date_added": "2019-02-19",
           "date_updated": "2019-02-19",
@@ -9854,7 +9854,7 @@
       "exploits": [
         {
           "edb_id": "46425",
-          "description": "Zoho ManageEngine Netflow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
+          "description": "Zoho ManageEngine NetFlow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
           "date": "2019-02-19",
           "date_added": "2019-02-19",
           "date_updated": "2019-02-19",
@@ -9884,7 +9884,7 @@
       "exploits": [
         {
           "edb_id": "46425",
-          "description": "Zoho ManageEngine Netflow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
+          "description": "Zoho ManageEngine NetFlow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
           "date": "2019-02-19",
           "date_added": "2019-02-19",
           "date_updated": "2019-02-19",
@@ -9914,7 +9914,7 @@
       "exploits": [
         {
           "edb_id": "46425",
-          "description": "Zoho ManageEngine Netflow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
+          "description": "Zoho ManageEngine NetFlow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
           "date": "2019-02-19",
           "date_added": "2019-02-19",
           "date_updated": "2019-02-19",
@@ -9944,7 +9944,7 @@
       "exploits": [
         {
           "edb_id": "46425",
-          "description": "Zoho ManageEngine Netflow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
+          "description": "Zoho ManageEngine NetFlow Analyzer Professional 7.0.0.2 - Path Traversal / Cross-Site Scripting (XSS)",
           "date": "2019-02-19",
           "date_added": "2019-02-19",
           "date_updated": "2019-02-19",
@@ -14906,7 +14906,7 @@
       "exploits": [
         {
           "edb_id": "47038",
-          "description": "Mozilla Spidermonkey - IonMonkey 'Array.prototype.pop' Type Confusion Crash (PoC)",
+          "description": "Mozilla SpiderMonkey - IonMonkey 'Array.prototype.pop' Type Confusion Crash (PoC)",
           "date": "2019-06-26",
           "date_added": "2019-06-26",
           "date_updated": "2026-12-15",
@@ -19496,7 +19496,7 @@
       "exploits": [
         {
           "edb_id": "47325",
-          "description": "DomainMod 4.13 - Cross-Site Scripting (XSS)",
+          "description": "DomainMOD 4.13 - Cross-Site Scripting (XSS)",
           "date": "2019-08-30",
           "date_added": "2019-08-30",
           "date_updated": "2019-08-30",
@@ -21004,7 +21004,7 @@
       "exploits": [
         {
           "edb_id": "47413",
-          "description": "Pfsense 2.3.4/2.4.4-p3 - Remote Code Injection",
+          "description": "pfSense 2.3.4/2.4.4-p3 - Remote Code Injection",
           "date": "2019-09-24",
           "date_added": "2019-09-24",
           "date_updated": "2020-06-18",
@@ -21242,7 +21242,7 @@
       "exploits": [
         {
           "edb_id": "47443",
-          "description": "WordPress Plugin ARforms 3.7.1 - 'file_name' Arbitrary File Deletion",
+          "description": "WordPress Plugin ARForms 3.7.1 - 'file_name' Arbitrary File Deletion",
           "date": "2019-09-30",
           "date_added": "2019-09-30",
           "date_updated": "2020-06-18",
@@ -21263,7 +21263,7 @@
         },
         {
           "edb_id": "47492",
-          "description": "WordPress Plugin Arforms 3.7.1 - Directory Traversal",
+          "description": "WordPress Plugin ARForms 3.7.1 - Directory Traversal",
           "date": "2019-10-11",
           "date_added": "2019-10-11",
           "date_updated": "2026-11-23",
@@ -22012,7 +22012,7 @@
       "exploits": [
         {
           "edb_id": "47544",
-          "description": "ClonOs WEB UI 19.09 - Missing Authorization",
+          "description": "ClonOS WEB UI 19.09 - Missing Authorization",
           "date": "2019-10-25",
           "date_added": "2019-10-25",
           "date_updated": "2019-10-25",
@@ -22836,7 +22836,7 @@
       "exploits": [
         {
           "edb_id": "48223",
-          "description": "Rconfig 3.x - Chained Remote Code Execution (RCE) (Metasploit)",
+          "description": "rConfig 3.x - Chained Remote Code Execution (RCE) (Metasploit)",
           "date": "2020-03-17",
           "date_added": "2020-03-17",
           "date_updated": "2020-03-17",
@@ -23501,7 +23501,7 @@
       "exploits": [
         {
           "edb_id": "47761",
-          "description": "Alcatel-Lucent Omnivista 8770 - Remote Code Execution (RCE)",
+          "description": "Alcatel-Lucent OmniVista 8770 - Remote Code Execution (RCE)",
           "date": "2019-12-09",
           "date_added": "2019-12-09",
           "date_updated": "2026-11-23",
@@ -23528,7 +23528,7 @@
       "exploits": [
         {
           "edb_id": "47761",
-          "description": "Alcatel-Lucent Omnivista 8770 - Remote Code Execution (RCE)",
+          "description": "Alcatel-Lucent OmniVista 8770 - Remote Code Execution (RCE)",
           "date": "2019-12-09",
           "date_added": "2019-12-09",
           "date_updated": "2026-11-23",
@@ -23555,7 +23555,7 @@
       "exploits": [
         {
           "edb_id": "47761",
-          "description": "Alcatel-Lucent Omnivista 8770 - Remote Code Execution (RCE)",
+          "description": "Alcatel-Lucent OmniVista 8770 - Remote Code Execution (RCE)",
           "date": "2019-12-09",
           "date_added": "2019-12-09",
           "date_updated": "2026-11-23",
@@ -30580,7 +30580,7 @@
       "exploits": [
         {
           "edb_id": "47383",
-          "description": "Newsoftwares Folder Lock 7.7.9 - Buffer Overflow Crash (PoC)",
+          "description": "NewSoftwares Folder Lock 7.7.9 - Buffer Overflow Crash (PoC)",
           "date": "2019-09-13",
           "date_added": "2019-09-13",
           "date_updated": "2026-11-23",
@@ -31593,7 +31593,7 @@
       "exploits": [
         {
           "edb_id": "46663",
-          "description": "Ncrypted Jobgator - 'experience' SQL Injection (SQLi)",
+          "description": "NCrypted Jobgator - 'experience' SQL Injection (SQLi)",
           "date": "2019-04-08",
           "date_added": "2019-04-08",
           "date_updated": "2026-11-23",
@@ -33439,7 +33439,7 @@
       "exploits": [
         {
           "edb_id": "46437",
-          "description": "Microvirt Memu Play 6.0.7 - 'MemuService.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
+          "description": "Microvirt MEmu Play 6.0.7 - 'MemuService.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
           "date": "2019-02-21",
           "date_added": "2019-02-21",
           "date_updated": "2026-11-23",
@@ -34072,7 +34072,7 @@
       "exploits": [
         {
           "edb_id": "46858",
-          "description": "Labf Axessh 4.2 - 'Log file name' Buffer Overflow Crash (PoC)",
+          "description": "LabF Axessh 4.2 - 'Log file name' Buffer Overflow Crash (PoC)",
           "date": "2019-05-16",
           "date_added": "2019-05-16",
           "date_updated": "2026-11-23",
@@ -34565,7 +34565,7 @@
       "exploits": [
         {
           "edb_id": "46858",
-          "description": "Labf Axessh 4.2 - 'Log file name' Buffer Overflow Crash (PoC)",
+          "description": "LabF Axessh 4.2 - 'Log file name' Buffer Overflow Crash (PoC)",
           "date": "2019-05-16",
           "date_added": "2019-05-16",
           "date_updated": "2026-11-23",
@@ -34589,7 +34589,7 @@
         },
         {
           "edb_id": "46922",
-          "description": "Labf Axessh 4.2 - 'Log file name' Local Stack-based Buffer Overflow",
+          "description": "LabF Axessh 4.2 - 'Log file name' Local Stack-based Buffer Overflow",
           "date": "2019-05-24",
           "date_added": "2019-05-24",
           "date_updated": "2026-11-23",
