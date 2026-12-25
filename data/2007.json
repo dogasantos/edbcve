@@ -2078,7 +2078,7 @@
       "exploits": [
         {
           "edb_id": "3083",
-          "description": "iGeneric ig shop 1.0 - Code Execution / SQL Injection (SQLi)",
+          "description": "iGeneric iG shop 1.0 - Code Execution / SQL Injection (SQLi)",
           "date": "2007-01-05",
           "date_added": "2007-01-04",
           "date_updated": "",
@@ -2109,7 +2109,7 @@
       "exploits": [
         {
           "edb_id": "3083",
-          "description": "iGeneric ig shop 1.0 - Code Execution / SQL Injection (SQLi)",
+          "description": "iGeneric iG shop 1.0 - Code Execution / SQL Injection (SQLi)",
           "date": "2007-01-05",
           "date_added": "2007-01-04",
           "date_updated": "",
@@ -2711,7 +2711,7 @@
       "exploits": [
         {
           "edb_id": "29405",
-          "description": "PHPKit <= 1.6.1 R2 - 'comment.php' SQL Injection (SQLi)",
+          "description": "PHPKIT <= 1.6.1 R2 - 'comment.php' SQL Injection (SQLi)",
           "date": "2007-01-09",
           "date_added": "2007-01-09",
           "date_updated": "2013-11-03",
@@ -10488,7 +10488,7 @@
       "exploits": [
         {
           "edb_id": "3283",
-          "description": "otscms 2.1.5 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "OTSCMS 2.1.5 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2007-02-07",
           "date_added": "2007-02-06",
           "date_updated": "2016-09-27",
@@ -10518,7 +10518,7 @@
       "exploits": [
         {
           "edb_id": "3283",
-          "description": "otscms 2.1.5 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "OTSCMS 2.1.5 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2007-02-07",
           "date_added": "2007-02-06",
           "date_updated": "2016-09-27",
@@ -10578,7 +10578,7 @@
       "exploits": [
         {
           "edb_id": "29571",
-          "description": "SYSCP 1.2.15 - System Control Panel CronJob Arbitrary Code Execution",
+          "description": "SysCP 1.2.15 - System Control Panel CronJob Arbitrary Code Execution",
           "date": "2007-02-07",
           "date_added": "2007-02-07",
           "date_updated": "2013-11-14",
@@ -12155,7 +12155,7 @@
       "exploits": [
         {
           "edb_id": "3299",
-          "description": "PHPCC 4.2 Beta - 'nickpage.php?npid' SQL Injection (SQLi)",
+          "description": "phpCC 4.2 Beta - 'nickpage.php?npid' SQL Injection (SQLi)",
           "date": "2007-02-13",
           "date_added": "2007-02-12",
           "date_updated": "",
@@ -16794,7 +16794,7 @@
       "exploits": [
         {
           "edb_id": "29716",
-          "description": "Silc Server 1.0.2 - New Channel Remote Denial of Service (DoS)",
+          "description": "SILC Server 1.0.2 - New Channel Remote Denial of Service (DoS)",
           "date": "2007-03-06",
           "date_added": "2007-03-06",
           "date_updated": "2013-11-20",
@@ -19782,7 +19782,7 @@
       "exploits": [
         {
           "edb_id": "3575",
-          "description": "Frontbase 4.2.7 (Windows) - Remote Buffer Overflow",
+          "description": "FrontBase 4.2.7 (Windows) - Remote Buffer Overflow",
           "date": "2007-03-25",
           "date_added": "2007-03-24",
           "date_updated": "",
@@ -19805,7 +19805,7 @@
         },
         {
           "edb_id": "3650",
-          "description": "Frontbase <= 4.2.7 - 'create procedure' Authenticated Remote Buffer Overflow (2.2)",
+          "description": "FrontBase <= 4.2.7 - 'create procedure' Authenticated Remote Buffer Overflow (2.2)",
           "date": "2007-04-02",
           "date_added": "2007-04-01",
           "date_updated": "",
@@ -23122,7 +23122,7 @@
       "exploits": [
         {
           "edb_id": "3576",
-          "description": "PHP 5.2.1 with PECL PHPDOC - Local Buffer Overflow",
+          "description": "PHP 5.2.1 with PECL PHPDoc - Local Buffer Overflow",
           "date": "2007-03-25",
           "date_added": "2007-03-24",
           "date_updated": "2016-09-30",
@@ -28962,7 +28962,7 @@
       "exploits": [
         {
           "edb_id": "29841",
-          "description": "PHPFaber TopSites 3 - 'admin/index.php' Directory Traversal",
+          "description": "phpFaber TopSites 3 - 'admin/index.php' Directory Traversal",
           "date": "2007-04-11",
           "date_added": "2007-04-11",
           "date_updated": "2013-11-27",
@@ -29794,7 +29794,7 @@
         },
         {
           "edb_id": "4111",
-          "description": "PHPSiteBackup 0.1 - 'pcltar.lib.php' Remote File Inclusion (RFI)",
+          "description": "phpSiteBackup 0.1 - 'pcltar.lib.php' Remote File Inclusion (RFI)",
           "date": "2007-06-26",
           "date_added": "2007-06-25",
           "date_updated": "2016-10-05",
@@ -30830,7 +30830,7 @@
       "exploits": [
         {
           "edb_id": "29898",
-          "description": "SWsoft plesk 8.1.1 - 'login.php3' Directory Traversal",
+          "description": "SWsoft Plesk 8.1.1 - 'login.php3' Directory Traversal",
           "date": "2007-04-25",
           "date_added": "2007-04-25",
           "date_updated": "2016-09-05",
@@ -31391,7 +31391,7 @@
       "exploits": [
         {
           "edb_id": "29847",
-          "description": "PHPwebnews 0.1 - 'bukutamu.php' Cross-Site Scripting (XSS)",
+          "description": "phpwebnews 0.1 - 'bukutamu.php' Cross-Site Scripting (XSS)",
           "date": "2007-04-07",
           "date_added": "2007-04-07",
           "date_updated": "2016-12-13",
@@ -31414,7 +31414,7 @@
         },
         {
           "edb_id": "29845",
-          "description": "PHPwebnews 0.1 - 'iklan.php' Cross-Site Scripting (XSS)",
+          "description": "phpwebnews 0.1 - 'iklan.php' Cross-Site Scripting (XSS)",
           "date": "2007-04-07",
           "date_added": "2007-04-07",
           "date_updated": "2016-12-13",
@@ -31437,7 +31437,7 @@
         },
         {
           "edb_id": "29846",
-          "description": "PHPwebnews 0.1 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "phpwebnews 0.1 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2007-04-07",
           "date_added": "2007-04-07",
           "date_updated": "2016-12-13",
@@ -33092,7 +33092,7 @@
       "exploits": [
         {
           "edb_id": "3814",
-          "description": "WordPress Plugin mygallery 1.4b4 - Remote File Inclusion (RFI)",
+          "description": "WordPress Plugin myGallery 1.4b4 - Remote File Inclusion (RFI)",
           "date": "2007-04-29",
           "date_added": "2007-04-28",
           "date_updated": "2016-09-30",
@@ -36673,7 +36673,7 @@
       "exploits": [
         {
           "edb_id": "3918",
-          "description": "phpAtm 1.30 - 'downloadfile' Remote File Disclosure",
+          "description": "phpATM 1.30 - 'downloadfile' Remote File Disclosure",
           "date": "2007-05-13",
           "date_added": "2007-05-12",
           "date_updated": "2016-10-05",
@@ -41238,7 +41238,7 @@
       "exploits": [
         {
           "edb_id": "30100",
-          "description": "British TeleCommunications Consumer Webhelper 2.0.0.7 - Multiple Buffer Overflows",
+          "description": "British Telecommunications Consumer Webhelper 2.0.0.7 - Multiple Buffer Overflows",
           "date": "2007-05-29",
           "date_added": "2007-05-29",
           "date_updated": "2013-12-07",
@@ -42168,7 +42168,7 @@
       "exploits": [
         {
           "edb_id": "4026",
-          "description": "PNPHPBB2 < 1.2 - 'index.php' SQL Injection (SQLi)",
+          "description": "PNphpBB2 < 1.2 - 'index.php' SQL Injection (SQLi)",
           "date": "2007-06-03",
           "date_added": "2007-06-02",
           "date_updated": "2017-01-12",
@@ -45210,7 +45210,7 @@
       "exploits": [
         {
           "edb_id": "4074",
-          "description": "PHPMyInventory 2.8 - 'global.inc.php' Remote File Inclusion (RFI)",
+          "description": "phpMyInventory 2.8 - 'global.inc.php' Remote File Inclusion (RFI)",
           "date": "2007-06-16",
           "date_added": "2007-06-15",
           "date_updated": "2016-10-05",
@@ -48684,7 +48684,7 @@
       "exploits": [
         {
           "edb_id": "4147",
-          "description": "PNPHPBB2 < 1.2i - 'viewforum.php' SQL Injection (SQLi)",
+          "description": "PNphpBB2 < 1.2i - 'viewforum.php' SQL Injection (SQLi)",
           "date": "2007-07-03",
           "date_added": "2007-07-02",
           "date_updated": "2017-01-12",
@@ -49223,7 +49223,7 @@
       "exploits": [
         {
           "edb_id": "4153",
-          "description": "PHPVID 0.9.9 - 'categories_type.php' SQL Injection (SQLi)",
+          "description": "phpVID 0.9.9 - 'categories_type.php' SQL Injection (SQLi)",
           "date": "2007-07-06",
           "date_added": "2007-07-05",
           "date_updated": "2016-12-21",
@@ -49663,7 +49663,7 @@
       "exploits": [
         {
           "edb_id": "4156",
-          "description": "LimeSurvey (phpsurveyor) 1.49rc2 - Remote File Inclusion (RFI)",
+          "description": "LimeSurvey (PHPSurveyor) 1.49rc2 - Remote File Inclusion (RFI)",
           "date": "2007-07-06",
           "date_added": "2007-07-05",
           "date_updated": "",
@@ -64653,7 +64653,7 @@
       "exploits": [
         {
           "edb_id": "4448",
-          "description": "helplink 0.1.0 - 'show.php' Remote File Inclusion (RFI)",
+          "description": "Helplink 0.1.0 - 'show.php' Remote File Inclusion (RFI)",
           "date": "2007-09-23",
           "date_added": "2007-09-22",
           "date_updated": "2016-10-12",
@@ -70860,7 +70860,7 @@
       "exploits": [
         {
           "edb_id": "4556",
-          "description": "Litespeed Web Server 3.2.3 - Source Code Disclosure",
+          "description": "LiteSpeed Web Server 3.2.3 - Source Code Disclosure",
           "date": "2007-10-22",
           "date_added": "2007-10-21",
           "date_updated": "",
@@ -74046,7 +74046,7 @@
       "exploits": [
         {
           "edb_id": "4621",
-          "description": "patBBcode 1.0 - 'bbcodeSource.php' Remote File Inclusion (RFI)",
+          "description": "patBBCode 1.0 - 'bbcodeSource.php' Remote File Inclusion (RFI)",
           "date": "2007-11-12",
           "date_added": "2007-11-11",
           "date_updated": "",
@@ -74623,7 +74623,7 @@
       "exploits": [
         {
           "edb_id": "4636",
-          "description": "Joomla! Component juser 1.0.14 - Remote File Inclusion (RFI)",
+          "description": "Joomla! Component JUser 1.0.14 - Remote File Inclusion (RFI)",
           "date": "2007-11-19",
           "date_added": "2007-11-18",
           "date_updated": "",
@@ -77425,7 +77425,7 @@
       "exploits": [
         {
           "edb_id": "4681",
-          "description": "ftp Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
+          "description": "FTP Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
           "date": "2007-11-29",
           "date_added": "2007-11-28",
           "date_updated": "2016-10-20",
@@ -77456,7 +77456,7 @@
       "exploits": [
         {
           "edb_id": "4681",
-          "description": "ftp Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
+          "description": "FTP Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
           "date": "2007-11-29",
           "date_added": "2007-11-28",
           "date_updated": "2016-10-20",
@@ -77487,7 +77487,7 @@
       "exploits": [
         {
           "edb_id": "4681",
-          "description": "ftp Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
+          "description": "FTP Admin 0.1.0 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS) / Authentication Bypass",
           "date": "2007-11-29",
           "date_added": "2007-11-28",
           "date_updated": "2016-10-20",
@@ -79153,7 +79153,7 @@
       "exploits": [
         {
           "edb_id": "30879",
-          "description": "Bitweaver 1.x/2.0 - 'search/index.php' Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.x/2.0 - 'search/index.php' Cross-Site Scripting (XSS)",
           "date": "2007-11-10",
           "date_added": "2007-11-10",
           "date_updated": "2014-01-13",
@@ -79176,7 +79176,7 @@
         },
         {
           "edb_id": "30878",
-          "description": "Bitweaver 1.x/2.0 - 'users/register.php' Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.x/2.0 - 'users/register.php' Cross-Site Scripting (XSS)",
           "date": "2007-11-10",
           "date_added": "2007-11-10",
           "date_updated": "2014-01-13",
@@ -79205,7 +79205,7 @@
       "exploits": [
         {
           "edb_id": "30880",
-          "description": "Bitweaver 1.x/2.0 - '/search/index.php?highlight' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x/2.0 - '/search/index.php?highlight' SQL Injection (SQLi)",
           "date": "2007-11-10",
           "date_added": "2007-11-10",
           "date_updated": "2014-01-13",
@@ -80785,7 +80785,7 @@
       "exploits": [
         {
           "edb_id": "4712",
-          "description": "falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "Falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2007-12-10",
           "date_added": "2007-12-09",
           "date_updated": "2016-10-20",
@@ -80817,7 +80817,7 @@
       "exploits": [
         {
           "edb_id": "4712",
-          "description": "falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "Falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2007-12-10",
           "date_added": "2007-12-09",
           "date_updated": "2016-10-20",
@@ -80849,7 +80849,7 @@
       "exploits": [
         {
           "edb_id": "4712",
-          "description": "falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "Falcon CMS 1.4.3 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2007-12-10",
           "date_added": "2007-12-09",
           "date_updated": "2016-10-20",
@@ -83651,7 +83651,7 @@
       "exploits": [
         {
           "edb_id": "4796",
-          "description": "PNPHPBB2 < 1.2i - 'PHPEx' Local File Inclusion (LFI)",
+          "description": "PNphpBB2 < 1.2i - 'PHPEx' Local File Inclusion (LFI)",
           "date": "2007-12-26",
           "date_added": "2007-12-25",
           "date_updated": "2017-01-12",
@@ -84097,7 +84097,7 @@
       "exploits": [
         {
           "edb_id": "4814",
-          "description": "Bitweaver R2 CMS - Arbitrary File Upload / Source Code Disclosure",
+          "description": "bitweaver R2 CMS - Arbitrary File Upload / Source Code Disclosure",
           "date": "2007-12-30",
           "date_added": "2007-12-29",
           "date_updated": "",
@@ -84127,7 +84127,7 @@
       "exploits": [
         {
           "edb_id": "4814",
-          "description": "Bitweaver R2 CMS - Arbitrary File Upload / Source Code Disclosure",
+          "description": "bitweaver R2 CMS - Arbitrary File Upload / Source Code Disclosure",
           "date": "2007-12-30",
           "date_added": "2007-12-29",
           "date_updated": "",

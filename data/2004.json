@@ -8310,7 +8310,7 @@
       "exploits": [
         {
           "edb_id": "948",
-          "description": "Multiple OS (Win32/Aix/Cisco) - Crafted ICMP Messages Denial of Service (DoS) (MS05-019)",
+          "description": "Multiple OS (Win32/AIX/Cisco) - Crafted ICMP Messages Denial of Service (DoS) (MS05-019)",
           "date": "2005-04-20",
           "date_added": "2005-04-19",
           "date_updated": "",
@@ -9193,7 +9193,7 @@
       "exploits": [
         {
           "edb_id": "24704",
-          "description": "Libxml2 2.6.12 <= 2.6.14 - Multiple Remote Stack Buffer Overflows",
+          "description": "libxml2 2.6.12 <= 2.6.14 - Multiple Remote Stack Buffer Overflows",
           "date": "2004-10-26",
           "date_added": "2004-10-26",
           "date_updated": "2013-03-10",
@@ -11588,7 +11588,7 @@
       "exploits": [
         {
           "edb_id": "25012",
-          "description": "Easy Software Products LPPassWd 1.1.22 - Resource Limit Denial of Service (DoS)",
+          "description": "Easy Software Products lppasswd 1.1.22 - Resource Limit Denial of Service (DoS)",
           "date": "2004-12-11",
           "date_added": "2004-12-11",
           "date_updated": "2013-04-25",
@@ -13067,7 +13067,7 @@
       "exploits": [
         {
           "edb_id": "24842",
-          "description": "IWebNegar - Multiple SQL Injections (SQLi)",
+          "description": "iWebNegar - Multiple SQL Injections (SQLi)",
           "date": "2004-12-15",
           "date_added": "2004-12-15",
           "date_updated": "2013-03-18",
@@ -14628,7 +14628,7 @@
       "exploits": [
         {
           "edb_id": "6420",
-          "description": "aspwebalbum 3.2 - Arbitrary File Upload / Authentication Bypass / Cross-Site Scripting (XSS)",
+          "description": "aspWebAlbum 3.2 - Arbitrary File Upload / Authentication Bypass / Cross-Site Scripting (XSS)",
           "date": "2008-09-10",
           "date_added": "2008-09-09",
           "date_updated": "",
@@ -14653,7 +14653,7 @@
         },
         {
           "edb_id": "6357",
-          "description": "aspwebalbum 3.2 - Arbitrary File Upload / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "aspWebAlbum 3.2 - Arbitrary File Upload / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-09-03",
           "date_added": "2008-09-02",
           "date_updated": "",
@@ -16750,7 +16750,7 @@
       "exploits": [
         {
           "edb_id": "24619",
-          "description": "EmuLive Server4 - Authentication Bypass / Denial of Service (DoS)",
+          "description": "Emulive Server4 - Authentication Bypass / Denial of Service (DoS)",
           "date": "2004-09-21",
           "date_added": "2004-09-21",
           "date_updated": "2018-01-05",
@@ -17960,7 +17960,7 @@
       "exploits": [
         {
           "edb_id": "23515",
-          "description": "ASPApp PortalApp - Remote User Database Access",
+          "description": "ASPapp PortalApp - Remote User Database Access",
           "date": "2004-01-04",
           "date_added": "2004-01-04",
           "date_updated": "2012-12-20",
@@ -20334,7 +20334,7 @@
       "exploits": [
         {
           "edb_id": "23936",
-          "description": "lcdproc lcdd 0.x/4.x - Buffer Overflow / Format String",
+          "description": "LCDproc lcdd 0.x/4.x - Buffer Overflow / Format String",
           "date": "2004-04-08",
           "date_added": "2004-04-08",
           "date_updated": "2013-01-06",
@@ -22734,7 +22734,7 @@
       "exploits": [
         {
           "edb_id": "24123",
-          "description": "WGet 1.x - Insecure File Creation Race Condition",
+          "description": "Wget 1.x - Insecure File Creation Race Condition",
           "date": "2004-05-17",
           "date_added": "2004-05-17",
           "date_updated": "2013-01-15",

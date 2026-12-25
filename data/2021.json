@@ -6144,7 +6144,7 @@
       "exploits": [
         {
           "edb_id": "50042",
-          "description": "Websvn 2.6.0 - 'search' Unauthenticated Command Injection",
+          "description": "WebSVN 2.6.0 - 'search' Unauthenticated Command Injection",
           "date": "2021-06-21",
           "date_added": "2021-06-21",
           "date_updated": "2021-08-03",
@@ -8489,7 +8489,7 @@
       "exploits": [
         {
           "edb_id": "50320",
-          "description": "Gurock Testrail 7.2.0.3014 - 'files.md5' Missing Authorization",
+          "description": "Gurock TestRail 7.2.0.3014 - 'files.md5' Missing Authorization",
           "date": "2021-09-23",
           "date_added": "2021-09-23",
           "date_updated": "2021-09-23",
@@ -9767,7 +9767,7 @@
       "exploits": [
         {
           "edb_id": "50858",
-          "description": "GNU binutils 2.37 - Objdump Segmentation Fault",
+          "description": "GNU Binutils 2.37 - Objdump Segmentation Fault",
           "date": "2022-04-07",
           "date_added": "2022-04-07",
           "date_updated": "2022-04-07",
@@ -15762,7 +15762,7 @@
       "exploits": [
         {
           "edb_id": "49827",
-          "description": "Xmind 2020 - Stored Cross-Site Scripting (XSS)",
+          "description": "XMind 2020 - Stored Cross-Site Scripting (XSS)",
           "date": "2021-05-05",
           "date_added": "2021-05-05",
           "date_updated": "2026-11-23",

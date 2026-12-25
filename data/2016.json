@@ -5622,7 +5622,7 @@
       "exploits": [
         {
           "edb_id": "39630",
-          "description": "Cogent Datahub 7.3.9 Gamma Script - Local Privilege Escalation (LPE)",
+          "description": "Cogent DataHub 7.3.9 Gamma Script - Local Privilege Escalation (LPE)",
           "date": "2016-03-28",
           "date_added": "2016-03-28",
           "date_updated": "2016-03-28",
@@ -12503,7 +12503,7 @@
       "exploits": [
         {
           "edb_id": "40276",
-          "description": "Fortigate Firewalls - 'EGREGIOUSBLUNDER' Remote Code Execution (RCE)",
+          "description": "FortiGate Firewalls - 'EGREGIOUSBLUNDER' Remote Code Execution (RCE)",
           "date": "2016-08-19",
           "date_added": "2016-08-19",
           "date_updated": "2016-09-15",
@@ -18737,7 +18737,7 @@
       "exploits": [
         {
           "edb_id": "40708",
-          "description": "Redaxo 5.2.0 - Cross-Site Request Forgery (CSRF)",
+          "description": "REDAXO 5.2.0 - Cross-Site Request Forgery (CSRF)",
           "date": "2016-11-03",
           "date_added": "2016-11-03",
           "date_updated": "2026-11-23",

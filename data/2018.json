@@ -8377,7 +8377,7 @@
       "exploits": [
         {
           "edb_id": "44035",
-          "description": "GNU binutils 2.26.1 - Integer Overflow Crash (PoC)",
+          "description": "GNU Binutils 2.26.1 - Integer Overflow Crash (PoC)",
           "date": "2018-02-14",
           "date_added": "2018-02-14",
           "date_updated": "2018-02-15",
@@ -10695,7 +10695,7 @@
       "exploits": [
         {
           "edb_id": "44154",
-          "description": "Wavpack 5.1.0 - Memory Corruption Crash (PoC)",
+          "description": "WavPack 5.1.0 - Memory Corruption Crash (PoC)",
           "date": "2018-02-21",
           "date_added": "2018-02-21",
           "date_updated": "2018-02-21",
@@ -11922,7 +11922,7 @@
       "exploits": [
         {
           "edb_id": "45152",
-          "description": "Sitecore.Net 8.1 - Directory Traversal",
+          "description": "Sitecore.NET 8.1 - Directory Traversal",
           "date": "2018-08-06",
           "date_added": "2018-08-06",
           "date_updated": "2018-08-09",
@@ -20790,7 +20790,7 @@
       "exploits": [
         {
           "edb_id": "45205",
-          "description": "WebkitGTK+ 2.20.3 - 'ImageBufferCairo::getImageData()' Buffer Overflow Crash (PoC)",
+          "description": "WebKitGTK+ 2.20.3 - 'ImageBufferCairo::getImageData()' Buffer Overflow Crash (PoC)",
           "date": "2018-08-16",
           "date_added": "2018-08-16",
           "date_updated": "2018-08-17",
@@ -23142,7 +23142,7 @@
       "exploits": [
         {
           "edb_id": "45127",
-          "description": "Creatiwity WityCMS 0.6.2 - Cross-Site Request Forgery (CSRF) (Password Change)",
+          "description": "Creatiwity wityCMS 0.6.2 - Cross-Site Request Forgery (CSRF) (Password Change)",
           "date": "2018-08-02",
           "date_added": "2018-08-02",
           "date_updated": "2018-08-02",
@@ -37718,7 +37718,7 @@
       "exploits": [
         {
           "edb_id": "46056",
-          "description": "Magix Music Editor 3.1 - SEH Buffer Overflow",
+          "description": "MAGIX Music Editor 3.1 - SEH Buffer Overflow",
           "date": "2018-12-27",
           "date_added": "2018-12-27",
           "date_updated": "2026-11-23",
@@ -39366,7 +39366,7 @@
       "exploits": [
         {
           "edb_id": "44261",
-          "description": "Redaxo CMS Addon MyEvents 2.2.1 - 'myevents_id' Authenticated SQL Injection (SQLi)",
+          "description": "REDAXO CMS Addon MyEvents 2.2.1 - 'myevents_id' Authenticated SQL Injection (SQLi)",
           "date": "2018-03-07",
           "date_added": "2018-03-07",
           "date_updated": "2026-11-23",
@@ -40302,7 +40302,7 @@
       "exploits": [
         {
           "edb_id": "44891",
-          "description": "Redaxo CMS Mediapool Addon <= 5.5.1 - Arbitrary File Upload",
+          "description": "REDAXO CMS Mediapool Addon <= 5.5.1 - Arbitrary File Upload",
           "date": "2018-06-13",
           "date_added": "2018-06-13",
           "date_updated": "2026-11-23",

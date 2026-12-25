@@ -13765,7 +13765,7 @@
       "exploits": [
         {
           "edb_id": "41886",
-          "description": "Linux Kernel 4.8.0 UDEV < 232 - Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel 4.8.0 udev < 232 - Local Privilege Escalation (LPE)",
           "date": "2017-04-15",
           "date_added": "2017-04-15",
           "date_updated": "2017-04-15",
@@ -18381,7 +18381,7 @@
       "exploits": [
         {
           "edb_id": "42203",
-          "description": "GNU binutils - 'print_insn_score16' Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'print_insn_score16' Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18408,7 +18408,7 @@
       "exploits": [
         {
           "edb_id": "42199",
-          "description": "GNU binutils - 'disassemble_bytes' Heap Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'disassemble_bytes' Heap Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18435,7 +18435,7 @@
       "exploits": [
         {
           "edb_id": "42200",
-          "description": "GNU binutils - 'bfd_get_string' Stack Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'bfd_get_string' Stack Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18462,7 +18462,7 @@
       "exploits": [
         {
           "edb_id": "42202",
-          "description": "GNU binutils - 'ieee_object_p' Stack Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'ieee_object_p' Stack Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18489,7 +18489,7 @@
       "exploits": [
         {
           "edb_id": "42201",
-          "description": "GNU binutils - 'decode_pseudodbg_assert_0' Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'decode_pseudodbg_assert_0' Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18516,7 +18516,7 @@
       "exploits": [
         {
           "edb_id": "42198",
-          "description": "GNU binutils - 'rx_decode_opcode' Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'rx_decode_opcode' Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -18543,7 +18543,7 @@
       "exploits": [
         {
           "edb_id": "42204",
-          "description": "GNU binutils - 'aarch64_ext_ldst_reglist' Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils - 'aarch64_ext_ldst_reglist' Buffer Overflow Crash (PoC)",
           "date": "2017-06-19",
           "date_added": "2017-06-19",
           "date_updated": "2017-06-19",
@@ -26335,7 +26335,7 @@
       "exploits": [
         {
           "edb_id": "42970",
-          "description": "GNU binutils 2.29.51.20170921 - 'read_1_byte' Heap Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils 2.29.51.20170921 - 'read_1_byte' Heap Buffer Overflow Crash (PoC)",
           "date": "2017-10-10",
           "date_added": "2017-10-10",
           "date_updated": "2017-10-11",

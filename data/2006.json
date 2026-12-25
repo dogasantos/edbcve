@@ -11554,7 +11554,7 @@
       "exploits": [
         {
           "edb_id": "27362",
-          "description": "Bitweaver 1.1/1.2 - 'comment_title' Authenticated Stored Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.1/1.2 - 'comment_title' Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2006-03-06",
           "date_added": "2006-03-06",
           "date_updated": "2013-08-06",
@@ -14538,7 +14538,7 @@
       "exploits": [
         {
           "edb_id": "27452",
-          "description": "F5 Firepass 4100 SSL VPN - Cross-Site Scripting (XSS)",
+          "description": "F5 FirePass 4100 SSL VPN - Cross-Site Scripting (XSS)",
           "date": "2006-03-21",
           "date_added": "2006-03-21",
           "date_updated": "2013-08-09",
@@ -18836,7 +18836,7 @@
       "exploits": [
         {
           "edb_id": "27579",
-          "description": "Bitweaver CMS 1.3 - Multiple Cross-Site Scripting (XSS)",
+          "description": "bitweaver CMS 1.3 - Multiple Cross-Site Scripting (XSS)",
           "date": "2006-04-07",
           "date_added": "2006-04-07",
           "date_updated": "2013-08-14",
@@ -20667,7 +20667,7 @@
       "exploits": [
         {
           "edb_id": "27659",
-          "description": "PHPFaber TopSites - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "phpFaber TopSites - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2006-04-17",
           "date_added": "2006-04-17",
           "date_updated": "2013-08-18",
@@ -21009,7 +21009,7 @@
       "exploits": [
         {
           "edb_id": "1694",
-          "description": "Internet PhotoShow 1.3 - 'page' Remote File Inclusion (RFI)",
+          "description": "Internet Photoshow 1.3 - 'page' Remote File Inclusion (RFI)",
           "date": "2006-04-18",
           "date_added": "2006-04-17",
           "date_updated": "2016-11-29",
@@ -21613,7 +21613,7 @@
       "exploits": [
         {
           "edb_id": "27684",
-          "description": "Cisco Wireless Lan Solution Engine - ArchiveApplyDisplay.jsp Cross-Site Scripting (XSS)",
+          "description": "Cisco Wireless LAN Solution Engine - ArchiveApplyDisplay.jsp Cross-Site Scripting (XSS)",
           "date": "2006-04-19",
           "date_added": "2006-04-19",
           "date_updated": "2026-12-15",
@@ -22446,7 +22446,7 @@
         },
         {
           "edb_id": "3815",
-          "description": "Fenice Oms server 1.10 - exec-shield Remote Buffer Overflow",
+          "description": "Fenice OMS server 1.10 - exec-shield Remote Buffer Overflow",
           "date": "2007-04-29",
           "date_added": "2007-04-28",
           "date_updated": "",
@@ -26769,7 +26769,7 @@
       "exploits": [
         {
           "edb_id": "27856",
-          "description": "GNU BinUtils 2.1x - Buffer Overflow Crash (PoC)",
+          "description": "GNU Binutils 2.1x - Buffer Overflow Crash (PoC)",
           "date": "2006-05-11",
           "date_added": "2006-05-11",
           "date_updated": "2013-08-25",
@@ -28051,7 +28051,7 @@
       "exploits": [
         {
           "edb_id": "1795",
-          "description": "ezusermanager <= 1.6 - Remote File Inclusion (RFI)",
+          "description": "ezUserManager <= 1.6 - Remote File Inclusion (RFI)",
           "date": "2006-05-15",
           "date_added": "2006-05-14",
           "date_updated": "",
@@ -31276,7 +31276,7 @@
       "exploits": [
         {
           "edb_id": "27926",
-          "description": "PHPMyDesktop/Arcade 1.0 - 'index.php' Local File Inclusion (LFI)",
+          "description": "phpMyDesktop/arcade 1.0 - 'index.php' Local File Inclusion (LFI)",
           "date": "2006-05-31",
           "date_added": "2006-05-31",
           "date_updated": "2013-08-29",
@@ -32465,7 +32465,7 @@
       "exploits": [
         {
           "edb_id": "1861",
-          "description": "Redaxo 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
+          "description": "REDAXO 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
           "date": "2006-06-02",
           "date_added": "2006-06-01",
           "date_updated": "2016-11-03",
@@ -32499,7 +32499,7 @@
       "exploits": [
         {
           "edb_id": "1861",
-          "description": "Redaxo 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
+          "description": "REDAXO 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
           "date": "2006-06-02",
           "date_added": "2006-06-01",
           "date_updated": "2016-11-03",
@@ -32533,7 +32533,7 @@
       "exploits": [
         {
           "edb_id": "1861",
-          "description": "Redaxo 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
+          "description": "REDAXO 3.2 - 'INCLUDE_PATH' Remote File Inclusion (RFI)",
           "date": "2006-06-02",
           "date_added": "2006-06-01",
           "date_updated": "2016-11-03",
@@ -34130,7 +34130,7 @@
       "exploits": [
         {
           "edb_id": "1895",
-          "description": "empris r20020923 - 'phormationdir' Remote File Inclusion (RFI)",
+          "description": "Empris r20020923 - 'phormationdir' Remote File Inclusion (RFI)",
           "date": "2006-06-10",
           "date_added": "2006-06-09",
           "date_updated": "2016-08-16",
@@ -35088,7 +35088,7 @@
       "exploits": [
         {
           "edb_id": "27363",
-          "description": "PHORUM 3.x/5.x - 'Common.php' Remote File Inclusion (RFI)",
+          "description": "Phorum 3.x/5.x - 'Common.php' Remote File Inclusion (RFI)",
           "date": "2006-03-06",
           "date_added": "2006-03-06",
           "date_updated": "2013-08-06",
@@ -35432,7 +35432,7 @@
       "exploits": [
         {
           "edb_id": "1918",
-          "description": "Bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
+          "description": "bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
           "date": "2006-06-15",
           "date_added": "2006-06-14",
           "date_updated": "2016-08-16",
@@ -35464,7 +35464,7 @@
       "exploits": [
         {
           "edb_id": "1918",
-          "description": "Bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
+          "description": "bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
           "date": "2006-06-15",
           "date_added": "2006-06-14",
           "date_updated": "2016-08-16",
@@ -35496,7 +35496,7 @@
       "exploits": [
         {
           "edb_id": "1918",
-          "description": "Bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
+          "description": "bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
           "date": "2006-06-15",
           "date_added": "2006-06-14",
           "date_updated": "2016-08-16",
@@ -35528,7 +35528,7 @@
       "exploits": [
         {
           "edb_id": "1918",
-          "description": "Bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
+          "description": "bitweaver 1.3 - 'tmpImagePath' Multiple Vulnerabilities",
           "date": "2006-06-15",
           "date_added": "2006-06-14",
           "date_updated": "2016-08-16",
@@ -36631,7 +36631,7 @@
       "exploits": [
         {
           "edb_id": "28110",
-          "description": "MVNForum Activatemember 1.0 - Cross-Site Scripting (XSS)",
+          "description": "mvnForum Activatemember 1.0 - Cross-Site Scripting (XSS)",
           "date": "2006-06-26",
           "date_added": "2006-06-26",
           "date_updated": "2013-09-06",
@@ -47799,7 +47799,7 @@
       "exploits": [
         {
           "edb_id": "2156",
-          "description": "PocketPC Mms Composer - 'WAPPush' Denial of Service (DoS) / Buffer Overflow Crash (PoC)",
+          "description": "PocketPC MMS Composer - 'WAPPush' Denial of Service (DoS) / Buffer Overflow Crash (PoC)",
           "date": "2006-08-09",
           "date_added": "2006-08-08",
           "date_updated": "2026-11-23",
@@ -47820,7 +47820,7 @@
         },
         {
           "edb_id": "28368",
-          "description": "ArcSoft Mms Composer 1.5.5/2.0 - Multiple Vulnerabilities",
+          "description": "ArcSoft MMS Composer 1.5.5/2.0 - Multiple Vulnerabilities",
           "date": "2006-08-09",
           "date_added": "2006-08-09",
           "date_updated": "2013-09-24",
@@ -47849,7 +47849,7 @@
       "exploits": [
         {
           "edb_id": "2156",
-          "description": "PocketPC Mms Composer - 'WAPPush' Denial of Service (DoS) / Buffer Overflow Crash (PoC)",
+          "description": "PocketPC MMS Composer - 'WAPPush' Denial of Service (DoS) / Buffer Overflow Crash (PoC)",
           "date": "2006-08-09",
           "date_added": "2006-08-08",
           "date_updated": "2026-11-23",
@@ -51290,7 +51290,7 @@
       "exploits": [
         {
           "edb_id": "28435",
-          "description": "BigACE 1.8.2 - 'admin.cmd.php' Remote File Inclusion (RFI)",
+          "description": "BIGACE 1.8.2 - 'admin.cmd.php' Remote File Inclusion (RFI)",
           "date": "2006-08-26",
           "date_added": "2006-08-26",
           "date_updated": "2016-11-28",
@@ -51313,7 +51313,7 @@
         },
         {
           "edb_id": "28434",
-          "description": "BigACE 1.8.2 - 'download.cmd.php' Remote File Inclusion (RFI)",
+          "description": "BIGACE 1.8.2 - 'download.cmd.php' Remote File Inclusion (RFI)",
           "date": "2006-08-26",
           "date_added": "2006-08-26",
           "date_updated": "2016-11-28",
@@ -51336,7 +51336,7 @@
         },
         {
           "edb_id": "28432",
-          "description": "BigACE 1.8.2 - 'item_main.php' Remote File Inclusion (RFI)",
+          "description": "BIGACE 1.8.2 - 'item_main.php' Remote File Inclusion (RFI)",
           "date": "2006-08-26",
           "date_added": "2006-08-26",
           "date_updated": "2016-11-28",
@@ -51359,7 +51359,7 @@
         },
         {
           "edb_id": "28433",
-          "description": "BigACE 1.8.2 - 'upload_form.php' Remote File Inclusion (RFI)",
+          "description": "BIGACE 1.8.2 - 'upload_form.php' Remote File Inclusion (RFI)",
           "date": "2006-08-26",
           "date_added": "2006-08-26",
           "date_updated": "2016-11-28",
@@ -52487,7 +52487,7 @@
       "exploits": [
         {
           "edb_id": "28441",
-          "description": "IwebNegar 1.1 - 'comments.php' SQL Injection (SQLi)",
+          "description": "iWebNegar 1.1 - 'comments.php' SQL Injection (SQLi)",
           "date": "2006-08-30",
           "date_added": "2006-08-30",
           "date_updated": "2013-09-22",
@@ -53346,7 +53346,7 @@
       "exploits": [
         {
           "edb_id": "2279",
-          "description": "phpAtm 1.21 - 'include_location' Remote File Inclusion (RFI)",
+          "description": "phpATM 1.21 - 'include_location' Remote File Inclusion (RFI)",
           "date": "2006-08-30",
           "date_added": "2006-08-29",
           "date_updated": "",
@@ -54228,7 +54228,7 @@
       "exploits": [
         {
           "edb_id": "28492",
-          "description": "Uni-vert PHPLeague 0.82 - 'Joueurs.php' SQL Injection (SQLi)",
+          "description": "Uni-vert PhpLeague 0.82 - 'Joueurs.php' SQL Injection (SQLi)",
           "date": "2006-09-06",
           "date_added": "2006-09-06",
           "date_updated": "2013-09-24",
@@ -54613,7 +54613,7 @@
       "exploits": [
         {
           "edb_id": "28494",
-          "description": "AckerTodo 4.0 - 'index.php' Reflected Cross-Site Scripting (XSS)",
+          "description": "ackerTodo 4.0 - 'index.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2006-09-07",
           "date_added": "2006-09-07",
           "date_updated": "2013-09-24",
@@ -55666,7 +55666,7 @@
       "exploits": [
         {
           "edb_id": "2279",
-          "description": "phpAtm 1.21 - 'include_location' Remote File Inclusion (RFI)",
+          "description": "phpATM 1.21 - 'include_location' Remote File Inclusion (RFI)",
           "date": "2006-08-30",
           "date_added": "2006-08-29",
           "date_updated": "",
@@ -59169,7 +59169,7 @@
       "exploits": [
         {
           "edb_id": "28604",
-          "description": "ESyndiCat 1.5 - 'search.php' Cross-Site Scripting (XSS)",
+          "description": "eSyndiCat 1.5 - 'search.php' Cross-Site Scripting (XSS)",
           "date": "2006-09-19",
           "date_added": "2006-09-19",
           "date_updated": "2013-09-29",
@@ -59870,7 +59870,7 @@
       "exploits": [
         {
           "edb_id": "2390",
-          "description": "PNPHPBB2 < 1.2g - 'phpbb_root_path' Remote File Inclusion (RFI)",
+          "description": "PNphpBB2 < 1.2g - 'phpbb_root_path' Remote File Inclusion (RFI)",
           "date": "2006-09-18",
           "date_added": "2006-09-17",
           "date_updated": "2017-01-12",
@@ -61234,7 +61234,7 @@
       "exploits": [
         {
           "edb_id": "28647",
-          "description": "SWsoft PLESK 7.5/7.6 - 'filemanager.php' Directory Traversal",
+          "description": "SWsoft Plesk 7.5/7.6 - 'filemanager.php' Directory Traversal",
           "date": "2006-09-22",
           "date_added": "2006-09-22",
           "date_updated": "2013-09-30",
@@ -61352,7 +61352,7 @@
       "exploits": [
         {
           "edb_id": "28513",
-          "description": "Paul Smith Computer Services VCAP Calendar Server 1.9 - Remote Denial of Service (DoS)",
+          "description": "Paul Smith Computer Services vCAP Calendar Server 1.9 - Remote Denial of Service (DoS)",
           "date": "2006-09-12",
           "date_added": "2006-09-12",
           "date_updated": "2013-09-25",
@@ -61381,7 +61381,7 @@
       "exploits": [
         {
           "edb_id": "28512",
-          "description": "paul smith computer services vcap Calendar server 1.9 - Directory Traversal",
+          "description": "paul smith computer services vCAP Calendar server 1.9 - Directory Traversal",
           "date": "2009-09-12",
           "date_added": "2009-09-12",
           "date_updated": "2013-09-25",
@@ -63502,7 +63502,7 @@
       "exploits": [
         {
           "edb_id": "28732",
-          "description": "Yblog - 'funk.php' Cross-Site Scripting (XSS)",
+          "description": "yblog - 'funk.php' Cross-Site Scripting (XSS)",
           "date": "2006-09-30",
           "date_added": "2006-09-30",
           "date_updated": "2016-12-05",
@@ -63525,7 +63525,7 @@
         },
         {
           "edb_id": "28733",
-          "description": "Yblog - 'tem.php' Cross-Site Scripting (XSS)",
+          "description": "yblog - 'tem.php' Cross-Site Scripting (XSS)",
           "date": "2006-09-30",
           "date_added": "2006-09-30",
           "date_updated": "2016-12-05",
@@ -63548,7 +63548,7 @@
         },
         {
           "edb_id": "28734",
-          "description": "Yblog - 'uss.php' Cross-Site Scripting (XSS)",
+          "description": "yblog - 'uss.php' Cross-Site Scripting (XSS)",
           "date": "2006-09-30",
           "date_added": "2006-09-30",
           "date_updated": "2016-12-05",
@@ -64583,7 +64583,7 @@
       "exploits": [
         {
           "edb_id": "2476",
-          "description": "PHPGreetz 0.99 - 'footer.php' Remote File Inclusion (RFI)",
+          "description": "phpGreetz 0.99 - 'footer.php' Remote File Inclusion (RFI)",
           "date": "2006-10-04",
           "date_added": "2006-10-03",
           "date_updated": "2016-09-12",
@@ -65207,7 +65207,7 @@
       "exploits": [
         {
           "edb_id": "28767",
-          "description": "AckerTodo 4.2 - 'login.php' Multiple SQL Injections (SQLi)",
+          "description": "ackerTodo 4.2 - 'login.php' Multiple SQL Injections (SQLi)",
           "date": "2006-10-06",
           "date_added": "2006-10-06",
           "date_updated": "2013-10-07",
@@ -65295,7 +65295,7 @@
       "exploits": [
         {
           "edb_id": "28772",
-          "description": "ISearch 2.16 - 'ISEARCH_PATH' Remote File Inclusion (RFI)",
+          "description": "iSearch 2.16 - 'ISEARCH_PATH' Remote File Inclusion (RFI)",
           "date": "2006-10-09",
           "date_added": "2006-10-09",
           "date_updated": "2013-10-07",
@@ -65405,7 +65405,7 @@
       "exploits": [
         {
           "edb_id": "28776",
-          "description": "EXPBlog 0.3.5 - Multiple Cross-Site Scripting (XSS)",
+          "description": "eXpBlog 0.3.5 - Multiple Cross-Site Scripting (XSS)",
           "date": "2006-10-09",
           "date_added": "2006-10-09",
           "date_updated": "2013-10-07",
@@ -66552,7 +66552,7 @@
       "exploits": [
         {
           "edb_id": "2535",
-          "description": "PHPMyConferences 8.0.2 - 'menu.inc.php' File Inclusion",
+          "description": "phpMyConferences 8.0.2 - 'menu.inc.php' File Inclusion",
           "date": "2006-10-13",
           "date_added": "2006-10-12",
           "date_updated": "",
@@ -67726,7 +67726,7 @@
       "exploits": [
         {
           "edb_id": "2590",
-          "description": "PHPPowerCards 2.10 - 'txt.inc.php' Remote Code Execution (RCE)",
+          "description": "phpPowerCards 2.10 - 'txt.inc.php' Remote Code Execution (RCE)",
           "date": "2006-10-18",
           "date_added": "2006-10-17",
           "date_updated": "2016-11-14",
@@ -68786,7 +68786,7 @@
         },
         {
           "edb_id": "4755",
-          "description": "PhpMyDesktop/Arcade 1.0 Final - 'phpdns_basedir' Remote File Inclusion (RFI)",
+          "description": "phpMyDesktop/arcade 1.0 Final - 'phpdns_basedir' Remote File Inclusion (RFI)",
           "date": "2007-12-18",
           "date_added": "2007-12-17",
           "date_updated": "2026-12-11",
@@ -70853,7 +70853,7 @@
       "exploits": [
         {
           "edb_id": "28881",
-          "description": "Foresite CMS - 'Index_2.php' Cross-Site Scripting (XSS)",
+          "description": "foresite CMS - 'Index_2.php' Cross-Site Scripting (XSS)",
           "date": "2006-10-30",
           "date_added": "2006-10-30",
           "date_updated": "2013-10-12",
@@ -71538,7 +71538,7 @@
       "exploits": [
         {
           "edb_id": "2700",
-          "description": "Apple Airport - 802.11 Probe Response Kernel Memory Corruption Crash (PoC) (Metasploit)",
+          "description": "Apple AirPort - 802.11 Probe Response Kernel Memory Corruption Crash (PoC) (Metasploit)",
           "date": "2006-11-01",
           "date_added": "2006-10-31",
           "date_updated": "",
@@ -71569,7 +71569,7 @@
       "exploits": [
         {
           "edb_id": "28888",
-          "description": "ECI Telecom B-Focus ADSL2+ Combo332+ Wireless Router - Information Disclosure",
+          "description": "ECI Telecom B-FOCuS ADSL2+ Combo332+ Wireless Router - Information Disclosure",
           "date": "2006-10-31",
           "date_added": "2006-10-31",
           "date_updated": "2013-10-12",
@@ -72715,7 +72715,7 @@
       "exploits": [
         {
           "edb_id": "2704",
-          "description": "FreeWebShop.org script 2.2.2 - Multiple Vulnerabilities",
+          "description": "FreeWebshop.org script 2.2.2 - Multiple Vulnerabilities",
           "date": "2006-11-02",
           "date_added": "2006-11-01",
           "date_updated": "",
@@ -72746,7 +72746,7 @@
       "exploits": [
         {
           "edb_id": "2704",
-          "description": "FreeWebShop.org script 2.2.2 - Multiple Vulnerabilities",
+          "description": "FreeWebshop.org script 2.2.2 - Multiple Vulnerabilities",
           "date": "2006-11-02",
           "date_added": "2006-11-01",
           "date_updated": "",
@@ -74462,7 +74462,7 @@
       "exploits": [
         {
           "edb_id": "2748",
-          "description": "PHPManta <= 1.0.2 - 'view-sourcecode.php' Local File Inclusion (LFI)",
+          "description": "phpManta <= 1.0.2 - 'view-sourcecode.php' Local File Inclusion (LFI)",
           "date": "2006-11-09",
           "date_added": "2006-11-08",
           "date_updated": "2016-09-14",
@@ -82156,7 +82156,7 @@
       "exploits": [
         {
           "edb_id": "29170",
-          "description": "NVIDIA NView 3.5 - 'Keystone.exe' Local Buffer Overflow Crash (PoC)",
+          "description": "NVIDIA nView 3.5 - 'Keystone.exe' Local Buffer Overflow Crash (PoC)",
           "date": "2006-11-23",
           "date_added": "2006-11-23",
           "date_updated": "2013-10-25",
@@ -83074,7 +83074,7 @@
       "exploits": [
         {
           "edb_id": "28864",
-          "description": "Uni-vert PHPLeague 0.81 - '/consult/miniseul.php?cheminmini' Remote File Inclusion (RFI)",
+          "description": "Uni-vert PhpLeague 0.81 - '/consult/miniseul.php?cheminmini' Remote File Inclusion (RFI)",
           "date": "2006-10-26",
           "date_added": "2006-10-26",
           "date_updated": "2013-10-11",
@@ -87054,7 +87054,7 @@
       "exploits": [
         {
           "edb_id": "2947",
-          "description": "GNU wget 1.10.2 - Unchecked Boundary Condition Denial of Service (DoS)",
+          "description": "GNU Wget 1.10.2 - Unchecked Boundary Condition Denial of Service (DoS)",
           "date": "2006-12-18",
           "date_added": "2006-12-17",
           "date_updated": "2016-09-21",
@@ -87813,7 +87813,7 @@
       "exploits": [
         {
           "edb_id": "2578",
-          "description": "PHPMyManga 0.8.1 - 'template.php' Multiple File Inclusions",
+          "description": "PhpMyManga 0.8.1 - 'template.php' Multiple File Inclusions",
           "date": "2006-10-16",
           "date_added": "2006-10-15",
           "date_updated": "2016-09-12",
@@ -87964,7 +87964,7 @@
       "exploits": [
         {
           "edb_id": "29470",
-          "description": "Oftpd 0.3.7 - 'LPRT' Unsupported Address Family Remote Denial of Service (DoS)",
+          "description": "oftpd 0.3.7 - 'LPRT' Unsupported Address Family Remote Denial of Service (DoS)",
           "date": "2007-01-15",
           "date_added": "2007-01-15",
           "date_updated": "2013-11-06",
@@ -91043,7 +91043,7 @@
       "exploits": [
         {
           "edb_id": "28953",
-          "description": "Bitweaver 1.x - '/blogs/list_blogs.php?sort_mode' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x - '/blogs/list_blogs.php?sort_mode' SQL Injection (SQLi)",
           "date": "2006-11-10",
           "date_added": "2006-11-10",
           "date_updated": "2013-10-14",
@@ -91066,7 +91066,7 @@
         },
         {
           "edb_id": "28963",
-          "description": "Bitweaver 1.x - '/fisheye/index.php?sort_mode' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x - '/fisheye/index.php?sort_mode' SQL Injection (SQLi)",
           "date": "2006-11-10",
           "date_added": "2006-11-10",
           "date_updated": "2013-10-14",
@@ -91089,7 +91089,7 @@
         },
         {
           "edb_id": "28965",
-          "description": "Bitweaver 1.x - '/wiki/list_pages.php?sort_mode' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x - '/wiki/list_pages.php?sort_mode' SQL Injection (SQLi)",
           "date": "2006-11-10",
           "date_added": "2006-11-10",
           "date_updated": "2013-10-14",
@@ -91112,7 +91112,7 @@
         },
         {
           "edb_id": "28964",
-          "description": "Bitweaver 1.x - '/wiki/orphan_pages.php?sort_mode' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x - '/wiki/orphan_pages.php?sort_mode' SQL Injection (SQLi)",
           "date": "2006-11-10",
           "date_added": "2006-11-10",
           "date_updated": "2013-10-14",
@@ -91141,7 +91141,7 @@
       "exploits": [
         {
           "edb_id": "28954",
-          "description": "Bitweaver 1.x - '/fisheye/list_galleries.php?sort_mode' SQL Injection (SQLi)",
+          "description": "bitweaver 1.x - '/fisheye/list_galleries.php?sort_mode' SQL Injection (SQLi)",
           "date": "2006-11-10",
           "date_added": "2006-11-10",
           "date_updated": "2013-10-14",
@@ -91701,7 +91701,7 @@
       "exploits": [
         {
           "edb_id": "2704",
-          "description": "FreeWebShop.org script 2.2.2 - Multiple Vulnerabilities",
+          "description": "FreeWebshop.org script 2.2.2 - Multiple Vulnerabilities",
           "date": "2006-11-02",
           "date_added": "2006-11-01",
           "date_updated": "",

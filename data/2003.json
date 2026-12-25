@@ -3681,7 +3681,7 @@
       "exploits": [
         {
           "edb_id": "22585",
-          "description": "Etype EServ 2.98/2.99/3.0 - Resource Exhaustion Denial of Service (DoS) (1)",
+          "description": "Etype Eserv 2.98/2.99/3.0 - Resource Exhaustion Denial of Service (DoS) (1)",
           "date": "2003-05-11",
           "date_added": "2003-05-11",
           "date_updated": "2012-11-09",
@@ -3704,7 +3704,7 @@
         },
         {
           "edb_id": "22586",
-          "description": "Etype EServ 2.98/2.99/3.0 - Resource Exhaustion Denial of Service (DoS) (2)",
+          "description": "Etype Eserv 2.98/2.99/3.0 - Resource Exhaustion Denial of Service (DoS) (2)",
           "date": "2003-05-11",
           "date_added": "2003-05-11",
           "date_updated": "2012-11-09",
@@ -5968,7 +5968,7 @@
       "exploits": [
         {
           "edb_id": "22818",
-          "description": "Tutos 1.1 - 'file_select.php?msg' Reflected Cross-Site Scripting (XSS)",
+          "description": "TUTOS 1.1 - 'file_select.php?msg' Reflected Cross-Site Scripting (XSS)",
           "date": "2003-06-20",
           "date_added": "2003-06-20",
           "date_updated": "2012-11-19",
@@ -5997,7 +5997,7 @@
       "exploits": [
         {
           "edb_id": "22819",
-          "description": "Tutos 1.1 - 'file_new.php' Arbitrary File Upload",
+          "description": "TUTOS 1.1 - 'file_new.php' Arbitrary File Upload",
           "date": "2003-06-20",
           "date_added": "2003-06-20",
           "date_updated": "2012-11-19",
@@ -6623,7 +6623,7 @@
       "exploits": [
         {
           "edb_id": "22874",
-          "description": "CPanel 5.0/5.3/6.x - Admin Interface HTML Injection",
+          "description": "cPanel 5.0/5.3/6.x - Admin Interface HTML Injection",
           "date": "2003-07-07",
           "date_added": "2003-07-07",
           "date_updated": "2012-11-21",
@@ -8647,7 +8647,7 @@
       "exploits": [
         {
           "edb_id": "16324",
-          "description": "Oracle Solaris Sadmind - Command Execution (Metasploit)",
+          "description": "Oracle Solaris sadmind - Command Execution (Metasploit)",
           "date": "2010-06-22",
           "date_added": "2010-06-22",
           "date_updated": "2016-10-27",
@@ -8672,7 +8672,7 @@
         },
         {
           "edb_id": "101",
-          "description": "Sun Solaris Sadmind - Default Configuration Remote Code Execution (RCE)",
+          "description": "Sun Solaris sadmind - Default Configuration Remote Code Execution (RCE)",
           "date": "2003-09-19",
           "date_added": "2003-09-18",
           "date_updated": "2016-12-05",
@@ -9291,7 +9291,7 @@
       "exploits": [
         {
           "edb_id": "23087",
-          "description": "Check Point Firewall-1 4.x - SecuRemote Internal Interface Address Information Disclosure",
+          "description": "Check Point FireWall-1 4.x - SecuRemote Internal Interface Address Information Disclosure",
           "date": "2001-07-17",
           "date_added": "2001-07-17",
           "date_updated": "2012-12-02",
@@ -13420,7 +13420,7 @@
       "exploits": [
         {
           "edb_id": "23282",
-          "description": "Apache cocoon 2.14/2.2 - Directory Traversal",
+          "description": "Apache Cocoon 2.14/2.2 - Directory Traversal",
           "date": "2003-10-24",
           "date_added": "2003-10-24",
           "date_updated": "2012-12-11",
@@ -13704,7 +13704,7 @@
       "exploits": [
         {
           "edb_id": "23333",
-          "description": "PHPKit 1.6 - 'include.php' Reflected Cross-Site Scripting (XSS)",
+          "description": "PHPKIT 1.6 - 'include.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2003-11-02",
           "date_added": "2003-11-02",
           "date_updated": "2012-12-12",
@@ -14206,7 +14206,7 @@
       "exploits": [
         {
           "edb_id": "23811",
-          "description": "MathoPD 1.x - Remote Buffer Overflow",
+          "description": "Mathopd 1.x - Remote Buffer Overflow",
           "date": "2003-11-02",
           "date_added": "2003-11-02",
           "date_updated": "2013-01-02",
@@ -14756,7 +14756,7 @@
       "exploits": [
         {
           "edb_id": "22124",
-          "description": "Etype EServ 1.9x - NNTP Remote Denial of Service (DoS)",
+          "description": "Etype Eserv 1.9x - NNTP Remote Denial of Service (DoS)",
           "date": "2003-01-04",
           "date_added": "2003-01-04",
           "date_updated": "2012-10-21",
@@ -14779,7 +14779,7 @@
         },
         {
           "edb_id": "22121",
-          "description": "Etype EServ 2.9x - FTP Remote Denial of Service (DoS)",
+          "description": "Etype Eserv 2.9x - FTP Remote Denial of Service (DoS)",
           "date": "2003-01-04",
           "date_added": "2003-01-04",
           "date_updated": "2012-10-21",
@@ -14802,7 +14802,7 @@
         },
         {
           "edb_id": "22122",
-          "description": "Etype EServ 2.9x - POP3 Remote Denial of Service (DoS)",
+          "description": "Etype Eserv 2.9x - POP3 Remote Denial of Service (DoS)",
           "date": "2003-01-04",
           "date_added": "2003-01-04",
           "date_updated": "2016-10-27",
@@ -14825,7 +14825,7 @@
         },
         {
           "edb_id": "22123",
-          "description": "Etype EServ 2.9x - SMTP Remote Denial of Service (DoS)",
+          "description": "Etype Eserv 2.9x - SMTP Remote Denial of Service (DoS)",
           "date": "2003-01-04",
           "date_added": "2003-01-04",
           "date_updated": "2012-10-21",

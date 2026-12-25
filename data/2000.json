@@ -1227,7 +1227,7 @@
       "exploits": [
         {
           "edb_id": "19729",
-          "description": "Qualcomm qpopper 3.0 - 'LIST' Authenticated Remote Buffer Overflow",
+          "description": "Qualcomm Qpopper 3.0 - 'LIST' Authenticated Remote Buffer Overflow",
           "date": "2000-01-10",
           "date_added": "2000-01-10",
           "date_updated": "2012-07-10",
@@ -1403,7 +1403,7 @@
       "exploits": [
         {
           "edb_id": "19732",
-          "description": "Check Point Software Firewall-1 3.0 Script - Tag Checking Bypass",
+          "description": "Check Point Software FireWall-1 3.0 Script - Tag Checking Bypass",
           "date": "2000-01-29",
           "date_added": "2000-01-29",
           "date_updated": "2012-07-10",
@@ -2467,7 +2467,7 @@
       "exploits": [
         {
           "edb_id": "19781",
-          "description": "Alex Heiphetz Group eZshopper 3.0 - Remote Command Execution",
+          "description": "Alex Heiphetz Group EZshopper 3.0 - Remote Command Execution",
           "date": "2000-02-27",
           "date_added": "2000-02-27",
           "date_updated": "2012-07-12",
@@ -2490,7 +2490,7 @@
         },
         {
           "edb_id": "659",
-          "description": "Alex Heiphetz Group eZshopper - 'loadpage.cgi' Directory Traversal",
+          "description": "Alex Heiphetz Group EZshopper - 'loadpage.cgi' Directory Traversal",
           "date": "2004-11-25",
           "date_added": "2004-11-24",
           "date_updated": "2016-10-27",
@@ -4412,7 +4412,7 @@
       "exploits": [
         {
           "edb_id": "19868",
-          "description": "LCDProc 0.4 - Remote Buffer Overflow",
+          "description": "LCDproc 0.4 - Remote Buffer Overflow",
           "date": "2000-04-23",
           "date_added": "2000-04-23",
           "date_updated": "2012-07-16",
@@ -4753,7 +4753,7 @@
       "exploits": [
         {
           "edb_id": "19435",
-          "description": "Microsoft JET 3.5/3.51/4.0 - VBA Shell",
+          "description": "Microsoft Jet 3.5/3.51/4.0 - VBA Shell",
           "date": "1999-07-29",
           "date_added": "1999-07-29",
           "date_updated": "2026-12-15",
@@ -6504,7 +6504,7 @@
       "exploits": [
         {
           "edb_id": "19949",
-          "description": "Network Associates Gauntlet Firewall 4.1/4.2/5.0 / Webshield E-ppliance 100.0/300.0 / SGI IRIX 6.5.x - 'Cyber Patrol' Remote Buffer Overflow",
+          "description": "Network Associates Gauntlet Firewall 4.1/4.2/5.0 / WebShield E-ppliance 100.0/300.0 / SGI IRIX 6.5.x - 'Cyber Patrol' Remote Buffer Overflow",
           "date": "2000-05-18",
           "date_added": "2000-05-18",
           "date_updated": "2012-07-19",
@@ -6637,7 +6637,7 @@
       "exploits": [
         {
           "edb_id": "19955",
-          "description": "Sun Cobalt RaQ 2.0/3.0 / Qualcomm qpopper 2.52/2.53 - 'EUIDL' Format String",
+          "description": "Sun Cobalt RaQ 2.0/3.0 / Qualcomm Qpopper 2.52/2.53 - 'EUIDL' Format String",
           "date": "2000-05-24",
           "date_added": "2000-05-24",
           "date_updated": "2012-07-19",
@@ -6724,7 +6724,7 @@
       "exploits": [
         {
           "edb_id": "19966",
-          "description": "Marty Bochane MDBms 0.9 - xbx Buffer Overflow",
+          "description": "Marty Bochane MDBMS 0.9 - xbx Buffer Overflow",
           "date": "2000-05-24",
           "date_added": "2000-05-24",
           "date_updated": "2012-07-20",
@@ -7276,7 +7276,7 @@
       "exploits": [
         {
           "edb_id": "19994",
-          "description": "Check Point Software Firewall-1 4.0/1 4.1 - Fragmented Packets Denial of Service (DoS)",
+          "description": "Check Point Software FireWall-1 4.0/1 4.1 - Fragmented Packets Denial of Service (DoS)",
           "date": "2000-05-23",
           "date_added": "2000-05-23",
           "date_updated": "2012-07-21",
@@ -8740,7 +8740,7 @@
       "exploits": [
         {
           "edb_id": "20049",
-          "description": "Check Point Software Firewall-1 4.0/1.4.1 - Resource Exhaustion (Denial of Service)",
+          "description": "Check Point Software FireWall-1 4.0/1.4.1 - Resource Exhaustion (Denial of Service)",
           "date": "2000-06-30",
           "date_added": "2000-06-30",
           "date_updated": "2012-07-23",
@@ -15016,7 +15016,7 @@
       "exploits": [
         {
           "edb_id": "20215",
-          "description": "Check Point Software Firewall-1 3.0/1 4.0/1 4.1 - Session Agent Dictionary Attack (1)",
+          "description": "Check Point Software FireWall-1 3.0/1 4.0/1 4.1 - Session Agent Dictionary Attack (1)",
           "date": "2000-08-15",
           "date_added": "2000-08-15",
           "date_updated": "2012-08-03",
@@ -15039,7 +15039,7 @@
         },
         {
           "edb_id": "20216",
-          "description": "Check Point Software Firewall-1 3.0/1 4.0/1 4.1 - Session Agent Dictionary Attack (2)",
+          "description": "Check Point Software FireWall-1 3.0/1 4.0/1 4.1 - Session Agent Dictionary Attack (2)",
           "date": "2000-10-01",
           "date_added": "2000-10-01",
           "date_updated": "2012-08-03",
@@ -15557,7 +15557,7 @@
       "exploits": [
         {
           "edb_id": "20507",
-          "description": "alex heiphetz Group eZshopper 2.0/3.0 - Directory Traversal",
+          "description": "alex heiphetz Group EZshopper 2.0/3.0 - Directory Traversal",
           "date": "2000-12-13",
           "date_added": "2000-12-13",
           "date_updated": "2012-08-14",
@@ -16156,7 +16156,7 @@
       "exploits": [
         {
           "edb_id": "20432",
-          "description": "Network Associates Webshield SMTP 4.5 - Invalid Outgoing Recipient Field Memory Corruption Crash (PoC)",
+          "description": "Network Associates WebShield SMTP 4.5 - Invalid Outgoing Recipient Field Memory Corruption Crash (PoC)",
           "date": "2000-11-23",
           "date_added": "2000-11-23",
           "date_updated": "2012-08-11",
@@ -16701,7 +16701,7 @@
       "exploits": [
         {
           "edb_id": "19869",
-          "description": "Qualcomm qpopper 2.53/3.0 / Red Hat imap 4.5 -4 / UoW imap 4.5 popd - Lock File Denial of Service (DoS)",
+          "description": "Qualcomm Qpopper 2.53/3.0 / Red Hat imap 4.5 -4 / UoW imap 4.5 popd - Lock File Denial of Service (DoS)",
           "date": "2000-04-19",
           "date_added": "2000-04-19",
           "date_updated": "2012-07-16",

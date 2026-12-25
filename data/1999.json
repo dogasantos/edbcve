@@ -141,7 +141,7 @@
       "exploits": [
         {
           "edb_id": "19109",
-          "description": "Qualcomm qpopper 2.4 - POP Server Buffer Overflow (1)",
+          "description": "Qualcomm Qpopper 2.4 - POP Server Buffer Overflow (1)",
           "date": "1998-06-27",
           "date_added": "1998-06-27",
           "date_updated": "2012-06-13",
@@ -164,7 +164,7 @@
         },
         {
           "edb_id": "19110",
-          "description": "Qualcomm qpopper 2.4 - POP Server Buffer Overflow (2)",
+          "description": "Qualcomm Qpopper 2.4 - POP Server Buffer Overflow (2)",
           "date": "1998-06-27",
           "date_added": "1998-06-27",
           "date_updated": "2012-06-13",
@@ -3326,7 +3326,7 @@
       "exploits": [
         {
           "edb_id": "20567",
-          "description": "PHP PHP/fi 2.0 - Directory Traversal",
+          "description": "PHP PHP/FI 2.0 - Directory Traversal",
           "date": "1997-04-16",
           "date_added": "1997-04-16",
           "date_updated": "2012-08-16",
@@ -3579,7 +3579,7 @@
       "exploits": [
         {
           "edb_id": "19084",
-          "description": "Metainfo Sendmail 2.0/2.5 / MetaIP 3.1 - Upload / Execute Read Scripts",
+          "description": "MetaInfo Sendmail 2.0/2.5 / MetaIP 3.1 - Upload / Execute Read Scripts",
           "date": "1998-06-30",
           "date_added": "1998-06-30",
           "date_updated": "2017-11-15",
@@ -3747,7 +3747,7 @@
         },
         {
           "edb_id": "23145",
-          "description": "Ipswitch Imail Server 5.0 - SMTP HELO Argument Buffer Overflow",
+          "description": "Ipswitch IMail Server 5.0 - SMTP HELO Argument Buffer Overflow",
           "date": "1998-03-10",
           "date_added": "1998-03-10",
           "date_updated": "2012-12-04",
@@ -7077,7 +7077,7 @@
       "exploits": [
         {
           "edb_id": "19436",
-          "description": "Check Point Software Firewall-1 3.0/1 4.0 - Table Saturation Denial of Service (DoS)",
+          "description": "Check Point Software FireWall-1 3.0/1 4.0 - Table Saturation Denial of Service (DoS)",
           "date": "1999-07-29",
           "date_added": "1999-07-29",
           "date_updated": "2012-06-28",
@@ -7624,7 +7624,7 @@
       "exploits": [
         {
           "edb_id": "19645",
-          "description": "Qualcomm qpopper 3.0/3.0 b20 - 'AUTH' Remote Buffer Overflow (1)",
+          "description": "Qualcomm Qpopper 3.0/3.0 b20 - 'AUTH' Remote Buffer Overflow (1)",
           "date": "1999-11-30",
           "date_added": "1999-11-30",
           "date_updated": "2012-07-06",
@@ -7647,7 +7647,7 @@
         },
         {
           "edb_id": "19646",
-          "description": "Qualcomm qpopper 3.0/3.0 b20 - 'AUTH' Remote Buffer Overflow (2)",
+          "description": "Qualcomm Qpopper 3.0/3.0 b20 - 'AUTH' Remote Buffer Overflow (2)",
           "date": "1999-11-30",
           "date_added": "1999-11-30",
           "date_updated": "2012-07-06",
@@ -13365,7 +13365,7 @@
       "exploits": [
         {
           "edb_id": "19601",
-          "description": "Etype eserv 2.50 - Directory Traversal",
+          "description": "Etype Eserv 2.50 - Directory Traversal",
           "date": "1999-11-04",
           "date_added": "1999-11-04",
           "date_updated": "2012-07-05",

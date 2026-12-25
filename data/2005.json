@@ -6288,7 +6288,7 @@
       "exploits": [
         {
           "edb_id": "25225",
-          "description": "PHPAdsNew 2.0.4 - 'AdFrame.php' Cross-Site Scripting (XSS)",
+          "description": "phpAdsNew 2.0.4 - 'AdFrame.php' Cross-Site Scripting (XSS)",
           "date": "2005-03-14",
           "date_added": "2005-03-14",
           "date_updated": "2013-05-06",
@@ -7806,7 +7806,7 @@
       "exploits": [
         {
           "edb_id": "25276",
-          "description": "PHPMyDirectory 10.1.3 - 'review.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "phpMyDirectory 10.1.3 - 'review.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2005-03-25",
           "date_added": "2005-03-25",
           "date_updated": "2013-05-07",
@@ -9134,7 +9134,7 @@
       "exploits": [
         {
           "edb_id": "25338",
-          "description": "ProfitCode Software payprocart 3.0 - Directory Traversal",
+          "description": "ProfitCode Software PayProCart 3.0 - Directory Traversal",
           "date": "2005-04-05",
           "date_added": "2005-04-05",
           "date_updated": "2013-05-10",
@@ -9723,7 +9723,7 @@
       "exploits": [
         {
           "edb_id": "4300",
-          "description": "litecommerce 2004 - 'category_id' SQL Injection (SQLi)",
+          "description": "LiteCommerce 2004 - 'category_id' SQL Injection (SQLi)",
           "date": "2007-08-21",
           "date_added": "2007-08-20",
           "date_updated": "",
@@ -11372,7 +11372,7 @@
       "exploits": [
         {
           "edb_id": "25438",
-          "description": "MVNForum 1.0 - Search Cross-Site Scripting (XSS)",
+          "description": "mvnForum 1.0 - Search Cross-Site Scripting (XSS)",
           "date": "2005-04-18",
           "date_added": "2005-04-18",
           "date_updated": "2013-05-14",
@@ -14800,7 +14800,7 @@
       "exploits": [
         {
           "edb_id": "25486",
-          "description": "RaidenFTPd 2.4 - Unauthorized File Access",
+          "description": "RaidenFTPD 2.4 - Unauthorized File Access",
           "date": "2005-04-21",
           "date_added": "2005-04-21",
           "date_updated": "2013-05-16",
@@ -22754,7 +22754,7 @@
       "exploits": [
         {
           "edb_id": "25943",
-          "description": "OFTPD 0.3.x - User Command Buffer Overflow",
+          "description": "oftpd 0.3.x - User Command Buffer Overflow",
           "date": "2005-07-06",
           "date_added": "2005-07-06",
           "date_updated": "2013-06-04",
@@ -22871,7 +22871,7 @@
       "exploits": [
         {
           "edb_id": "2452",
-          "description": "PHPSecurePages 0.28b - 'secure.php' Remote File Inclusion (RFI)",
+          "description": "phpSecurePages 0.28b - 'secure.php' Remote File Inclusion (RFI)",
           "date": "2006-09-28",
           "date_added": "2006-09-27",
           "date_updated": "2026-12-11",
@@ -26293,7 +26293,7 @@
       "exploits": [
         {
           "edb_id": "26184",
-          "description": "PHPKit 1.6.1 - 'member.php' SQL Injection (SQLi)",
+          "description": "PHPKIT 1.6.1 - 'member.php' SQL Injection (SQLi)",
           "date": "2005-08-22",
           "date_added": "2005-08-22",
           "date_updated": "2013-06-14",
@@ -29402,7 +29402,7 @@
       "exploits": [
         {
           "edb_id": "27203",
-          "description": "Fortinet Fortigate 2.x/3.0 - URL Filtering Bypass",
+          "description": "Fortinet FortiGate 2.x/3.0 - URL Filtering Bypass",
           "date": "2006-02-13",
           "date_added": "2006-02-13",
           "date_updated": "2013-07-30",
@@ -30858,7 +30858,7 @@
       "exploits": [
         {
           "edb_id": "26351",
-          "description": "Comersus Backoffice Plus - Multiple Cross-Site Scripting (XSS)",
+          "description": "Comersus BackOffice Plus - Multiple Cross-Site Scripting (XSS)",
           "date": "2005-10-17",
           "date_added": "2005-10-17",
           "date_updated": "2013-06-21",
@@ -31967,7 +31967,7 @@
       "exploits": [
         {
           "edb_id": "26444",
-          "description": "Comersus Backoffice 4.x/5.0/6.0 - 'comersus_Backoffice_supportError.asp?error' Reflected Cross-Site Scripting (XSS)",
+          "description": "Comersus BackOffice 4.x/5.0/6.0 - 'comersus_Backoffice_supportError.asp?error' Reflected Cross-Site Scripting (XSS)",
           "date": "2005-10-31",
           "date_added": "2005-10-31",
           "date_updated": "2013-06-26",
@@ -32077,7 +32077,7 @@
       "exploits": [
         {
           "edb_id": "26427",
-          "description": "GCards 1.43 - 'news.php' SQL Injection (SQLi)",
+          "description": "gCards 1.43 - 'news.php' SQL Injection (SQLi)",
           "date": "2005-10-26",
           "date_added": "2005-10-26",
           "date_updated": "2013-06-25",
@@ -36416,7 +36416,7 @@
       "exploits": [
         {
           "edb_id": "26599",
-          "description": "PHPGreetz 0.99 - Remote File Inclusion (RFI)",
+          "description": "phpGreetz 0.99 - Remote File Inclusion (RFI)",
           "date": "2005-11-26",
           "date_added": "2005-11-26",
           "date_updated": "2013-07-04",
@@ -44500,7 +44500,7 @@
       "exploits": [
         {
           "edb_id": "26906",
-          "description": "Bitweaver 1.1.1 - 'view.php?blog_id' SQL Injection (SQLi)",
+          "description": "bitweaver 1.1.1 - 'view.php?blog_id' SQL Injection (SQLi)",
           "date": "2005-12-19",
           "date_added": "2005-12-19",
           "date_updated": "2013-07-17",
@@ -44523,7 +44523,7 @@
         },
         {
           "edb_id": "26905",
-          "description": "Bitweaver 1.1.1 - 'view_post.php?post_id' SQL Injection (SQLi)",
+          "description": "bitweaver 1.1.1 - 'view_post.php?post_id' SQL Injection (SQLi)",
           "date": "2005-12-19",
           "date_added": "2005-12-19",
           "date_updated": "2013-07-17",
@@ -44546,7 +44546,7 @@
         },
         {
           "edb_id": "26904",
-          "description": "Bitweaver 1.1.1 Beta - 'list_galleries.php?sort_mode' Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.1.1 Beta - 'list_galleries.php?sort_mode' Cross-Site Scripting (XSS)",
           "date": "2005-12-19",
           "date_added": "2005-12-19",
           "date_updated": "2013-07-17",
@@ -44569,7 +44569,7 @@
         },
         {
           "edb_id": "26907",
-          "description": "Bitweaver 1.1.1 Beta - 'message_box.php?sort_mode' Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.1.1 Beta - 'message_box.php?sort_mode' Cross-Site Scripting (XSS)",
           "date": "2005-12-19",
           "date_added": "2005-12-19",
           "date_updated": "2013-07-17",
@@ -44592,7 +44592,7 @@
         },
         {
           "edb_id": "26908",
-          "description": "Bitweaver 1.1.1 Beta - 'my.php?sort_mode' Cross-Site Scripting (XSS)",
+          "description": "bitweaver 1.1.1 Beta - 'my.php?sort_mode' Cross-Site Scripting (XSS)",
           "date": "2005-12-19",
           "date_added": "2005-12-19",
           "date_updated": "2013-07-17",
@@ -45580,7 +45580,7 @@
       "exploits": [
         {
           "edb_id": "26925",
-          "description": "Papaya CMS 4.0.4 - Cross-Site Scripting (XSS)",
+          "description": "papaya CMS 4.0.4 - Cross-Site Scripting (XSS)",
           "date": "2005-12-21",
           "date_added": "2005-12-21",
           "date_updated": "2013-07-18",
@@ -45684,7 +45684,7 @@
       "exploits": [
         {
           "edb_id": "26962",
-          "description": "PHPSlash 0.8.1 - 'article.php' SQL Injection (SQLi)",
+          "description": "phpSlash 0.8.1 - 'article.php' SQL Injection (SQLi)",
           "date": "2005-12-21",
           "date_added": "2005-12-21",
           "date_updated": "2017-01-24",
@@ -48507,7 +48507,7 @@
       "exploits": [
         {
           "edb_id": "28397",
-          "description": "GNU BinUtils 2.1x - GAS Buffer Overflow",
+          "description": "GNU Binutils 2.1x - GAS Buffer Overflow",
           "date": "2006-08-17",
           "date_added": "2006-08-17",
           "date_updated": "2013-09-20",

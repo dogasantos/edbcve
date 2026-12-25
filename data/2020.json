@@ -21834,7 +21834,7 @@
       "exploits": [
         {
           "edb_id": "47916",
-          "description": "KeepSolid VPN unlimited 6.1 - Unquoted Service Path",
+          "description": "KeepSolid VPN Unlimited 6.1 - Unquoted Service Path",
           "date": "2020-01-14",
           "date_added": "2020-01-14",
           "date_updated": "2026-11-23",
@@ -22974,7 +22974,7 @@
       "exploits": [
         {
           "edb_id": "48234",
-          "description": "Exagate Sysguard 6001 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Exagate SYSGuard 6001 - Cross-Site Request Forgery (CSRF) (Add Admin)",
           "date": "2020-03-20",
           "date_added": "2020-03-20",
           "date_updated": "2026-11-23",

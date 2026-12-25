@@ -3231,7 +3231,7 @@
       "exploits": [
         {
           "edb_id": "52328",
-          "description": "Litespeed Cache WordPress Plugin 6.3.0.1 - Privilege Escalation",
+          "description": "LiteSpeed Cache WordPress Plugin 6.3.0.1 - Privilege Escalation",
           "date": "2025-06-15",
           "date_added": "2025-06-15",
           "date_updated": "2025-06-15",
@@ -4747,7 +4747,7 @@
       "exploits": [
         {
           "edb_id": "52099",
-          "description": "Litespeed Cache 6.5.0.1 - Authentication Bypass",
+          "description": "LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
           "date": "2025-03-28",
           "date_added": "2025-03-28",
           "date_updated": "2025-04-13",
@@ -7171,7 +7171,7 @@
       "exploits": [
         {
           "edb_id": "51805",
-          "description": "Wondercms 4.3.2 - Cross-Site Scripting (XSS) to Remote Code Execution (RCE)",
+          "description": "WonderCMS 4.3.2 - Cross-Site Scripting (XSS) to Remote Code Execution (RCE)",
           "date": "2024-02-19",
           "date_added": "2024-02-19",
           "date_updated": "2026-12-11",

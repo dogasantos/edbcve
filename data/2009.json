@@ -3287,7 +3287,7 @@
       "exploits": [
         {
           "edb_id": "7806",
-          "description": "blogit! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "BlogIt! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2009-01-16",
           "date_added": "2009-01-15",
           "date_updated": "",
@@ -3318,7 +3318,7 @@
       "exploits": [
         {
           "edb_id": "7806",
-          "description": "blogit! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "BlogIt! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2009-01-16",
           "date_added": "2009-01-15",
           "date_updated": "",
@@ -3349,7 +3349,7 @@
       "exploits": [
         {
           "edb_id": "7806",
-          "description": "blogit! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "BlogIt! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2009-01-16",
           "date_added": "2009-01-15",
           "date_updated": "",
@@ -3380,7 +3380,7 @@
       "exploits": [
         {
           "edb_id": "7806",
-          "description": "blogit! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "BlogIt! - SQL Injection (SQLi) / File Disclosure / Cross-Site Scripting (XSS)",
           "date": "2009-01-16",
           "date_added": "2009-01-15",
           "date_updated": "",
@@ -6534,7 +6534,7 @@
       "exploits": [
         {
           "edb_id": "7948",
-          "description": "PHPSlash <= 0.8.1.1 - 'fields' Unauthenticated Remote Code Execution (RCE)",
+          "description": "phpSlash <= 0.8.1.1 - 'fields' Unauthenticated Remote Code Execution (RCE)",
           "date": "2009-02-02",
           "date_added": "2009-02-01",
           "date_updated": "2017-01-24",
@@ -7123,7 +7123,7 @@
         },
         {
           "edb_id": "8010",
-          "description": "feedDemon 2.7 - OPML Outline Tag Buffer Overflow",
+          "description": "FeedDemon 2.7 - OPML Outline Tag Buffer Overflow",
           "date": "2009-02-09",
           "date_added": "2009-02-08",
           "date_updated": "",
@@ -7146,7 +7146,7 @@
         },
         {
           "edb_id": "16640",
-          "description": "feedDemon 3.1.0.12 - Local Stack Buffer Overflow (Metasploit)",
+          "description": "FeedDemon 3.1.0.12 - Local Stack Buffer Overflow (Metasploit)",
           "date": "2010-11-11",
           "date_added": "2010-11-11",
           "date_updated": "2011-03-10",
@@ -7486,7 +7486,7 @@
       "exploits": [
         {
           "edb_id": "7658",
-          "description": "PNPHPBB2 < 1.2i - 'ModName' Multiple Local File Inclusions (LFI)",
+          "description": "PNphpBB2 < 1.2i - 'ModName' Multiple Local File Inclusions (LFI)",
           "date": "2009-01-04",
           "date_added": "2009-01-03",
           "date_updated": "2017-01-23",
@@ -7549,7 +7549,7 @@
       "exploits": [
         {
           "edb_id": "7648",
-          "description": "phpskelsite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "phpSkelSite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-01-02",
           "date_added": "2009-01-01",
           "date_updated": "2017-01-23",
@@ -7580,7 +7580,7 @@
       "exploits": [
         {
           "edb_id": "7648",
-          "description": "phpskelsite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "phpSkelSite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-01-02",
           "date_added": "2009-01-01",
           "date_updated": "2017-01-23",
@@ -7611,7 +7611,7 @@
       "exploits": [
         {
           "edb_id": "7648",
-          "description": "phpskelsite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "phpSkelSite 1.4 - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-01-02",
           "date_added": "2009-01-01",
           "date_updated": "2017-01-23",
@@ -13561,7 +13561,7 @@
       "exploits": [
         {
           "edb_id": "8478",
-          "description": "Linux Kernel 2.6 (Debian 4.0 / Ubuntu / Gentoo) UDEV < 1.4.1 - Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel 2.6 (Debian 4.0 / Ubuntu / Gentoo) udev < 1.4.1 - Local Privilege Escalation (LPE)",
           "date": "2009-04-20",
           "date_added": "2009-04-19",
           "date_updated": "",
@@ -13584,7 +13584,7 @@
         },
         {
           "edb_id": "8572",
-          "description": "Linux Kernel 2.6 (Gentoo / Ubuntu 8.10/9.04) UDEV < 1.4.1 - Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel 2.6 (Gentoo / Ubuntu 8.10/9.04) udev < 1.4.1 - Local Privilege Escalation (LPE)",
           "date": "2009-04-30",
           "date_added": "2009-04-29",
           "date_updated": "",
@@ -13607,7 +13607,7 @@
         },
         {
           "edb_id": "21848",
-          "description": "Linux Kernel UDEV < 1.4.1 - 'Netlink' Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "Linux Kernel udev < 1.4.1 - 'Netlink' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2012-10-10",
           "date_added": "2012-10-10",
           "date_updated": "2017-04-15",
@@ -14137,7 +14137,7 @@
       "exploits": [
         {
           "edb_id": "8313",
-          "description": "Check Point Firewall-1 - PKI Web Service HTTP Header Remote Buffer Overflow Crash (PoC)",
+          "description": "Check Point FireWall-1 - PKI Web Service HTTP Header Remote Buffer Overflow Crash (PoC)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -16441,7 +16441,7 @@
       "exploits": [
         {
           "edb_id": "8428",
-          "description": "MonGoose 2.4 (Windows) - WebServer Directory Traversal",
+          "description": "Mongoose 2.4 (Windows) - WebServer Directory Traversal",
           "date": "2009-04-14",
           "date_added": "2009-04-13",
           "date_updated": "",
@@ -16913,7 +16913,7 @@
       "exploits": [
         {
           "edb_id": "8502",
-          "description": "pastelcms 0.8.0 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "PastelCMS 0.8.0 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-04-21",
           "date_added": "2009-04-20",
           "date_updated": "",
@@ -16943,7 +16943,7 @@
       "exploits": [
         {
           "edb_id": "8502",
-          "description": "pastelcms 0.8.0 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "PastelCMS 0.8.0 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-04-21",
           "date_added": "2009-04-20",
           "date_updated": "",
@@ -17946,7 +17946,7 @@
       "exploits": [
         {
           "edb_id": "9872",
-          "description": "boxalino < 09.05.25-0421 - Directory Traversal",
+          "description": "Boxalino < 09.05.25-0421 - Directory Traversal",
           "date": "2009-10-20",
           "date_added": "2009-10-19",
           "date_updated": "",
@@ -18062,7 +18062,7 @@
       "exploits": [
         {
           "edb_id": "8493",
-          "description": "fungamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
+          "description": "FunGamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
           "date": "2009-04-20",
           "date_added": "2009-04-19",
           "date_updated": "",
@@ -18093,7 +18093,7 @@
       "exploits": [
         {
           "edb_id": "8493",
-          "description": "fungamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
+          "description": "FunGamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
           "date": "2009-04-20",
           "date_added": "2009-04-19",
           "date_updated": "",
@@ -18124,7 +18124,7 @@
       "exploits": [
         {
           "edb_id": "8493",
-          "description": "fungamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
+          "description": "FunGamez rc1 - Authentication Bypass / Local File Inclusion (LFI)",
           "date": "2009-04-20",
           "date_added": "2009-04-19",
           "date_updated": "",
@@ -21804,7 +21804,7 @@
       "exploits": [
         {
           "edb_id": "8659",
-          "description": "Bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
+          "description": "bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
           "date": "2009-05-12",
           "date_added": "2009-05-11",
           "date_updated": "",
@@ -22014,7 +22014,7 @@
       "exploits": [
         {
           "edb_id": "8659",
-          "description": "Bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
+          "description": "bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
           "date": "2009-05-12",
           "date_added": "2009-05-11",
           "date_updated": "",
@@ -22045,7 +22045,7 @@
       "exploits": [
         {
           "edb_id": "8659",
-          "description": "Bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
+          "description": "bitweaver 2.6 - 'saveFeed()' Authenticated Directory Traversal / Remote Code Execution (RCE)",
           "date": "2009-05-12",
           "date_added": "2009-05-11",
           "date_updated": "",
@@ -23071,7 +23071,7 @@
       "exploits": [
         {
           "edb_id": "8664",
-          "description": "BigACE 2.5 - 'username' SQL Injection (SQLi)",
+          "description": "BIGACE 2.5 - 'username' SQL Injection (SQLi)",
           "date": "2009-05-12",
           "date_added": "2009-05-11",
           "date_updated": "2016-11-28",
@@ -27159,7 +27159,7 @@
       "exploits": [
         {
           "edb_id": "8975",
-          "description": "PHPFK 7.03 - 'page_bottom.php' Local File Inclusion (LFI)",
+          "description": "phpFK 7.03 - 'page_bottom.php' Local File Inclusion (LFI)",
           "date": "2009-06-17",
           "date_added": "2009-06-16",
           "date_updated": "",
@@ -27975,7 +27975,7 @@
       "exploits": [
         {
           "edb_id": "8954",
-          "description": "adaptweb 0.9.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "AdaptWeb 0.9.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -28005,7 +28005,7 @@
       "exploits": [
         {
           "edb_id": "8954",
-          "description": "adaptweb 0.9.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "AdaptWeb 0.9.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -29902,7 +29902,7 @@
       "exploits": [
         {
           "edb_id": "16307",
-          "description": "PeaZIP 2.6.1 - Zip Processing Command Injection (Metasploit)",
+          "description": "PeaZip 2.6.1 - Zip Processing Command Injection (Metasploit)",
           "date": "2010-09-20",
           "date_added": "2010-09-20",
           "date_updated": "2016-10-27",
@@ -29927,7 +29927,7 @@
         },
         {
           "edb_id": "8881",
-          "description": "PeaZIP <= 2.6.1 - Compressed Filename Command Injection",
+          "description": "PeaZip <= 2.6.1 - Compressed Filename Command Injection",
           "date": "2009-06-05",
           "date_added": "2009-06-04",
           "date_updated": "2011-01-09",
@@ -31143,7 +31143,7 @@
       "exploits": [
         {
           "edb_id": "8446",
-          "description": "FreeWebShop.org 2.2.9 RC2 - 'lang_file' Local File Inclusion (LFI)",
+          "description": "FreeWebshop.org 2.2.9 RC2 - 'lang_file' Local File Inclusion (LFI)",
           "date": "2009-04-15",
           "date_added": "2009-04-14",
           "date_updated": "",
@@ -31796,7 +31796,7 @@
       "exploits": [
         {
           "edb_id": "9052",
-          "description": "BigACE 2.6 - 'cmd' Local File Inclusion (LFI)",
+          "description": "BIGACE 2.6 - 'cmd' Local File Inclusion (LFI)",
           "date": "2009-06-30",
           "date_added": "2009-06-29",
           "date_updated": "2016-11-28",
@@ -32299,7 +32299,7 @@
       "exploits": [
         {
           "edb_id": "9044",
-          "description": "dm FileManager 3.9.4 - Remote File Inclusion (RFI)",
+          "description": "DM FileManager 3.9.4 - Remote File Inclusion (RFI)",
           "date": "2009-06-29",
           "date_added": "2009-06-28",
           "date_updated": "",
@@ -34782,7 +34782,7 @@
       "exploits": [
         {
           "edb_id": "9129",
-          "description": "censura 1.16.04 - Blind SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Censura 1.16.04 - Blind SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-07-12",
           "date_added": "2009-07-11",
           "date_updated": "",
@@ -34812,7 +34812,7 @@
       "exploits": [
         {
           "edb_id": "9129",
-          "description": "censura 1.16.04 - Blind SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Censura 1.16.04 - Blind SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-07-12",
           "date_added": "2009-07-11",
           "date_updated": "",
@@ -38429,7 +38429,7 @@
       "exploits": [
         {
           "edb_id": "9220",
-          "description": "KMplayer 2.9.4.1433 - '.srt' Local Buffer Overflow Crash (PoC)",
+          "description": "KMPlayer 2.9.4.1433 - '.srt' Local Buffer Overflow Crash (PoC)",
           "date": "2009-07-20",
           "date_added": "2009-07-19",
           "date_updated": "",
@@ -40931,7 +40931,7 @@
       "exploits": [
         {
           "edb_id": "9355",
-          "description": "elgg 1.5 - '/_css/js.php' Local File Inclusion (LFI)",
+          "description": "Elgg 1.5 - '/_css/js.php' Local File Inclusion (LFI)",
           "date": "2009-08-04",
           "date_added": "2009-08-03",
           "date_updated": "",
@@ -41866,7 +41866,7 @@
       "exploits": [
         {
           "edb_id": "9533",
-          "description": "PHPSANE 0.5.0 - 'save.php' Remote File Inclusion (RFI)",
+          "description": "phpSANE 0.5.0 - 'save.php' Remote File Inclusion (RFI)",
           "date": "2009-08-26",
           "date_added": "2009-08-25",
           "date_updated": "",
@@ -42496,7 +42496,7 @@
       "exploits": [
         {
           "edb_id": "9266",
-          "description": "iwiccle 1.01 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "iWiccle 1.01 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -42526,7 +42526,7 @@
       "exploits": [
         {
           "edb_id": "9266",
-          "description": "iwiccle 1.01 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "iWiccle 1.01 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -43433,7 +43433,7 @@
       "exploits": [
         {
           "edb_id": "9666",
-          "description": "Apple Safari IPhone - Using tel: Remote Buffer Overflow Crash (PoC)",
+          "description": "Apple Safari iPhone - Using tel: Remote Buffer Overflow Crash (PoC)",
           "date": "2009-09-14",
           "date_added": "2009-09-13",
           "date_updated": "",
@@ -48895,7 +48895,7 @@
       "exploits": [
         {
           "edb_id": "9681",
-          "description": "efront 3.5.4 - 'database.php?path' Remote File Inclusion (RFI)",
+          "description": "eFront 3.5.4 - 'database.php?path' Remote File Inclusion (RFI)",
           "date": "2009-09-15",
           "date_added": "2009-09-14",
           "date_updated": "",
@@ -49906,7 +49906,7 @@
       "exploits": [
         {
           "edb_id": "9205",
-          "description": "mcshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
+          "description": "MCshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
           "date": "2009-07-20",
           "date_added": "2009-07-19",
           "date_updated": "",
@@ -49937,7 +49937,7 @@
       "exploits": [
         {
           "edb_id": "9205",
-          "description": "mcshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
+          "description": "MCshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
           "date": "2009-07-20",
           "date_added": "2009-07-19",
           "date_updated": "",
@@ -49968,7 +49968,7 @@
       "exploits": [
         {
           "edb_id": "9205",
-          "description": "mcshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
+          "description": "MCshoutbox 1.1 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / shell",
           "date": "2009-07-20",
           "date_added": "2009-07-19",
           "date_updated": "",
@@ -51379,7 +51379,7 @@
       "exploits": [
         {
           "edb_id": "9090",
-          "description": "otsAV DJ 1.85.064 - '.ofl' Local Heap Buffer Overflow Crash (PoC)",
+          "description": "OtsAV DJ 1.85.064 - '.ofl' Local Heap Buffer Overflow Crash (PoC)",
           "date": "2009-07-09",
           "date_added": "2009-07-08",
           "date_updated": "",
@@ -51402,7 +51402,7 @@
         },
         {
           "edb_id": "9113",
-          "description": "otsAV DJ/TV/Radio - Multiple Local Heap Buffer Overflow Crashes (PoC)",
+          "description": "OtsAV DJ/TV/Radio - Multiple Local Heap Buffer Overflow Crashes (PoC)",
           "date": "2009-07-10",
           "date_added": "2009-07-09",
           "date_updated": "2016-10-27",
@@ -52089,7 +52089,7 @@
       "exploits": [
         {
           "edb_id": "9133",
-          "description": "ScITE Editor 1.72 - Local Buffer Overflow Crash (PoC)",
+          "description": "SciTE Editor 1.72 - Local Buffer Overflow Crash (PoC)",
           "date": "2009-07-13",
           "date_added": "2009-07-12",
           "date_updated": "",
@@ -62057,7 +62057,7 @@
       "exploits": [
         {
           "edb_id": "9611",
-          "description": "PHPNagios 1.2.0 - 'menu.php' Local File Inclusion (LFI)",
+          "description": "phpNagios 1.2.0 - 'menu.php' Local File Inclusion (LFI)",
           "date": "2009-09-09",
           "date_added": "2009-09-08",
           "date_updated": "",
@@ -69338,7 +69338,7 @@
       "exploits": [
         {
           "edb_id": "8049",
-          "description": "ideacart 0.02 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "IdeaCart 0.02 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-02-13",
           "date_added": "2009-02-12",
           "date_updated": "",
@@ -69368,7 +69368,7 @@
       "exploits": [
         {
           "edb_id": "8049",
-          "description": "ideacart 0.02 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "IdeaCart 0.02 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2009-02-13",
           "date_added": "2009-02-12",
           "date_updated": "",

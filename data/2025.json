@@ -1799,7 +1799,7 @@
         },
         {
           "edb_id": "52478",
-          "description": "Microsoft windows 10/11 - NTLM Hash Disclosure Spoofing",
+          "description": "Microsoft Windows 10/11 - NTLM Hash Disclosure Spoofing",
           "date": "2026-02-04",
           "date_added": "2026-02-04",
           "date_updated": "2026-02-04",
@@ -3049,7 +3049,7 @@
       "exploits": [
         {
           "edb_id": "47204",
-          "description": "Sar2HTML 3.2.1 - Remote Command Execution",
+          "description": "sar2html 3.2.1 - Remote Command Execution",
           "date": "2019-08-02",
           "date_added": "2019-08-02",
           "date_updated": "2026-12-11",

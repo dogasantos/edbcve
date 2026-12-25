@@ -3097,7 +3097,7 @@
       "exploits": [
         {
           "edb_id": "26528",
-          "description": "Fortigate Firewalls - Cross-Site Request Forgery (CSRF)",
+          "description": "FortiGate Firewalls - Cross-Site Request Forgery (CSRF)",
           "date": "2013-07-01",
           "date_added": "2013-07-01",
           "date_updated": "2013-07-01",
@@ -18363,7 +18363,7 @@
       "exploits": [
         {
           "edb_id": "27519",
-          "description": "PHPVID 1.2.3 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / CRLF Injection",
+          "description": "phpVID 1.2.3 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / CRLF Injection",
           "date": "2013-08-12",
           "date_added": "2013-08-12",
           "date_updated": "2016-12-21",
@@ -18398,7 +18398,7 @@
       "exploits": [
         {
           "edb_id": "27519",
-          "description": "PHPVID 1.2.3 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / CRLF Injection",
+          "description": "phpVID 1.2.3 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) / CRLF Injection",
           "date": "2013-08-12",
           "date_added": "2013-08-12",
           "date_updated": "2016-12-21",

@@ -8601,7 +8601,7 @@
       "exploits": [
         {
           "edb_id": "8204",
-          "description": "phpmysport 1.4 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "phpMySport 1.4 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2009-03-12",
           "date_added": "2009-03-11",
           "date_updated": "",
@@ -10907,7 +10907,7 @@
       "exploits": [
         {
           "edb_id": "11938",
-          "description": "Pepsi CMS (Irmin cms) pepsi-0.6-BETA2 - Multiple Local File",
+          "description": "Pepsi CMS (Irmin CMS) pepsi-0.6-BETA2 - Multiple Local File",
           "date": "2010-03-30",
           "date_added": "2010-03-29",
           "date_updated": "",
@@ -21890,7 +21890,7 @@
       "exploits": [
         {
           "edb_id": "13785",
-          "description": "Pilot Group eLms Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Pilot Group eLMS Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-06-09",
           "date_added": "2010-06-08",
           "date_updated": "",
@@ -21921,7 +21921,7 @@
       "exploits": [
         {
           "edb_id": "13785",
-          "description": "Pilot Group eLms Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Pilot Group eLMS Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-06-09",
           "date_added": "2010-06-08",
           "date_updated": "",
@@ -21952,7 +21952,7 @@
       "exploits": [
         {
           "edb_id": "13785",
-          "description": "Pilot Group eLms Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Pilot Group eLMS Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-06-09",
           "date_added": "2010-06-08",
           "date_updated": "",
@@ -29184,7 +29184,7 @@
       "exploits": [
         {
           "edb_id": "14822",
-          "description": "DIY-CMS 1.0 - Multiple Remote File Inclusions (RFI)",
+          "description": "DiY-CMS 1.0 - Multiple Remote File Inclusions (RFI)",
           "date": "2010-08-28",
           "date_added": "2010-08-28",
           "date_updated": "2016-12-06",
@@ -30248,7 +30248,7 @@
       "exploits": [
         {
           "edb_id": "14965",
-          "description": "fcms 2.2.3 - Remote File Inclusion (RFI)",
+          "description": "FCMS 2.2.3 - Remote File Inclusion (RFI)",
           "date": "2010-09-10",
           "date_added": "2010-09-10",
           "date_updated": "2010-09-13",
@@ -33093,7 +33093,7 @@
       "exploits": [
         {
           "edb_id": "15744",
-          "description": "gitWeb <= 1.7.3.3 - Cross-Site Scripting (XSS)",
+          "description": "gitweb <= 1.7.3.3 - Cross-Site Scripting (XSS)",
           "date": "2010-12-15",
           "date_added": "2010-12-16",
           "date_updated": "2018-09-17",
@@ -36125,7 +36125,7 @@
       "exploits": [
         {
           "edb_id": "16192",
-          "description": "Novell Iprint - LPD Remote Code Execution (RCE)",
+          "description": "Novell iPrint - LPD Remote Code Execution (RCE)",
           "date": "2011-02-18",
           "date_added": "2011-02-18",
           "date_updated": "2026-12-15",
@@ -37627,7 +37627,7 @@
       "exploits": [
         {
           "edb_id": "15707",
-          "description": "WonderWare InBatch 9.0sp1 - Buffer Overflow",
+          "description": "Wonderware InBatch 9.0sp1 - Buffer Overflow",
           "date": "2010-12-08",
           "date_added": "2010-12-08",
           "date_updated": "2010-12-15",
@@ -37767,7 +37767,7 @@
       "exploits": [
         {
           "edb_id": "15802",
-          "description": "ecava IntegraXor <= 3.6.4000.0 - Directory Traversal",
+          "description": "Ecava IntegraXor <= 3.6.4000.0 - Directory Traversal",
           "date": "2010-12-21",
           "date_added": "2010-12-21",
           "date_updated": "2010-12-31",
@@ -38775,7 +38775,7 @@
       "exploits": [
         {
           "edb_id": "15686",
-          "description": "Gatesoft Docusafe 4.1.0 - SQL Injection (SQLi)",
+          "description": "Gatesoft DocuSafe 4.1.0 - SQL Injection (SQLi)",
           "date": "2010-12-05",
           "date_added": "2010-12-05",
           "date_updated": "2010-12-05",
@@ -43818,7 +43818,7 @@
       "exploits": [
         {
           "edb_id": "13832",
-          "description": "ardeacore 2.2 - Remote File Inclusion (RFI)",
+          "description": "ardeaCore 2.2 - Remote File Inclusion (RFI)",
           "date": "2010-06-11",
           "date_added": "2010-06-10",
           "date_updated": "",
@@ -44773,7 +44773,7 @@
       "exploits": [
         {
           "edb_id": "12786",
-          "description": "fusebox - 'ProductList.cfm?CatDisplay' SQL Injection (SQLi)",
+          "description": "Fusebox - 'ProductList.cfm?CatDisplay' SQL Injection (SQLi)",
           "date": "2010-05-29",
           "date_added": "2010-05-28",
           "date_updated": "",
@@ -44802,7 +44802,7 @@
       "exploits": [
         {
           "edb_id": "13741",
-          "description": "iScripts easybiller 1.1 - SQL Injection (SQLi)",
+          "description": "iScripts EasyBiller 1.1 - SQL Injection (SQLi)",
           "date": "2010-06-06",
           "date_added": "2010-06-05",
           "date_updated": "",
@@ -46731,7 +46731,7 @@
       "exploits": [
         {
           "edb_id": "15861",
-          "description": "httpdasm 0.92 - Directory Traversal",
+          "description": "httpdASM 0.92 - Directory Traversal",
           "date": "2010-12-29",
           "date_added": "2010-12-29",
           "date_updated": "2026-11-23",

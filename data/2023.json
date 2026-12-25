@@ -2239,7 +2239,7 @@
       "exploits": [
         {
           "edb_id": "51810",
-          "description": "Infinitie Technologies taskhub 2.8.7 - 'get_tasks_list' Multiple SQL Injections (SQLi)",
+          "description": "Infinitie Technologies Taskhub 2.8.7 - 'get_tasks_list' Multiple SQL Injections (SQLi)",
           "date": "2024-02-26",
           "date_added": "2024-02-26",
           "date_updated": "2026-11-23",
@@ -4598,7 +4598,7 @@
       "exploits": [
         {
           "edb_id": "51465",
-          "description": "Webkul Qloapps 1.5.2 - Cross-Site Scripting (XSS)",
+          "description": "Webkul QloApps 1.5.2 - Cross-Site Scripting (XSS)",
           "date": "2023-05-23",
           "date_added": "2023-05-23",
           "date_updated": "2023-05-23",
@@ -9548,7 +9548,7 @@
       "exploits": [
         {
           "edb_id": "51624",
-          "description": "zomplog 3.9 - Remote Code Execution (RCE)",
+          "description": "Zomplog 3.9 - Remote Code Execution (RCE)",
           "date": "2023-07-28",
           "date_added": "2023-07-28",
           "date_updated": "2026-12-11",
@@ -9874,7 +9874,7 @@
       "exploits": [
         {
           "edb_id": "51557",
-          "description": "spip 4.1.10 - Spoofing Admin Account",
+          "description": "SPIP 4.1.10 - Spoofing Admin Account",
           "date": "2023-07-03",
           "date_added": "2023-07-03",
           "date_updated": "2026-12-11",

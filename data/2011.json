@@ -5656,7 +5656,7 @@
       "exploits": [
         {
           "edb_id": "17084",
-          "description": "Andy's PHP KnowledgeBase 0.95.2 - 'a_viewusers.php' SQL Injection (SQLi)",
+          "description": "Andy's PHP Knowledgebase 0.95.2 - 'a_viewusers.php' SQL Injection (SQLi)",
           "date": "2011-03-30",
           "date_added": "2011-03-30",
           "date_updated": "2017-01-06",
@@ -5715,7 +5715,7 @@
       "exploits": [
         {
           "edb_id": "17061",
-          "description": "Andy's PHP KnowledgeBase 0.95.4 - 'pdfa' SQL Injection (SQLi)",
+          "description": "Andy's PHP Knowledgebase 0.95.4 - 'pdfa' SQL Injection (SQLi)",
           "date": "2011-03-29",
           "date_added": "2011-03-29",
           "date_updated": "2017-01-06",
@@ -6587,7 +6587,7 @@
       "exploits": [
         {
           "edb_id": "17127",
-          "description": "eyeos 2.3 - Local File Inclusion (LFI) / Reflected Cross-Site Scripting (XSS)",
+          "description": "eyeOS 2.3 - Local File Inclusion (LFI) / Reflected Cross-Site Scripting (XSS)",
           "date": "2011-04-06",
           "date_added": "2011-04-06",
           "date_updated": "2013-12-09",
@@ -6619,7 +6619,7 @@
       "exploits": [
         {
           "edb_id": "17127",
-          "description": "eyeos 2.3 - Local File Inclusion (LFI) / Reflected Cross-Site Scripting (XSS)",
+          "description": "eyeOS 2.3 - Local File Inclusion (LFI) / Reflected Cross-Site Scripting (XSS)",
           "date": "2011-04-06",
           "date_added": "2011-04-06",
           "date_updated": "2013-12-09",
@@ -10697,7 +10697,7 @@
         },
         {
           "edb_id": "17884",
-          "description": "Cogent Datahub 7.1.1.63 - Remote Unicode Buffer Overflow",
+          "description": "Cogent DataHub 7.1.1.63 - Remote Unicode Buffer Overflow",
           "date": "2011-09-22",
           "date_added": "2011-09-22",
           "date_updated": "2011-09-22",
@@ -15152,7 +15152,7 @@
       "exploits": [
         {
           "edb_id": "18126",
-          "description": "WordPress Plugin jetpack - 'sharedaddy.php' ID SQL Injection (SQLi)",
+          "description": "WordPress Plugin Jetpack - 'sharedaddy.php' ID SQL Injection (SQLi)",
           "date": "2011-11-19",
           "date_added": "2011-11-19",
           "date_updated": "2011-11-25",
@@ -19293,7 +19293,7 @@
       "exploits": [
         {
           "edb_id": "18288",
-          "description": "DIY-CMS blog mod - SQL Injection (SQLi)",
+          "description": "DiY-CMS blog mod - SQL Injection (SQLi)",
           "date": "2011-12-29",
           "date_added": "2011-12-29",
           "date_updated": "2011-12-29",
@@ -21305,7 +21305,7 @@
       "exploits": [
         {
           "edb_id": "18053",
-          "description": "WordPress Theme classipress <= 3.1.4 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Theme ClassiPress <= 3.1.4 - Stored Cross-Site Scripting (XSS)",
           "date": "2011-10-31",
           "date_added": "2011-10-31",
           "date_updated": "2011-10-31",
@@ -22436,7 +22436,7 @@
       "exploits": [
         {
           "edb_id": "17313",
-          "description": "Magix Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Metasploit)",
+          "description": "MAGIX Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Metasploit)",
           "date": "2011-05-22",
           "date_added": "2011-05-23",
           "date_updated": "2026-11-23",
@@ -22461,7 +22461,7 @@
         },
         {
           "edb_id": "17329",
-          "description": "Magix Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Without EggHunter) (Metasploit)",
+          "description": "MAGIX Musik Maker 16 - '.mmm' Local Stack Buffer Overflow (Without EggHunter) (Metasploit)",
           "date": "2011-05-27",
           "date_added": "2011-05-27",
           "date_updated": "2026-11-23",

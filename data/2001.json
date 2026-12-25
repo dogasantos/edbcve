@@ -1046,7 +1046,7 @@
       "exploits": [
         {
           "edb_id": "20519",
-          "description": "Check Point Software Firewall-1 4.1 SP2 - Fast Mode TCP Fragment Access Control Bypass",
+          "description": "Check Point Software FireWall-1 4.1 SP2 - Fast Mode TCP Fragment Access Control Bypass",
           "date": "2000-12-14",
           "date_added": "2000-12-14",
           "date_updated": "2012-08-14",
@@ -6219,7 +6219,7 @@
       "exploits": [
         {
           "edb_id": "20803",
-          "description": "RaidenFTPd 2.1 - Directory Traversal",
+          "description": "RaidenFTPD 2.1 - Directory Traversal",
           "date": "2001-04-25",
           "date_added": "2001-04-25",
           "date_updated": "2012-08-25",
@@ -9446,7 +9446,7 @@
       "exploits": [
         {
           "edb_id": "20987",
-          "description": "Citrix Nfuse 1.51 - Webroot Disclosure",
+          "description": "Citrix NFuse 1.51 - Webroot Disclosure",
           "date": "2001-07-02",
           "date_added": "2001-07-02",
           "date_updated": "2012-09-01",
@@ -10269,7 +10269,7 @@
       "exploits": [
         {
           "edb_id": "20924",
-          "description": "MDBms 0.96/0.99 - Query Display Buffer Overflow",
+          "description": "MDBMS 0.96/0.99 - Query Display Buffer Overflow",
           "date": "2001-06-12",
           "date_added": "2001-06-12",
           "date_updated": "2012-09-02",
@@ -10432,7 +10432,7 @@
       "exploits": [
         {
           "edb_id": "21126",
-          "description": "6Tunnel 0.6/0.7/0.8 - Connection Close State Denial of Service (DoS)",
+          "description": "6tunnel 0.6/0.7/0.8 - Connection Close State Denial of Service (DoS)",
           "date": "2001-10-23",
           "date_added": "2001-10-23",
           "date_updated": "2012-09-06",
@@ -10860,7 +10860,7 @@
       "exploits": [
         {
           "edb_id": "21157",
-          "description": "bharat Mediratta Gallery 1.1/1.2 - Directory Traversal",
+          "description": "Bharat Mediratta Gallery 1.1/1.2 - Directory Traversal",
           "date": "2001-11-19",
           "date_added": "2001-11-19",
           "date_updated": "2012-09-08",
@@ -13747,7 +13747,7 @@
       "exploits": [
         {
           "edb_id": "20581",
-          "description": "Mysql 3.22.x/3.23.x - Local Buffer Overflow",
+          "description": "MySQL 3.22.x/3.23.x - Local Buffer Overflow",
           "date": "2001-01-18",
           "date_added": "2001-01-18",
           "date_updated": "2012-08-17",
@@ -13863,7 +13863,7 @@
       "exploits": [
         {
           "edb_id": "21015",
-          "description": "Check Point Firewall-1 4 Securemote - Network Information Disclosure",
+          "description": "Check Point FireWall-1 4 Securemote - Network Information Disclosure",
           "date": "2001-07-17",
           "date_added": "2001-07-17",
           "date_updated": "2012-09-02",
@@ -13981,7 +13981,7 @@
       "exploits": [
         {
           "edb_id": "20848",
-          "description": "PHPSlash 0.5.3 2/0.6.1 - Authenticated URL Block Arbitrary File Read",
+          "description": "phpSlash 0.5.3 2/0.6.1 - Authenticated URL Block Arbitrary File Read",
           "date": "2001-04-15",
           "date_added": "2001-04-15",
           "date_updated": "2012-08-26",
@@ -14550,7 +14550,7 @@
       "exploits": [
         {
           "edb_id": "21185",
-          "description": "Qualcomm QPopper 4.0.x - PopAuth Trace File Shell Command Execution",
+          "description": "Qualcomm Qpopper 4.0.x - PopAuth Trace File Shell Command Execution",
           "date": "2001-12-18",
           "date_added": "2001-12-18",
           "date_updated": "2012-09-09",
