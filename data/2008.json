@@ -23334,7 +23334,7 @@
       "exploits": [
         {
           "edb_id": "5328",
-          "description": "PHPSpamManager 0.53b - 'body.php' Remote File Disclosure",
+          "description": "phpSpamManager 0.53b - 'body.php' Remote File Disclosure",
           "date": "2008-03-31",
           "date_added": "2008-03-30",
           "date_updated": "2016-11-24",
@@ -36274,7 +36274,7 @@
       "exploits": [
         {
           "edb_id": "5724",
-          "description": "PLog 1.0.6 - 'albumID' SQL Injection (SQLi)",
+          "description": "pLog 1.0.6 - 'albumID' SQL Injection (SQLi)",
           "date": "2008-06-02",
           "date_added": "2008-06-01",
           "date_updated": "2016-12-07",
@@ -49180,7 +49180,7 @@
       "exploits": [
         {
           "edb_id": "6134",
-          "description": "PHPTest 0.6.3 - SQL Injection (SQLi)",
+          "description": "phpTest 0.6.3 - SQL Injection (SQLi)",
           "date": "2008-07-25",
           "date_added": "2008-07-24",
           "date_updated": "2016-12-14",
@@ -51051,7 +51051,7 @@
       "exploits": [
         {
           "edb_id": "5941",
-          "description": "polypager 1.0rc2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "PolyPager 1.0rc2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -51081,7 +51081,7 @@
       "exploits": [
         {
           "edb_id": "5941",
-          "description": "polypager 1.0rc2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "PolyPager 1.0rc2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-06-26",
           "date_added": "2008-06-25",
           "date_updated": "2016-12-09",
@@ -62010,7 +62010,7 @@
       "exploits": [
         {
           "edb_id": "6452",
-          "description": "phpsmartcom 0.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "phpSmartCom 0.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2008-09-13",
           "date_added": "2008-09-12",
           "date_updated": "2016-12-23",
@@ -62040,7 +62040,7 @@
       "exploits": [
         {
           "edb_id": "6452",
-          "description": "phpsmartcom 0.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "phpSmartCom 0.2 - Local File Inclusion (LFI) / SQL Injection (SQLi)",
           "date": "2008-09-13",
           "date_added": "2008-09-12",
           "date_updated": "2016-12-23",
@@ -78168,7 +78168,7 @@
       "exploits": [
         {
           "edb_id": "7398",
-          "description": "postecards - SQL Injection (SQLi) / File Disclosure",
+          "description": "PostEcards - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-09",
           "date_added": "2008-12-08",
           "date_updated": "",
@@ -78198,7 +78198,7 @@
       "exploits": [
         {
           "edb_id": "7398",
-          "description": "postecards - SQL Injection (SQLi) / File Disclosure",
+          "description": "PostEcards - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-09",
           "date_added": "2008-12-08",
           "date_updated": "",

@@ -9840,7 +9840,7 @@
       "exploits": [
         {
           "edb_id": "21828",
-          "description": "HP Procurve 4000M Switch - Device Reset Denial of Service (DoS)",
+          "description": "HP ProCurve 4000M Switch - Device Reset Denial of Service (DoS)",
           "date": "2002-09-24",
           "date_added": "2002-09-24",
           "date_updated": "2012-10-09",

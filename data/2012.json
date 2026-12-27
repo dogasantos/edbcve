@@ -11300,7 +11300,7 @@
       "exploits": [
         {
           "edb_id": "23737",
-          "description": "IBM Lotus QuickR qp2 - ActiveX Buffer Overflow (Metasploit)",
+          "description": "IBM Lotus Quickr qp2 - ActiveX Buffer Overflow (Metasploit)",
           "date": "2012-12-31",
           "date_added": "2012-12-31",
           "date_updated": "2012-12-31",
@@ -13340,7 +13340,7 @@
       "exploits": [
         {
           "edb_id": "20360",
-          "description": "WordPress Plugin postie 1.4.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Postie 1.4.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",

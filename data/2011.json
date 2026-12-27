@@ -9434,7 +9434,7 @@
       "exploits": [
         {
           "edb_id": "17849",
-          "description": "RealNetworks Realplayer - QCP Parsing Heap Buffer Overflow (Metasploit)",
+          "description": "RealNetworks RealPlayer - QCP Parsing Heap Buffer Overflow (Metasploit)",
           "date": "2011-09-17",
           "date_added": "2011-09-17",
           "date_updated": "2026-12-15",

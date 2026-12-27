@@ -12057,7 +12057,7 @@
       "exploits": [
         {
           "edb_id": "8507",
-          "description": "Oracle RDBms 10.2.0.3/11.1.0.6 - TNS Listener Memory Corruption Crash (PoC)",
+          "description": "Oracle RDBMS 10.2.0.3/11.1.0.6 - TNS Listener Memory Corruption Crash (PoC)",
           "date": "2009-04-21",
           "date_added": "2009-04-20",
           "date_updated": "",

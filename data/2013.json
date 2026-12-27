@@ -11334,7 +11334,7 @@
       "exploits": [
         {
           "edb_id": "24960",
-          "description": "phpVms Virtual Airline Administration 2.1.934/2.1.935 - SQL Injection (SQLi)",
+          "description": "phpVMS Virtual Airline Administration 2.1.934/2.1.935 - SQL Injection (SQLi)",
           "date": "2013-04-15",
           "date_added": "2013-04-15",
           "date_updated": "2013-04-16",
