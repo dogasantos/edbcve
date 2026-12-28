@@ -7282,7 +7282,7 @@
       "exploits": [
         {
           "edb_id": "24906",
-          "description": "AWS Xms 2.5 - 'importer.php?what' Directory Traversal",
+          "description": "AWS XMS 2.5 - 'importer.php?what' Directory Traversal",
           "date": "2013-03-29",
           "date_added": "2013-03-29",
           "date_updated": "2013-03-29",
@@ -21913,7 +21913,7 @@
       "exploits": [
         {
           "edb_id": "29274",
-          "description": "Horde Groupware Web Mail Edition 5.1.2 - 'basic.php' Cross-Site Request Forgery (CSRF)",
+          "description": "Horde Groupware Webmail Edition 5.1.2 - 'basic.php' Cross-Site Request Forgery (CSRF)",
           "date": "2013-10-29",
           "date_added": "2013-10-29",
           "date_updated": "2013-10-29",
@@ -22159,7 +22159,7 @@
       "exploits": [
         {
           "edb_id": "29519",
-          "description": "Horde Groupware Web Mail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
+          "description": "Horde Groupware Webmail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
           "date": "2013-11-08",
           "date_added": "2013-11-08",
           "date_updated": "2026-12-11",
@@ -22189,7 +22189,7 @@
       "exploits": [
         {
           "edb_id": "29519",
-          "description": "Horde Groupware Web Mail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
+          "description": "Horde Groupware Webmail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
           "date": "2013-11-08",
           "date_added": "2013-11-08",
           "date_updated": "2026-12-11",
@@ -22541,7 +22541,7 @@
       "exploits": [
         {
           "edb_id": "30012",
-          "description": "Chamilo Lms 1.9.6 - 'profile.php?password' SQL Injection (SQLi)",
+          "description": "Chamilo LMS 1.9.6 - 'profile.php?password' SQL Injection (SQLi)",
           "date": "2013-12-03",
           "date_added": "2013-12-03",
           "date_updated": "2013-12-03",
@@ -23830,7 +23830,7 @@
       "exploits": [
         {
           "edb_id": "35046",
-          "description": "Axway Secure Transport 5.1 SP2 - Arbitrary File Upload (via Cross-Site Request Forgery)",
+          "description": "Axway SecureTransport 5.1 SP2 - Arbitrary File Upload (via Cross-Site Request Forgery)",
           "date": "2014-10-23",
           "date_added": "2014-10-27",
           "date_updated": "2014-10-27",

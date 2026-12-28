@@ -7864,7 +7864,7 @@
       "exploits": [
         {
           "edb_id": "44863",
-          "description": "WebRTC - VP9 Missing Frame Processing Out-of-Bounds Memory Access",
+          "description": "Google WebRTC - VP9 Missing Frame Processing Out-of-Bounds Memory Access",
           "date": "2018-06-08",
           "date_added": "2018-06-08",
           "date_updated": "2018-06-08",
@@ -7891,7 +7891,7 @@
       "exploits": [
         {
           "edb_id": "44862",
-          "description": "WebRTC - VP9 Frame Processing Out-of-Bounds Memory Access",
+          "description": "Google WebRTC - VP9 Frame Processing Out-of-Bounds Memory Access",
           "date": "2018-06-08",
           "date_added": "2018-06-08",
           "date_updated": "2018-06-08",
@@ -10411,7 +10411,7 @@
       "exploits": [
         {
           "edb_id": "44137",
-          "description": "Front Accounting ERP 2.4.3 - Cross-Site Request Forgery (CSRF)",
+          "description": "FrontAccounting ERP 2.4.3 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-02-16",
           "date_added": "2018-02-16",
           "date_updated": "2018-02-16",
@@ -16784,7 +16784,7 @@
       "exploits": [
         {
           "edb_id": "44502",
-          "description": "Monstra cms 3.0.4 - Persistent Cross-Site Scripting (XSS)",
+          "description": "Monstra CMS 3.0.4 - Persistent Cross-Site Scripting (XSS)",
           "date": "2018-04-23",
           "date_added": "2018-04-23",
           "date_updated": "2018-04-23",
@@ -23320,7 +23320,7 @@
       "exploits": [
         {
           "edb_id": "45094",
-          "description": "Online Trade 1 - '/dashboard/withdrawal' Information Disclosure",
+          "description": "Brynamics Online Trade 1 - '/dashboard/withdrawal' Information Disclosure",
           "date": "2018-07-27",
           "date_added": "2018-07-27",
           "date_updated": "2018-07-27",
@@ -25965,7 +25965,7 @@
       "exploits": [
         {
           "edb_id": "45443",
-          "description": "WebRTC - VP9 Processing Use-After-Free (UAF) Crash (PoC)",
+          "description": "Google WebRTC - VP9 Processing Use-After-Free (UAF) Crash (PoC)",
           "date": "2018-09-21",
           "date_added": "2018-09-21",
           "date_updated": "2018-09-21",
@@ -37835,7 +37835,7 @@
       "exploits": [
         {
           "edb_id": "45493",
-          "description": "Acutesystems TransMac 12.2 - 'License Key/Code' Buffer Overflow Crash (PoC)",
+          "description": "Acute Systems TransMac 12.2 - 'License Key/Code' Buffer Overflow Crash (PoC)",
           "date": "2018-09-26",
           "date_added": "2018-09-26",
           "date_updated": "2026-11-23",

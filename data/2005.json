@@ -1989,7 +1989,7 @@
       "exploits": [
         {
           "edb_id": "25092",
-          "description": "Software602 602 Lan Suite 2004 2004.0.04.1221 - 'FILENAME' Directory Traversal / Arbitrary File Upload",
+          "description": "Software602 602 LAN SUITE 2004 2004.0.04.1221 - 'FILENAME' Directory Traversal / Arbitrary File Upload",
           "date": "2005-02-08",
           "date_added": "2005-02-08",
           "date_updated": "2013-04-30",
@@ -6404,7 +6404,7 @@
       "exploits": [
         {
           "edb_id": "25232",
-          "description": "McNews 1.x - 'install.php' Arbitrary File Inclusion",
+          "description": "mcNews 1.x - 'install.php' Arbitrary File Inclusion",
           "date": "2005-03-17",
           "date_added": "2005-03-17",
           "date_updated": "2013-05-06",
@@ -10331,7 +10331,7 @@
       "exploits": [
         {
           "edb_id": "25379",
-          "description": "Zoom Media Gallery 2.1.2 - 'index.php' SQL Injection (SQLi)",
+          "description": "zOOm Media Gallery 2.1.2 - 'index.php' SQL Injection (SQLi)",
           "date": "2005-04-11",
           "date_added": "2005-04-11",
           "date_updated": "2013-05-12",
@@ -14399,7 +14399,7 @@
       "exploits": [
         {
           "edb_id": "25621",
-          "description": "software602 602 lan suite 2004 - Directory Traversal",
+          "description": "Software602 602 LAN SUITE 2004 - Directory Traversal",
           "date": "2005-05-05",
           "date_added": "2005-05-05",
           "date_updated": "2013-05-22",
@@ -14962,7 +14962,7 @@
       "exploits": [
         {
           "edb_id": "25600",
-          "description": "simplecam 1.2 - Directory Traversal",
+          "description": "SimpleCam 1.2 - Directory Traversal",
           "date": "2005-05-04",
           "date_added": "2005-05-04",
           "date_updated": "2013-05-21",
@@ -17027,7 +17027,7 @@
       "exploits": [
         {
           "edb_id": "25709",
-          "description": "Gentoo Webapp-Config 1.10 - Insecure File Creation",
+          "description": "Gentoo webapp-config 1.10 - Insecure File Creation",
           "date": "2005-05-26",
           "date_added": "2005-05-26",
           "date_updated": "2026-12-15",
@@ -18272,7 +18272,7 @@
       "exploits": [
         {
           "edb_id": "1020",
-          "description": "ZeroBoard 4.1 - 'preg_replace' Remote Nobody Shell",
+          "description": "Zeroboard 4.1 - 'preg_replace' Remote Nobody Shell",
           "date": "2005-05-31",
           "date_added": "2005-05-30",
           "date_updated": "",
@@ -19174,7 +19174,7 @@
       "exploits": [
         {
           "edb_id": "1032",
-          "description": "Kaspersky AntiVirus - 'klif.sys' Local Privilege Escalation (LPE)",
+          "description": "Kaspersky Anti-Virus - 'klif.sys' Local Privilege Escalation (LPE)",
           "date": "2005-06-07",
           "date_added": "2005-06-06",
           "date_updated": "",
@@ -24100,7 +24100,7 @@
       "exploits": [
         {
           "edb_id": "26051",
-          "description": "Kayako Live Response 2.0 - 'index.php?Username' Cross-Site Scripting (XSS)",
+          "description": "Kayako LiveResponse 2.0 - 'index.php?Username' Cross-Site Scripting (XSS)",
           "date": "2005-07-30",
           "date_added": "2005-07-30",
           "date_updated": "2018-01-05",
@@ -24131,7 +24131,7 @@
       "exploits": [
         {
           "edb_id": "26052",
-          "description": "Kayako Live Response 2.0 - 'index.php' Calendar Feature Multiple SQL Injections (SQLi)",
+          "description": "Kayako LiveResponse 2.0 - 'index.php' Calendar Feature Multiple SQL Injections (SQLi)",
           "date": "2005-07-30",
           "date_added": "2005-07-30",
           "date_updated": "2018-01-05",
@@ -25915,7 +25915,7 @@
       "exploits": [
         {
           "edb_id": "26169",
-          "description": "W-Agora 4.2 - 'site' Directory Traversal",
+          "description": "w-Agora 4.2 - 'site' Directory Traversal",
           "date": "2005-08-18",
           "date_added": "2005-08-18",
           "date_updated": "2013-06-13",
@@ -30120,7 +30120,7 @@
       "exploits": [
         {
           "edb_id": "1409",
-          "description": "BlueCoat WinProxy 6.0 R1c - GET Buffer Overflow Crash (PoC)",
+          "description": "Blue Coat WinProxy 6.0 R1c - GET Buffer Overflow Crash (PoC)",
           "date": "2006-01-07",
           "date_added": "2006-01-06",
           "date_updated": "2016-09-29",
@@ -39335,7 +39335,7 @@
       "exploits": [
         {
           "edb_id": "26714",
-          "description": "PHPYellowTM 5.33 - 'print_me.php?ckey' SQL Injection (SQLi)",
+          "description": "phpYellow 5.33 - 'print_me.php?ckey' SQL Injection (SQLi)",
           "date": "2005-12-03",
           "date_added": "2005-12-03",
           "date_updated": "2013-07-09",
@@ -39358,7 +39358,7 @@
         },
         {
           "edb_id": "26713",
-          "description": "PHPYellowTM 5.33 - 'search_result.php?haystack' SQL Injection (SQLi)",
+          "description": "phpYellow 5.33 - 'search_result.php?haystack' SQL Injection (SQLi)",
           "date": "2005-12-03",
           "date_added": "2005-12-03",
           "date_updated": "2013-07-09",
@@ -40408,7 +40408,7 @@
         },
         {
           "edb_id": "1408",
-          "description": "BlueCoat WinProxy 6.0 R1c - 'Host' Remote SEH Stack Buffer Overflow",
+          "description": "Blue Coat WinProxy 6.0 R1c - 'Host' Remote SEH Stack Buffer Overflow",
           "date": "2006-01-07",
           "date_added": "2006-01-06",
           "date_updated": "",
@@ -40599,7 +40599,7 @@
       "exploits": [
         {
           "edb_id": "1356",
-          "description": "DoceboLms 2.0.4 - 'connector.php' Arbitrary File Upload",
+          "description": "DoceboLMS 2.0.4 - 'connector.php' Arbitrary File Upload",
           "date": "2005-12-04",
           "date_added": "2005-12-03",
           "date_updated": "2026-12-21",
@@ -47499,7 +47499,7 @@
       "exploits": [
         {
           "edb_id": "27024",
-          "description": "EFileGo 3.0 - Multiple Input Validation Vulnerabilities",
+          "description": "eFileGo 3.0 - Multiple Input Validation Vulnerabilities",
           "date": "2006-01-03",
           "date_added": "2006-01-03",
           "date_updated": "2013-07-23",

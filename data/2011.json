@@ -2360,7 +2360,7 @@
       "exploits": [
         {
           "edb_id": "16019",
-          "description": "phpCMS 2008 - 'modelid' SQL Injection (SQLi)",
+          "description": "PHPCMS 2008 - 'modelid' SQL Injection (SQLi)",
           "date": "2011-01-20",
           "date_added": "2011-01-20",
           "date_updated": "2011-01-20",
@@ -2390,7 +2390,7 @@
       "exploits": [
         {
           "edb_id": "16019",
-          "description": "phpCMS 2008 - 'modelid' SQL Injection (SQLi)",
+          "description": "PHPCMS 2008 - 'modelid' SQL Injection (SQLi)",
           "date": "2011-01-20",
           "date_added": "2011-01-20",
           "date_updated": "2011-01-20",
@@ -2414,7 +2414,7 @@
         },
         {
           "edb_id": "35239",
-          "description": "phpCMS 2008 V2 - 'data.php' SQL Injection (SQLi)",
+          "description": "PHPCMS 2008 V2 - 'data.php' SQL Injection (SQLi)",
           "date": "2011-01-17",
           "date_added": "2011-01-17",
           "date_updated": "2014-11-15",
@@ -13170,7 +13170,7 @@
       "exploits": [
         {
           "edb_id": "36217",
-          "description": "GoAhead Web Server 2.18 - 'addgroup.asp?group' Cross-Site Scripting (XSS)",
+          "description": "GoAhead WebServer 2.18 - 'addgroup.asp?group' Cross-Site Scripting (XSS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2015-03-01",
@@ -13193,7 +13193,7 @@
         },
         {
           "edb_id": "36218",
-          "description": "GoAhead Web Server 2.18 - 'addlimit.asp?url' Cross-Site Scripting (XSS)",
+          "description": "GoAhead WebServer 2.18 - 'addlimit.asp?url' Cross-Site Scripting (XSS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2015-03-01",
@@ -13216,7 +13216,7 @@
         },
         {
           "edb_id": "36219",
-          "description": "GoAhead Web Server 2.18 - 'adduser.asp' Multiple Cross-Site Scripting (XSS)",
+          "description": "GoAhead WebServer 2.18 - 'adduser.asp' Multiple Cross-Site Scripting (XSS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2015-03-01",
@@ -15829,7 +15829,7 @@
       "exploits": [
         {
           "edb_id": "18039",
-          "description": "WordPress Plugin wptouch - SQL Injection (SQLi)",
+          "description": "WordPress Plugin WPtouch - SQL Injection (SQLi)",
           "date": "2011-10-27",
           "date_added": "2011-10-27",
           "date_updated": "2011-10-27",
@@ -16330,7 +16330,7 @@
         },
         {
           "edb_id": "18083",
-          "description": "ZenPhoto 1.4.1.4 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
+          "description": "Zenphoto 1.4.1.4 - 'ajax_create_folder.php' Remote Code Execution (RCE)",
           "date": "2011-11-05",
           "date_added": "2011-11-05",
           "date_updated": "2011-11-05",
@@ -17941,7 +17941,7 @@
       "exploits": [
         {
           "edb_id": "21082",
-          "description": "Novell sentinel log manager 1.2.0.1 - Directory Traversal",
+          "description": "Novell Sentinel Log Manager 1.2.0.1 - Directory Traversal",
           "date": "2011-12-18",
           "date_added": "2012-09-05",
           "date_updated": "2012-09-05",
@@ -22261,7 +22261,7 @@
       "exploits": [
         {
           "edb_id": "16083",
-          "description": "NetZip - Classic SEH Buffer Overflow",
+          "description": "Netzip - Classic SEH Buffer Overflow",
           "date": "2011-01-30",
           "date_added": "2011-01-30",
           "date_updated": "2026-11-23",

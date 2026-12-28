@@ -1311,7 +1311,7 @@
       "exploits": [
         {
           "edb_id": "4846",
-          "description": "Uebimiau Web-Mail 2.7.10/2.7.2 - 'sess[auth]' Authentication Bypass / 'selected_theme' Directory Traversal",
+          "description": "UebiMiau Web-Mail 2.7.10/2.7.2 - 'sess[auth]' Authentication Bypass / 'selected_theme' Directory Traversal",
           "date": "2008-01-06",
           "date_added": "2008-01-05",
           "date_updated": "",
@@ -2205,7 +2205,7 @@
       "exploits": [
         {
           "edb_id": "4846",
-          "description": "Uebimiau Web-Mail 2.7.10/2.7.2 - 'sess[auth]' Authentication Bypass / 'selected_theme' Directory Traversal",
+          "description": "UebiMiau Web-Mail 2.7.10/2.7.2 - 'sess[auth]' Authentication Bypass / 'selected_theme' Directory Traversal",
           "date": "2008-01-06",
           "date_added": "2008-01-05",
           "date_updated": "",
@@ -13775,7 +13775,7 @@
         },
         {
           "edb_id": "5695",
-          "description": "Now SMS/Mms Gateway 5.5 - Remote Buffer Overflow",
+          "description": "Now SMS/MMS Gateway 5.5 - Remote Buffer Overflow",
           "date": "2008-05-29",
           "date_added": "2008-05-28",
           "date_updated": "",
@@ -17821,7 +17821,7 @@
       "exploits": [
         {
           "edb_id": "31353",
-          "description": "ImageVue 1.7 - 'dir2.php?path' Cross-Site Scripting (XSS)",
+          "description": "Imagevue 1.7 - 'dir2.php?path' Cross-Site Scripting (XSS)",
           "date": "2008-03-07",
           "date_added": "2008-03-07",
           "date_updated": "2014-02-03",
@@ -17844,7 +17844,7 @@
         },
         {
           "edb_id": "31355",
-          "description": "ImageVue 1.7 - 'dirxml.php?path' Cross-Site Scripting (XSS)",
+          "description": "Imagevue 1.7 - 'dirxml.php?path' Cross-Site Scripting (XSS)",
           "date": "2008-03-07",
           "date_added": "2008-03-07",
           "date_updated": "2014-02-03",
@@ -17867,7 +17867,7 @@
         },
         {
           "edb_id": "31352",
-          "description": "ImageVue 1.7 - 'popup.php?path' Cross-Site Scripting (XSS)",
+          "description": "Imagevue 1.7 - 'popup.php?path' Cross-Site Scripting (XSS)",
           "date": "2008-03-07",
           "date_added": "2008-03-07",
           "date_updated": "2014-02-03",
@@ -17890,7 +17890,7 @@
         },
         {
           "edb_id": "31354",
-          "description": "ImageVue 1.7 - 'upload.php?path' Cross-Site Scripting (XSS)",
+          "description": "Imagevue 1.7 - 'upload.php?path' Cross-Site Scripting (XSS)",
           "date": "2008-03-07",
           "date_added": "2008-03-07",
           "date_updated": "2014-02-03",
@@ -18031,7 +18031,7 @@
       "exploits": [
         {
           "edb_id": "5230",
-          "description": "argon client management services <= 1.31 - Directory Traversal",
+          "description": "Argon Client Management Services <= 1.31 - Directory Traversal",
           "date": "2008-03-10",
           "date_added": "2008-03-09",
           "date_updated": "2026-11-23",
@@ -19969,7 +19969,7 @@
       "exploits": [
         {
           "edb_id": "5228",
-          "description": "acronis pxe server <= 2.0.0.1076 - Directory Traversal / Null Pointer",
+          "description": "Acronis PXE Server <= 2.0.0.1076 - Directory Traversal / Null Pointer",
           "date": "2008-03-10",
           "date_added": "2008-03-09",
           "date_updated": "",
@@ -19999,7 +19999,7 @@
       "exploits": [
         {
           "edb_id": "5228",
-          "description": "acronis pxe server <= 2.0.0.1076 - Directory Traversal / Null Pointer",
+          "description": "Acronis PXE Server <= 2.0.0.1076 - Directory Traversal / Null Pointer",
           "date": "2008-03-10",
           "date_added": "2008-03-09",
           "date_updated": "",
@@ -20666,7 +20666,7 @@
       "exploits": [
         {
           "edb_id": "31449",
-          "description": "W-Agora 4.0 - 'add_user.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'add_user.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20689,7 +20689,7 @@
         },
         {
           "edb_id": "31450",
-          "description": "W-Agora 4.0 - 'create_forum.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'create_forum.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20712,7 +20712,7 @@
         },
         {
           "edb_id": "31451",
-          "description": "W-Agora 4.0 - 'create_user.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'create_user.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20735,7 +20735,7 @@
         },
         {
           "edb_id": "31452",
-          "description": "W-Agora 4.0 - 'delete_notes.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'delete_notes.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20758,7 +20758,7 @@
         },
         {
           "edb_id": "31453",
-          "description": "W-Agora 4.0 - 'delete_user.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'delete_user.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20781,7 +20781,7 @@
         },
         {
           "edb_id": "31454",
-          "description": "W-Agora 4.0 - 'edit_forum.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'edit_forum.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20804,7 +20804,7 @@
         },
         {
           "edb_id": "31455",
-          "description": "W-Agora 4.0 - 'mail_users.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'mail_users.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20827,7 +20827,7 @@
         },
         {
           "edb_id": "31456",
-          "description": "W-Agora 4.0 - 'moderate_notes.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'moderate_notes.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -20850,7 +20850,7 @@
         },
         {
           "edb_id": "31457",
-          "description": "W-Agora 4.0 - 'reorder_forums.php?bn_dir_default' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.0 - 'reorder_forums.php?bn_dir_default' Remote File Inclusion (RFI)",
           "date": "2008-03-20",
           "date_added": "2008-03-20",
           "date_updated": "2014-02-06",
@@ -22602,7 +22602,7 @@
       "exploits": [
         {
           "edb_id": "31534",
-          "description": "LeadTools MultiMedia 15 - 'LTMM15.dll' ActiveX Control Arbitrary File Overwrite",
+          "description": "LEADTOOLS Multimedia 15 - 'LTMM15.dll' ActiveX Control Arbitrary File Overwrite",
           "date": "2008-03-25",
           "date_added": "2008-03-25",
           "date_updated": "2014-02-10",
@@ -25231,7 +25231,7 @@
       "exploits": [
         {
           "edb_id": "31636",
-          "description": "W2B PHPHotResources - 'cat.php' SQL Injection (SQLi)",
+          "description": "W2B phpHotResources - 'cat.php' SQL Injection (SQLi)",
           "date": "2008-04-11",
           "date_added": "2008-04-11",
           "date_updated": "2014-02-13",
@@ -25260,7 +25260,7 @@
       "exploits": [
         {
           "edb_id": "5432",
-          "description": "PHPAddressBook 2.11 - 'view.php' SQL Injection (SQLi)",
+          "description": "phpAddressBook 2.11 - 'view.php' SQL Injection (SQLi)",
           "date": "2008-04-11",
           "date_added": "2008-04-10",
           "date_updated": "2016-11-16",
@@ -26009,7 +26009,7 @@
       "exploits": [
         {
           "edb_id": "5375",
-          "description": "visualpic 0.3.1 - Remote File Inclusion (RFI)",
+          "description": "VisualPic 0.3.1 - Remote File Inclusion (RFI)",
           "date": "2008-04-05",
           "date_added": "2008-04-04",
           "date_updated": "",
@@ -32672,7 +32672,7 @@
       "exploits": [
         {
           "edb_id": "31800",
-          "description": "TurnkeyWebTools SunShop Shopping Cart 3.5.1 - 'index.php' SQL Injection (SQLi)",
+          "description": "Turnkey Web Tools SunShop Shopping Cart 3.5.1 - 'index.php' SQL Injection (SQLi)",
           "date": "2008-05-15",
           "date_added": "2008-05-15",
           "date_updated": "2014-02-21",
@@ -36245,7 +36245,7 @@
       "exploits": [
         {
           "edb_id": "5723",
-          "description": "Joomla! Component equotes 0.9.4 - SQL Injection (SQLi)",
+          "description": "Joomla! Component eQuotes 0.9.4 - SQL Injection (SQLi)",
           "date": "2008-06-02",
           "date_added": "2008-06-01",
           "date_updated": "",
@@ -36661,7 +36661,7 @@
       "exploits": [
         {
           "edb_id": "5725",
-          "description": "smeweb 1.4b - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "SMEweb 1.4b - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-06-02",
           "date_added": "2008-06-01",
           "date_updated": "2016-12-05",
@@ -36921,7 +36921,7 @@
       "exploits": [
         {
           "edb_id": "5725",
-          "description": "smeweb 1.4b - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "SMEweb 1.4b - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-06-02",
           "date_added": "2008-06-01",
           "date_updated": "2016-12-05",
@@ -41825,7 +41825,7 @@
       "exploits": [
         {
           "edb_id": "5819",
-          "description": "ezcms <= 1.2 - Blind SQL Injection (SQLi) / Authentication Bypass",
+          "description": "EZCMS <= 1.2 - Blind SQL Injection (SQLi) / Authentication Bypass",
           "date": "2008-06-14",
           "date_added": "2008-06-13",
           "date_updated": "2016-12-06",
@@ -41855,7 +41855,7 @@
       "exploits": [
         {
           "edb_id": "5819",
-          "description": "ezcms <= 1.2 - Blind SQL Injection (SQLi) / Authentication Bypass",
+          "description": "EZCMS <= 1.2 - Blind SQL Injection (SQLi) / Authentication Bypass",
           "date": "2008-06-14",
           "date_added": "2008-06-13",
           "date_updated": "2016-12-06",
@@ -42663,7 +42663,7 @@
       "exploits": [
         {
           "edb_id": "5919",
-          "description": "mm chat 1.5 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "MM Chat 1.5 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2008-06-23",
           "date_added": "2008-06-22",
           "date_updated": "2016-12-09",
@@ -42693,7 +42693,7 @@
       "exploits": [
         {
           "edb_id": "5919",
-          "description": "mm chat 1.5 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "MM Chat 1.5 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2008-06-23",
           "date_added": "2008-06-22",
           "date_updated": "2016-12-09",
@@ -47724,7 +47724,7 @@
       "exploits": [
         {
           "edb_id": "6117",
-          "description": "YouTube blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "YouTube Blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-07-22",
           "date_added": "2008-07-21",
           "date_updated": "2016-12-21",
@@ -47756,7 +47756,7 @@
       "exploits": [
         {
           "edb_id": "6117",
-          "description": "YouTube blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "YouTube Blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-07-22",
           "date_added": "2008-07-21",
           "date_updated": "2016-12-21",
@@ -47788,7 +47788,7 @@
       "exploits": [
         {
           "edb_id": "6117",
-          "description": "YouTube blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "YouTube Blog 0.1 - Remote File Inclusion (RFI) / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-07-22",
           "date_added": "2008-07-21",
           "date_updated": "2016-12-21",
@@ -50442,7 +50442,7 @@
       "exploits": [
         {
           "edb_id": "6174",
-          "description": "Frisk F-PROT AntiVirus 6.2.1.4252 - Malformed Archive Infinite Loop Denial of Service (DoS)",
+          "description": "FRISK F-PROT AntiVirus 6.2.1.4252 - Malformed Archive Infinite Loop Denial of Service (DoS)",
           "date": "2008-07-31",
           "date_added": "2008-07-30",
           "date_updated": "",
@@ -52436,7 +52436,7 @@
       "exploits": [
         {
           "edb_id": "6192",
-          "description": "k-links directory - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "K-Links Directory - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-08-02",
           "date_added": "2008-08-01",
           "date_updated": "2016-11-17",
@@ -52469,7 +52469,7 @@
       "exploits": [
         {
           "edb_id": "6192",
-          "description": "k-links directory - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "K-Links Directory - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2008-08-02",
           "date_added": "2008-08-01",
           "date_updated": "2016-11-17",
@@ -53904,7 +53904,7 @@
         },
         {
           "edb_id": "10495",
-          "description": "IDevSpot PhpLinkExchange 1.02 - Cross-Site Scripting (XSS) / 'add_images.php' Arbitrary File Upload",
+          "description": "iDevSpot PhpLinkExchange 1.02 - Cross-Site Scripting (XSS) / 'add_images.php' Arbitrary File Upload",
           "date": "2009-12-16",
           "date_added": "2009-12-15",
           "date_updated": "",
@@ -55279,7 +55279,7 @@
       "exploits": [
         {
           "edb_id": "6273",
-          "description": "TurnkeyWebTools SunShop Shopping Cart 4.1.4 - 'id' SQL Injection (SQLi)",
+          "description": "Turnkey Web Tools SunShop Shopping Cart 4.1.4 - 'id' SQL Injection (SQLi)",
           "date": "2008-08-19",
           "date_added": "2008-08-18",
           "date_updated": "2018-01-05",
@@ -55880,7 +55880,7 @@
       "exploits": [
         {
           "edb_id": "6285",
-          "description": "Photocart 3.9 - Multiple SQL Injections (SQLi)",
+          "description": "Photo Cart 3.9 - Multiple SQL Injections (SQLi)",
           "date": "2008-08-21",
           "date_added": "2008-08-20",
           "date_updated": "",
@@ -60073,7 +60073,7 @@
       "exploits": [
         {
           "edb_id": "32361",
-          "description": "Nooms 1.1 - 'search.php?q' Cross-Site Scripting (XSS)",
+          "description": "NooMS 1.1 - 'search.php?q' Cross-Site Scripting (XSS)",
           "date": "2008-09-11",
           "date_added": "2008-09-11",
           "date_updated": "2014-03-19",
@@ -60096,7 +60096,7 @@
         },
         {
           "edb_id": "32360",
-          "description": "Nooms 1.1 - 'smileys.php?page_id' Cross-Site Scripting (XSS)",
+          "description": "NooMS 1.1 - 'smileys.php?page_id' Cross-Site Scripting (XSS)",
           "date": "2008-09-11",
           "date_added": "2008-09-11",
           "date_updated": "2014-03-19",
@@ -64608,7 +64608,7 @@
       "exploits": [
         {
           "edb_id": "6697",
-          "description": "Built2Go PHP Realestate 1.5 - 'event_detail.php' SQL Injection (SQLi)",
+          "description": "Built2Go PHP Real Estate 1.5 - 'event_detail.php' SQL Injection (SQLi)",
           "date": "2008-10-07",
           "date_added": "2008-10-06",
           "date_updated": "2016-12-26",
@@ -74789,7 +74789,7 @@
       "exploits": [
         {
           "edb_id": "5962",
-          "description": "poweraward 1.1.0 rc1 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "PowerAward 1.1.0 rc1 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2008-06-28",
           "date_added": "2008-06-27",
           "date_updated": "2016-12-09",
@@ -74833,7 +74833,7 @@
       "exploits": [
         {
           "edb_id": "5962",
-          "description": "poweraward 1.1.0 rc1 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "PowerAward 1.1.0 rc1 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2008-06-28",
           "date_added": "2008-06-27",
           "date_updated": "2016-12-09",
@@ -78642,7 +78642,7 @@
       "exploits": [
         {
           "edb_id": "7407",
-          "description": "WebMaster Marketplace - SQL Injection (SQLi)",
+          "description": "Webmaster Marketplace - SQL Injection (SQLi)",
           "date": "2008-12-10",
           "date_added": "2008-12-09",
           "date_updated": "2017-01-04",
@@ -79090,7 +79090,7 @@
       "exploits": [
         {
           "edb_id": "7351",
-          "description": "nightfall personal diary 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
+          "description": "Nightfall Personal Diary 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
           "date": "2008-12-05",
           "date_added": "2008-12-04",
           "date_updated": "",
@@ -79120,7 +79120,7 @@
       "exploits": [
         {
           "edb_id": "7351",
-          "description": "nightfall personal diary 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
+          "description": "Nightfall Personal Diary 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
           "date": "2008-12-05",
           "date_added": "2008-12-04",
           "date_updated": "",
@@ -79238,7 +79238,7 @@
       "exploits": [
         {
           "edb_id": "7372",
-          "description": "Ikon ADManager 2.1 - Remote Database Disclosure",
+          "description": "Ikon AdManager 2.1 - Remote Database Disclosure",
           "date": "2008-12-07",
           "date_added": "2008-12-06",
           "date_updated": "",
@@ -81236,7 +81236,7 @@
       "exploits": [
         {
           "edb_id": "7183",
-          "description": "verlihub 0.9.8d-RC2 - Remote Command Execution",
+          "description": "Verlihub 0.9.8d-RC2 - Remote Command Execution",
           "date": "2008-11-21",
           "date_added": "2008-11-20",
           "date_updated": "",
@@ -81266,7 +81266,7 @@
       "exploits": [
         {
           "edb_id": "7183",
-          "description": "verlihub 0.9.8d-RC2 - Remote Command Execution",
+          "description": "Verlihub 0.9.8d-RC2 - Remote Command Execution",
           "date": "2008-11-21",
           "date_added": "2008-11-20",
           "date_updated": "",
@@ -82981,7 +82981,7 @@
       "exploits": [
         {
           "edb_id": "7464",
-          "description": "ASPSiteWare RealtyListing 1.0/2.0 - 'iType'/'iPro' SQL Injection (SQLi)",
+          "description": "ASP SiteWare RealtyListing 1.0/2.0 - 'iType'/'iPro' SQL Injection (SQLi)",
           "date": "2008-12-14",
           "date_added": "2008-12-13",
           "date_updated": "",
@@ -83040,7 +83040,7 @@
       "exploits": [
         {
           "edb_id": "7462",
-          "description": "ASPSiteWare Home Builder 1.0/2.0 - 'iType'/'iPro' SQL Injection (SQLi)",
+          "description": "ASP SiteWare Home Builder 1.0/2.0 - 'iType'/'iPro' SQL Injection (SQLi)",
           "date": "2008-12-14",
           "date_added": "2008-12-13",
           "date_updated": "",
@@ -85987,7 +85987,7 @@
       "exploits": [
         {
           "edb_id": "7436",
-          "description": "the net guys aspired2blog - SQL Injection (SQLi) / File Disclosure",
+          "description": "The Net Guys ASPired2Blog - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "",
@@ -86017,7 +86017,7 @@
       "exploits": [
         {
           "edb_id": "7436",
-          "description": "the net guys aspired2blog - SQL Injection (SQLi) / File Disclosure",
+          "description": "The Net Guys ASPired2Blog - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "",
@@ -86509,7 +86509,7 @@
       "exploits": [
         {
           "edb_id": "7339",
-          "description": "template creature - SQL Injection (SQLi) / File Disclosure",
+          "description": "Template Creature - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-04",
           "date_added": "2008-12-03",
           "date_updated": "",
@@ -86539,7 +86539,7 @@
       "exploits": [
         {
           "edb_id": "7339",
-          "description": "template creature - SQL Injection (SQLi) / File Disclosure",
+          "description": "Template Creature - SQL Injection (SQLi) / File Disclosure",
           "date": "2008-12-04",
           "date_added": "2008-12-03",
           "date_updated": "",
@@ -108155,7 +108155,7 @@
       "exploits": [
         {
           "edb_id": "7463",
-          "description": "ASPSiteWare Automotive Dealer 1.0/2.0 - SQL Injection (SQLi)",
+          "description": "ASP SiteWare Automotive Dealer 1.0/2.0 - SQL Injection (SQLi)",
           "date": "2008-12-14",
           "date_added": "2008-12-13",
           "date_updated": "",
@@ -108243,7 +108243,7 @@
       "exploits": [
         {
           "edb_id": "7441",
-          "description": "Joomla! Component live chat - SQL Injection (SQLi) / Open Proxy",
+          "description": "Joomla! Component Live Chat - SQL Injection (SQLi) / Open Proxy",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "",
@@ -108275,7 +108275,7 @@
       "exploits": [
         {
           "edb_id": "7441",
-          "description": "Joomla! Component live chat - SQL Injection (SQLi) / Open Proxy",
+          "description": "Joomla! Component Live Chat - SQL Injection (SQLi) / Open Proxy",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "",
@@ -108307,7 +108307,7 @@
       "exploits": [
         {
           "edb_id": "7441",
-          "description": "Joomla! Component live chat - SQL Injection (SQLi) / Open Proxy",
+          "description": "Joomla! Component Live Chat - SQL Injection (SQLi) / Open Proxy",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "",
@@ -112553,6 +112553,27 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "6292",
+          "description": "One-News Beta 2 - Cross-Site Scripting (XSS) / HTML Injection / SQL Injection (SQLi)",
+          "date": "2008-08-23",
+          "date_added": "2008-08-22",
+          "date_updated": "2016-12-21",
+          "author": "suN8Hclf",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/6292.txt",
+          "application_url": "http://www.exploit-db.comonenews_beta2.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/6292"
+          ]
+        },
+        {
           "edb_id": "32293",
           "description": "One-News Beta 2 - Multiple Input Validation Vulnerabilities",
           "date": "2008-08-23",
@@ -112573,27 +112594,6 @@
           "source_url": "https://www.securityfocus.com/bid/30804/info",
           "urls": [
             "https://www.exploit-db.com/exploits/32293"
-          ]
-        },
-        {
-          "edb_id": "6292",
-          "description": "onenews Beta 2 - Cross-Site Scripting (XSS) / HTML Injection / SQL Injection (SQLi)",
-          "date": "2008-08-23",
-          "date_added": "2008-08-22",
-          "date_updated": "2016-12-21",
-          "author": "suN8Hclf",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/6292.txt",
-          "application_url": "http://www.exploit-db.comonenews_beta2.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/6292"
           ]
         }
       ]
@@ -112865,7 +112865,7 @@
       "exploits": [
         {
           "edb_id": "7227",
-          "description": "Chipmunk topsites - Authentication Bypass / Cross-Site Scripting (XSS)",
+          "description": "Chipmunk Topsites - Authentication Bypass / Cross-Site Scripting (XSS)",
           "date": "2008-11-25",
           "date_added": "2008-11-24",
           "date_updated": "",
@@ -112895,7 +112895,7 @@
       "exploits": [
         {
           "edb_id": "7227",
-          "description": "Chipmunk topsites - Authentication Bypass / Cross-Site Scripting (XSS)",
+          "description": "Chipmunk Topsites - Authentication Bypass / Cross-Site Scripting (XSS)",
           "date": "2008-11-25",
           "date_added": "2008-11-24",
           "date_updated": "",
@@ -114359,7 +114359,7 @@
       "exploits": [
         {
           "edb_id": "31539",
-          "description": "PHPAddressBook 2.0 - 'index.php' SQL Injection (SQLi)",
+          "description": "phpAddressBook 2.0 - 'index.php' SQL Injection (SQLi)",
           "date": "2008-03-26",
           "date_added": "2008-03-26",
           "date_updated": "2014-02-10",
@@ -115807,29 +115807,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "6823",
-          "description": "SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
-          "date": "2008-10-23",
-          "date_added": "2008-10-22",
-          "date_updated": "2026-12-11",
-          "author": "xy7",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/6823.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/6823"
-          ]
-        },
-        {
           "edb_id": "32524",
-          "description": "UC Gateway Investment SiteEngine 5.0 - 'announcements.php' SQL Injection (SQLi)",
+          "description": "BOKAVAN SiteEngine 5.0 - 'announcements.php' SQL Injection (SQLi)",
           "date": "2008-10-23",
           "date_added": "2008-10-23",
           "date_updated": "2014-03-26",
@@ -115849,6 +115828,27 @@
           "urls": [
             "https://www.exploit-db.com/exploits/32524"
           ]
+        },
+        {
+          "edb_id": "6823",
+          "description": "BOKAVAN SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
+          "date": "2008-10-23",
+          "date_added": "2008-10-22",
+          "date_updated": "2026-12-11",
+          "author": "xy7",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/6823.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/6823"
+          ]
         }
       ]
     },
@@ -115858,7 +115858,7 @@
       "exploits": [
         {
           "edb_id": "6823",
-          "description": "SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
+          "description": "BOKAVAN SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
           "date": "2008-10-23",
           "date_added": "2008-10-22",
           "date_updated": "2026-12-11",
@@ -115884,29 +115884,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "6823",
-          "description": "SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
-          "date": "2008-10-23",
-          "date_added": "2008-10-22",
-          "date_updated": "2026-12-11",
-          "author": "xy7",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/6823.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/6823"
-          ]
-        },
-        {
           "edb_id": "32523",
-          "description": "UC Gateway Investment SiteEngine 5.0 - 'api.php' Open Redirect",
+          "description": "BOKAVAN SiteEngine 5.0 - 'api.php' Open Redirect",
           "date": "2008-10-23",
           "date_added": "2008-10-23",
           "date_updated": "2014-03-26",
@@ -115925,6 +115904,27 @@
           "source_url": "https://www.securityfocus.com/bid/31888/info",
           "urls": [
             "https://www.exploit-db.com/exploits/32523"
+          ]
+        },
+        {
+          "edb_id": "6823",
+          "description": "BOKAVAN SiteEngine 5.x - SQL Injection (SQLi) / Open Redirect / Information Disclosure",
+          "date": "2008-10-23",
+          "date_added": "2008-10-22",
+          "date_updated": "2026-12-11",
+          "author": "xy7",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/6823.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/6823"
           ]
         }
       ]

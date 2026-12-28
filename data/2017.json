@@ -22373,7 +22373,7 @@
       "exploits": [
         {
           "edb_id": "44069",
-          "description": "360 Total Security - Local Privilege Escalation (LPE)",
+          "description": "Qihoo 360 Total Security - Local Privilege Escalation (LPE)",
           "date": "2017-07-12",
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
@@ -25497,7 +25497,7 @@
       "exploits": [
         {
           "edb_id": "43963",
-          "description": "Wonder CMS 2.3.1 - Unrestricted File Upload",
+          "description": "WonderCMS 2.3.1 - Unrestricted File Upload",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-09-11",
@@ -25524,7 +25524,7 @@
       "exploits": [
         {
           "edb_id": "43964",
-          "description": "Wonder CMS 2.3.1 - 'Host' Header Injection",
+          "description": "WonderCMS 2.3.1 - 'Host' Header Injection",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-02-05",
@@ -30973,7 +30973,7 @@
       "exploits": [
         {
           "edb_id": "43186",
-          "description": "Winamp Pro 5.66.Build.3512 - Memory Corruption Crash (PoC)",
+          "description": "Radionomy Winamp Pro 5.66.Build.3512 - Memory Corruption Crash (PoC)",
           "date": "2017-11-22",
           "date_added": "2017-11-27",
           "date_updated": "2017-11-27",
@@ -34615,7 +34615,7 @@
       "exploits": [
         {
           "edb_id": "43406",
-          "description": "ALLMediaServer 0.95 - Buffer Overflow Crash (PoC)",
+          "description": "ALLPlayer ALLMediaServer 0.95 - Buffer Overflow Crash (PoC)",
           "date": "2017-12-27",
           "date_added": "2017-12-27",
           "date_updated": "2017-12-28",
@@ -34636,7 +34636,7 @@
         },
         {
           "edb_id": "43523",
-          "description": "ALLMediaServer 0.95 - Remote Buffer Overflow",
+          "description": "ALLPlayer ALLMediaServer 0.95 - Remote Buffer Overflow",
           "date": "2018-01-11",
           "date_added": "2018-01-12",
           "date_updated": "2018-01-12",
@@ -34657,7 +34657,7 @@
         },
         {
           "edb_id": "43407",
-          "description": "ALLMediaServer 0.95 - Remote Buffer Overflow (Metasploit)",
+          "description": "ALLPlayer ALLMediaServer 0.95 - Remote Buffer Overflow (Metasploit)",
           "date": "2017-12-28",
           "date_added": "2017-12-28",
           "date_updated": "2018-01-10",

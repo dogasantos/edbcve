@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "21192",
-          "description": "STunnel 3.x - Client Negotiation Protocol Format String",
+          "description": "Stunnel 3.x - Client Negotiation Protocol Format String",
           "date": "2001-12-22",
           "date_added": "2001-12-22",
           "date_updated": "2012-09-09",
@@ -4103,7 +4103,7 @@
       "exploits": [
         {
           "edb_id": "21377",
-          "description": "TurnkeyWebTools SunShop Shopping Cart 1.5/2.x - 'name' Stored Cross-Site Scripting (XSS)",
+          "description": "Turnkey Web Tools SunShop Shopping Cart 1.5/2.x - 'name' Stored Cross-Site Scripting (XSS)",
           "date": "2002-04-13",
           "date_added": "2002-04-13",
           "date_updated": "2012-09-19",
@@ -7918,7 +7918,7 @@
       "exploits": [
         {
           "edb_id": "21517",
-          "description": "Voxel Dot Net CBms 0.x - Multiple Code Injection",
+          "description": "Voxel Dot Net CBMS 0.x - Multiple Code Injection",
           "date": "2002-06-06",
           "date_added": "2002-06-06",
           "date_updated": "2012-09-24",
@@ -12282,7 +12282,7 @@
       "exploits": [
         {
           "edb_id": "21783",
-          "description": "PHPGB 1.1/1.2 - PHP Code Injection",
+          "description": "phpGB 1.1/1.2 - PHP Code Injection",
           "date": "2002-09-09",
           "date_added": "2002-09-09",
           "date_updated": "2012-10-07",
@@ -14388,7 +14388,7 @@
       "exploits": [
         {
           "edb_id": "21557",
-          "description": "ZeroBoard 4.1 - '_head.php' Remote File Inclusion (RFI)",
+          "description": "Zeroboard 4.1 - '_head.php' Remote File Inclusion (RFI)",
           "date": "2002-06-15",
           "date_added": "2002-06-15",
           "date_updated": "2012-09-27",
@@ -15896,7 +15896,7 @@
       "exploits": [
         {
           "edb_id": "21529",
-          "description": "W-Agora 4.1.x - 'inc_dir' Remote File Inclusion (RFI)",
+          "description": "w-Agora 4.1.x - 'inc_dir' Remote File Inclusion (RFI)",
           "date": "2002-06-10",
           "date_added": "2002-06-10",
           "date_updated": "2012-09-26",
@@ -16498,7 +16498,7 @@
       "exploits": [
         {
           "edb_id": "21707",
-          "description": "GoAhead Web Server 2.1 - Arbitrary Command Execution",
+          "description": "GoAhead WebServer 2.1 - Arbitrary Command Execution",
           "date": "2002-08-14",
           "date_added": "2002-08-14",
           "date_updated": "2012-10-03",
@@ -17758,7 +17758,7 @@
       "exploits": [
         {
           "edb_id": "22109",
-          "description": "W-Agora 4.1.6 - 'editform.php' Reflected Cross-Site Scripting (XSS)",
+          "description": "w-Agora 4.1.6 - 'editform.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2002-12-22",
           "date_added": "2002-12-22",
           "date_updated": "2012-10-20",

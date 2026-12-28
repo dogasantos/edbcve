@@ -467,7 +467,7 @@
       "exploits": [
         {
           "edb_id": "50853",
-          "description": "minewebcms 1.15.2 - Cross-Site Scripting (XSS)",
+          "description": "MineWebCMS 1.15.2 - Cross-Site Scripting (XSS)",
           "date": "2022-04-07",
           "date_added": "2022-04-07",
           "date_updated": "2022-04-07",
@@ -3161,7 +3161,7 @@
       "exploits": [
         {
           "edb_id": "50855",
-          "description": "ICEHRM 31.0.0.0S - Cross-Site Request Forgery (CSRF) to Account Deletion",
+          "description": "IceHrm 31.0.0.0S - Cross-Site Request Forgery (CSRF) to Account Deletion",
           "date": "2022-04-07",
           "date_added": "2022-04-07",
           "date_updated": "2026-11-23",

@@ -12825,7 +12825,7 @@
       "exploits": [
         {
           "edb_id": "46804",
-          "description": "Prinect Archive System 2015 Release 2.6 - Cross-Site Scripting (XSS)",
+          "description": "Heidelberger Druckmaschinen Prinect Archive System 2015 Release 2.6 - Cross-Site Scripting (XSS)",
           "date": "2019-05-07",
           "date_added": "2019-05-07",
           "date_updated": "2019-05-07",
@@ -27497,7 +27497,7 @@
       "exploits": [
         {
           "edb_id": "47563",
-          "description": "Alloksoft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - Buffer Overflow Crash (PoC)",
+          "description": "Allok Soft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - Buffer Overflow Crash (PoC)",
           "date": "2019-10-30",
           "date_added": "2019-10-30",
           "date_updated": "2026-11-23",
@@ -27521,7 +27521,7 @@
         },
         {
           "edb_id": "47568",
-          "description": "Alloksoft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - SEH Buffer Overflow",
+          "description": "Allok Soft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - SEH Buffer Overflow",
           "date": "2019-10-31",
           "date_added": "2019-10-31",
           "date_updated": "2026-11-23",
@@ -27551,7 +27551,7 @@
       "exploits": [
         {
           "edb_id": "47563",
-          "description": "Alloksoft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - Buffer Overflow Crash (PoC)",
+          "description": "Allok Soft WMV to AVI MPEG DVD WMV Convertor 4.6.1217 - Buffer Overflow Crash (PoC)",
           "date": "2019-10-30",
           "date_added": "2019-10-30",
           "date_updated": "2026-11-23",
@@ -32800,7 +32800,7 @@
       "exploits": [
         {
           "edb_id": "46909",
-          "description": "Infiltration-Systems NetAware 1.20 - 'Share Name' Buffer Overflow Crash (PoC)",
+          "description": "Infiltration Systems NetAware 1.20 - 'Share Name' Buffer Overflow Crash (PoC)",
           "date": "2019-05-23",
           "date_added": "2019-05-23",
           "date_updated": "2026-11-23",
@@ -32827,7 +32827,7 @@
       "exploits": [
         {
           "edb_id": "46908",
-          "description": "Infiltration-Systems NetAware 1.20 - 'Add Block' Buffer Overflow Crash (PoC)",
+          "description": "Infiltration Systems NetAware 1.20 - 'Add Block' Buffer Overflow Crash (PoC)",
           "date": "2019-05-23",
           "date_added": "2019-05-23",
           "date_updated": "2026-11-23",
@@ -33292,7 +33292,7 @@
       "exploits": [
         {
           "edb_id": "46708",
-          "description": "PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
+          "description": "UltraVNC PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
           "date": "2019-04-16",
           "date_added": "2019-04-16",
           "date_updated": "2026-12-11",
@@ -33322,7 +33322,7 @@
       "exploits": [
         {
           "edb_id": "46709",
-          "description": "PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
+          "description": "UltraVNC PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
           "date": "2019-04-16",
           "date_added": "2019-04-16",
           "date_updated": "2026-12-11",
@@ -33382,7 +33382,7 @@
       "exploits": [
         {
           "edb_id": "46470",
-          "description": "Acutesystems TransMac 12.3 - 'Volume name' Buffer Overflow Crash (PoC)",
+          "description": "Acute Systems TransMac 12.3 - 'Volume name' Buffer Overflow Crash (PoC)",
           "date": "2019-02-28",
           "date_added": "2019-02-28",
           "date_updated": "2026-11-23",

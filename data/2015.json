@@ -5495,7 +5495,7 @@
       "exploits": [
         {
           "edb_id": "37395",
-          "description": "ManageEngine Asset Explorer 6.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "ManageEngine AssetExplorer 6.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2015-06-26",
           "date_added": "2015-06-26",
           "date_updated": "2015-06-26",
@@ -15355,7 +15355,7 @@
       "exploits": [
         {
           "edb_id": "37602",
-          "description": "ZenPhoto 1.4.8 - Multiple Vulnerabilities",
+          "description": "Zenphoto 1.4.8 - Multiple Vulnerabilities",
           "date": "2015-07-13",
           "date_added": "2015-07-13",
           "date_updated": "2015-07-13",
@@ -15388,7 +15388,7 @@
       "exploits": [
         {
           "edb_id": "37602",
-          "description": "ZenPhoto 1.4.8 - Multiple Vulnerabilities",
+          "description": "Zenphoto 1.4.8 - Multiple Vulnerabilities",
           "date": "2015-07-13",
           "date_added": "2015-07-13",
           "date_updated": "2015-07-13",
@@ -15421,7 +15421,7 @@
       "exploits": [
         {
           "edb_id": "37602",
-          "description": "ZenPhoto 1.4.8 - Multiple Vulnerabilities",
+          "description": "Zenphoto 1.4.8 - Multiple Vulnerabilities",
           "date": "2015-07-13",
           "date_added": "2015-07-13",
           "date_updated": "2015-07-13",

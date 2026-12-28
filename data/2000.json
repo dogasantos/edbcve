@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "19687",
-          "description": "RealNetworks Real Server 5.0 - 'ramgen' Buffer Overflow Crash (PoC)",
+          "description": "RealNetworks RealServer 5.0 - 'ramgen' Buffer Overflow Crash (PoC)",
           "date": "1999-12-23",
           "date_added": "1999-12-23",
           "date_updated": "2012-07-08",
@@ -2862,7 +2862,7 @@
       "exploits": [
         {
           "edb_id": "19757",
-          "description": "Sun Workshop 5.0 - Licensing Manager Symlink",
+          "description": "Sun WorkShop 5.0 - Licensing Manager Symlink",
           "date": "2000-02-21",
           "date_added": "2000-02-21",
           "date_updated": "2012-07-11",
@@ -3432,7 +3432,7 @@
       "exploits": [
         {
           "edb_id": "19815",
-          "description": "vqSoft vqserver for windows 1.9.9 - Directory Traversal",
+          "description": "vqSoft vqServer for Windows 1.9.9 - Directory Traversal",
           "date": "2000-03-21",
           "date_added": "2000-03-21",
           "date_updated": "2012-07-14",
@@ -3918,7 +3918,7 @@
       "exploits": [
         {
           "edb_id": "19856",
-          "description": "RealNetworks Real Server 7.0 / GameHouse dldisplay ActiveX control 0 - Denial of Service (DoS)",
+          "description": "RealNetworks RealServer 7.0 / GameHouse dldisplay ActiveX control 0 - Denial of Service (DoS)",
           "date": "2000-04-20",
           "date_added": "2000-04-20",
           "date_updated": "2012-07-22",
@@ -4867,7 +4867,7 @@
       "exploits": [
         {
           "edb_id": "19890",
-          "description": "ultrascripts ultraboard 1.6 - Directory Traversal",
+          "description": "UltraScripts UltraBoard 1.6 - Directory Traversal",
           "date": "2000-05-03",
           "date_added": "2000-05-03",
           "date_updated": "2012-07-17",
@@ -7189,7 +7189,7 @@
       "exploits": [
         {
           "edb_id": "19977",
-          "description": "RealNetworks Real Server 7.0/7.0.1/8.0 Beta - view-source Denial of Service (DoS)",
+          "description": "RealNetworks RealServer 7.0/7.0.1/8.0 Beta - view-source Denial of Service (DoS)",
           "date": "2000-06-01",
           "date_added": "2000-06-01",
           "date_updated": "2012-07-20",
@@ -10862,7 +10862,7 @@
       "exploits": [
         {
           "edb_id": "20135",
-          "description": "nai net tools pki server 1.0 - Directory Traversal",
+          "description": "NAI Net Tools PKI Server 1.0 - Directory Traversal",
           "date": "2000-08-02",
           "date_added": "2000-08-02",
           "date_updated": "2012-07-31",
@@ -12364,7 +12364,7 @@
       "exploits": [
         {
           "edb_id": "20208",
-          "description": "nathan purciful phpphotoalbum 0.9.9 - Directory Traversal",
+          "description": "Nathan Purciful phpPhotoAlbum 0.9.9 - Directory Traversal",
           "date": "2000-09-07",
           "date_added": "2000-09-07",
           "date_updated": "2012-08-03",
@@ -13226,7 +13226,7 @@
       "exploits": [
         {
           "edb_id": "20280",
-          "description": "Bytes interactive Web shopper 1.0/2.0 - Directory Traversal",
+          "description": "Bytes Interactive Web Shopper 1.0/2.0 - Directory Traversal",
           "date": "2000-10-08",
           "date_added": "2000-10-08",
           "date_updated": "2016-11-25",
@@ -14506,7 +14506,7 @@
       "exploits": [
         {
           "edb_id": "20279",
-          "description": "extropia webstore 1.0/2.0 - Directory Traversal",
+          "description": "eXtropia WebStore 1.0/2.0 - Directory Traversal",
           "date": "2000-10-09",
           "date_added": "2000-10-09",
           "date_updated": "2012-08-06",
@@ -14987,7 +14987,7 @@
       "exploits": [
         {
           "edb_id": "20234",
-          "description": "extent technologies rbs isp 2.5 - Directory Traversal",
+          "description": "Extent Technologies RBS ISP 2.5 - Directory Traversal",
           "date": "2000-09-21",
           "date_added": "2000-09-21",
           "date_updated": "2012-08-04",
@@ -15557,7 +15557,7 @@
       "exploits": [
         {
           "edb_id": "20507",
-          "description": "alex heiphetz Group EZshopper 2.0/3.0 - Directory Traversal",
+          "description": "Alex Heiphetz Group EZshopper 2.0/3.0 - Directory Traversal",
           "date": "2000-12-13",
           "date_added": "2000-12-13",
           "date_updated": "2012-08-14",
@@ -16672,7 +16672,7 @@
       "exploits": [
         {
           "edb_id": "20966",
-          "description": "Netscape PublishingXPert 2.0/2.2/2.5 - Local File Reading",
+          "description": "Netscape PublishingXpert 2.0/2.2/2.5 - Local File Reading",
           "date": "2000-04-06",
           "date_added": "2000-04-06",
           "date_updated": "2012-08-31",

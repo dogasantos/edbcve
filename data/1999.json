@@ -4297,7 +4297,7 @@
       "exploits": [
         {
           "edb_id": "19086",
-          "description": "WU-FTPD 2.4.2 / SCO Open Server 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (1)",
+          "description": "WU-FTPD 2.4.2 / SCO OpenServer 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (1)",
           "date": "1999-02-09",
           "date_added": "1999-02-09",
           "date_updated": "2017-11-16",
@@ -4320,7 +4320,7 @@
         },
         {
           "edb_id": "19087",
-          "description": "WU-FTPD 2.4.2 / SCO Open Server 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (2)",
+          "description": "WU-FTPD 2.4.2 / SCO OpenServer 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (2)",
           "date": "1999-02-09",
           "date_added": "1999-02-09",
           "date_updated": "2017-11-16",
@@ -7983,7 +7983,7 @@
       "exploits": [
         {
           "edb_id": "19644",
-          "description": "Symantec mail-gear 1.0 - Directory Traversal",
+          "description": "Symantec Mail-Gear 1.0 - Directory Traversal",
           "date": "1999-11-29",
           "date_added": "1999-11-29",
           "date_updated": "2012-07-06",
@@ -8766,7 +8766,7 @@
       "exploits": [
         {
           "edb_id": "19542",
-          "description": "SCO Open Server 5.0.5 - 'userOsa' Symlink",
+          "description": "SCO OpenServer 5.0.5 - 'userOsa' Symlink",
           "date": "1999-10-11",
           "date_added": "1999-10-11",
           "date_updated": "2012-07-02",
@@ -13900,7 +13900,7 @@
       "exploits": [
         {
           "edb_id": "19249",
-          "description": "Xcmail 0.99.6 - Local Buffer Overflow",
+          "description": "XCmail 0.99.6 - Local Buffer Overflow",
           "date": "1999-03-02",
           "date_added": "1999-03-02",
           "date_updated": "2017-11-15",

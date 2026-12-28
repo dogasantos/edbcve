@@ -559,7 +559,7 @@
       "exploits": [
         {
           "edb_id": "20489",
-          "description": "keware technologies homeseer 1.4 - Directory Traversal",
+          "description": "Keware Technologies HomeSeer 1.4 - Directory Traversal",
           "date": "2000-12-07",
           "date_added": "2000-12-07",
           "date_updated": "2012-08-13",
@@ -2370,7 +2370,7 @@
       "exploits": [
         {
           "edb_id": "20622",
-          "description": "Xmail 0.5/0.6 CTRLServer - Arbitrary Commands",
+          "description": "XMail 0.5/0.6 CTRLServer - Arbitrary Commands",
           "date": "2001-02-01",
           "date_added": "2001-01-01",
           "date_updated": "2012-08-18",
@@ -2602,7 +2602,7 @@
       "exploits": [
         {
           "edb_id": "20616",
-          "description": "soft lite serverworx 3.0 - Directory Traversal",
+          "description": "SoftLite ServerWorx 3.0 - Directory Traversal",
           "date": "2001-02-07",
           "date_added": "2001-02-07",
           "date_updated": "2012-08-18",
@@ -3399,7 +3399,7 @@
       "exploits": [
         {
           "edb_id": "20584",
-          "description": "fastream ftp++ 2.0 - Directory Traversal",
+          "description": "Fastream FTP++ 2.0 - Directory Traversal",
           "date": "2001-01-22",
           "date_added": "2001-01-22",
           "date_updated": "2012-08-17",
@@ -4008,7 +4008,7 @@
       "exploits": [
         {
           "edb_id": "20635",
-          "description": "caucho Technology resin 1.2 - Directory Traversal",
+          "description": "Caucho Technology Resin 1.2 - Directory Traversal",
           "date": "2001-02-16",
           "date_added": "2001-02-16",
           "date_updated": "2012-08-18",
@@ -4037,7 +4037,7 @@
       "exploits": [
         {
           "edb_id": "20636",
-          "description": "thinking arts es.one 1.0 - Directory Traversal",
+          "description": "Thinking Arts ES.One 1.0 - Directory Traversal",
           "date": "2001-02-16",
           "date_added": "2001-02-16",
           "date_updated": "2012-08-18",
@@ -4996,7 +4996,7 @@
       "exploits": [
         {
           "edb_id": "20753",
-          "description": "IBM Websphere/Net.Commerce 3 - CGI-BIN Macro Buffer Overflow Crash (PoC)",
+          "description": "IBM WebSphere/Net.Commerce 3 - CGI-BIN Macro Buffer Overflow Crash (PoC)",
           "date": "2001-04-13",
           "date_added": "2001-04-13",
           "date_updated": "2012-08-22",
@@ -6248,7 +6248,7 @@
       "exploits": [
         {
           "edb_id": "20807",
-          "description": "datawizard webxq 2.1.204 - Directory Traversal",
+          "description": "DataWizard WebXQ 2.1.204 - Directory Traversal",
           "date": "2001-04-27",
           "date_added": "2001-04-27",
           "date_updated": "2012-08-25",
@@ -7383,7 +7383,7 @@
       "exploits": [
         {
           "edb_id": "20717",
-          "description": "elron im Anti-Virus 3.0.3 - Directory Traversal",
+          "description": "Elron IM Anti-Virus 3.0.3 - Directory Traversal",
           "date": "2001-03-23",
           "date_added": "2001-03-23",
           "date_updated": "2012-08-22",
@@ -7441,7 +7441,7 @@
       "exploits": [
         {
           "edb_id": "20737",
-          "description": "SCO Open Server 5.0.6 - lpshut Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - lpshut Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7470,7 +7470,7 @@
       "exploits": [
         {
           "edb_id": "20739",
-          "description": "SCO Open Server 5.0.6 - lpusers Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - lpusers Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7499,7 +7499,7 @@
       "exploits": [
         {
           "edb_id": "20742",
-          "description": "SCO Open Server 5.0.6 - recon Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - recon Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7528,7 +7528,7 @@
       "exploits": [
         {
           "edb_id": "20736",
-          "description": "SCO Open Server 5.0.6 - lpforms Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - lpforms Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -8142,7 +8142,7 @@
       "exploits": [
         {
           "edb_id": "20878",
-          "description": "mimanet source viewer 2.0 - Directory Traversal",
+          "description": "MIMAnet Source Viewer 2.0 - Directory Traversal",
           "date": "2001-05-23",
           "date_added": "2001-05-23",
           "date_updated": "2012-08-28",
@@ -8781,7 +8781,7 @@
       "exploits": [
         {
           "edb_id": "20941",
-          "description": "W3M 0.1/0.2 - Malformed MIME Header Buffer Overflow",
+          "description": "w3m 0.1/0.2 - Malformed MIME Header Buffer Overflow",
           "date": "2001-06-19",
           "date_added": "2001-06-19",
           "date_updated": "2012-08-30",
@@ -10350,7 +10350,7 @@
       "exploits": [
         {
           "edb_id": "20939",
-          "description": "DC Scripts DCShop Beta 1.0 02 - 'auth_user_file.txt' Credential Disclosure",
+          "description": "DCScripts DCShop Beta 1.0 02 - 'auth_user_file.txt' Credential Disclosure",
           "date": "2001-06-18",
           "date_added": "2001-06-18",
           "date_updated": "2012-08-30",
@@ -10374,7 +10374,7 @@
         },
         {
           "edb_id": "20938",
-          "description": "DC Scripts DCShop Beta 1.0 02 - 'orders.txt' Information Disclosure",
+          "description": "DCScripts DCShop Beta 1.0 02 - 'orders.txt' Information Disclosure",
           "date": "2001-06-18",
           "date_added": "2001-06-18",
           "date_updated": "2012-08-30",
@@ -11034,7 +11034,7 @@
       "exploits": [
         {
           "edb_id": "21160",
-          "description": "ibm informix Web Datablade 3.x/4.1 - Directory Traversal",
+          "description": "IBM Informix Web Datablade 3.x/4.1 - Directory Traversal",
           "date": "2001-11-22",
           "date_added": "2001-11-22",
           "date_updated": "2012-09-08",

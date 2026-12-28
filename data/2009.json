@@ -752,7 +752,7 @@
       "exploits": [
         {
           "edb_id": "7680",
-          "description": "ezpack 4.2b2 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "ezPack 4.2b2 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2009-01-06",
           "date_added": "2009-01-05",
           "date_updated": "",
@@ -782,7 +782,7 @@
       "exploits": [
         {
           "edb_id": "7680",
-          "description": "ezpack 4.2b2 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "ezPack 4.2b2 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2009-01-06",
           "date_added": "2009-01-05",
           "date_updated": "",
@@ -4418,7 +4418,7 @@
       "exploits": [
         {
           "edb_id": "7900",
-          "description": "Social Engine 3.06 - 'category_id' SQL Injection (SQLi)",
+          "description": "SocialEngine 3.06 - 'category_id' SQL Injection (SQLi)",
           "date": "2009-01-28",
           "date_added": "2009-01-27",
           "date_updated": "2017-01-24",
@@ -14521,7 +14521,7 @@
       "exploits": [
         {
           "edb_id": "8291",
-          "description": "acute control panel 1.0.0 - SQL Injection (SQLi) / Remote File Inclusion (RFI)",
+          "description": "Acute Control Panel 1.0.0 - SQL Injection (SQLi) / Remote File Inclusion (RFI)",
           "date": "2009-03-26",
           "date_added": "2009-03-25",
           "date_updated": "",
@@ -14552,7 +14552,7 @@
       "exploits": [
         {
           "edb_id": "8291",
-          "description": "acute control panel 1.0.0 - SQL Injection (SQLi) / Remote File Inclusion (RFI)",
+          "description": "Acute Control Panel 1.0.0 - SQL Injection (SQLi) / Remote File Inclusion (RFI)",
           "date": "2009-03-26",
           "date_added": "2009-03-25",
           "date_updated": "",
@@ -17631,7 +17631,7 @@
       "exploits": [
         {
           "edb_id": "7936",
-          "description": "sma-db 0.3.12 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "SMA-DB 0.3.12 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-02-02",
           "date_added": "2009-02-01",
           "date_updated": "",
@@ -17661,7 +17661,7 @@
       "exploits": [
         {
           "edb_id": "7936",
-          "description": "sma-db 0.3.12 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "SMA-DB 0.3.12 - Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-02-02",
           "date_added": "2009-02-01",
           "date_updated": "",
@@ -20982,7 +20982,7 @@
       "exploits": [
         {
           "edb_id": "8624",
-          "description": "Soritong MP3 Player 1.0 - '.m3u' Local SEH Buffer Overflow",
+          "description": "Sorinara Soritong MP3 Player 1.0 - '.m3u' Local SEH Buffer Overflow",
           "date": "2009-05-07",
           "date_added": "2009-05-06",
           "date_updated": "",
@@ -21277,7 +21277,7 @@
       "exploits": [
         {
           "edb_id": "8689",
-          "description": "2DayBiz Business Community Script - Multiple Vulnerabilities",
+          "description": "2daybiz Business Community Script - Multiple Vulnerabilities",
           "date": "2009-05-14",
           "date_added": "2009-05-13",
           "date_updated": "",
@@ -21307,7 +21307,7 @@
       "exploits": [
         {
           "edb_id": "8689",
-          "description": "2DayBiz Business Community Script - Multiple Vulnerabilities",
+          "description": "2daybiz Business Community Script - Multiple Vulnerabilities",
           "date": "2009-05-14",
           "date_added": "2009-05-13",
           "date_updated": "",
@@ -22864,7 +22864,7 @@
       "exploits": [
         {
           "edb_id": "8691",
-          "description": "2DayBiz Template Monster Clone - 'edituser.php' Change Pass",
+          "description": "2daybiz Template Monster Clone - 'edituser.php' Change Pass",
           "date": "2009-05-14",
           "date_added": "2009-05-13",
           "date_updated": "",
@@ -23801,7 +23801,7 @@
       "exploits": [
         {
           "edb_id": "8702",
-          "description": "2DayBiz Custom T-shirt Design - 'id' SQL Injection (SQLi) / 'id' Cross-Site Scripting (XSS)",
+          "description": "2daybiz Custom T-shirt Design - 'id' SQL Injection (SQLi) / 'id' Cross-Site Scripting (XSS)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -23831,7 +23831,7 @@
       "exploits": [
         {
           "edb_id": "8702",
-          "description": "2DayBiz Custom T-shirt Design - 'id' SQL Injection (SQLi) / 'id' Cross-Site Scripting (XSS)",
+          "description": "2daybiz Custom T-shirt Design - 'id' SQL Injection (SQLi) / 'id' Cross-Site Scripting (XSS)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -26543,7 +26543,7 @@
       "exploits": [
         {
           "edb_id": "8932",
-          "description": "yogurt 0.3 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "Yogurt 0.3 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2009-06-11",
           "date_added": "2009-06-10",
           "date_updated": "",
@@ -26573,7 +26573,7 @@
       "exploits": [
         {
           "edb_id": "8932",
-          "description": "yogurt 0.3 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "Yogurt 0.3 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2009-06-11",
           "date_added": "2009-06-10",
           "date_updated": "",
@@ -27366,7 +27366,7 @@
       "exploits": [
         {
           "edb_id": "8953",
-          "description": "elvin bts 1.2.0 - Multiple Vulnerabilities",
+          "description": "ElvinBTS 1.2.0 - Multiple Vulnerabilities",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -27396,7 +27396,7 @@
         },
         {
           "edb_id": "9342",
-          "description": "elvin bts 1.2.2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "ElvinBTS 1.2.2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-08-03",
           "date_added": "2009-08-02",
           "date_updated": "2026-12-11",
@@ -27426,7 +27426,7 @@
       "exploits": [
         {
           "edb_id": "8953",
-          "description": "elvin bts 1.2.0 - Multiple Vulnerabilities",
+          "description": "ElvinBTS 1.2.0 - Multiple Vulnerabilities",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -27462,7 +27462,7 @@
       "exploits": [
         {
           "edb_id": "8953",
-          "description": "elvin bts 1.2.0 - Multiple Vulnerabilities",
+          "description": "ElvinBTS 1.2.0 - Multiple Vulnerabilities",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -27498,7 +27498,7 @@
       "exploits": [
         {
           "edb_id": "8953",
-          "description": "elvin bts 1.2.0 - Multiple Vulnerabilities",
+          "description": "ElvinBTS 1.2.0 - Multiple Vulnerabilities",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -27534,7 +27534,7 @@
       "exploits": [
         {
           "edb_id": "8953",
-          "description": "elvin bts 1.2.0 - Multiple Vulnerabilities",
+          "description": "ElvinBTS 1.2.0 - Multiple Vulnerabilities",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -28035,7 +28035,7 @@
       "exploits": [
         {
           "edb_id": "8947",
-          "description": "impleo music Collection 2.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Impleo Music Collection 2.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -28065,7 +28065,7 @@
       "exploits": [
         {
           "edb_id": "8947",
-          "description": "impleo music Collection 2.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Impleo Music Collection 2.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -38628,7 +38628,7 @@
       "exploits": [
         {
           "edb_id": "9342",
-          "description": "elvin bts 1.2.2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "ElvinBTS 1.2.2 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-08-03",
           "date_added": "2009-08-02",
           "date_updated": "2026-12-11",
@@ -38863,7 +38863,7 @@
       "exploits": [
         {
           "edb_id": "9434",
-          "description": "tgs CMS 0.x - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / File Disclosure",
+          "description": "TGS CMS 0.x - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / File Disclosure",
           "date": "2009-08-13",
           "date_added": "2009-08-12",
           "date_updated": "",
@@ -38894,7 +38894,7 @@
       "exploits": [
         {
           "edb_id": "9434",
-          "description": "tgs CMS 0.x - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / File Disclosure",
+          "description": "TGS CMS 0.x - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / File Disclosure",
           "date": "2009-08-13",
           "date_added": "2009-08-12",
           "date_updated": "",
@@ -44138,7 +44138,7 @@
       "exploits": [
         {
           "edb_id": "9730",
-          "description": "WX Guestbook 1.1.208 - SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+          "description": "WEBILIX WX Guestbook 1.1.208 - SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -44169,7 +44169,7 @@
       "exploits": [
         {
           "edb_id": "9730",
-          "description": "WX Guestbook 1.1.208 - SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+          "description": "WEBILIX WX Guestbook 1.1.208 - SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -46674,7 +46674,7 @@
       "exploits": [
         {
           "edb_id": "9311",
-          "description": "cmsphp 0.21 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "CMSPHP 0.21 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2009-07-30",
           "date_added": "2009-07-29",
           "date_updated": "",
@@ -46705,7 +46705,7 @@
       "exploits": [
         {
           "edb_id": "9311",
-          "description": "cmsphp 0.21 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
+          "description": "CMSPHP 0.21 - Local File Inclusion (LFI) / Cross-Site Scripting (XSS)",
           "date": "2009-07-30",
           "date_added": "2009-07-29",
           "date_updated": "",
@@ -50611,7 +50611,7 @@
       "exploits": [
         {
           "edb_id": "9106",
-          "description": "Citrix xencenterweb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Citrix XenCenterWeb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2009-07-10",
           "date_added": "2009-07-09",
           "date_updated": "",
@@ -50647,7 +50647,7 @@
       "exploits": [
         {
           "edb_id": "9106",
-          "description": "Citrix xencenterweb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Citrix XenCenterWeb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2009-07-10",
           "date_added": "2009-07-09",
           "date_updated": "",
@@ -50683,7 +50683,7 @@
       "exploits": [
         {
           "edb_id": "9106",
-          "description": "Citrix xencenterweb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Citrix XenCenterWeb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2009-07-10",
           "date_added": "2009-07-09",
           "date_updated": "",
@@ -50719,7 +50719,7 @@
       "exploits": [
         {
           "edb_id": "9106",
-          "description": "Citrix xencenterweb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Citrix XenCenterWeb - Cross-Site Scripting (XSS) / SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2009-07-10",
           "date_added": "2009-07-09",
           "date_updated": "",
@@ -58253,7 +58253,7 @@
         },
         {
           "edb_id": "10478",
-          "description": "IDevSpot iSupport <= 1.8 - Cross-Site Scripting (XSS) / 'include_file' Local File Inclusion (LFI)",
+          "description": "iDevSpot iSupport <= 1.8 - Cross-Site Scripting (XSS) / 'include_file' Local File Inclusion (LFI)",
           "date": "2009-12-16",
           "date_added": "2009-12-15",
           "date_updated": "",
@@ -58285,7 +58285,7 @@
       "exploits": [
         {
           "edb_id": "10478",
-          "description": "IDevSpot iSupport <= 1.8 - Cross-Site Scripting (XSS) / 'include_file' Local File Inclusion (LFI)",
+          "description": "iDevSpot iSupport <= 1.8 - Cross-Site Scripting (XSS) / 'include_file' Local File Inclusion (LFI)",
           "date": "2009-12-16",
           "date_added": "2009-12-15",
           "date_updated": "",
@@ -60725,7 +60725,7 @@
       "exploits": [
         {
           "edb_id": "9165",
-          "description": "webLeague 2.2.0 - Authentication Bypass",
+          "description": "WebLeague 2.2.0 - Authentication Bypass",
           "date": "2009-07-16",
           "date_added": "2009-07-15",
           "date_updated": "",
@@ -60754,7 +60754,7 @@
       "exploits": [
         {
           "edb_id": "9166",
-          "description": "ZenPhoto Gallery 1.2.5 - 'from' Reflected Cross-Site Scripting (XSS) / Admin Password Reset Cross-Site Request Forgery (CSRF)",
+          "description": "Zenphoto Gallery 1.2.5 - 'from' Reflected Cross-Site Scripting (XSS) / Admin Password Reset Cross-Site Request Forgery (CSRF)",
           "date": "2009-07-16",
           "date_added": "2009-07-15",
           "date_updated": "",
@@ -60784,7 +60784,7 @@
       "exploits": [
         {
           "edb_id": "9166",
-          "description": "ZenPhoto Gallery 1.2.5 - 'from' Reflected Cross-Site Scripting (XSS) / Admin Password Reset Cross-Site Request Forgery (CSRF)",
+          "description": "Zenphoto Gallery 1.2.5 - 'from' Reflected Cross-Site Scripting (XSS) / Admin Password Reset Cross-Site Request Forgery (CSRF)",
           "date": "2009-07-16",
           "date_added": "2009-07-15",
           "date_updated": "",
@@ -60814,7 +60814,7 @@
       "exploits": [
         {
           "edb_id": "9154",
-          "description": "ZenPhoto 1.2.5 - 'category' Blind SQL Injection (SQLi)",
+          "description": "Zenphoto 1.2.5 - 'category' Blind SQL Injection (SQLi)",
           "date": "2009-07-15",
           "date_added": "2009-07-14",
           "date_updated": "",
@@ -60844,7 +60844,7 @@
       "exploits": [
         {
           "edb_id": "9154",
-          "description": "ZenPhoto 1.2.5 - 'category' Blind SQL Injection (SQLi)",
+          "description": "Zenphoto 1.2.5 - 'category' Blind SQL Injection (SQLi)",
           "date": "2009-07-15",
           "date_added": "2009-07-14",
           "date_updated": "",
@@ -63769,7 +63769,7 @@
       "exploits": [
         {
           "edb_id": "9260",
-          "description": "skadate dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "SkaDate Dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -63800,7 +63800,7 @@
       "exploits": [
         {
           "edb_id": "9260",
-          "description": "skadate dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "SkaDate Dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -64473,7 +64473,7 @@
       "exploits": [
         {
           "edb_id": "9260",
-          "description": "skadate dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
+          "description": "SkaDate Dating - Local File Inclusion (LFI) / Remote File Inclusion (RFI) / Cross-Site Scripting (XSS)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -66561,7 +66561,7 @@
       "exploits": [
         {
           "edb_id": "9590",
-          "description": "ZeroBoard 4.1 pl7 - 'now_connect()' Remote Code Execution (RCE)",
+          "description": "Zeroboard 4.1 pl7 - 'now_connect()' Remote Code Execution (RCE)",
           "date": "2009-09-04",
           "date_added": "2009-09-03",
           "date_updated": "",
@@ -67174,7 +67174,7 @@
       "exploits": [
         {
           "edb_id": "9800",
-          "description": "Serv-U Web Client 9.0.0.5 - 'Session' Cookie Remote Buffer Overflow (1)",
+          "description": "Rhino Software Serv-U Web Client 9.0.0.5 - 'Session' Cookie Remote Buffer Overflow (1)",
           "date": "2009-11-05",
           "date_added": "2009-11-04",
           "date_updated": "",
@@ -67197,7 +67197,7 @@
         },
         {
           "edb_id": "9966",
-          "description": "Serv-U Web Client 9.0.0.5 - 'Session' Cookie Remote Buffer Overflow (2)",
+          "description": "Rhino Software Serv-U Web Client 9.0.0.5 - 'Session' Cookie Remote Buffer Overflow (2)",
           "date": "2009-11-02",
           "date_added": "2009-11-01",
           "date_updated": "",
@@ -67456,7 +67456,7 @@
       "exploits": [
         {
           "edb_id": "8172",
-          "description": "cms s.builder 3.7 - Remote File Inclusion (RFI)",
+          "description": "CMS S.Builder 3.7 - Remote File Inclusion (RFI)",
           "date": "2009-03-09",
           "date_added": "2009-03-08",
           "date_updated": "2026-11-23",
@@ -68509,7 +68509,7 @@
       "exploits": [
         {
           "edb_id": "9524",
-          "description": "totalcalendar 2.4 - Blind SQL Injection (SQLi) / Local File Inclusion (LFI)",
+          "description": "TotalCalendar 2.4 - Blind SQL Injection (SQLi) / Local File Inclusion (LFI)",
           "date": "2009-08-26",
           "date_added": "2009-08-25",
           "date_updated": "",
@@ -68539,7 +68539,7 @@
       "exploits": [
         {
           "edb_id": "9524",
-          "description": "totalcalendar 2.4 - Blind SQL Injection (SQLi) / Local File Inclusion (LFI)",
+          "description": "TotalCalendar 2.4 - Blind SQL Injection (SQLi) / Local File Inclusion (LFI)",
           "date": "2009-08-26",
           "date_added": "2009-08-25",
           "date_updated": "",

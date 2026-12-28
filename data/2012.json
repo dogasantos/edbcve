@@ -8802,7 +8802,7 @@
       "exploits": [
         {
           "edb_id": "37045",
-          "description": "osCMax 2.5 - '/admin/geo_zones.php?zID' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/geo_zones.php?zID' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8825,7 +8825,7 @@
         },
         {
           "edb_id": "37039",
-          "description": "osCMax 2.5 - '/admin/htaccess.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/htaccess.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8848,7 +8848,7 @@
         },
         {
           "edb_id": "37044",
-          "description": "osCMax 2.5 - '/admin/information_manager.php?information_id' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/information_manager.php?information_id' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8871,7 +8871,7 @@
         },
         {
           "edb_id": "37038",
-          "description": "osCMax 2.5 - '/admin/login.php?Username' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/login.php?Username' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8894,7 +8894,7 @@
         },
         {
           "edb_id": "37046",
-          "description": "osCMax 2.5 - '/admin/new_attributes_include.php?pageTitle' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/new_attributes_include.php?pageTitle' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8917,7 +8917,7 @@
         },
         {
           "edb_id": "37043",
-          "description": "osCMax 2.5 - '/admin/stats_customers.php?sorted' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/stats_customers.php?sorted' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8940,7 +8940,7 @@
         },
         {
           "edb_id": "37042",
-          "description": "osCMax 2.5 - '/admin/stats_monthly_sales.php?status' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/stats_monthly_sales.php?status' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8963,7 +8963,7 @@
         },
         {
           "edb_id": "37041",
-          "description": "osCMax 2.5 - '/admin/stats_products_purchased.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/stats_products_purchased.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -8986,7 +8986,7 @@
         },
         {
           "edb_id": "37040",
-          "description": "osCMax 2.5 - '/admin/xsell.php?search' Cross-Site Scripting (XSS)",
+          "description": "osCmax 2.5 - '/admin/xsell.php?search' Cross-Site Scripting (XSS)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -9015,7 +9015,7 @@
       "exploits": [
         {
           "edb_id": "37047",
-          "description": "osCMax 2.5 - '/admin/login.php?Username' SQL Injection (SQLi)",
+          "description": "osCmax 2.5 - '/admin/login.php?Username' SQL Injection (SQLi)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -9038,7 +9038,7 @@
         },
         {
           "edb_id": "37048",
-          "description": "osCMax 2.5 - '/admin/stats_monthly_sales.php?status' SQL Injection (SQLi)",
+          "description": "osCmax 2.5 - '/admin/stats_monthly_sales.php?status' SQL Injection (SQLi)",
           "date": "2012-04-04",
           "date_added": "2012-04-04",
           "date_updated": "2015-05-18",
@@ -13280,7 +13280,7 @@
       "exploits": [
         {
           "edb_id": "20362",
-          "description": "SmarterTools smartermail free 9.2 - Stored Cross-Site Scripting (XSS)",
+          "description": "SmarterTools SmarterMail Free 9.2 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13400,7 +13400,7 @@
       "exploits": [
         {
           "edb_id": "20358",
-          "description": "WordPress Plugin mini mail Dashboard widget 1.42 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Mini Mail Dashboard Widget 1.42 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13516,7 +13516,7 @@
       "exploits": [
         {
           "edb_id": "20352",
-          "description": "AfterLogic mailsuite pro (VMware Appliance) 6.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "AfterLogic MailSuite Pro (VMware Appliance) 6.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13545,7 +13545,7 @@
       "exploits": [
         {
           "edb_id": "20351",
-          "description": "mailenable enterprise 6.5 - Stored Cross-Site Scripting (XSS)",
+          "description": "MailEnable Enterprise 6.5 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13574,7 +13574,7 @@
       "exploits": [
         {
           "edb_id": "20035",
-          "description": "Ipswitch whatsup gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Ipswitch WhatsUp Gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2012-07-22",
           "date_added": "2012-07-22",
           "date_updated": "2012-07-22",
@@ -13604,7 +13604,7 @@
       "exploits": [
         {
           "edb_id": "20350",
-          "description": "escon supportportal pro 3.0 - Stored Cross-Site Scripting (XSS)",
+          "description": "Escon SupportPortal Pro 3.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13633,7 +13633,7 @@
       "exploits": [
         {
           "edb_id": "20349",
-          "description": "emailarchitect enterprise email server 10.0 - Stored Cross-Site Scripting (XSS)",
+          "description": "EmailArchitect Enterprise Email Server 10.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-08",
           "date_added": "2012-08-08",
           "date_updated": "2012-08-08",
@@ -13774,7 +13774,7 @@
       "exploits": [
         {
           "edb_id": "20035",
-          "description": "Ipswitch whatsup gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Ipswitch WhatsUp Gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2012-07-22",
           "date_added": "2012-07-22",
           "date_updated": "2012-07-22",
@@ -19168,7 +19168,7 @@
       "exploits": [
         {
           "edb_id": "21056",
-          "description": "Group Office Calendar < 4.0.90 - '/calendar/json.php' SQL Injection (SQLi)",
+          "description": "Group-Office Calendar < 4.0.90 - '/calendar/json.php' SQL Injection (SQLi)",
           "date": "2012-09-04",
           "date_added": "2012-09-04",
           "date_updated": "2012-09-04",
@@ -19290,7 +19290,7 @@
       "exploits": [
         {
           "edb_id": "18808",
-          "description": "SAMSUNG NET-i Viewer 1.37 - 'RequestScreenOptimization' ActiveX SEH Overwrite",
+          "description": "Samsung NET-i Viewer 1.37 - 'RequestScreenOptimization' ActiveX SEH Overwrite",
           "date": "2012-05-01",
           "date_added": "2012-05-01",
           "date_updated": "2012-05-01",
@@ -20269,7 +20269,7 @@
       "exploits": [
         {
           "edb_id": "20035",
-          "description": "Ipswitch whatsup gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Ipswitch WhatsUp Gold 15.02 - Stored Cross-Site Scripting (XSS) / Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2012-07-22",
           "date_added": "2012-07-22",
           "date_updated": "2012-07-22",
@@ -23306,7 +23306,7 @@
       "exploits": [
         {
           "edb_id": "23324",
-          "description": "Axway Secure Transport <= 5.1 SP2 - Directory Traversal",
+          "description": "Axway SecureTransport <= 5.1 SP2 - Directory Traversal",
           "date": "2012-12-12",
           "date_added": "2012-12-12",
           "date_updated": "2012-12-12",
@@ -26266,7 +26266,7 @@
       "exploits": [
         {
           "edb_id": "22397",
-          "description": "Siemens Sipass Integrated 2.6 Ethernet Bus - Arbitrary Pointer Dereference",
+          "description": "Siemens SiPass Integrated 2.6 Ethernet Bus - Arbitrary Pointer Dereference",
           "date": "2012-11-01",
           "date_added": "2012-11-01",
           "date_updated": "2012-11-01",
@@ -28480,7 +28480,7 @@
       "exploits": [
         {
           "edb_id": "19455",
-          "description": "specview 2.5 build 853 - Directory Traversal",
+          "description": "SpecView 2.5 build 853 - Directory Traversal",
           "date": "2012-06-29",
           "date_added": "2012-06-29",
           "date_updated": "2012-06-29",

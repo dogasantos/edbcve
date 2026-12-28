@@ -2193,7 +2193,7 @@
       "exploits": [
         {
           "edb_id": "47950",
-          "description": "NEOWISE CARBONFTP 1.4 - Weak Password Encryption",
+          "description": "Neowise CarbonFTP 1.4 - Weak Password Encryption",
           "date": "2020-01-21",
           "date_added": "2020-01-21",
           "date_updated": "2026-11-23",
@@ -20754,7 +20754,7 @@
       "exploits": [
         {
           "edb_id": "48078",
-          "description": "Weird-Solutions BOOTP Turbo 2.0.1214 - 'BOOTP Turbo' Unquoted Service Path",
+          "description": "Weird Solutions BOOTP Turbo 2.0.1214 - 'BOOTP Turbo' Unquoted Service Path",
           "date": "2020-02-17",
           "date_added": "2020-02-17",
           "date_updated": "2026-11-23",
@@ -23842,7 +23842,7 @@
       "exploits": [
         {
           "edb_id": "47955",
-          "description": "Weird-Solutions BOOTP Turbo 2.0 - SEH Overwrite Crash (PoC)",
+          "description": "Weird Solutions BOOTP Turbo 2.0 - SEH Overwrite Crash (PoC)",
           "date": "2020-01-23",
           "date_added": "2020-01-23",
           "date_updated": "2026-11-23",

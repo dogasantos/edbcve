@@ -251,7 +251,7 @@
       "exploits": [
         {
           "edb_id": "51339",
-          "description": "Goanywhere Encryption helper 7.1.1 - Remote Code Execution (RCE)",
+          "description": "GoAnywhere Encryption helper 7.1.1 - Remote Code Execution (RCE)",
           "date": "2023-04-08",
           "date_added": "2023-04-08",
           "date_updated": "2023-04-08",
@@ -11224,7 +11224,7 @@
       "exploits": [
         {
           "edb_id": "51354",
-          "description": "ever gauzy 0.281.9 - JWT Weak HMAC secret",
+          "description": "Ever Gauzy 0.281.9 - JWT Weak HMAC secret",
           "date": "2023-04-10",
           "date_added": "2023-04-10",
           "date_updated": "2026-11-23",

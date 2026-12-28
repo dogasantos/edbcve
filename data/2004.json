@@ -4382,7 +4382,7 @@
       "exploits": [
         {
           "edb_id": "23776",
-          "description": "Software602 602Pro LAN Suite - Web Mail Reflected Cross-Site Scripting (XSS)",
+          "description": "Software602 602Pro LAN SUITE - Web Mail Reflected Cross-Site Scripting (XSS)",
           "date": "2004-03-01",
           "date_added": "2004-03-01",
           "date_updated": "2012-12-31",
@@ -10338,7 +10338,7 @@
       "exploits": [
         {
           "edb_id": "24795",
-          "description": "RSSH 2.x - Arbitrary Command Execution",
+          "description": "rssh 2.x - Arbitrary Command Execution",
           "date": "2004-12-02",
           "date_added": "2004-12-02",
           "date_updated": "2013-03-15",
@@ -11140,7 +11140,7 @@
       "exploits": [
         {
           "edb_id": "24806",
-          "description": "darryl burgdorf weblibs 1.0 - Directory Traversal",
+          "description": "Darryl Burgdorf WebLibs 1.0 - Directory Traversal",
           "date": "2004-12-07",
           "date_added": "2004-12-07",
           "date_updated": "2013-03-15",
@@ -15093,7 +15093,7 @@
       "exploits": [
         {
           "edb_id": "24648",
-          "description": "W-Agora 4.1.6a - 'redir_url.php?key' SQL Injection (SQLi)",
+          "description": "w-Agora 4.1.6a - 'redir_url.php?key' SQL Injection (SQLi)",
           "date": "2004-09-30",
           "date_added": "2004-09-30",
           "date_updated": "2013-03-07",
@@ -15122,7 +15122,7 @@
       "exploits": [
         {
           "edb_id": "24650",
-          "description": "W-Agora 4.1.6a - 'download_thread.php?thread' Cross-Site Scripting (XSS)",
+          "description": "w-Agora 4.1.6a - 'download_thread.php?thread' Cross-Site Scripting (XSS)",
           "date": "2004-09-30",
           "date_added": "2004-09-30",
           "date_updated": "2013-03-07",
@@ -15145,7 +15145,7 @@
         },
         {
           "edb_id": "24649",
-          "description": "W-Agora 4.1.6a - 'forgot_password.php?userid' Cross-Site Scripting (XSS)",
+          "description": "w-Agora 4.1.6a - 'forgot_password.php?userid' Cross-Site Scripting (XSS)",
           "date": "2004-09-30",
           "date_added": "2004-09-30",
           "date_updated": "2013-03-07",
@@ -15168,7 +15168,7 @@
         },
         {
           "edb_id": "24652",
-          "description": "W-Agora 4.1.6a - 'login.php?loginuser' Cross-Site Scripting (XSS)",
+          "description": "w-Agora 4.1.6a - 'login.php?loginuser' Cross-Site Scripting (XSS)",
           "date": "2004-09-30",
           "date_added": "2004-09-30",
           "date_updated": "2013-03-07",
@@ -15197,7 +15197,7 @@
       "exploits": [
         {
           "edb_id": "24651",
-          "description": "W-Agora 4.1.6a - 'subscribe_thread.php' HTTP Response Splitting",
+          "description": "w-Agora 4.1.6a - 'subscribe_thread.php' HTTP Response Splitting",
           "date": "2004-09-30",
           "date_added": "2004-09-30",
           "date_updated": "2013-03-07",
@@ -18852,7 +18852,7 @@
       "exploits": [
         {
           "edb_id": "23864",
-          "description": "xweb 1.0 - Directory Traversal",
+          "description": "XWeb 1.0 - Directory Traversal",
           "date": "2004-03-22",
           "date_added": "2004-03-22",
           "date_updated": "2013-01-03",
@@ -24492,7 +24492,7 @@
       "exploits": [
         {
           "edb_id": "23603",
-          "description": "herberlin bremsserver 1.2.4/3.0 - Directory Traversal",
+          "description": "Herberlin BremsServer 1.2.4/3.0 - Directory Traversal",
           "date": "2004-01-26",
           "date_added": "2004-01-26",
           "date_updated": "2016-09-06",

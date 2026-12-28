@@ -8570,7 +8570,7 @@
       "exploits": [
         {
           "edb_id": "50366",
-          "description": "WhatsUpGold 21.0.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "WhatsUp Gold 21.0.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2021-10-01",
           "date_added": "2021-10-01",
           "date_updated": "2021-10-01",
@@ -15336,7 +15336,7 @@
       "exploits": [
         {
           "edb_id": "49851",
-          "description": "Weird-Solutions BOOTP Turbo 2.0.0.1253 - 'bootpt.exe' Unquoted Service Path",
+          "description": "Weird Solutions BOOTP Turbo 2.0.0.1253 - 'bootpt.exe' Unquoted Service Path",
           "date": "2021-05-10",
           "date_added": "2021-05-10",
           "date_updated": "2026-11-23",
@@ -15363,7 +15363,7 @@
       "exploits": [
         {
           "edb_id": "49850",
-          "description": "Weird-Solutions DHCP Broadband 4.1.0.1503 - 'dhcpt.exe' Unquoted Service Path",
+          "description": "Weird Solutions DHCP Broadband 4.1.0.1503 - 'dhcpt.exe' Unquoted Service Path",
           "date": "2021-05-10",
           "date_added": "2021-05-10",
           "date_updated": "2026-11-23",
@@ -16647,7 +16647,7 @@
       "exploits": [
         {
           "edb_id": "49647",
-          "description": "Luidia eBeam education suite 2.5.0.9 - 'eBeam Device Service' Unquoted Service Path",
+          "description": "Luidia eBeam Education Suite 2.5.0.9 - 'eBeam Device Service' Unquoted Service Path",
           "date": "2021-03-15",
           "date_added": "2021-03-15",
           "date_updated": "2026-11-23",

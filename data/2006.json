@@ -4161,7 +4161,7 @@
       "exploits": [
         {
           "edb_id": "20675",
-          "description": "uebimiau webmail 2.7.2 - Stored Cross-Site Scripting (XSS)",
+          "description": "UebiMiau webmail 2.7.2 - Stored Cross-Site Scripting (XSS)",
           "date": "2012-08-20",
           "date_added": "2012-08-20",
           "date_updated": "2012-08-20",
@@ -9600,7 +9600,7 @@
       "exploits": [
         {
           "edb_id": "27310",
-          "description": "Battleaxe Software BttlxeForum 2.0 - 'Failure.asp' Cross-Site Scripting (XSS)",
+          "description": "Battleaxe Software bttlxeForum 2.0 - 'Failure.asp' Cross-Site Scripting (XSS)",
           "date": "2006-02-25",
           "date_added": "2006-02-25",
           "date_updated": "2013-08-03",
@@ -20806,7 +20806,7 @@
       "exploits": [
         {
           "edb_id": "27675",
-          "description": "PHPLister 0.4.1 - 'index.php' Cross-Site Scripting (XSS)",
+          "description": "phpLister 0.4.1 - 'index.php' Cross-Site Scripting (XSS)",
           "date": "2006-04-18",
           "date_added": "2006-04-18",
           "date_updated": "2013-08-18",
@@ -23373,7 +23373,7 @@
       "exploits": [
         {
           "edb_id": "27758",
-          "description": "ezb systems ultraiso 8.0.1392 - Directory Traversal",
+          "description": "EZB Systems UltraISO 8.0.1392 - Directory Traversal",
           "date": "2006-04-28",
           "date_added": "2006-04-28",
           "date_updated": "2013-08-27",
@@ -23431,7 +23431,7 @@
       "exploits": [
         {
           "edb_id": "27746",
-          "description": "winiso 5.3 - Directory Traversal",
+          "description": "WinISO 5.3 - Directory Traversal",
           "date": "2006-04-28",
           "date_added": "2006-04-28",
           "date_updated": "2013-08-27",
@@ -23722,7 +23722,7 @@
       "exploits": [
         {
           "edb_id": "27792",
-          "description": "TurnkeyWebTools SunShop Shopping Cart 3.5 - Multiple Cross-Site Scripting (XSS)",
+          "description": "Turnkey Web Tools SunShop Shopping Cart 3.5 - Multiple Cross-Site Scripting (XSS)",
           "date": "2006-05-01",
           "date_added": "2006-05-01",
           "date_updated": "2013-08-23",
@@ -24636,7 +24636,7 @@
       "exploits": [
         {
           "edb_id": "27795",
-          "description": "ZenPhoto 0.9/1.0 - 'i.php?a' Cross-Site Scripting (XSS)",
+          "description": "Zenphoto 0.9/1.0 - 'i.php?a' Cross-Site Scripting (XSS)",
           "date": "2006-05-02",
           "date_added": "2006-05-02",
           "date_updated": "2013-08-23",
@@ -24659,7 +24659,7 @@
         },
         {
           "edb_id": "27796",
-          "description": "ZenPhoto 0.9/1.0 - 'index.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "Zenphoto 0.9/1.0 - 'index.php' Multiple Cross-Site Scripting (XSS)",
           "date": "2006-05-02",
           "date_added": "2006-05-02",
           "date_updated": "2013-08-23",
@@ -25061,7 +25061,7 @@
       "exploits": [
         {
           "edb_id": "27783",
-          "description": "W-Agora 4.2 - BBCode Cross-Site Scripting (XSS)",
+          "description": "w-Agora 4.2 - BBCode Cross-Site Scripting (XSS)",
           "date": "2006-04-29",
           "date_added": "2006-04-29",
           "date_updated": "2013-08-22",
@@ -26572,7 +26572,7 @@
       "exploits": [
         {
           "edb_id": "27837",
-          "description": "EvoTopsite 2.0 - 'index.php' Multiple SQL Injections (SQLi)",
+          "description": "evoTopsites 2.0 - 'index.php' Multiple SQL Injections (SQLi)",
           "date": "2006-05-08",
           "date_added": "2006-05-08",
           "date_updated": "2013-08-25",
@@ -27406,7 +27406,7 @@
       "exploits": [
         {
           "edb_id": "27881",
-          "description": "PHPODP 1.5 - 'ODP.php' Cross-Site Scripting (XSS)",
+          "description": "phpODP 1.5 - 'ODP.php' Cross-Site Scripting (XSS)",
           "date": "2006-05-15",
           "date_added": "2006-05-15",
           "date_updated": "2013-08-26",
@@ -30268,7 +30268,7 @@
       "exploits": [
         {
           "edb_id": "1828",
-          "description": "DoceboLms 2.0.5 - 'help.php' Remote File Inclusion (RFI)",
+          "description": "DoceboLMS 2.0.5 - 'help.php' Remote File Inclusion (RFI)",
           "date": "2006-05-25",
           "date_added": "2006-05-24",
           "date_updated": "",
@@ -32436,7 +32436,7 @@
       "exploits": [
         {
           "edb_id": "27948",
-          "description": "Squirrelmail 1.4.x - 'Redirect.php' Local File Inclusion (LFI)",
+          "description": "SquirrelMail 1.4.x - 'Redirect.php' Local File Inclusion (LFI)",
           "date": "2006-06-02",
           "date_added": "2006-06-02",
           "date_updated": "2013-08-30",
@@ -41875,7 +41875,7 @@
       "exploits": [
         {
           "edb_id": "28223",
-          "description": "Subberz Lite - UserFunc Remote File Inclusion (RFI)",
+          "description": "SubberZ Lite - UserFunc Remote File Inclusion (RFI)",
           "date": "2006-07-14",
           "date_added": "2006-07-14",
           "date_updated": "2013-09-12",
@@ -43658,7 +43658,7 @@
       "exploits": [
         {
           "edb_id": "2066",
-          "description": "Mambo Component multibanners 1.0.1 - Remote File Inclusion (RFI)",
+          "description": "Mambo Component MultiBanners 1.0.1 - Remote File Inclusion (RFI)",
           "date": "2006-07-23",
           "date_added": "2006-07-22",
           "date_updated": "",
@@ -46733,7 +46733,7 @@
       "exploits": [
         {
           "edb_id": "2119",
-          "description": "TurnkeyWebTools PHP Simple Shop 2.0 - 'abs_path' Remote File Inclusion (RFI)",
+          "description": "Turnkey Web Tools PHP Simple Shop 2.0 - 'abs_path' Remote File Inclusion (RFI)",
           "date": "2006-08-07",
           "date_added": "2006-08-06",
           "date_updated": "",
@@ -61381,7 +61381,7 @@
       "exploits": [
         {
           "edb_id": "28512",
-          "description": "paul smith computer services vCAP Calendar server 1.9 - Directory Traversal",
+          "description": "Paul Smith Computer Services vCAP Calendar server 1.9 - Directory Traversal",
           "date": "2009-09-12",
           "date_added": "2009-09-12",
           "date_updated": "2013-09-25",
@@ -62558,7 +62558,7 @@
       "exploits": [
         {
           "edb_id": "2435",
-          "description": "Web//News <= 1.4 - 'parser.php' Remote File Inclusion (RFI) (1)",
+          "description": "Stylemotion Web//News <= 1.4 - 'parser.php' Remote File Inclusion (RFI) (1)",
           "date": "2006-09-26",
           "date_added": "2006-09-25",
           "date_updated": "",
@@ -63784,7 +63784,7 @@
       "exploits": [
         {
           "edb_id": "28738",
-          "description": "Digishop 4.0 - 'cart.php' Cross-Site Scripting (XSS)",
+          "description": "digiSHOP 4.0 - 'cart.php' Cross-Site Scripting (XSS)",
           "date": "2006-10-02",
           "date_added": "2006-10-02",
           "date_updated": "2013-10-05",
@@ -64880,7 +64880,7 @@
       "exploits": [
         {
           "edb_id": "28778",
-          "description": "ironwebmail 6.1.1 - Directory Traversal Information Disclosure",
+          "description": "IronWebMail 6.1.1 - Directory Traversal Information Disclosure",
           "date": "2006-10-16",
           "date_added": "2006-10-16",
           "date_updated": "2013-10-07",
@@ -77980,7 +77980,7 @@
       "exploits": [
         {
           "edb_id": "29077",
-          "description": "20/20 Applications Data Shed 1.0 - 'f-email.asp?itemID' SQL Injection (SQLi)",
+          "description": "20/20 Applications DataShed 1.0 - 'f-email.asp?itemID' SQL Injection (SQLi)",
           "date": "2006-11-17",
           "date_added": "2006-11-17",
           "date_updated": "2013-10-20",
@@ -78003,7 +78003,7 @@
         },
         {
           "edb_id": "29078",
-          "description": "20/20 Applications Data Shed 1.0 - 'listings.asp' Multiple SQL Injections (SQLi)",
+          "description": "20/20 Applications DataShed 1.0 - 'listings.asp' Multiple SQL Injections (SQLi)",
           "date": "2006-11-17",
           "date_added": "2006-11-17",
           "date_updated": "2013-10-20",
@@ -81672,7 +81672,7 @@
       "exploits": [
         {
           "edb_id": "2893",
-          "description": "Frisk F-Prot AntiVirus 4.6.6 - CHM Heap Buffer Overflow Crash (PoC)",
+          "description": "FRISK F-Prot AntiVirus 4.6.6 - CHM Heap Buffer Overflow Crash (PoC)",
           "date": "2006-12-04",
           "date_added": "2006-12-03",
           "date_updated": "",
@@ -81875,7 +81875,7 @@
       "exploits": [
         {
           "edb_id": "2786",
-          "description": "torrentflux 2.2 - Arbitrary File Create/Execute/Delete",
+          "description": "TorrentFlux 2.2 - Arbitrary File Create/Execute/Delete",
           "date": "2006-11-15",
           "date_added": "2006-11-14",
           "date_updated": "2016-09-14",
@@ -81905,7 +81905,7 @@
       "exploits": [
         {
           "edb_id": "2786",
-          "description": "torrentflux 2.2 - Arbitrary File Create/Execute/Delete",
+          "description": "TorrentFlux 2.2 - Arbitrary File Create/Execute/Delete",
           "date": "2006-11-15",
           "date_added": "2006-11-14",
           "date_updated": "2016-09-14",
@@ -81935,7 +81935,7 @@
       "exploits": [
         {
           "edb_id": "2786",
-          "description": "torrentflux 2.2 - Arbitrary File Create/Execute/Delete",
+          "description": "TorrentFlux 2.2 - Arbitrary File Create/Execute/Delete",
           "date": "2006-11-15",
           "date_added": "2006-11-14",
           "date_updated": "2016-09-14",
@@ -82327,7 +82327,7 @@
       "exploits": [
         {
           "edb_id": "2892",
-          "description": "Frisk F-Prot AntiVirus 4.6.6 - 'ACE' Denial of Service (DoS)",
+          "description": "FRISK F-Prot AntiVirus 4.6.6 - 'ACE' Denial of Service (DoS)",
           "date": "2006-12-04",
           "date_added": "2006-12-03",
           "date_updated": "",
@@ -86326,7 +86326,7 @@
         },
         {
           "edb_id": "29296",
-          "description": "KDE LibkHTML 4.2 - NodeType Function Memory Corruption Crash (PoC)",
+          "description": "KDE libkhtml 4.2 - NodeType Function Memory Corruption Crash (PoC)",
           "date": "2006-12-19",
           "date_added": "2006-12-19",
           "date_updated": "2013-10-30",

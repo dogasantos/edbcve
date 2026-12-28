@@ -8812,6 +8812,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "32925",
+          "description": "Nagios NRPE 2.15 - Remote Command Execution",
+          "date": "2014-04-18",
+          "date_added": "2014-04-18",
+          "date_updated": "2014-04-18",
+          "author": "Dawid Golunski",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-106007"
+          ],
+          "file": "exploits/multiple/remote/32925.txt",
+          "application_url": "http://www.exploit-db.comnrpe-2.15.tar.gz",
+          "source_url": "http://legalhackers.com/advisories/nagios-nrpe.txt",
+          "urls": [
+            "https://www.exploit-db.com/exploits/32925"
+          ]
+        },
+        {
           "edb_id": "34461",
           "description": "Nagios NRPE <= 2.15 - Remote Code Execution (RCE)",
           "date": "2014-08-29",
@@ -8832,29 +8855,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/34461"
-          ]
-        },
-        {
-          "edb_id": "32925",
-          "description": "NRPE 2.15 - Remote Command Execution",
-          "date": "2014-04-18",
-          "date_added": "2014-04-18",
-          "date_updated": "2014-04-18",
-          "author": "Dawid Golunski",
-          "type": "remote",
-          "platform": "multiple",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-106007"
-          ],
-          "file": "exploits/multiple/remote/32925.txt",
-          "application_url": "http://www.exploit-db.comnrpe-2.15.tar.gz",
-          "source_url": "http://legalhackers.com/advisories/nagios-nrpe.txt",
-          "urls": [
-            "https://www.exploit-db.com/exploits/32925"
           ]
         }
       ]
@@ -10763,7 +10763,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
@@ -11114,7 +11114,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
@@ -12317,7 +12317,7 @@
       "exploits": [
         {
           "edb_id": "33633",
-          "description": "Ipswitch IMail Server WEB client 12.4 - Stored Cross-Site Scripting (XSS)",
+          "description": "Ipswitch IMail Server Web Client 12.4 - Stored Cross-Site Scripting (XSS)",
           "date": "2014-06-03",
           "date_added": "2014-06-04",
           "date_updated": "2014-06-04",
@@ -18904,7 +18904,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
@@ -19266,7 +19266,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
@@ -20704,7 +20704,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
@@ -21260,7 +21260,7 @@
         },
         {
           "edb_id": "35115",
-          "description": "CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
+          "description": "Apple CUPS Filter - 'Shellshock' Authenticated Bash Environment Variable Code Injection (Metasploit)",
           "date": "2014-10-29",
           "date_added": "2014-10-29",
           "date_updated": "2026-12-18",
