@@ -1005,7 +1005,7 @@
         },
         {
           "edb_id": "16470",
-          "description": "Microsoft IIS 5.0 - WebDAV 'ntdll.dll' Path Overflow (MS03-007) (Metasploit)",
+          "description": "Microsoft IIS 5.0 - 'MS03-007'/'ntdll.dll' WebDAV Path Overflow (Metasploit)",
           "date": "2010-07-25",
           "date_added": "2010-07-25",
           "date_updated": "2011-03-10",
@@ -1139,7 +1139,7 @@
       "exploits": [
         {
           "edb_id": "22530",
-          "description": "Microsoft Internet Explorer 5 - Remote 'URLMON.dll' Remote Buffer Overflow",
+          "description": "Microsoft Internet Explorer 5 - 'URLMON.dll' Remote Buffer Overflow Crash (PoC)",
           "date": "2003-04-23",
           "date_added": "2003-04-23",
           "date_updated": "2026-12-15",
@@ -1467,7 +1467,7 @@
       "exploits": [
         {
           "edb_id": "22369",
-          "description": "Ximian Evolution 1.x - UUEncoding Parsing Memory Corruption",
+          "description": "Ximian Evolution 1.x - UUEncoding Parsing Memory Corruption Crash (PoC)",
           "date": "2003-03-17",
           "date_added": "2003-03-17",
           "date_updated": "2012-10-31",
@@ -1907,7 +1907,7 @@
       "exploits": [
         {
           "edb_id": "22447",
-          "description": "HP Instant TopTools 5.0 - Remote Denial of Service (DoS)",
+          "description": "HP Instant TopTools 5.0 - 'hpnst.exe' Remote Denial of Service (DoS)",
           "date": "2003-03-31",
           "date_added": "2003-03-31",
           "date_updated": "2012-11-03",
@@ -1936,7 +1936,7 @@
       "exploits": [
         {
           "edb_id": "15",
-          "description": "Apple Mac OSX <= 10.2.4 - DirectoryService 'PATH' Local Privilege Escalation (LPE)",
+          "description": "Apple Mac OS X <= 10.2.4 - DirectoryService 'PATH' Local Privilege Escalation (LPE)",
           "date": "2003-04-18",
           "date_added": "2003-04-17",
           "date_updated": "2017-10-04",
@@ -2551,7 +2551,7 @@
         },
         {
           "edb_id": "19",
-          "description": "PoPToP PPTP 1.1.4-b3 - 'poptop-sane.c' Remote Command Execution",
+          "description": "PoPToP PPTP 1.1.4-b3 - 'poptop-sane.c' Remote Code Execution (RCE)",
           "date": "2003-04-25",
           "date_added": "2003-04-24",
           "date_updated": "2016-12-04",
@@ -2574,7 +2574,7 @@
         },
         {
           "edb_id": "16",
-          "description": "PoPToP PPTP 1.1.4-b3 - Remote Command Execution",
+          "description": "PoPToP PPTP 1.1.4-b3 - Remote Code Execution (RCE)",
           "date": "2003-04-18",
           "date_added": "2003-04-17",
           "date_updated": "2016-12-04",
@@ -2871,7 +2871,7 @@
       "exploits": [
         {
           "edb_id": "22957",
-          "description": "Microsoft SQL Server 7.0/2000 / MSDE - Named Pipe Denial of Service (DoS) (MS03-031)",
+          "description": "Microsoft SQL Server 7.0/2000 / MSDE - 'MS03-031' Named Pipe Denial of Service (DoS)",
           "date": "2003-07-23",
           "date_added": "2003-07-23",
           "date_updated": "2012-11-27",
@@ -2901,7 +2901,7 @@
       "exploits": [
         {
           "edb_id": "65",
-          "description": "Microsoft Windows SQL Server - Remote Buffer Overflow Crash (PoC) (MS03-031)",
+          "description": "Microsoft Windows SQL Server - 'MS03-031' Remote Buffer Overflow Crash (PoC)",
           "date": "2003-07-25",
           "date_added": "2003-07-24",
           "date_updated": "2019-03-06",
@@ -3280,7 +3280,7 @@
       "exploits": [
         {
           "edb_id": "22573",
-          "description": "ListProc 8.2.9 - Catmail ULISTPROC_UMASK Buffer Overflow",
+          "description": "ListProc 8.2.9 - 'catmail'/'ULISTPROC_UMASK' Buffer Overflow",
           "date": "2003-05-08",
           "date_added": "2003-05-08",
           "date_updated": "2012-11-09",
@@ -3938,7 +3938,7 @@
       "exploits": [
         {
           "edb_id": "22609",
-          "description": "Snowblind 1.0/1.1 - Web Server File Disclosure",
+          "description": "Snowblind Web Server 1.0/1.1 - Directory Traversal",
           "date": "2003-05-16",
           "date_added": "2003-05-16",
           "date_updated": "2012-11-10",
@@ -4083,7 +4083,7 @@
       "exploits": [
         {
           "edb_id": "22613",
-          "description": "Maelstrom Server 3.0.x - Argument Buffer Overflow (1)",
+          "description": "Maelstrom 3.0.x - '-server' Argument Buffer Overflow (1)",
           "date": "2003-05-20",
           "date_added": "2003-05-20",
           "date_updated": "2012-11-11",
@@ -4106,7 +4106,7 @@
         },
         {
           "edb_id": "22614",
-          "description": "Maelstrom Server 3.0.x - Argument Buffer Overflow (2)",
+          "description": "Maelstrom 3.0.x - '-server' Argument Buffer Overflow (2)",
           "date": "2003-05-23",
           "date_added": "2003-05-23",
           "date_updated": "2012-11-11",
@@ -4129,7 +4129,7 @@
         },
         {
           "edb_id": "22615",
-          "description": "Maelstrom Server 3.0.x - Argument Buffer Overflow (3)",
+          "description": "Maelstrom 3.0.x - '-server' Argument Buffer Overflow (3)",
           "date": "2003-05-20",
           "date_added": "2003-05-20",
           "date_updated": "2012-11-11",
@@ -4303,7 +4303,7 @@
       "exploits": [
         {
           "edb_id": "37",
-          "description": "Microsoft Internet Explorer - Object Tag (MS03-020)",
+          "description": "Microsoft Internet Explorer - 'MS03-020' Object Tag",
           "date": "2003-06-07",
           "date_added": "2003-06-06",
           "date_updated": "2016-02-10",
@@ -4327,7 +4327,7 @@
         },
         {
           "edb_id": "16581",
-          "description": "Microsoft Internet Explorer - Object Type (MS03-020) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS03-020' Object Type Buffer Overflow (Metasploit)",
           "date": "2010-08-25",
           "date_added": "2010-08-25",
           "date_updated": "2011-03-10",
@@ -4439,7 +4439,7 @@
         },
         {
           "edb_id": "48",
-          "description": "Microsoft Windows Media Services - Remote (MS03-022)",
+          "description": "Microsoft Windows Media Services - 'MS03-022'/'nsiislog.dll' Remote Buffer Overflow",
           "date": "2003-07-01",
           "date_added": "2003-06-30",
           "date_updated": "2017-10-04",
@@ -4519,7 +4519,7 @@
         },
         {
           "edb_id": "100",
-          "description": "Microsoft Windows - 'RPC DCOM' Long Filename Overflow (MS03-026)",
+          "description": "Microsoft Windows - 'MS03-026'/'RPC DCOM' Long Filename Heap Buffer Overflow",
           "date": "2003-09-16",
           "date_added": "2003-09-15",
           "date_updated": "",
@@ -4567,7 +4567,7 @@
         },
         {
           "edb_id": "66",
-          "description": "Microsoft Windows XP/2000 - 'RPC DCOM' Remote (MS03-026)",
+          "description": "Microsoft Windows XP/2000 - 'MS03-026'/'RPC DCOM' Remote Buffer Overflow",
           "date": "2003-07-26",
           "date_added": "2003-07-25",
           "date_updated": "2026-12-16",
@@ -4701,7 +4701,7 @@
       "exploits": [
         {
           "edb_id": "22634",
-          "description": "Tenable Nessus 2.0.x - LibNASL Arbitrary Code Execution",
+          "description": "Tenable Nessus 2.0.x - 'libnasl' Arbitrary Code Execution (PoC)",
           "date": "2003-05-22",
           "date_added": "2003-05-22",
           "date_updated": "2012-11-12",
@@ -5315,7 +5315,7 @@
       "exploits": [
         {
           "edb_id": "22665",
-          "description": "Sun ONE Application Server 7.0 - Error Message Cross-Site Scripting (XSS)",
+          "description": "Sun ONE Application Server 7.0 - 'source.jsp' Error Message Reflected Cross-Site Scripting (XSS)",
           "date": "2003-05-27",
           "date_added": "2003-05-27",
           "date_updated": "2012-11-13",
@@ -5373,7 +5373,7 @@
       "exploits": [
         {
           "edb_id": "22771",
-          "description": "Adobe Acrobat Reader (UNIX) 5.0 6 / Xpdf 0.9x Hyperlinks - Arbitrary Command Execution",
+          "description": "Adobe Acrobat Reader (UNIX) 5.0 6/Xpdf 0.9x - Hyperlink Command Injection",
           "date": "2003-06-13",
           "date_added": "2003-06-13",
           "date_updated": "2012-11-17",
@@ -5680,7 +5680,7 @@
         },
         {
           "edb_id": "74",
-          "description": "WU-FTPD 2.6.2 - Off-by-One Remote Command Execution",
+          "description": "WU-FTPD 2.6.2 - Authenticated Off-by-One Remote Code Execution (RCE) (1)",
           "date": "2003-08-03",
           "date_added": "2003-08-02",
           "date_updated": "2016-12-04",
@@ -5703,7 +5703,7 @@
         },
         {
           "edb_id": "78",
-          "description": "WU-FTPD 2.6.2 - Remote Command Execution",
+          "description": "WU-FTPD 2.6.2 - Authenticated Off-by-One Remote Code Execution (RCE) (2)",
           "date": "2003-08-11",
           "date_added": "2003-08-10",
           "date_updated": "2016-12-04",
@@ -5778,7 +5778,7 @@
       "exploits": [
         {
           "edb_id": "22824",
-          "description": "Microsoft Windows XP/2000/NT 4.0 - HTML Converter HR Align Buffer Overflow",
+          "description": "Microsoft Windows XP/2000/NT 4.0 - HTML Converter 'HR align' Buffer Overflow Crash (PoC)",
           "date": "2003-06-23",
           "date_added": "2003-06-23",
           "date_updated": "2026-12-15",
@@ -6286,7 +6286,7 @@
       "exploits": [
         {
           "edb_id": "22777",
-          "description": "LedNews 0.7 Post Script - Code Injection",
+          "description": "LedNews 0.7 - News Post Stored Cross-Site Scripting (XSS)",
           "date": "2003-06-16",
           "date_added": "2003-06-16",
           "date_updated": "2012-11-17",
@@ -6737,7 +6737,7 @@
         },
         {
           "edb_id": "293",
-          "description": "Microsoft Windows - 'Lsasrv.dll' RPC Remote Buffer Overflow (MS04-011)",
+          "description": "Microsoft Windows - 'MS04-011'/'Lsasrv.dll' RPC Remote Buffer Overflow",
           "date": "2004-04-24",
           "date_added": "2004-04-23",
           "date_updated": "",
@@ -6761,7 +6761,7 @@
         },
         {
           "edb_id": "295",
-          "description": "Microsoft Windows XP/2000 - 'Lsasrv.dll' Remote Universal (MS04-011)",
+          "description": "Microsoft Windows XP/2000 - 'MS04-011'/'Lsasrv.dll' Universal RPC Remote Buffer Overflow",
           "date": "2004-04-29",
           "date_added": "2004-04-28",
           "date_updated": "",
@@ -6982,7 +6982,7 @@
       "exploits": [
         {
           "edb_id": "25847",
-          "description": "LaGarde StoreFront 5.0 Shopping Cart - 'login.asp' SQL Injection (SQLi)",
+          "description": "LaGarde StoreFront Shopping Cart 5.0 - 'login.asp' SQL Injection (SQLi)",
           "date": "2003-12-07",
           "date_added": "2003-12-07",
           "date_updated": "2013-05-30",
@@ -7220,8 +7220,32 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "59",
+          "description": "Cisco IOS - IPv4 Packet Denial of Service (DoS) (1)",
+          "date": "2003-07-18",
+          "date_added": "2003-07-17",
+          "date_updated": "2026-12-15",
+          "author": "l0cK",
+          "type": "dos",
+          "platform": "hardware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-2325",
+            "cisco-sa-20030717-blocked"
+          ],
+          "file": "exploits/hardware/dos/59.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/59"
+          ]
+        },
+        {
           "edb_id": "60",
-          "description": "Cisco IOS - 'cisco-bug-44020.c' IPv4 Packet Denial of Service (DoS)",
+          "description": "Cisco IOS - IPv4 Packet Denial of Service (DoS) (2)",
           "date": "2003-07-21",
           "date_added": "2003-07-20",
           "date_updated": "2026-12-15",
@@ -7265,30 +7289,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/62"
-          ]
-        },
-        {
-          "edb_id": "59",
-          "description": "Cisco IOS - IPv4 Packets Denial of Service (DoS)",
-          "date": "2003-07-18",
-          "date_added": "2003-07-17",
-          "date_updated": "2026-12-15",
-          "author": "l0cK",
-          "type": "dos",
-          "platform": "hardware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-2325",
-            "cisco-sa-20030717-blocked"
-          ],
-          "file": "exploits/hardware/dos/59.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/59"
           ]
         }
       ]
@@ -7490,8 +7490,104 @@
           ]
         },
         {
+          "edb_id": "97",
+          "description": "Microsoft Windows - 'MS03-039'/'RPC DCOM' Scanner",
+          "date": "2003-09-12",
+          "date_added": "2003-09-11",
+          "date_updated": "",
+          "author": "Doke Scott",
+          "type": "remote",
+          "platform": "windows",
+          "port": "135",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11460",
+            "MS03-039"
+          ],
+          "file": "exploits/windows/remote/97.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/97"
+          ]
+        },
+        {
+          "edb_id": "103",
+          "description": "Microsoft Windows - 'MS03-039'/'RPC DCOM2' Remote Heap Buffer Overflow",
+          "date": "2003-09-20",
+          "date_added": "2003-09-19",
+          "date_updated": "",
+          "author": "Flashsky",
+          "type": "remote",
+          "platform": "windows",
+          "port": "135",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11460",
+            "MS03-039"
+          ],
+          "file": "exploits/windows/remote/103.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/103"
+          ]
+        },
+        {
+          "edb_id": "109",
+          "description": "Microsoft Windows - 'MS03-039'/'RPC2' Universal / Denial of Service (DoS) (RPC3)",
+          "date": "2003-10-09",
+          "date_added": "2003-10-08",
+          "date_updated": "",
+          "author": "anonymous",
+          "type": "remote",
+          "platform": "windows",
+          "port": "135",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11460",
+            "MS03-039"
+          ],
+          "file": "exploits/windows/remote/109.cpp",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/109"
+          ]
+        },
+        {
+          "edb_id": "64",
+          "description": "Microsoft Windows - 'RPC DCOM' Remote Buffer Overflow (1)",
+          "date": "2003-07-25",
+          "date_added": "2003-07-24",
+          "date_updated": "2026-12-15",
+          "author": "Flashsky",
+          "type": "remote",
+          "platform": "windows",
+          "port": "135",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11460",
+            "MS03-039"
+          ],
+          "file": "exploits/windows/remote/64.c",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/64"
+          ]
+        },
+        {
           "edb_id": "69",
-          "description": "Microsoft Windows - 'RPC DCOM' Remote (1)",
+          "description": "Microsoft Windows - 'RPC DCOM' Remote Buffer Overflow (2)",
           "date": "2003-07-29",
           "date_added": "2003-07-28",
           "date_updated": "2026-12-15",
@@ -7515,7 +7611,7 @@
         },
         {
           "edb_id": "70",
-          "description": "Microsoft Windows - 'RPC DCOM' Remote (2)",
+          "description": "Microsoft Windows - 'RPC DCOM' Remote Buffer Overflow (3)",
           "date": "2003-07-30",
           "date_added": "2003-07-29",
           "date_updated": "2026-12-15",
@@ -7535,30 +7631,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/70"
-          ]
-        },
-        {
-          "edb_id": "64",
-          "description": "Microsoft Windows - 'RPC DCOM' Remote Buffer Overflow",
-          "date": "2003-07-25",
-          "date_added": "2003-07-24",
-          "date_updated": "2026-12-15",
-          "author": "Flashsky",
-          "type": "remote",
-          "platform": "windows",
-          "port": "135",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11460",
-            "MS03-039"
-          ],
-          "file": "exploits/windows/remote/64.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/64"
           ]
         },
         {
@@ -7583,78 +7655,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/76"
-          ]
-        },
-        {
-          "edb_id": "97",
-          "description": "Microsoft Windows - 'RPC DCOM' Scanner (MS03-039)",
-          "date": "2003-09-12",
-          "date_added": "2003-09-11",
-          "date_updated": "",
-          "author": "Doke Scott",
-          "type": "remote",
-          "platform": "windows",
-          "port": "135",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11460",
-            "MS03-039"
-          ],
-          "file": "exploits/windows/remote/97.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/97"
-          ]
-        },
-        {
-          "edb_id": "103",
-          "description": "Microsoft Windows - 'RPC DCOM2' Remote (MS03-039)",
-          "date": "2003-09-20",
-          "date_added": "2003-09-19",
-          "date_updated": "",
-          "author": "Flashsky",
-          "type": "remote",
-          "platform": "windows",
-          "port": "135",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11460",
-            "MS03-039"
-          ],
-          "file": "exploits/windows/remote/103.c",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/103"
-          ]
-        },
-        {
-          "edb_id": "109",
-          "description": "Microsoft Windows - 'RPC2' Universal / Denial of Service (DoS) (RPC3) (MS03-039)",
-          "date": "2003-10-09",
-          "date_added": "2003-10-08",
-          "date_updated": "",
-          "author": "anonymous",
-          "type": "remote",
-          "platform": "windows",
-          "port": "135",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11460",
-            "MS03-039"
-          ],
-          "file": "exploits/windows/remote/109.cpp",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/109"
           ]
         },
         {
@@ -7828,7 +7828,7 @@
       "exploits": [
         {
           "edb_id": "22971",
-          "description": "ManDB Utility 2.3/2.4 - Local Buffer Overflow",
+          "description": "ManDB Utility 2.3/2.4 - Multiple Local Buffer Overflow Crashes (PoC)",
           "date": "2003-07-29",
           "date_added": "2003-07-29",
           "date_updated": "2012-11-28",
@@ -7857,7 +7857,7 @@
       "exploits": [
         {
           "edb_id": "23312",
-          "description": "BEA Tuxedo 6/7/8 and WebLogic Enterprise 4/5 - Input Validation",
+          "description": "BEA Tuxedo 6/7/8/WebLogic Enterprise 4/5 - 'INIFILE' Reflected Cross-Site Scripting (XSS)",
           "date": "2003-10-30",
           "date_added": "2003-10-30",
           "date_updated": "2012-12-11",
@@ -8113,7 +8113,7 @@
         },
         {
           "edb_id": "122",
-          "description": "Microsoft Windows - ListBox/ComboBox Control Local (MS03-045)",
+          "description": "Microsoft Windows - 'MS03-045' ListBox/ComboBox Control Local Buffer Overflow",
           "date": "2003-11-14",
           "date_added": "2003-11-13",
           "date_updated": "2017-03-31",
@@ -8198,7 +8198,7 @@
         },
         {
           "edb_id": "92",
-          "description": "Microsoft WordPerfect Document Converter (Windows NT4 Workstation SP5/SP6 French) - File Template Buffer Overflow (MS03-036)",
+          "description": "Microsoft WordPerfect Document Converter (Windows NT4 Workstation SP5/SP6 French) - 'MS03-036' File Template Buffer Overflow",
           "date": "2003-09-06",
           "date_added": "2003-09-05",
           "date_updated": "2017-11-15",
@@ -8286,7 +8286,7 @@
       "exploits": [
         {
           "edb_id": "83",
-          "description": "Microsoft Internet Explorer - Object Data Remote (MS03-032)",
+          "description": "Microsoft Internet Explorer - 'MS03-032' Object Data Remote Code Execution (RCE)",
           "date": "2003-08-21",
           "date_added": "2003-08-20",
           "date_updated": "2016-02-25",
@@ -8374,7 +8374,7 @@
       "exploits": [
         {
           "edb_id": "113",
-          "description": "Microsoft Exchange Server 2000 - XEXCH50 Heap Buffer Overflow Crash (PoC) (MS03-046)",
+          "description": "Microsoft Exchange Server 2000 - 'MS03-046' XEXCH50 Heap Buffer Overflow Crash (PoC)",
           "date": "2003-10-22",
           "date_added": "2003-10-21",
           "date_updated": "",
@@ -8398,7 +8398,7 @@
         },
         {
           "edb_id": "16820",
-          "description": "Microsoft Exchange Server 2000 - XEXCH50 Heap Buffer Overflow (MS03-046) (Metasploit)",
+          "description": "Microsoft Exchange Server 2000 - 'MS03-046' XEXCH50 Heap Buffer Overflow (Metasploit)",
           "date": "2010-11-11",
           "date_added": "2010-11-11",
           "date_updated": "2011-03-07",
@@ -8454,7 +8454,7 @@
         },
         {
           "edb_id": "111",
-          "description": "Microsoft Windows Messenger Service - Buffer Overflow Crash (PoC) (MS03-043)",
+          "description": "Microsoft Windows Messenger Service - 'MS03-043' Buffer Overflow Crash (PoC)",
           "date": "2003-10-18",
           "date_added": "2003-10-17",
           "date_updated": "",
@@ -8478,7 +8478,7 @@
         },
         {
           "edb_id": "135",
-          "description": "Microsoft Windows Messenger Service (French) - Remote (MS03-043)",
+          "description": "Microsoft Windows Messenger Service (French) - 'MS03-043' Remote Buffer Overflow",
           "date": "2003-12-16",
           "date_added": "2003-12-15",
           "date_updated": "2017-03-31",
@@ -8532,7 +8532,7 @@
       "exploits": [
         {
           "edb_id": "585",
-          "description": "Microsoft IIS - WebDAV XML Denial of Service (DoS) (MS04-030)",
+          "description": "Microsoft IIS - 'MS04-030' WebDAV XML Denial of Service (DoS)",
           "date": "2004-10-20",
           "date_added": "2004-10-19",
           "date_updated": "",
@@ -8562,7 +8562,7 @@
       "exploits": [
         {
           "edb_id": "275",
-          "description": "Microsoft IIS 5.0 - SSL Remote Buffer Overflow (MS04-011)",
+          "description": "Microsoft IIS 5.0 - 'MS04-011' SSL Remote Buffer Overflow",
           "date": "2004-04-21",
           "date_added": "2004-04-20",
           "date_updated": "",
@@ -8586,7 +8586,7 @@
         },
         {
           "edb_id": "16334",
-          "description": "Microsoft Private Communications Transport - Remote Buffer Overflow (MS04-011) (Metasploit)",
+          "description": "Microsoft Private Communications Transport - 'MS04-011' Remote Buffer Overflow (Metasploit)",
           "date": "2010-09-20",
           "date_added": "2010-09-20",
           "date_updated": "2011-03-07",
@@ -9041,29 +9041,6 @@
           ]
         },
         {
-          "edb_id": "23017",
-          "description": "phpWebSite 0.7.3/0.8.2/0.8.3/0.9.2 earch Module - 'PDA_limit' Cross-Site Scripting (XSS)",
-          "date": "2003-08-11",
-          "date_added": "2003-08-11",
-          "date_updated": "2012-11-29",
-          "author": "Lorenzo Hernandez Garcia-Hierro",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-3847"
-          ],
-          "file": "exploits/php/webapps/23017.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/8393/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/23017"
-          ]
-        },
-        {
           "edb_id": "23015",
           "description": "phpWebSite 0.7.3/0.8.2/0.8.3/0.9.2 FatCat Module - 'fatcat_id' Cross-Site Scripting (XSS)",
           "date": "2003-08-11",
@@ -9107,6 +9084,29 @@
           "source_url": "https://www.securityfocus.com/bid/8393/info",
           "urls": [
             "https://www.exploit-db.com/exploits/23016"
+          ]
+        },
+        {
+          "edb_id": "23017",
+          "description": "phpWebSite 0.7.3/0.8.2/0.8.3/0.9.2 Search Module - 'PDA_limit' Cross-Site Scripting (XSS)",
+          "date": "2003-08-11",
+          "date_added": "2003-08-11",
+          "date_updated": "2012-11-29",
+          "author": "Lorenzo Hernandez Garcia-Hierro",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-3847"
+          ],
+          "file": "exploits/php/webapps/23017.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/8393/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/23017"
           ]
         }
       ]
@@ -9436,7 +9436,7 @@
       "exploits": [
         {
           "edb_id": "23127",
-          "description": "Escapade 0.2.1 Beta Scripting Engine - 'PAGE' Cross-Site Scripting (XSS)",
+          "description": "Escapade 0.2.1 Beta Scripting Engine - 'PAGE' Reflected Cross-Site Scripting (XSS)",
           "date": "2003-09-09",
           "date_added": "2003-09-09",
           "date_updated": "2012-12-03",
@@ -9934,7 +9934,7 @@
       "exploits": [
         {
           "edb_id": "23122",
-          "description": "Microsoft Internet Explorer 5 - XML Page Object Type Validation (MS03-040)",
+          "description": "Microsoft Internet Explorer 5 - 'MS03-040' XML Page Object Type Validation",
           "date": "2003-09-08",
           "date_added": "2003-09-08",
           "date_updated": "2012-12-03",
@@ -9964,7 +9964,7 @@
       "exploits": [
         {
           "edb_id": "123",
-          "description": "Microsoft Windows - Workstation Service WKSSVC Remote (MS03-049)",
+          "description": "Microsoft Windows - 'MS03-049'/'NetValidateName' Unauthenticated Workstation Service WKSSVC Remote Buffer Overflow",
           "date": "2003-11-14",
           "date_added": "2003-11-13",
           "date_updated": "",
@@ -9988,7 +9988,7 @@
         },
         {
           "edb_id": "130",
-          "description": "Microsoft Windows XP - Workstation Service Remote (MS03-049)",
+          "description": "Microsoft Windows XP - 'MS03-049' Workstation Service Remote Buffer Overflow",
           "date": "2003-12-04",
           "date_added": "2003-12-03",
           "date_updated": "",
@@ -10012,7 +10012,7 @@
         },
         {
           "edb_id": "119",
-          "description": "Microsoft Windows XP/2000 - Workstation Service Overflow (MS03-049)",
+          "description": "Microsoft Windows XP/2000 - 'MS03-049'/'NetValidateName' Unauthenticated Workstation Service Buffer Overflow",
           "date": "2003-11-12",
           "date_added": "2003-11-11",
           "date_updated": "",
@@ -10146,7 +10146,7 @@
         },
         {
           "edb_id": "16377",
-          "description": "Microsoft Windows - ASN.1 Library Bitstring Heap Buffer Overflow (MS04-007) (Metasploit)",
+          "description": "Microsoft Windows - 'MS04-007' ASN.1 Library Bitstring Heap Buffer Overflow (Metasploit)",
           "date": "2010-07-25",
           "date_added": "2010-07-25",
           "date_updated": "2011-03-08",
@@ -10172,7 +10172,7 @@
         },
         {
           "edb_id": "3022",
-          "description": "Microsoft Windows - ASN.1 Remote (MS04-007)",
+          "description": "Microsoft Windows - 'MS04-007' ASN.1 Remote",
           "date": "2004-03-26",
           "date_added": "2004-03-25",
           "date_updated": "2026-12-11",
@@ -10201,7 +10201,7 @@
       "exploits": [
         {
           "edb_id": "121",
-          "description": "Microsoft FrontPage Server Extensions - 'fp30reg.dll' (MS03-051)",
+          "description": "Microsoft FrontPage Server Extensions - 'MS03-051'/'fp30reg.dll' Remote Buffer Overflow",
           "date": "2003-11-13",
           "date_added": "2003-11-12",
           "date_updated": "",
@@ -10251,7 +10251,7 @@
         },
         {
           "edb_id": "20951",
-          "description": "Microsoft Visual Studio RAD Support - Remote Buffer Overflow (MS03-051) (Metasploit)",
+          "description": "Microsoft Visual Studio RAD Support - 'MS03-051'/'fp30reg.dll' Remote Buffer Overflow (Metasploit)",
           "date": "2001-06-21",
           "date_added": "2001-06-21",
           "date_updated": "2026-12-16",
@@ -10332,7 +10332,7 @@
       "exploits": [
         {
           "edb_id": "23189",
-          "description": "marbles 1.0.1 - Local Home Environment Variable Buffer Overflow",
+          "description": "marbles 1.0.1 - 'HOME' Environment Variable Local Buffer Overflow",
           "date": "2003-09-26",
           "date_added": "2003-09-26",
           "date_updated": "2012-12-06",
@@ -10436,7 +10436,7 @@
       "exploits": [
         {
           "edb_id": "23196",
-          "description": "WebFS 1.x - 'Pathname' Buffer Overrun",
+          "description": "WebFS 1.x - Pathname Buffer Overrun",
           "date": "2003-09-29",
           "date_added": "2003-09-29",
           "date_updated": "2012-12-06",
@@ -10844,7 +10844,7 @@
         },
         {
           "edb_id": "115",
-          "description": "WU-FTPD 2.6.2 - 'wuftpd-freezer.c' Remote Denial of Service (DoS)",
+          "description": "WU-FTPD 2.6.2 - 'LIST' Authenticated Remote Denial of Service (DoS)",
           "date": "2003-10-31",
           "date_added": "2003-10-30",
           "date_updated": "2019-03-06",
@@ -11076,7 +11076,7 @@
       "exploits": [
         {
           "edb_id": "22988",
-          "description": "IBM DB2 db2job - File Overwrite",
+          "description": "IBM DB2 - 'db2job' Arbitrary File Overwrite",
           "date": "2003-08-05",
           "date_added": "2003-08-05",
           "date_updated": "2012-11-29",
@@ -11157,7 +11157,7 @@
       "exploits": [
         {
           "edb_id": "271",
-          "description": "Microsoft Windows Utility Manager - Local Privilege Escalation (LPE) (MS04-011)",
+          "description": "Microsoft Windows Utility Manager - 'MS04-011' Local Privilege Escalation (LPE)",
           "date": "2004-04-15",
           "date_added": "2004-04-14",
           "date_updated": "",
@@ -11187,7 +11187,7 @@
       "exploits": [
         {
           "edb_id": "23989",
-          "description": "Microsoft Windows NT 4.0/2000 - Local Descriptor Table Local Privilege Escalation (LPE) (MS04-011)",
+          "description": "Microsoft Windows NT 4.0/2000 - 'MS04-011' Local Descriptor Table Local Privilege Escalation (LPE)",
           "date": "2004-04-18",
           "date_added": "2004-04-18",
           "date_updated": "2013-01-09",
@@ -11217,7 +11217,7 @@
       "exploits": [
         {
           "edb_id": "23299",
-          "description": "Wireless Tools 26 (IWConfig) - ARGV Local Command Line Buffer Overflow (1)",
+          "description": "Wireless Tools 26 - 'iwconfig' ARGV Local Command Line Buffer Overflow (1)",
           "date": "2003-10-27",
           "date_added": "2003-10-27",
           "date_updated": "2016-10-27",
@@ -11240,7 +11240,7 @@
         },
         {
           "edb_id": "23300",
-          "description": "Wireless Tools 26 (IWConfig) - ARGV Local Command Line Buffer Overflow (2)",
+          "description": "Wireless Tools 26 - 'iwconfig' ARGV Local Command Line Buffer Overflow (2)",
           "date": "2003-11-11",
           "date_added": "2003-11-11",
           "date_updated": "2016-10-27",
@@ -11263,7 +11263,7 @@
         },
         {
           "edb_id": "23301",
-          "description": "Wireless Tools 26 (IWConfig) - ARGV Local Command Line Buffer Overflow (3)",
+          "description": "Wireless Tools 26 - 'iwconfig' ARGV Local Command Line Buffer Overflow (3)",
           "date": "2003-10-27",
           "date_added": "2003-10-27",
           "date_updated": "2016-10-27",
@@ -11286,7 +11286,7 @@
         },
         {
           "edb_id": "1215",
-          "description": "Wireless Tools 26 (IWConfig) - Local Privilege Escalation (LPE)",
+          "description": "Wireless Tools 26 - 'iwconfig' Buffer Overflow / Local Privilege Escalation (LPE)",
           "date": "2005-09-14",
           "date_added": "2005-09-13",
           "date_updated": "2018-01-18",
@@ -11315,7 +11315,7 @@
       "exploits": [
         {
           "edb_id": "1215",
-          "description": "Wireless Tools 26 (IWConfig) - Local Privilege Escalation (LPE)",
+          "description": "Wireless Tools 26 - 'iwconfig' Buffer Overflow / Local Privilege Escalation (LPE)",
           "date": "2005-09-14",
           "date_added": "2005-09-13",
           "date_updated": "2018-01-18",
@@ -11395,29 +11395,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "129",
-          "description": "Linux Kernel 2.4.22 - 'do_brk()' Local Privilege Escalation (LPE) (1)",
-          "date": "2003-12-02",
-          "date_added": "2003-12-01",
-          "date_updated": "2018-01-18",
-          "author": "Christophe Devine",
-          "type": "local",
-          "platform": "linux",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-2887"
-          ],
-          "file": "exploits/linux/local/129.asm",
-          "application_url": "http://www.exploit-db.comlinux-2.4.22.tar.gz",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/129"
-          ]
-        },
-        {
           "edb_id": "131",
           "description": "Linux Kernel 2.4.22 - 'do_brk()' Local Privilege Escalation (LPE) (2)",
           "date": "2003-12-05",
@@ -11438,6 +11415,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/131"
+          ]
+        },
+        {
+          "edb_id": "129",
+          "description": "Linux Kernel 2.4.22 - 'do_brk()' Local Privilege Escalation (LPE) (PoC) (1)",
+          "date": "2003-12-02",
+          "date_added": "2003-12-01",
+          "date_updated": "2018-01-18",
+          "author": "Christophe Devine",
+          "type": "local",
+          "platform": "linux",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-2887"
+          ],
+          "file": "exploits/linux/local/129.asm",
+          "application_url": "http://www.exploit-db.comlinux-2.4.22.tar.gz",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/129"
           ]
         }
       ]
@@ -11633,7 +11633,7 @@
       "exploits": [
         {
           "edb_id": "16888",
-          "description": "SquirrelMail PGP Plugin - Command Execution (SMTP) (Metasploit)",
+          "description": "SquirrelMail PGP Plugin - Command Injection (SMTP) (Metasploit)",
           "date": "2010-08-25",
           "date_added": "2010-08-25",
           "date_updated": "2011-03-06",
@@ -11664,7 +11664,7 @@
       "exploits": [
         {
           "edb_id": "23442",
-          "description": "Apple Mac OSX 10 - CD9660.Util Probe for Mounting Argument Local Buffer Overflow Crash (PoC)",
+          "description": "Apple Mac OS X 10 - CD9660.Util Probe for Mounting Argument Local Buffer Overflow Crash (PoC)",
           "date": "2003-12-15",
           "date_added": "2003-12-15",
           "date_updated": "2012-12-16",
@@ -11776,7 +11776,7 @@
       "exploits": [
         {
           "edb_id": "151",
-          "description": "Microsoft Internet Explorer - URL Injection in History List (MS04-004)",
+          "description": "Microsoft Internet Explorer - 'MS04-004' URL Injection in History List",
           "date": "2004-02-04",
           "date_added": "2004-02-03",
           "date_updated": "2016-03-07",
@@ -11968,7 +11968,7 @@
       "exploits": [
         {
           "edb_id": "23504",
-          "description": "Microsoft Windows XP/2000 - showHelp '.CHM' File Execution (MS04-023)",
+          "description": "Microsoft Windows XP/2000 - 'MS04-023' showHelp '.CHM' File Execution",
           "date": "2003-12-30",
           "date_added": "2003-12-30",
           "date_updated": "2026-12-16",
@@ -12073,7 +12073,7 @@
       "exploits": [
         {
           "edb_id": "23346",
-          "description": "IBM DB2 - 'db2govd' Format String Arbitrary Code Execution",
+          "description": "IBM DB2 - 'db2govd' Format String Arbitrary Code Execution (PoC)",
           "date": "2003-11-07",
           "date_added": "2003-11-07",
           "date_updated": "2017-11-07",
@@ -12096,7 +12096,7 @@
         },
         {
           "edb_id": "23344",
-          "description": "IBM DB2 - 'db2start' Format String Arbitrary Code Execution",
+          "description": "IBM DB2 - 'db2start' Format String Arbitrary Code Execution (PoC)",
           "date": "2003-11-07",
           "date_added": "2003-11-07",
           "date_updated": "2017-11-07",
@@ -12119,7 +12119,7 @@
         },
         {
           "edb_id": "23345",
-          "description": "IBM DB2 - 'db2stop' Format String Arbitrary Code Execution",
+          "description": "IBM DB2 - 'db2stop' Format String Arbitrary Code Execution (PoC)",
           "date": "2003-11-07",
           "date_added": "2003-11-07",
           "date_updated": "2017-11-07",
@@ -12177,7 +12177,7 @@
       "exploits": [
         {
           "edb_id": "22505",
-          "description": "Apache Mod_Access_Referer 1.0.2 - Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Apache Mod_Access_Referer 1.0.2 - 'Referer' Null Pointer Dereference Denial of Service (DoS)",
           "date": "2003-04-16",
           "date_added": "2003-04-16",
           "date_updated": "2012-11-05",
@@ -12664,7 +12664,7 @@
       "exploits": [
         {
           "edb_id": "22593",
-          "description": "Yahoo! Voice Chat ActiveX Control 1.0.0.43 - Remote Buffer Overflow",
+          "description": "Yahoo! Voice Chat ActiveX Control 1.0.0.43 - 'hostname' Remote Buffer Overflow Crash (PoC)",
           "date": "2003-05-12",
           "date_added": "2003-05-12",
           "date_updated": "2012-11-10",
@@ -12838,7 +12838,7 @@
       "exploits": [
         {
           "edb_id": "23296",
-          "description": "Red Hat Apache 2.0.40 - Directory Index Default Configuration Error",
+          "description": "Red Hat Apache 2.0.40 - Default Configuration Directory Listing",
           "date": "2003-10-27",
           "date_added": "2003-10-27",
           "date_updated": "2012-12-11",
@@ -13101,7 +13101,7 @@
       "exploits": [
         {
           "edb_id": "23304",
-          "description": "Symantec Norton Internet Security 2003 6.0.4.34 - Error Message Cross-Site Scripting (XSS)",
+          "description": "Symantec Norton Internet Security 2003 6.0.4.34 - Error Message Reflected Cross-Site Scripting (XSS)",
           "date": "2003-10-27",
           "date_added": "2003-10-27",
           "date_updated": "2012-12-11",
@@ -13478,7 +13478,7 @@
       "exploits": [
         {
           "edb_id": "23328",
-          "description": "Nullsoft SHOUTcast 1.9.2 - 'icy-name/icy-url' Memory Corruption (1)",
+          "description": "Nullsoft SHOUTcast 1.9.2 - 'icy-name'/'icy-url' Authenticated Memory Corruption / Remote Code Execution (RCE) (1)",
           "date": "2003-11-03",
           "date_added": "2003-11-03",
           "date_updated": "2017-11-03",
@@ -13501,7 +13501,7 @@
         },
         {
           "edb_id": "23329",
-          "description": "Nullsoft SHOUTcast 1.9.2 - 'icy-name/icy-url' Memory Corruption (2)",
+          "description": "Nullsoft SHOUTcast 1.9.2 - 'icy-name'/'icy-url' Authenticated Memory Corruption / Remote Code Execution (RCE) (2)",
           "date": "2003-11-03",
           "date_added": "2003-11-03",
           "date_updated": "2017-11-03",
@@ -14032,7 +14032,7 @@
       "exploits": [
         {
           "edb_id": "23633",
-          "description": "Crob FTP Server 3.5.1 - Denial of Service (DoS)",
+          "description": "Crob FTP Server 3.5.1 - 'dir' Denial of Service (DoS)",
           "date": "2004-02-02",
           "date_added": "2004-02-02",
           "date_updated": "2012-12-24",
@@ -15081,7 +15081,7 @@
       "exploits": [
         {
           "edb_id": "23414",
-          "description": "FVWM 2.4/2.5 - fvwm-menu-Directory Command Execution",
+          "description": "FVWM 2.4/2.5 - 'fvwm-menu-directory' Command Injection",
           "date": "2003-12-05",
           "date_added": "2003-12-05",
           "date_updated": "2012-12-16",
@@ -15509,7 +15509,7 @@
       "exploits": [
         {
           "edb_id": "22174",
-          "description": "Trend Micro ScanMail For Exchange 3.8 - Authentication Bypass",
+          "description": "Trend Micro ScanMail for Exchange 3.8 - Authentication Bypass",
           "date": "2003-01-15",
           "date_added": "2003-01-15",
           "date_updated": "2012-10-23",
@@ -15538,7 +15538,7 @@
       "exploits": [
         {
           "edb_id": "22173",
-          "description": "Trend Micro Virus Control System 1.8 - Information Disclosure",
+          "description": "Trend Micro Virus Control System 1.8 - 'getservers.exe' Information Disclosure",
           "date": "2003-01-15",
           "date_added": "2003-01-15",
           "date_updated": "2012-10-23",
@@ -15694,7 +15694,7 @@
       "exploits": [
         {
           "edb_id": "22201",
-          "description": "List Site Pro 2.0 - User Database Delimiter Injection",
+          "description": "List Site Pro 2.0 - 'bannerurl' User Database Delimiter Injection",
           "date": "2003-01-24",
           "date_added": "2003-01-24",
           "date_updated": "2012-10-24",
@@ -16036,7 +16036,7 @@
       "exploits": [
         {
           "edb_id": "22231",
-          "description": "HPUX 10.20/11 Wall Message - Local Buffer Overflow",
+          "description": "HPUX 10.20/11 - 'wall' Local Buffer Overflow",
           "date": "2003-02-07",
           "date_added": "2003-02-07",
           "date_updated": "2012-10-25",
@@ -16847,7 +16847,7 @@
       "exploits": [
         {
           "edb_id": "22206",
-          "description": "Nukebrowser 2.x - Remote File Inclusion (RFI)",
+          "description": "Nukebrowser 2.x - 'nukebrowser.php?filhead' Remote File Inclusion (RFI)",
           "date": "2003-01-30",
           "date_added": "2003-01-30",
           "date_updated": "2012-10-24",
@@ -16992,7 +16992,7 @@
       "exploits": [
         {
           "edb_id": "22539",
-          "description": "Xoops 1.3.x/2.0 MyTextSanitizer - HTML Injection",
+          "description": "Xoops 1.3.x/2.0 - 'MyTextSanitizer' Cross-Site Scripting (XSS)",
           "date": "2003-04-25",
           "date_added": "2003-04-25",
           "date_updated": "2012-11-07",
@@ -17021,7 +17021,7 @@
       "exploits": [
         {
           "edb_id": "22545",
-          "description": "Mike Bobbitt Album.PL 0.61 - Remote Command Execution",
+          "description": "Mike Bobbitt Album.pl 0.61 - 'configfile' Remote Command Injection",
           "date": "2003-04-26",
           "date_added": "2003-04-26",
           "date_updated": "2012-11-07",
@@ -17050,7 +17050,7 @@
       "exploits": [
         {
           "edb_id": "22578",
-          "description": "ttCMS 2.2 / ttForum 1.1 - 'install.php?installdir' Remote File Inclusion (RFI)",
+          "description": "ttCMS 2.2/ttForum 1.1 - 'install.php?installdir' Remote File Inclusion (RFI)",
           "date": "2003-05-09",
           "date_added": "2003-05-09",
           "date_updated": "2016-10-27",
@@ -17073,7 +17073,7 @@
         },
         {
           "edb_id": "22577",
-          "description": "ttCMS 2.2 / ttForum 1.1 - 'news.php?template' Remote File Inclusion (RFI)",
+          "description": "ttCMS 2.2/ttForum 1.1 - 'news.php?template' Remote File Inclusion (RFI)",
           "date": "2003-05-09",
           "date_added": "2003-05-09",
           "date_updated": "2016-10-27",
@@ -17502,7 +17502,7 @@
       "exploits": [
         {
           "edb_id": "23273",
-          "description": "Microsoft Internet Explorer 6 - Scrollbar-Base-Color Partial Denial of Service (DoS)",
+          "description": "Microsoft Internet Explorer 6 - 'scrollbar-base-color' Partial Denial of Service (DoS)",
           "date": "2003-10-22",
           "date_added": "2003-10-22",
           "date_updated": "2012-12-09",
@@ -17670,7 +17670,7 @@
       "exploits": [
         {
           "edb_id": "23265",
-          "description": "Sun Java Plugin 1.4.2 _01 - Cross-Site Applet Sandbox Security Model Violation",
+          "description": "Sun Java Plugin 1.4.2_01 - Cross-Site Applet Sandbox Security Model Violation",
           "date": "2003-10-20",
           "date_added": "2003-10-20",
           "date_updated": "2012-12-09",
@@ -18076,7 +18076,7 @@
       "exploits": [
         {
           "edb_id": "22422",
-          "description": "PHP-Nuke 6.5 Addon - 'Viewpage.php' File Disclosure",
+          "description": "PHP-Nuke 6.5 Addon - 'viewpage.php' File Disclosure",
           "date": "2003-03-25",
           "date_added": "2003-03-25",
           "date_updated": "2012-11-02",
@@ -18134,7 +18134,7 @@
       "exploits": [
         {
           "edb_id": "22389",
-          "description": "XOOPS 2.0 XoopsOption - Information Disclosure",
+          "description": "XOOPS 2.0 - 'xoopsOption' Information Disclosure",
           "date": "2003-03-20",
           "date_added": "2003-03-20",
           "date_updated": "2012-11-01",

@@ -218,7 +218,7 @@
       "exploits": [
         {
           "edb_id": "52285",
-          "description": "WordPress Depicter Plugin 3.6.1 - SQL Injection (SQLi)",
+          "description": "WordPress Plugin Depicter 3.6.1 - SQL Injection (SQLi)",
           "date": "2025-05-09",
           "date_added": "2025-05-09",
           "date_updated": "2025-05-09",
@@ -245,7 +245,7 @@
       "exploits": [
         {
           "edb_id": "52089",
-          "description": "JUX Real Estate 3.4.0 - SQL Injection (SQLi)",
+          "description": "Joomla! Component JUX Real Estate 3.4.0 - SQL Injection (SQLi)",
           "date": "2025-03-20",
           "date_added": "2025-03-20",
           "date_updated": "2025-03-20",
@@ -272,7 +272,7 @@
       "exploits": [
         {
           "edb_id": "52125",
-          "description": "Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
+          "description": "WordPress Plugin Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
           "date": "2025-04-05",
           "date_added": "2025-04-05",
           "date_updated": "2025-04-05",
@@ -299,7 +299,7 @@
       "exploits": [
         {
           "edb_id": "52137",
-          "description": "WordPress User Registration & Membership Plugin 4.1.1 - Unauthenticated Privilege Escalation",
+          "description": "WordPress Plugin User Registration & Membership 4.1.1 - Unauthenticated Privilege Escalation",
           "date": "2025-04-08",
           "date_added": "2025-04-08",
           "date_updated": "2026-11-23",
@@ -326,7 +326,7 @@
       "exploits": [
         {
           "edb_id": "52302",
-          "description": "WordPress User Registration & Membership Plugin 4.1.2 - Authentication Bypass",
+          "description": "WordPress Plugin User Registration & Membership 4.1.2 - Authentication Bypass",
           "date": "2025-05-25",
           "date_added": "2025-05-25",
           "date_updated": "2025-05-25",
@@ -482,7 +482,7 @@
       "exploits": [
         {
           "edb_id": "52291",
-          "description": "WordPress Frontend Login and Registration Blocks Plugin 1.0.7 - Privilege Escalation",
+          "description": "WordPress Plugin Frontend Login and Registration Blocks 1.0.7 - Privilege Escalation",
           "date": "2025-05-13",
           "date_added": "2025-05-13",
           "date_updated": "2025-05-13",
@@ -509,7 +509,7 @@
       "exploits": [
         {
           "edb_id": "52307",
-          "description": "WordPress Digits Plugin 8.4.6.1 - Authentication Bypass via OTP Bruteforcing",
+          "description": "WordPress Plugin Digits 8.4.6.1 - Authentication Bypass via OTP Bruteforcing",
           "date": "2025-05-29",
           "date_added": "2025-05-29",
           "date_updated": "2025-05-29",
@@ -644,7 +644,7 @@
       "exploits": [
         {
           "edb_id": "52487",
-          "description": "WordPress Madara - Local File Inclusion (LFI)",
+          "description": "WordPress Theme Madara - Local File Inclusion (LFI)",
           "date": "2026-04-06",
           "date_added": "2026-04-06",
           "date_updated": "2026-04-06",
@@ -860,7 +860,7 @@
       "exploits": [
         {
           "edb_id": "52386",
-          "description": "Linux PAM Environment - Variable Injection Local Privilege Escalation (LPE)",
+          "description": "Linux PAM - Environment Variable Injection Local Privilege Escalation (LPE)",
           "date": "2025-07-28",
           "date_added": "2025-07-28",
           "date_updated": "2025-07-28",
@@ -887,7 +887,7 @@
       "exploits": [
         {
           "edb_id": "52419",
-          "description": "Birth Chart Compatibility WordPress Plugin 2.0 - Full Path Disclosure",
+          "description": "WordPress Plugin Birth Chart Compatibility 2.0 - Full Path Disclosure",
           "date": "2025-08-26",
           "date_added": "2025-08-26",
           "date_updated": "2025-08-26",
@@ -968,7 +968,7 @@
       "exploits": [
         {
           "edb_id": "52422",
-          "description": "StoryChief Wordpress Plugin 1.0.42 - Arbitrary File Upload",
+          "description": "WordPress Plugin StoryChief 1.0.42 - Arbitrary File Upload",
           "date": "2025-08-26",
           "date_added": "2025-08-26",
           "date_updated": "2025-08-26",
@@ -1157,7 +1157,7 @@
       "exploits": [
         {
           "edb_id": "52398",
-          "description": "projectworlds Online Admission System 1.0 - 'a_id' SQL Injection (SQLi)",
+          "description": "Projectworlds Online Admission System 1.0 - 'a_id' SQL Injection (SQLi)",
           "date": "2025-08-11",
           "date_added": "2025-08-11",
           "date_updated": "2025-08-11",
@@ -1373,7 +1373,7 @@
       "exploits": [
         {
           "edb_id": "52465",
-          "description": "WordPress Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
+          "description": "WordPress Plugin Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
           "date": "2025-12-25",
           "date_added": "2025-12-25",
           "date_updated": "2025-12-25",
@@ -1400,7 +1400,7 @@
       "exploits": [
         {
           "edb_id": "52430",
-          "description": "ELEX WooCommerce WordPress Plugin 1.4.3 - SQL Injection (SQLi)",
+          "description": "WordPress Plugin ELEX WooCommerce Google Shopping (Google Product Feed) 1.4.3 - SQL Injection (SQLi)",
           "date": "2025-09-16",
           "date_added": "2025-09-16",
           "date_updated": "2025-09-16",
@@ -1427,7 +1427,7 @@
       "exploits": [
         {
           "edb_id": "52607",
-          "description": "WordPress OrderConvo 14 - Path Traversal",
+          "description": "WordPress Plugin OrderConvo 14 - Directory Traversal",
           "date": "2026-06-01",
           "date_added": "2026-06-01",
           "date_updated": "2026-06-01",
@@ -1508,7 +1508,7 @@
       "exploits": [
         {
           "edb_id": "52464",
-          "description": "Chained Quiz 1.3.5 - Unauthenticated Insecure Direct Object Reference (IDOR) via Cookie",
+          "description": "WordPress Plugin Chained Quiz 1.3.5 - Unauthenticated Insecure Direct Object Reference (IDOR) via Cookie",
           "date": "2025-12-25",
           "date_added": "2025-12-25",
           "date_updated": "2025-12-25",
@@ -2256,7 +2256,7 @@
       "exploits": [
         {
           "edb_id": "52286",
-          "description": "SureTriggers OttoKit Plugin 1.0.82 - Privilege Escalation",
+          "description": "WordPress Plugin OttoKit 1.0.82 - Privilege Escalation",
           "date": "2025-05-09",
           "date_added": "2025-05-09",
           "date_updated": "2025-05-09",
@@ -2605,7 +2605,7 @@
       "exploits": [
         {
           "edb_id": "52135",
-          "description": "YesWiki 4.5.1 - Unauthenticated Path Traversal",
+          "description": "YesWiki < 4.5.2 - 'squelette' Unauthenticated Directory Traversal",
           "date": "2025-04-07",
           "date_added": "2025-04-07",
           "date_updated": "2026-12-15",
@@ -3518,7 +3518,7 @@
       "exploits": [
         {
           "edb_id": "52370",
-          "description": "Pie Register WordPress Plugin 3.7.1.4 - Authentication Bypass to Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Pie Register 3.7.1.4 - Authentication Bypass to Remote Code Execution (RCE)",
           "date": "2025-07-22",
           "date_added": "2025-07-22",
           "date_updated": "2025-07-22",
@@ -4074,7 +4074,7 @@
       "exploits": [
         {
           "edb_id": "40452",
-          "description": "Flexense Disk Pulse Enterprise 9.0.34 - 'Login' Remote Buffer Overflow",
+          "description": "Flexense DiskPulse Enterprise 9.0.34 - 'Login' Remote Buffer Overflow",
           "date": "2016-10-03",
           "date_added": "2016-10-04",
           "date_updated": "2026-11-23",
@@ -4101,7 +4101,7 @@
       "exploits": [
         {
           "edb_id": "40020",
-          "description": "Panda Security (Multiple Products) - Local Privilege Escalation (LPE)",
+          "description": "Panda Security (Multiple Products) 16.1.2 - Local Privilege Escalation (LPE)",
           "date": "2016-06-27",
           "date_added": "2016-06-27",
           "date_updated": "2026-11-23",
@@ -5472,7 +5472,7 @@
       "exploits": [
         {
           "edb_id": "52383",
-          "description": "Invision Community 4.7.20 - (calendar/view.php) SQL Injection (SQLi)",
+          "description": "Invision Community 4.7.20 - 'calendar/view.php' SQL Injection (SQLi)",
           "date": "2025-07-28",
           "date_added": "2025-07-28",
           "date_updated": "2025-07-28",
@@ -5555,7 +5555,7 @@
       "exploits": [
         {
           "edb_id": "52373",
-          "description": "Joomla JS Jobs plugin 1.4.2 - SQL Injection (SQLi)",
+          "description": "Joomla! Component JS Jobs 1.4.2 - SQL Injection (SQLi)",
           "date": "2025-07-22",
           "date_added": "2025-07-22",
           "date_updated": "2025-07-22",
@@ -6367,7 +6367,7 @@
       "exploits": [
         {
           "edb_id": "52467",
-          "description": "Siklu EtherHaul Series EH-8010 - Arbitrary File Upload",
+          "description": "Siklu EtherHaul Series EH-8010 - Unauthenticated Arbitrary File Upload",
           "date": "2026-01-17",
           "date_added": "2026-01-17",
           "date_updated": "2026-01-17",
@@ -6647,7 +6647,7 @@
       "exploits": [
         {
           "edb_id": "52628",
-          "description": "Atarim WordPress Plugin 4.2.2 - Information Disclosure",
+          "description": "WordPress Plugin Atarim 4.2.2 - Information Disclosure",
           "date": "2026-07-08",
           "date_added": "2026-07-08",
           "date_updated": "2026-07-08",
@@ -7217,7 +7217,7 @@
       "exploits": [
         {
           "edb_id": "52679",
-          "description": "EVerest 2025.9.0 - Denial of Service (DoS)",
+          "description": "EVerest < 2025.10.0 - Denial of Service (DoS)",
           "date": "2026-09-02",
           "date_added": "2026-09-02",
           "date_updated": "2026-12-15",

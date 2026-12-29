@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "24485",
-          "description": "Microsoft Windows - HWND_BROADCAST (MS13-005)",
+          "description": "Microsoft Windows - 'MS13-005' HWND_BROADCAST",
           "date": "2013-02-11",
           "date_added": "2013-02-11",
           "date_updated": "2013-02-11",
@@ -93,7 +93,7 @@
       "exploits": [
         {
           "edb_id": "24495",
-          "description": "Microsoft Internet Explorer - SLayoutRun Use-After-Free (UAF) (MS13-009) (Metasploit) (1)",
+          "description": "Microsoft Internet Explorer - 'MS13-009'/'SLayoutRun' Use-After-Free (UAF) (Metasploit) (1)",
           "date": "2013-02-14",
           "date_added": "2013-02-14",
           "date_updated": "2013-02-23",
@@ -119,7 +119,7 @@
         },
         {
           "edb_id": "24538",
-          "description": "Microsoft Internet Explorer - SLayoutRun Use-After-Free (UAF) (MS13-009) (Metasploit) (2)",
+          "description": "Microsoft Internet Explorer - 'MS13-009'/'SLayoutRun' Use-After-Free (UAF) (Metasploit) (2)",
           "date": "2013-02-23",
           "date_added": "2013-02-23",
           "date_updated": "2013-02-23",
@@ -242,7 +242,7 @@
       "exploits": [
         {
           "edb_id": "24745",
-          "description": "Honeywell HSC Remote Deployer - ActiveX Remote Code Execution (RCE) (Metasploit)",
+          "description": "Honeywell HSC Remote Deployer - 'LaunchInstaller()' ActiveX Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-03-13",
           "date_added": "2013-03-13",
           "date_updated": "2013-03-13",
@@ -333,7 +333,7 @@
       "exploits": [
         {
           "edb_id": "24860",
-          "description": "Verizon Fios Router MI424WR-GEN3I - Cross-Site Request Forgery (CSRF)",
+          "description": "Verizon Fios Router MI424WR-GEN3I 40.19.36 - Cross-Site Request Forgery (CSRF)",
           "date": "2013-03-19",
           "date_added": "2013-03-19",
           "date_updated": "2013-03-19",
@@ -622,7 +622,7 @@
       "exploits": [
         {
           "edb_id": "25517",
-          "description": "Mutiny 5 - Arbitrary File Upload (Metasploit)",
+          "description": "Mutiny 5 - 'EditDocument' Authenticated Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-05-17",
           "date_added": "2013-05-17",
           "date_updated": "2013-05-17",
@@ -653,7 +653,7 @@
       "exploits": [
         {
           "edb_id": "33071",
-          "description": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Multiple Vulnerabilities",
+          "description": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Unauthenticated SQL Injection (SQLi) / Directory Traversal",
           "date": "2014-04-28",
           "date_added": "2014-04-28",
           "date_updated": "2026-12-11",
@@ -682,7 +682,7 @@
       "exploits": [
         {
           "edb_id": "33071",
-          "description": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Multiple Vulnerabilities",
+          "description": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Unauthenticated SQL Injection (SQLi) / Directory Traversal",
           "date": "2014-04-28",
           "date_added": "2014-04-28",
           "date_updated": "2026-12-11",
@@ -1131,7 +1131,7 @@
       "exploits": [
         {
           "edb_id": "24310",
-          "description": "ZoneMinder Video Server - packageControl Command Execution (Metasploit)",
+          "description": "ZoneMinder Video Server - 'packageControl' Authenticated Command Injection (Metasploit)",
           "date": "2013-01-24",
           "date_added": "2013-01-24",
           "date_updated": "2013-01-24",
@@ -1336,7 +1336,7 @@
       "exploits": [
         {
           "edb_id": "24310",
-          "description": "ZoneMinder Video Server - packageControl Command Execution (Metasploit)",
+          "description": "ZoneMinder Video Server - 'packageControl' Authenticated Command Injection (Metasploit)",
           "date": "2013-01-24",
           "date_added": "2013-01-24",
           "date_updated": "2013-01-24",
@@ -2254,7 +2254,7 @@
       "exploits": [
         {
           "edb_id": "28482",
-          "description": "Microsoft Windows Theme File Handling - Arbitrary Code Execution (MS13-071) (Metasploit)",
+          "description": "Microsoft Windows Theme File Handling - 'MS13-071' Arbitrary Code Execution (Metasploit)",
           "date": "2013-09-23",
           "date_added": "2013-09-23",
           "date_updated": "2013-09-23",
@@ -2409,7 +2409,7 @@
       "exploits": [
         {
           "edb_id": "24938",
-          "description": "Novell ZENworks Configuration Management 10 SP3/11 SP2 - Remote Execution (Metasploit)",
+          "description": "Novell ZENworks Configuration Management 10 SP3/11 SP2 - Unauthenticated Arbitrary File Upload / Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2026-12-15",
@@ -2441,7 +2441,7 @@
       "exploits": [
         {
           "edb_id": "26012",
-          "description": "Novell ZENworks Mobile Device Managment 2.6.1/2.7.0 - Local File Inclusion (LFI) (Metasploit)",
+          "description": "Novell ZENworks Mobile Device Management 2.6.1/2.7.0 - 'language' Local File Inclusion (LFI) / Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-06-07",
           "date_added": "2013-06-07",
           "date_updated": "2018-01-25",
@@ -2534,7 +2534,7 @@
       "exploits": [
         {
           "edb_id": "26175",
-          "description": "Microsoft Internet Explorer - COALineDashStyleArray Integer Overflow (MS13-037) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS13-037' COALineDashStyleArray Integer Overflow (Metasploit)",
           "date": "2013-06-13",
           "date_added": "2013-06-13",
           "date_updated": "2026-12-16",
@@ -2656,7 +2656,7 @@
       "exploits": [
         {
           "edb_id": "25999",
-          "description": "Microsoft Internet Explorer - textNode Use-After-Free (UAF) (MS13-037) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS13-037'/'textNode' Use-After-Free (UAF) (Metasploit)",
           "date": "2013-06-07",
           "date_added": "2013-06-07",
           "date_updated": "2014-01-02",
@@ -3453,7 +3453,7 @@
       "exploits": [
         {
           "edb_id": "24435",
-          "description": "Fortinet FortiMail 400 IBE - Multiple Vulnerabilities",
+          "description": "Fortinet FortiMail 400 IBE - Multiple Cross-Site Scripting (XSS)",
           "date": "2013-01-29",
           "date_added": "2013-01-29",
           "date_updated": "2013-01-29",
@@ -3993,7 +3993,7 @@
       "exploits": [
         {
           "edb_id": "25813",
-          "description": "MayGion IP Cameras Firmware 09.27 - Multiple Vulnerabilities",
+          "description": "MayGion IP Cameras Firmware 09.27 - Directory Traversal / Buffer Overflow Crash (PoC)",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -4023,7 +4023,7 @@
       "exploits": [
         {
           "edb_id": "25813",
-          "description": "MayGion IP Cameras Firmware 09.27 - Multiple Vulnerabilities",
+          "description": "MayGion IP Cameras Firmware 09.27 - Directory Traversal / Buffer Overflow Crash (PoC)",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -4171,7 +4171,7 @@
       "exploits": [
         {
           "edb_id": "23132",
-          "description": "Advantech Studio 7.0 - SCADA/HMI Directory Traversal",
+          "description": "Advantech Studio 7.0 - 'NTWebServer.exe' Directory Traversal",
           "date": "2012-12-04",
           "date_added": "2012-12-07",
           "date_updated": "2012-12-08",
@@ -5438,7 +5438,7 @@
       "exploits": [
         {
           "edb_id": "24877",
-          "description": "OpenCart 1.5.5.1 - 'FileManager.php' Directory Traversal Arbitrary File Access",
+          "description": "OpenCart 1.5.5.1 - 'filemanager.php' Authenticated Directory Traversal Arbitrary File Access",
           "date": "2013-03-22",
           "date_added": "2013-03-22",
           "date_updated": "2016-11-22",
@@ -6046,7 +6046,7 @@
         },
         {
           "edb_id": "25519",
-          "description": "ZPanel - 'templateparser.class.php' Crafted Template Remote Command Execution",
+          "description": "ZPanel - 'templateparser.class.php' Authenticated Crafted Template Remote Code Injection",
           "date": "2013-04-16",
           "date_added": "2013-05-17",
           "date_updated": "2013-05-17",
@@ -7487,7 +7487,7 @@
       "exploits": [
         {
           "edb_id": "26175",
-          "description": "Microsoft Internet Explorer - COALineDashStyleArray Integer Overflow (MS13-037) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS13-037' COALineDashStyleArray Integer Overflow (Metasploit)",
           "date": "2013-06-13",
           "date_added": "2013-06-13",
           "date_updated": "2026-12-16",
@@ -7577,7 +7577,7 @@
       "exploits": [
         {
           "edb_id": "25815",
-          "description": "Zavio IP Cameras Firmware 1.6.03 - Multiple Vulnerabilities",
+          "description": "Zavio IP Cameras Firmware 1.6.03 - Hard-coded Credentials / Command Injection / Missing Authentication",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -7609,7 +7609,7 @@
       "exploits": [
         {
           "edb_id": "25815",
-          "description": "Zavio IP Cameras Firmware 1.6.03 - Multiple Vulnerabilities",
+          "description": "Zavio IP Cameras Firmware 1.6.03 - Hard-coded Credentials / Command Injection / Missing Authentication",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -7641,7 +7641,7 @@
       "exploits": [
         {
           "edb_id": "25815",
-          "description": "Zavio IP Cameras Firmware 1.6.03 - Multiple Vulnerabilities",
+          "description": "Zavio IP Cameras Firmware 1.6.03 - Hard-coded Credentials / Command Injection / Missing Authentication",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -7673,7 +7673,7 @@
       "exploits": [
         {
           "edb_id": "25815",
-          "description": "Zavio IP Cameras Firmware 1.6.03 - Multiple Vulnerabilities",
+          "description": "Zavio IP Cameras Firmware 1.6.03 - Hard-coded Credentials / Command Injection / Missing Authentication",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -7734,7 +7734,7 @@
       "exploits": [
         {
           "edb_id": "25812",
-          "description": "TP-Link IP Cameras Firmware 1.6.18P12 - Multiple Vulnerabilities",
+          "description": "TP-Link IP Cameras Firmware 1.6.18P12 - Hard-coded Credentials / Command Injection",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -7764,7 +7764,7 @@
       "exploits": [
         {
           "edb_id": "25812",
-          "description": "TP-Link IP Cameras Firmware 1.6.18P12 - Multiple Vulnerabilities",
+          "description": "TP-Link IP Cameras Firmware 1.6.18P12 - Hard-coded Credentials / Command Injection",
           "date": "2013-05-29",
           "date_added": "2013-05-29",
           "date_updated": "2013-05-29",
@@ -8299,7 +8299,7 @@
       "exploits": [
         {
           "edb_id": "24932",
-          "description": "Sophos Web Protection Appliance 3.7.8.1 - Multiple Vulnerabilities",
+          "description": "Sophos Web Protection Appliance 3.7.8.1 - Directory Traversal / Command Injection / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2013-04-08",
@@ -8333,7 +8333,7 @@
       "exploits": [
         {
           "edb_id": "24932",
-          "description": "Sophos Web Protection Appliance 3.7.8.1 - Multiple Vulnerabilities",
+          "description": "Sophos Web Protection Appliance 3.7.8.1 - Directory Traversal / Command Injection / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2013-04-08",
@@ -8367,7 +8367,7 @@
       "exploits": [
         {
           "edb_id": "24932",
-          "description": "Sophos Web Protection Appliance 3.7.8.1 - Multiple Vulnerabilities",
+          "description": "Sophos Web Protection Appliance 3.7.8.1 - Directory Traversal / Command Injection / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2013-04-08",
@@ -8568,7 +8568,7 @@
         },
         {
           "edb_id": "25292",
-          "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
+          "description": "Cisco Linksys E4200 - Directory Traversal / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-05-07",
           "date_added": "2013-05-07",
           "date_updated": "2016-10-27",
@@ -8652,7 +8652,7 @@
         },
         {
           "edb_id": "25292",
-          "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
+          "description": "Cisco Linksys E4200 - Directory Traversal / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-05-07",
           "date_added": "2013-05-07",
           "date_updated": "2016-10-27",
@@ -8688,7 +8688,7 @@
       "exploits": [
         {
           "edb_id": "25292",
-          "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
+          "description": "Cisco Linksys E4200 - Directory Traversal / Reflected Cross-Site Scripting (XSS)",
           "date": "2013-05-07",
           "date_added": "2013-05-07",
           "date_updated": "2016-10-27",
@@ -8872,7 +8872,7 @@
       "exploits": [
         {
           "edb_id": "25725",
-          "description": "AdobeCollabSync - Local Buffer Overflow / Adobe Reader X Sandbox Bypass (Metasploit)",
+          "description": "Adobe Reader X 10.1.4 - 'AdobeCollabSync' Local Buffer Overflow / Sandbox Bypass (Metasploit)",
           "date": "2013-05-26",
           "date_added": "2013-05-26",
           "date_updated": "2026-12-15",
@@ -9341,7 +9341,7 @@
       "exploits": [
         {
           "edb_id": "24886",
-          "description": "Mitsubishi MX ActiveX Component 3 - 'ActUWzd.dll' 'WzTitle' Remote Heap Spray",
+          "description": "Mitsubishi MX ActiveX Component 3 - 'ActUWzd.dll'/'WzTitle' Remote Heap Spray Buffer Overflow",
           "date": "2013-03-25",
           "date_added": "2013-03-25",
           "date_updated": "2017-11-22",
@@ -9545,7 +9545,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9606,7 +9606,7 @@
       "exploits": [
         {
           "edb_id": "25611",
-          "description": "Microsoft Windows - 'Win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Testcase",
+          "description": "Microsoft Windows - 'win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Crash (PoC)",
           "date": "2013-05-21",
           "date_added": "2013-05-21",
           "date_updated": "2026-12-15",
@@ -9717,7 +9717,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9749,7 +9749,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9781,7 +9781,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9813,7 +9813,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9845,7 +9845,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9877,7 +9877,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9909,7 +9909,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9941,7 +9941,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -9973,7 +9973,7 @@
       "exploits": [
         {
           "edb_id": "28187",
-          "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-055' CAnchorElement Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -10005,7 +10005,7 @@
       "exploits": [
         {
           "edb_id": "27050",
-          "description": "Microsoft DirectShow - Arbitrary Memory Overwrite (MS13-056)",
+          "description": "Microsoft DirectShow - 'MS13-056'/'CImgGif::ReadImage' Arbitrary Memory Overwrite",
           "date": "2013-07-23",
           "date_added": "2013-07-23",
           "date_updated": "2013-07-23",
@@ -10035,7 +10035,7 @@
       "exploits": [
         {
           "edb_id": "28238",
-          "description": "Microsoft SharePoint 2013 (Cloud) - Persistent Exception Handling (MS13-067)",
+          "description": "Microsoft SharePoint 2013 (Cloud) - 'MS13-067' Persistent Exception Handling",
           "date": "2013-09-12",
           "date_added": "2013-09-12",
           "date_updated": "2013-09-12",
@@ -10065,7 +10065,7 @@
       "exploits": [
         {
           "edb_id": "28082",
-          "description": "Microsoft Internet Explorer - CFlatMarkupPointer Use-After-Free (UAF) (MS13-059) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS13-059' CFlatMarkupPointer Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-04",
           "date_added": "2013-09-04",
           "date_updated": "2013-09-04",
@@ -10097,7 +10097,7 @@
       "exploits": [
         {
           "edb_id": "28481",
-          "description": "Microsoft Internet Explorer - CCaret Use-After-Free (UAF) (MS13-069) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS13-069' CCaret Use-After-Free (UAF) (Metasploit)",
           "date": "2013-09-23",
           "date_added": "2013-09-23",
           "date_updated": "2013-09-23",
@@ -10929,7 +10929,7 @@
       "exploits": [
         {
           "edb_id": "25305",
-          "description": "Adobe ColdFusion 9-10 - Credential Disclosure",
+          "description": "Adobe ColdFusion 9-10 - 'l10n.cfm' Directory Traversal / Credential Disclosure",
           "date": "2013-05-08",
           "date_added": "2013-05-08",
           "date_updated": "2026-12-15",
@@ -11248,7 +11248,7 @@
       "exploits": [
         {
           "edb_id": "27046",
-          "description": "VMware vCenter - Chargeback Manager ImageUploadServlet Arbitrary File Upload (Metasploit)",
+          "description": "VMware vCenter Chargeback Manager - 'ImageUploadServlet' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-07-23",
           "date_added": "2013-07-23",
           "date_updated": "2026-12-15",
@@ -11423,7 +11423,7 @@
       "exploits": [
         {
           "edb_id": "24927",
-          "description": "Vanilla Forums 2-0-18-4 - SQL Injection (SQLi)",
+          "description": "Vanilla Forums 2-0-18-4 - 'Form/Email' Unauthenticated SQL Injection (SQLi)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2013-04-08",
@@ -11544,7 +11544,7 @@
       "exploits": [
         {
           "edb_id": "25726",
-          "description": "RadioCMS 2.2 - 'menager.php?playlist_id' SQL Injection (SQLi)",
+          "description": "RadioCMS 2.2 - 'meneger.php?playlist_id' SQL Injection (SQLi)",
           "date": "2013-05-26",
           "date_added": "2013-05-26",
           "date_updated": "2013-05-26",
@@ -12438,7 +12438,7 @@
       "exploits": [
         {
           "edb_id": "25611",
-          "description": "Microsoft Windows - 'Win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Testcase",
+          "description": "Microsoft Windows - 'win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Crash (PoC)",
           "date": "2013-05-21",
           "date_added": "2013-05-21",
           "date_updated": "2026-12-15",
@@ -12518,7 +12518,7 @@
       "exploits": [
         {
           "edb_id": "25611",
-          "description": "Microsoft Windows - 'Win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Testcase",
+          "description": "Microsoft Windows - 'win32k!EPATHOBJ::pprFlattenRec' Uninitialized Next Pointer Crash (PoC)",
           "date": "2013-05-21",
           "date_added": "2013-05-21",
           "date_updated": "2026-12-15",
@@ -13021,7 +13021,7 @@
       "exploits": [
         {
           "edb_id": "31576",
-          "description": "Microsoft Windows - TrackPopupMenuEx Win32k NULL Page (MS13-081) (Metasploit)",
+          "description": "Microsoft Windows - 'MS13-081' TrackPopupMenuEx Win32k NULL Page (Metasploit)",
           "date": "2014-02-11",
           "date_added": "2014-02-11",
           "date_updated": "2014-02-11",
@@ -13168,7 +13168,7 @@
       "exploits": [
         {
           "edb_id": "28974",
-          "description": "Microsoft Internet Explorer 8 - CDisplayPointer Use-After-Free (UAF) (MS13-080) (Metasploit)",
+          "description": "Microsoft Internet Explorer 8 - 'MS13-080' CDisplayPointer Use-After-Free (UAF) (Metasploit)",
           "date": "2013-10-15",
           "date_added": "2013-10-15",
           "date_updated": "2013-10-15",
@@ -14954,7 +14954,7 @@
       "exploits": [
         {
           "edb_id": "26557",
-          "description": "Nullsoft Winamp 5.63 - Invalid Pointer Dereference",
+          "description": "Nullsoft Winamp 5.63 - 'gen_ff.dll' Invalid Pointer Dereference Crash (PoC)",
           "date": "2013-07-02",
           "date_added": "2013-07-02",
           "date_updated": "2013-07-02",
@@ -17746,7 +17746,7 @@
       "exploits": [
         {
           "edb_id": "33893",
-          "description": "Microsoft Registry Symlink - IE Sandbox Escape (MS13-097) (Metasploit)",
+          "description": "Microsoft Registry Symlink - 'MS13-097' IE Sandbox Escape (Metasploit)",
           "date": "2014-06-27",
           "date_added": "2014-06-27",
           "date_updated": "2014-06-27",
@@ -17808,7 +17808,7 @@
       "exploits": [
         {
           "edb_id": "30014",
-          "description": "Microsoft Windows - 'NDPROXY' SYSTEM Local Privilege Escalation (LPE) (MS14-002)",
+          "description": "Microsoft Windows - 'MS14-002'/'NDPROXY' SYSTEM Local Privilege Escalation (LPE)",
           "date": "2013-12-03",
           "date_added": "2013-12-03",
           "date_updated": "2017-04-15",
@@ -17857,7 +17857,7 @@
         },
         {
           "edb_id": "37732",
-          "description": "Microsoft Windows XP SP3 (x86) / 2003 SP2 (x86) - 'NDProxy' Local Privilege Escalation (LPE) (MS14-002)",
+          "description": "Microsoft Windows XP SP3 (x86) / 2003 SP2 (x86) - 'MS14-002'/'NDProxy' Local Privilege Escalation (LPE)",
           "date": "2015-08-07",
           "date_added": "2015-08-07",
           "date_updated": "2017-05-19",
@@ -18310,31 +18310,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36987",
-          "description": "D-Link DSL-500B Gen 2 - Parental Control Configuration Panel Stored Cross-Site Scripting (XSS)",
-          "date": "2015-05-11",
-          "date_added": "2015-05-11",
-          "date_updated": "2015-05-11",
-          "author": "XLabs Security",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-99603"
-          ],
-          "file": "exploits/hardware/webapps/36987.pl",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36987"
-          ]
-        },
-        {
           "edb_id": "36988",
-          "description": "D-Link DSL-500B Gen 2 - URL Filter Configuration Panel Stored Cross-Site Scripting (XSS)",
+          "description": "D-Link DSL-500B Gen 2 - 'TodUrlAdd' Stored Cross-Site Scripting (XSS)",
           "date": "2015-05-11",
           "date_added": "2015-05-11",
           "date_updated": "2015-05-11",
@@ -18353,6 +18330,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/36988"
+          ]
+        },
+        {
+          "edb_id": "36987",
+          "description": "D-Link DSL-500B Gen 2 - 'username' Stored Cross-Site Scripting (XSS)",
+          "date": "2015-05-11",
+          "date_added": "2015-05-11",
+          "date_updated": "2015-05-11",
+          "author": "XLabs Security",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-99603"
+          ],
+          "file": "exploits/hardware/webapps/36987.pl",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36987"
           ]
         }
       ]
@@ -19637,7 +19637,7 @@
       "exploits": [
         {
           "edb_id": "28054",
-          "description": "WordPress Plugin IndiaNIC Testimonial - Multiple Vulnerabilities",
+          "description": "WordPress Plugin IndiaNIC Testimonial 2.2 - Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / SQL Injection (SQLi)",
           "date": "2013-09-03",
           "date_added": "2013-09-03",
           "date_updated": "2013-09-03",
@@ -19670,7 +19670,7 @@
       "exploits": [
         {
           "edb_id": "28054",
-          "description": "WordPress Plugin IndiaNIC Testimonial - Multiple Vulnerabilities",
+          "description": "WordPress Plugin IndiaNIC Testimonial 2.2 - Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / SQL Injection (SQLi)",
           "date": "2013-09-03",
           "date_added": "2013-09-03",
           "date_updated": "2013-09-03",
@@ -19759,7 +19759,7 @@
       "exploits": [
         {
           "edb_id": "28191",
-          "description": "AjaXplorer 1.0 - Multiple Vulnerabilities",
+          "description": "AjaXplorer <= 5.0.2 - Directory Traversal / Arbitrary File Upload",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -19789,7 +19789,7 @@
       "exploits": [
         {
           "edb_id": "28191",
-          "description": "AjaXplorer 1.0 - Multiple Vulnerabilities",
+          "description": "AjaXplorer <= 5.0.2 - Directory Traversal / Arbitrary File Upload",
           "date": "2013-09-10",
           "date_added": "2013-09-10",
           "date_updated": "2013-09-10",
@@ -20111,7 +20111,7 @@
       "exploits": [
         {
           "edb_id": "28338",
-          "description": "Vino VNC Server 3.7.3 - Persistent Denial of Service (DoS)",
+          "description": "Vino VNC Server <= 3.7.3 - Persistent Denial of Service (DoS)",
           "date": "2013-09-17",
           "date_added": "2013-09-17",
           "date_updated": "2013-09-17",
@@ -21855,7 +21855,7 @@
       "exploits": [
         {
           "edb_id": "29266",
-          "description": "Stem Innovation - 'IZON' Hard-Coded Credentials",
+          "description": "Stem Innovation IZON - Hard-Coded Credentials",
           "date": "2013-10-29",
           "date_added": "2013-11-05",
           "date_updated": "2013-11-05",
@@ -22512,7 +22512,7 @@
       "exploits": [
         {
           "edb_id": "30374",
-          "description": "QuickHeal AntiVirus 7.0.0.1 - Local Stack Buffer Overflow",
+          "description": "Quick Heal AntiVirus 7.0.0.1 - Local Stack Buffer Overflow",
           "date": "2013-12-17",
           "date_added": "2013-12-17",
           "date_updated": "2013-12-17",
@@ -22715,7 +22715,7 @@
       "exploits": [
         {
           "edb_id": "32754",
-          "description": "Apple Mac OSX 10.9 - Hard Link Memory Corruption Crash (PoC)",
+          "description": "Apple Mac OS X 10.9 - Hard Link Memory Corruption Crash (PoC)",
           "date": "2014-04-08",
           "date_added": "2014-04-08",
           "date_updated": "2014-04-08",
@@ -22949,7 +22949,7 @@
       "exploits": [
         {
           "edb_id": "28562",
-          "description": "Hewlett-Packard (HP) 2620 Switch Series. Edit Admin Account - Cross-Site Request Forgery (CSRF)",
+          "description": "Hewlett-Packard (HP) 2620 Switch Series - Edit Admin Account Cross-Site Request Forgery (CSRF)",
           "date": "2013-09-26",
           "date_added": "2013-11-12",
           "date_updated": "2016-10-31",
@@ -23382,7 +23382,7 @@
       "exploits": [
         {
           "edb_id": "29797",
-          "description": "MyBB Ajaxfs 2 Plugin - SQL Injection (SQLi)",
+          "description": "MyBB Plugin Ajax Forum Stat 2 - SQL Injection (SQLi)",
           "date": "2013-11-24",
           "date_added": "2013-11-24",
           "date_updated": "2015-07-12",
@@ -23470,31 +23470,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "30362",
-          "description": "Cisco EPC3925 - Cross-Site Request Forgery (CSRF)",
-          "date": "2013-12-16",
-          "date_added": "2013-12-16",
-          "date_updated": "2013-12-16",
-          "author": "Jeroen - IT Nerdbox",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-101097"
-          ],
-          "file": "exploits/hardware/webapps/30362.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/30362"
-          ]
-        },
-        {
           "edb_id": "30415",
-          "description": "Cisco EPC3925 - Stored Cross-Site Scripting (XSS)",
+          "description": "Cisco EPC3925 epc3925-E10-5-v302r125572-130520c - 'DdnsHostName' Stored Cross-Site Scripting (XSS)",
           "date": "2013-12-21",
           "date_added": "2013-12-22",
           "date_updated": "2013-12-22",
@@ -23513,6 +23490,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/30415"
+          ]
+        },
+        {
+          "edb_id": "30362",
+          "description": "Cisco EPC3925 epc3925-E10-5-v302r125572-130520c - Cross-Site Request Forgery (CSRF)",
+          "date": "2013-12-16",
+          "date_added": "2013-12-16",
+          "date_updated": "2013-12-16",
+          "author": "Jeroen - IT Nerdbox",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-101097"
+          ],
+          "file": "exploits/hardware/webapps/30362.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/30362"
           ]
         }
       ]
@@ -26092,7 +26092,7 @@
         },
         {
           "edb_id": "28329",
-          "description": "OpenEMR 4.1.1 Patch 14 - Multiple Vulnerabilities",
+          "description": "OpenEMR <= 4.1.1 Patch 14 - Multiple SQL Injections (SQLi) / Arbitrary File Upload",
           "date": "2013-09-17",
           "date_added": "2013-09-17",
           "date_updated": "2026-11-23",
@@ -26674,7 +26674,7 @@
       "exploits": [
         {
           "edb_id": "24974",
-          "description": "Netgear DGN2200B - 'pppoe.cgi' Remote Command Execution (Metasploit)",
+          "description": "Netgear DGN2200B - 'pppoe.cgi' Authenticated Remote Command Injection (Metasploit)",
           "date": "2013-04-22",
           "date_added": "2013-04-22",
           "date_updated": "2026-11-23",
@@ -26731,7 +26731,7 @@
       "exploits": [
         {
           "edb_id": "24931",
-          "description": "Netgear DGN1000B - 'setup.cgi' Remote Command Execution (Metasploit)",
+          "description": "Netgear DGN1000B - 'setup.cgi' Authenticated Remote Command Injection (Metasploit)",
           "date": "2013-04-08",
           "date_added": "2013-04-08",
           "date_updated": "2026-11-23",

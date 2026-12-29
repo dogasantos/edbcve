@@ -657,7 +657,7 @@
       "exploits": [
         {
           "edb_id": "21205",
-          "description": "Boozt 0.9.8 - Remote Buffer Overflow",
+          "description": "Boozt! 0.9.8 - 'name' Remote Buffer Overflow",
           "date": "2002-01-07",
           "date_added": "2002-01-07",
           "date_updated": "2012-09-09",
@@ -1074,7 +1074,7 @@
       "exploits": [
         {
           "edb_id": "21225",
-          "description": "John Roy Pi3Web 2.0 For Windows - Remote Buffer Overflow",
+          "description": "John Roy Pi3Web 2.0 for Windows - Remote Buffer Overflow Crash (PoC)",
           "date": "2002-01-14",
           "date_added": "2002-01-14",
           "date_updated": "2012-09-10",
@@ -1396,7 +1396,7 @@
       "exploits": [
         {
           "edb_id": "21361",
-          "description": "Microsoft Internet Explorer 5 - Cascading Style Sheet File Disclosure (MS02-023)",
+          "description": "Microsoft Internet Explorer 5 - 'MS02-023' Cascading Style Sheet File Disclosure",
           "date": "2002-04-02",
           "date_added": "2002-04-02",
           "date_updated": "2012-09-18",
@@ -1851,7 +1851,7 @@
       "exploits": [
         {
           "edb_id": "21203",
-          "description": "Lucent 8.x - VitalNet Password Authentication Bypass",
+          "description": "Lucent 8.x - 'VsSetCookie.exe' Password Authentication Bypass",
           "date": "2002-01-16",
           "date_added": "2002-01-16",
           "date_updated": "2012-09-09",
@@ -2376,7 +2376,7 @@
       "exploits": [
         {
           "edb_id": "21295",
-          "description": "GNUJSP 1.0 - File Disclosure",
+          "description": "GNUJSP 1.0 - Arbitrary File Read",
           "date": "2002-02-19",
           "date_added": "2002-02-19",
           "date_updated": "2012-09-12",
@@ -2637,7 +2637,7 @@
       "exploits": [
         {
           "edb_id": "21474",
-          "description": "OpenBB 1.0.0 RC3 - BBCode Cross Agent HTML Injection",
+          "description": "OpenBB 1.0.0 RC3 - '[img]' BBCode Stored Cross-Site Scripting (XSS)",
           "date": "2002-05-24",
           "date_added": "2002-05-24",
           "date_updated": "2012-09-23",
@@ -2893,7 +2893,7 @@
       "exploits": [
         {
           "edb_id": "21510",
-          "description": "Microsoft Internet Explorer 5/6 / Microsoft ISA Server 2000 / Microsoft Proxy Server 2.0 Gopher Client - Remote Buffer Overflow",
+          "description": "Microsoft Internet Explorer 5/6 / Microsoft ISA Server 2000 / Microsoft Proxy Server 2.0 - Gopher Client Remote Buffer Overflow",
           "date": "2002-07-27",
           "date_added": "2002-07-27",
           "date_updated": "2026-12-15",
@@ -2923,7 +2923,7 @@
       "exploits": [
         {
           "edb_id": "21446",
-          "description": "Ecometry SGDynamo 5.32/6.1/7.0 - Cross-Site Scripting (XSS)",
+          "description": "Ecometry SGDynamo 5.32/6.1/7.0 - 'HTNAME' Reflected Cross-Site Scripting (XSS)",
           "date": "2002-04-17",
           "date_added": "2002-04-17",
           "date_updated": "2012-09-22",
@@ -3249,7 +3249,7 @@
       "exploits": [
         {
           "edb_id": "21334",
-          "description": "Sun Cobalt RaQ 2.0/3.0/4.0 XTR - 'MultiFileUpload.php' Authentication Bypass (1)",
+          "description": "Sun Cobalt RaQ 2.0/3.0/4.0 XTR - 'MultiFileUpload.php' Missing Authentication (1)",
           "date": "2002-03-08",
           "date_added": "2002-03-08",
           "date_updated": "2012-09-17",
@@ -3272,7 +3272,7 @@
         },
         {
           "edb_id": "21335",
-          "description": "Sun Cobalt RaQ 2.0/3.0/4.0 XTR - 'MultiFileUpload.php' Authentication Bypass (2)",
+          "description": "Sun Cobalt RaQ 2.0/3.0/4.0 XTR - 'MultiFileUpload.php' Missing Authentication (2)",
           "date": "2002-03-08",
           "date_added": "2002-03-08",
           "date_updated": "2012-09-17",
@@ -3330,7 +3330,7 @@
       "exploits": [
         {
           "edb_id": "21340",
-          "description": "Sun Solaris 7.0/8 Sunsolve CD - SSCD_SunCourier.pl CGI Script Arbitrary Command Execution",
+          "description": "Sun Solaris 7.0/8 Sunsolve CD - 'sscd_suncourier.pl' Command Injection",
           "date": "2002-03-11",
           "date_added": "2002-03-11",
           "date_updated": "2012-09-17",
@@ -3672,7 +3672,7 @@
       "exploits": [
         {
           "edb_id": "21354",
-          "description": "CSSearch 2.3 - Remote Command Execution",
+          "description": "csSearch 2.3 - 'setup' Remote Code Injection",
           "date": "2002-03-26",
           "date_added": "2002-03-26",
           "date_updated": "2012-09-17",
@@ -4161,7 +4161,7 @@
       "exploits": [
         {
           "edb_id": "21407",
-          "description": "Apple Mac OSX 10.x/FreeBSD 4.x/OpenBSD 2.x/Solaris 2.5/2.6/7.0/8 - 'exec C Library' Standard I/O File Descriptor Closure",
+          "description": "Apple Mac OSX 10.x/FreeBSD 4.x/OpenBSD 2.x/Sun Solaris 2.5/2.6/7.0/8 - 'exec C Library' Standard I/O File Descriptor Closure",
           "date": "2002-04-23",
           "date_added": "2002-04-23",
           "date_updated": "2012-09-20",
@@ -4561,7 +4561,7 @@
       "exploits": [
         {
           "edb_id": "22227",
-          "description": "FileSeek CGI Script - Remote Command Execution",
+          "description": "FileSeek - 'FileSeek.cgi' Remote Command Injection",
           "date": "2002-04-16",
           "date_added": "2002-04-16",
           "date_updated": "2012-10-25",
@@ -4619,7 +4619,7 @@
       "exploits": [
         {
           "edb_id": "21549",
-          "description": "Microsoft SQL Server 2000 - Password Encrypt Procedure Buffer Overflow",
+          "description": "Microsoft SQL Server 2000 - 'pwdencrypt()' Buffer Overflow Crash (PoC)",
           "date": "2002-06-14",
           "date_added": "2002-06-14",
           "date_updated": "2026-12-15",
@@ -4820,7 +4820,7 @@
       "exploits": [
         {
           "edb_id": "16393",
-          "description": "Microsoft SQL Server 2000 - Resolution Overflow (MS02-039) (Metasploit)",
+          "description": "Microsoft SQL Server 2000 - 'MS02-039' Resolution Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2011-03-09",
@@ -5077,7 +5077,7 @@
       "exploits": [
         {
           "edb_id": "21596",
-          "description": "Apple Mac OSX 10.1.x - SoftwareUpdate Arbitrary Package Installation",
+          "description": "Apple Mac OS X 10.1.x - 'SoftwareUpdate' Arbitrary Package Installation",
           "date": "2002-07-08",
           "date_added": "2002-07-08",
           "date_updated": "2012-10-01",
@@ -5193,7 +5193,7 @@
       "exploits": [
         {
           "edb_id": "21750",
-          "description": "Microsoft Internet Explorer 5 - Dialog Same Origin Policy Bypass Variant (MS02-047)",
+          "description": "Microsoft Internet Explorer 5 - 'MS02-047' Dialog Same Origin Policy Bypass Variant",
           "date": "2002-04-16",
           "date_added": "2002-04-16",
           "date_updated": "2026-12-16",
@@ -6529,7 +6529,7 @@
       "exploits": [
         {
           "edb_id": "21885",
-          "description": "Apache 1.3/2.0.x - Server Side Include Cross-Site Scripting (XSS)",
+          "description": "Apache 1.3/2.0.x - Server-Side Include Cross-Site Scripting (XSS)",
           "date": "2002-10-02",
           "date_added": "2002-10-02",
           "date_updated": "2012-10-10",
@@ -6751,7 +6751,7 @@
       "exploits": [
         {
           "edb_id": "21706",
-          "description": "Red Hat Interchange 4.8.x - Arbitrary File Read",
+          "description": "Red Hat Interchange 4.8.x - Directory Traversal",
           "date": "2002-08-13",
           "date_added": "2002-08-13",
           "date_updated": "2012-10-03",
@@ -6954,7 +6954,7 @@
       "exploits": [
         {
           "edb_id": "21470",
-          "description": "NewAtlanta ServletExec/ISAPI 4.1 - File Disclosure",
+          "description": "NewAtlanta ServletExec/ISAPI 4.1 - 'JSP10Servlet' Directory Traversal",
           "date": "2002-05-22",
           "date_added": "2002-05-22",
           "date_updated": "2012-09-23",
@@ -7157,7 +7157,7 @@
       "exploits": [
         {
           "edb_id": "21496",
-          "description": "IBM Informix SE 7.25 sqlexec - Local Buffer Overflow (1)",
+          "description": "IBM Informix SE 7.25 - 'sqlexec' Local Buffer Overflow (1)",
           "date": "2002-05-30",
           "date_added": "2002-05-30",
           "date_updated": "2012-09-23",
@@ -7180,7 +7180,7 @@
         },
         {
           "edb_id": "21497",
-          "description": "IBM Informix SE 7.25 sqlexec - Local Buffer Overflow (2)",
+          "description": "IBM Informix SE 7.25 - 'sqlexec' Local Buffer Overflow (2)",
           "date": "2002-05-30",
           "date_added": "2002-05-30",
           "date_updated": "2012-09-23",
@@ -7296,7 +7296,7 @@
       "exploits": [
         {
           "edb_id": "21494",
-          "description": "CGIScript.net - 'csPassword.cgi' 1.0 Information Disclosure",
+          "description": "CGIScript.net - 'csPassword.cgi' Information Disclosure",
           "date": "2002-05-30",
           "date_added": "2002-05-30",
           "date_updated": "2012-09-23",
@@ -7325,31 +7325,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21495",
-          "description": "CGIScript.net - 'csPassword.cgi' 1.0 HTAccess File Modification",
-          "date": "2002-05-30",
-          "date_added": "2002-05-30",
-          "date_updated": "2012-09-23",
-          "author": "Steve Gustin",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-14500"
-          ],
-          "file": "exploits/cgi/webapps/21495.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/4888/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21495"
-          ]
-        },
-        {
           "edb_id": "21494",
-          "description": "CGIScript.net - 'csPassword.cgi' 1.0 Information Disclosure",
+          "description": "CGIScript.net - 'csPassword.cgi' Information Disclosure",
           "date": "2002-05-30",
           "date_added": "2002-05-30",
           "date_updated": "2012-09-23",
@@ -7369,6 +7346,29 @@
           "source_url": "https://www.securityfocus.com/bid/4887/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21494"
+          ]
+        },
+        {
+          "edb_id": "21495",
+          "description": "CGIScript.net csPassword 1.0 - 'csPassword.cgi' Authenticated HTAccess File Modification",
+          "date": "2002-05-30",
+          "date_added": "2002-05-30",
+          "date_updated": "2012-09-23",
+          "author": "Steve Gustin",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-14500"
+          ],
+          "file": "exploits/cgi/webapps/21495.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/4888/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21495"
           ]
         }
       ]
@@ -7634,7 +7634,7 @@
       "exploits": [
         {
           "edb_id": "21555",
-          "description": "Cisco Secure ACS for Windows NT 3.0 - Cross-Site Scripting (XSS)",
+          "description": "Cisco Secure ACS for Windows NT 3.0 - 'action' Reflected Cross-Site Scripting (XSS)",
           "date": "2002-06-14",
           "date_added": "2002-06-14",
           "date_updated": "2012-09-27",
@@ -7662,31 +7662,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "21551",
-          "description": "Lumigent Log Explorer 3.0.1 - XP_LogAttach_SetPort Buffer Overflow",
-          "date": "2002-06-14",
-          "date_added": "2002-06-14",
-          "date_updated": "2012-09-27",
-          "author": "Martin Rakhmanoff",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-11913"
-          ],
-          "file": "exploits/windows/local/21551.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/5017/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21551"
-          ]
-        },
-        {
           "edb_id": "21550",
-          "description": "Lumigent Log Explorer XP - _LogAttach_StartProf Buffer Overflow",
+          "description": "Lumigent Log Explorer - 'xp_logattach_StartProf' Buffer Overflow Crash (PoC)",
           "date": "2002-06-14",
           "date_added": "2002-06-14",
           "date_updated": "2012-09-27",
@@ -7705,6 +7682,29 @@
           "source_url": "https://www.securityfocus.com/bid/5016/info",
           "urls": [
             "https://www.exploit-db.com/exploits/21550"
+          ]
+        },
+        {
+          "edb_id": "21551",
+          "description": "Lumigent Log Explorer 3.0.1 - 'xp_logattach_setport' Buffer Overflow Crash (PoC)",
+          "date": "2002-06-14",
+          "date_added": "2002-06-14",
+          "date_updated": "2012-09-27",
+          "author": "Martin Rakhmanoff",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-11913"
+          ],
+          "file": "exploits/windows/local/21551.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/5017/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21551"
           ]
         }
       ]
@@ -8178,7 +8178,7 @@
       "exploits": [
         {
           "edb_id": "21651",
-          "description": "Microsoft SQL Server 2000 - sp_MScopyscript SQL Injection (SQLi)",
+          "description": "Microsoft SQL Server 2000 - 'sp_MScopyscript' Command Injection",
           "date": "2002-07-25",
           "date_added": "2002-07-25",
           "date_updated": "2012-10-01",
@@ -8439,7 +8439,7 @@
       "exploits": [
         {
           "edb_id": "21581",
-          "description": "Summit Computer Networks Lil' HTTP Server 2 - 'URLCount.cgi' HTML Injection",
+          "description": "Summit Computer Networks Lil' HTTP Server 2 - 'URLCount.cgi' Stored Cross-Site Scripting (XSS)",
           "date": "2002-06-27",
           "date_added": "2002-06-27",
           "date_updated": "2012-09-28",
@@ -8526,7 +8526,7 @@
       "exploits": [
         {
           "edb_id": "21615",
-          "description": "RealNetworks RealJukebox 1.0.2/RealOne 6.0.10 Player Gold - Skinfile Buffer Overflow",
+          "description": "RealNetworks RealJukebox 1.0.2/RealOne 6.0.10 Player Gold - 'CONTROLnImage' Skinfile Buffer Overflow",
           "date": "2002-07-12",
           "date_added": "2002-07-12",
           "date_updated": "2012-09-30",
@@ -8729,7 +8729,7 @@
       "exploits": [
         {
           "edb_id": "21597",
-          "description": "Key Focus KF Web Server 1.0.2 - Null Byte Directory Listing",
+          "description": "KeyFocus KF Web Server 1.0.2 - Null Byte Directory Listing",
           "date": "2002-07-08",
           "date_added": "2002-07-08",
           "date_updated": "2012-09-29",
@@ -9328,7 +9328,7 @@
       "exploits": [
         {
           "edb_id": "21627",
-          "description": "Oracle Reports Server 6.0.8/9.0.2 - Information Disclosure",
+          "description": "Oracle Reports Server 6.0.8/9.0.2 - 'showenv' Unauthenticated Information Disclosure",
           "date": "2002-07-18",
           "date_added": "2002-07-18",
           "date_updated": "2012-10-01",
@@ -9512,8 +9512,32 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "21693",
+          "description": "Microsoft SQL Server 2000 - 'Hello' Unauthenticated Remote Buffer Overflow Crash (PoC)",
+          "date": "2002-08-06",
+          "date_added": "2002-08-06",
+          "date_updated": "2026-12-15",
+          "author": "Dave Aitel",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-10132",
+            "MS02-056"
+          ],
+          "file": "exploits/windows/remote/21693.nasl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/5411/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/21693"
+          ]
+        },
+        {
           "edb_id": "16398",
-          "description": "Microsoft SQL Server 2000 - Hello Overflow (MS02-056) (Metasploit)",
+          "description": "Microsoft SQL Server 2000 - 'MS02-056' Hello Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2011-03-10",
@@ -9535,30 +9559,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16398"
-          ]
-        },
-        {
-          "edb_id": "21693",
-          "description": "Microsoft SQL Server 2000 - User Authentication Remote Buffer Overflow",
-          "date": "2002-08-06",
-          "date_added": "2002-08-06",
-          "date_updated": "2026-12-15",
-          "author": "Dave Aitel",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-10132",
-            "MS02-056"
-          ],
-          "file": "exploits/windows/remote/21693.nasl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/5411/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/21693"
           ]
         }
       ]
@@ -9615,7 +9615,7 @@
         },
         {
           "edb_id": "21797",
-          "description": "ASCPU 0.60 Kernel - Memory File Descriptor Leakage",
+          "description": "ASCPU 0.60 Kernel - Kernel Memory File Descriptor Leakage",
           "date": "2002-09-16",
           "date_added": "2002-09-16",
           "date_updated": "2012-10-08",
@@ -9638,7 +9638,7 @@
         },
         {
           "edb_id": "21796",
-          "description": "BubbleMon 1.x Kernel - Memory File Descriptor Leakage",
+          "description": "BubbleMon 1.x - Kernel Memory File Descriptor Leakage",
           "date": "2002-09-16",
           "date_added": "2002-09-16",
           "date_updated": "2012-10-08",
@@ -9754,7 +9754,7 @@
       "exploits": [
         {
           "edb_id": "19026",
-          "description": "Microsoft IIS - MDAC 'msadcs.dll' RDS DataStub Content-Type Overflow (MS02-065) (Metasploit)",
+          "description": "Microsoft IIS - MDAC 'MS02-065'/'msadcs.dll' RDS DataStub Content-Type Overflow (Metasploit)",
           "date": "2012-06-08",
           "date_added": "2012-06-08",
           "date_updated": "2012-06-08",
@@ -10331,7 +10331,7 @@
       "exploits": [
         {
           "edb_id": "21944",
-          "description": "Cisco CatOS 5.x/6.1/7.3/7.4 - CiscoView HTTP Server Buffer Overflow",
+          "description": "Cisco CatOS 5.x/6.1/7.3/7.4 - CiscoView HTTP Server Buffer Overflow Crash (PoC)",
           "date": "2002-10-16",
           "date_added": "2002-10-16",
           "date_updated": "2012-10-13",
@@ -12340,7 +12340,7 @@
       "exploits": [
         {
           "edb_id": "21800",
-          "description": "DB4Web 3.4/3.6 - File Disclosure",
+          "description": "DB4Web 3.4/3.6 - Arbitrary File Read",
           "date": "2002-09-17",
           "date_added": "2002-09-17",
           "date_updated": "2012-10-08",
@@ -12465,7 +12465,7 @@
         },
         {
           "edb_id": "21804",
-          "description": "Cerulean Studios Trillian 0.6351/0.7x - Identd Buffer Overflow",
+          "description": "Cerulean Studios Trillian 0.6351/0.7x - Identd Buffer Overflow Crash (PoC)",
           "date": "2002-09-18",
           "date_added": "2002-09-18",
           "date_updated": "2012-10-08",
@@ -12488,7 +12488,7 @@
         },
         {
           "edb_id": "21810",
-          "description": "Cerulean Studios Trillian 0.73/0.74 - IRC PRIVMSG Buffer Overflow",
+          "description": "Cerulean Studios Trillian 0.73/0.74 - IRC PRIVMSG Buffer Overflow Crash (PoC)",
           "date": "2002-09-19",
           "date_added": "2002-09-19",
           "date_updated": "2012-10-08",
@@ -13206,7 +13206,7 @@
       "exploits": [
         {
           "edb_id": "21878",
-          "description": "EmuMail 5.0 Email Form - Script Injection",
+          "description": "EmuMail 5.0 - Email Form Cross-Site Scripting (XSS)",
           "date": "2002-09-29",
           "date_added": "2002-09-29",
           "date_updated": "2012-10-10",
@@ -14071,7 +14071,7 @@
       "exploits": [
         {
           "edb_id": "21998",
-          "description": "CGIEmail 1.6 - Remote Buffer Overflow",
+          "description": "CGIEmail 1.6 - 'cgicso' Remote Buffer Overflow",
           "date": "2001-09-11",
           "date_added": "2001-09-11",
           "date_updated": "2012-10-15",
@@ -14127,7 +14127,7 @@
       "exploits": [
         {
           "edb_id": "21874",
-          "description": "vBulletin 2.0.3 - 'calendar.php' Command Execution",
+          "description": "vBulletin 2.0.3 - 'calendar.php' Code Injection",
           "date": "2002-09-27",
           "date_added": "2002-09-27",
           "date_updated": "2012-10-10",
@@ -14301,7 +14301,7 @@
       "exploits": [
         {
           "edb_id": "21548",
-          "description": "Macromedia ColdFusion MX - Missing Template Cross-Site Scripting (XSS)",
+          "description": "Macromedia ColdFusion MX - Missing Template Reflected Cross-Site Scripting (XSS)",
           "date": "2002-06-13",
           "date_added": "2002-06-13",
           "date_updated": "2012-09-27",
@@ -14556,7 +14556,7 @@
       "exploits": [
         {
           "edb_id": "21398",
-          "description": "SSH2 3.0 - Restricted Shell Escape (Command Execution)",
+          "description": "SSH2 3.0 - Restricted Shell Escape / Command Execution",
           "date": "2002-04-18",
           "date_added": "2002-04-18",
           "date_updated": "2018-08-26",
@@ -14614,7 +14614,7 @@
       "exploits": [
         {
           "edb_id": "21435",
-          "description": "askSam 4.0 Web Publisher - Cross-Site Scripting (XSS)",
+          "description": "askSam Web Publisher 4.0 - 'as_web.exe'/'as_web4.exe' Reflected Cross-Site Scripting (XSS) / Full Path Disclosure",
           "date": "2002-05-05",
           "date_added": "2002-05-05",
           "date_updated": "2012-09-21",
@@ -14730,7 +14730,7 @@
       "exploits": [
         {
           "edb_id": "21385",
-          "description": "Microsoft IIS 5.0 - 'CodeBrws.asp' Source Code Disclosure",
+          "description": "Microsoft IIS 5.0 - 'CodeBrws.asp' Directory Traversal / Source Code Disclosure",
           "date": "2002-04-16",
           "date_added": "2002-04-16",
           "date_updated": "2012-09-19",
@@ -14904,7 +14904,7 @@
       "exploits": [
         {
           "edb_id": "21613",
-          "description": "Microsoft IIS 4.0/5.0 - SMTP Service Encapsulated SMTP Address (MS99-027)",
+          "description": "Microsoft IIS 4.0/5.0 - 'MS99-027' SMTP Service Encapsulated SMTP Address",
           "date": "2002-07-12",
           "date_added": "2002-07-12",
           "date_updated": "2012-09-30",
@@ -15577,7 +15577,7 @@
       "exploits": [
         {
           "edb_id": "21474",
-          "description": "OpenBB 1.0.0 RC3 - BBCode Cross Agent HTML Injection",
+          "description": "OpenBB 1.0.0 RC3 - '[img]' BBCode Stored Cross-Site Scripting (XSS)",
           "date": "2002-05-24",
           "date_added": "2002-05-24",
           "date_updated": "2012-09-23",
@@ -16013,7 +16013,7 @@
       "exploits": [
         {
           "edb_id": "3658",
-          "description": "phpMyNewsletter 0.6.10 - 'customize.php' Remote File Inclusion (RFI)",
+          "description": "phpMyNewsletter 0.6.10 - 'customize.php' Remote File Inclusion (RFI) / Local File Inclusion (LFI)",
           "date": "2007-04-04",
           "date_added": "2007-04-03",
           "date_updated": "2016-11-15",
@@ -16150,7 +16150,7 @@
       "exploits": [
         {
           "edb_id": "21815",
-          "description": "Apple Mac OSX 10.2 - Terminal.APP Telnet Link Command Execution",
+          "description": "Apple Mac OS X 10.2 - 'Terminal.app' Telnet Link Command Injection",
           "date": "2002-09-21",
           "date_added": "2002-09-21",
           "date_updated": "2012-10-09",
@@ -16353,7 +16353,7 @@
       "exploits": [
         {
           "edb_id": "21946",
-          "description": "vBulletin 2.0/2.2.x - Cross-Site Scripting (XSS)",
+          "description": "vBulletin 2.0/2.2.x - 'usercp.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2002-10-18",
           "date_added": "2002-10-18",
           "date_updated": "2012-10-13",
@@ -16643,7 +16643,7 @@
       "exploits": [
         {
           "edb_id": "21601",
-          "description": "Microsoft Foundation Class Library 7.0 - ISAPI Buffer Overflow",
+          "description": "Microsoft Foundation Class Library 7.0 - 'Content-Length' ISAPI Heap Buffer Overflow Crash (PoC)",
           "date": "2002-07-08",
           "date_added": "2002-07-08",
           "date_updated": "2012-09-29",
@@ -17483,7 +17483,7 @@
       "exploits": [
         {
           "edb_id": "21259",
-          "description": "Sun Java Virtual Machine 1.2.2/1.3.1 - Segmentation Violation",
+          "description": "Sun Java Virtual Machine 1.2.2/1.3.1 - Segmentation Violation Denial of Service (DoS)",
           "date": "2002-01-30",
           "date_added": "2002-01-30",
           "date_updated": "2012-09-11",
@@ -17512,7 +17512,7 @@
       "exploits": [
         {
           "edb_id": "21260",
-          "description": "Microsoft Site Server 3.0 - Cross-Site Scripting (XSS)",
+          "description": "Microsoft Site Server 3.0 - Reflected Cross-Site Scripting (XSS)",
           "date": "2002-01-29",
           "date_added": "2002-01-29",
           "date_updated": "2012-09-11",
@@ -17961,7 +17961,7 @@
       "exploits": [
         {
           "edb_id": "21789",
-          "description": "Alleged Outlook Express 5/6 Link - Denial of Service (DoS)",
+          "description": "Alleged Outlook Express 5/6 Link - Long Link Denial of Service (DoS)",
           "date": "2002-09-09",
           "date_added": "2002-09-09",
           "date_updated": "2012-10-22",
@@ -18048,7 +18048,7 @@
       "exploits": [
         {
           "edb_id": "21630",
-          "description": "Working Resources 1.7.x BadBlue - Administrative Interface Arbitrary File Access",
+          "description": "Working Resources BadBlue 1.7.x - 'ext.dll' Cross-Site Request Forgery (CSRF) / Arbitrary File Access",
           "date": "2002-07-20",
           "date_added": "2002-07-20",
           "date_updated": "2012-10-01",
@@ -18511,7 +18511,7 @@
       "exploits": [
         {
           "edb_id": "22111",
-          "description": "CHETCPASSWD 1.12 - Shadow File Disclosure",
+          "description": "CHETCPASSWD 1.12 - 'chetcpasswd.cgi?user' Shadow File Disclosure",
           "date": "2002-12-22",
           "date_added": "2002-12-22",
           "date_updated": "2012-10-20",
@@ -19222,7 +19222,7 @@
       "exploits": [
         {
           "edb_id": "21636",
-          "description": "Opera 6.0.1 / Microsoft Internet Explorer 5/6 - JavaScript Modifier Keypress Event Subversion",
+          "description": "Opera 6.0.1 / Microsoft Internet Explorer 5/6 - 'onkeydown' JavaScript Modifier Keypress Event Subversion / Arbitrary File Read",
           "date": "2002-07-23",
           "date_added": "2002-07-23",
           "date_updated": "2012-10-01",
@@ -19338,7 +19338,7 @@
       "exploits": [
         {
           "edb_id": "21900",
-          "description": "MySimpleNews 1.0 - PHP Injection",
+          "description": "MySimpleNews 1.0 - 'users.php' PHP Code Injection",
           "date": "2002-10-02",
           "date_added": "2002-10-02",
           "date_updated": "2012-10-11",
@@ -19738,7 +19738,7 @@
       "exploits": [
         {
           "edb_id": "22023",
-          "description": "MailEnable 1.501x - Email Server Buffer Overflow",
+          "description": "MailEnable 1.501x - POP3 'USER' Buffer Overflow Crash (PoC)",
           "date": "2002-11-18",
           "date_added": "2002-11-18",
           "date_updated": "2012-10-16",
@@ -19825,7 +19825,7 @@
       "exploits": [
         {
           "edb_id": "21765",
-          "description": "Webmin 0.x - 'RPC' Privilege Escalation",
+          "description": "Webmin 0.x - 'rpc.cgi' Privilege Escalation",
           "date": "2002-08-28",
           "date_added": "2002-08-28",
           "date_updated": "2012-10-07",
@@ -20057,7 +20057,7 @@
       "exploits": [
         {
           "edb_id": "22018",
-          "description": "Key Focus KF Web Server 1.0.8 - Directory Traversal",
+          "description": "KeyFocus KF Web Server 1.0.8 - Directory Traversal",
           "date": "2002-11-13",
           "date_added": "2002-11-13",
           "date_updated": "2012-10-16",

@@ -542,7 +542,7 @@
       "exploits": [
         {
           "edb_id": "33860",
-          "description": "Microsoft Internet Explorer 8/9/10 - 'CInput' Use-After-Free (UAF) Crash (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 8/9/10 - 'MS14-035'/'CInput' Use-After-Free (UAF) Crash (PoC)",
           "date": "2014-06-24",
           "date_added": "2014-06-25",
           "date_updated": "2017-05-10",
@@ -566,7 +566,7 @@
         },
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -596,7 +596,7 @@
       "exploits": [
         {
           "edb_id": "32438",
-          "description": "Microsoft Internet Explorer - TextRange Use-After-Free (UAF) (MS14-012) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS14-012' TextRange Use-After-Free (UAF) (Metasploit)",
           "date": "2014-03-22",
           "date_added": "2014-03-22",
           "date_updated": "2014-03-22",
@@ -628,7 +628,7 @@
       "exploits": [
         {
           "edb_id": "32904",
-          "description": "Microsoft Internet Explorer - CMarkup Use-After-Free (UAF) (MS14-012) (Metasploit)",
+          "description": "Microsoft Internet Explorer - 'MS14-012' CMarkup Use-After-Free (UAF) (Metasploit)",
           "date": "2014-04-16",
           "date_added": "2014-04-16",
           "date_updated": "2014-04-16",
@@ -654,7 +654,7 @@
         },
         {
           "edb_id": "32851",
-          "description": "Microsoft Internet Explorer 10 - CMarkup Use-After-Free (UAF) (MS14-012)",
+          "description": "Microsoft Internet Explorer 10 - 'MS14-012' CMarkup Use-After-Free (UAF)",
           "date": "2014-04-14",
           "date_added": "2014-04-14",
           "date_updated": "2017-07-14",
@@ -1210,7 +1210,7 @@
       "exploits": [
         {
           "edb_id": "30668",
-          "description": "Technicolor TC7200 - Multiple Cross-Site Scripting (XSS)",
+          "description": "Technicolor TC7200 STD6.01.12 - Multiple Cross-Site Scripting (XSS)",
           "date": "2014-01-03",
           "date_added": "2014-01-03",
           "date_updated": "2014-01-03",
@@ -1240,7 +1240,7 @@
       "exploits": [
         {
           "edb_id": "30667",
-          "description": "Technicolor TC7200 - Multiple Cross-Site Request Forgery (CSRF)",
+          "description": "Technicolor TC7200 STD6.01.12 - Multiple Cross-Site Request Forgery (CSRF)",
           "date": "2014-01-03",
           "date_added": "2014-01-03",
           "date_updated": "2014-01-03",
@@ -2090,7 +2090,7 @@
       "exploits": [
         {
           "edb_id": "32208",
-          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Vulnerabilities",
+          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Memory Corruption Crashes (PoC)",
           "date": "2014-03-12",
           "date_added": "2014-03-12",
           "date_updated": "2017-04-26",
@@ -2121,7 +2121,7 @@
       "exploits": [
         {
           "edb_id": "32208",
-          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Vulnerabilities",
+          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Memory Corruption Crashes (PoC)",
           "date": "2014-03-12",
           "date_added": "2014-03-12",
           "date_updated": "2017-04-26",
@@ -2152,7 +2152,7 @@
       "exploits": [
         {
           "edb_id": "32208",
-          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Vulnerabilities",
+          "description": "Oracle VM VirtualBox - 3D Acceleration Multiple Memory Corruption Crashes (PoC)",
           "date": "2014-03-12",
           "date_added": "2014-03-12",
           "date_updated": "2017-04-26",
@@ -2295,7 +2295,7 @@
       "exploits": [
         {
           "edb_id": "35938",
-          "description": "FreeBSD - Multiple Vulnerabilities",
+          "description": "FreeBSD 10.1-RELEASE - Multiple Vulnerabilities",
           "date": "2015-01-29",
           "date_added": "2015-01-29",
           "date_updated": "2015-01-29",
@@ -2491,7 +2491,7 @@
       "exploits": [
         {
           "edb_id": "30908",
-          "description": "SoapUI 4.6.3 - Remote Code Execution (RCE)",
+          "description": "SoapUI < 4.6.4 - Remote Code Execution (RCE)",
           "date": "2014-01-14",
           "date_added": "2014-01-14",
           "date_updated": "2014-01-14",
@@ -4001,7 +4001,7 @@
       "exploits": [
         {
           "edb_id": "32793",
-          "description": "Microsoft Word - RTF Object Confusion (MS14-017) (Metasploit)",
+          "description": "Microsoft Word - 'MS14-017' RTF Object Confusion (Metasploit)",
           "date": "2014-04-10",
           "date_added": "2014-04-10",
           "date_updated": "2014-04-10",
@@ -4033,7 +4033,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4063,7 +4063,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4147,7 +4147,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4177,7 +4177,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4207,7 +4207,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4237,7 +4237,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4267,7 +4267,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4297,7 +4297,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4327,7 +4327,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4357,7 +4357,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4387,7 +4387,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4417,7 +4417,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4447,7 +4447,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4477,7 +4477,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4532,7 +4532,7 @@
         },
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4562,7 +4562,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4592,7 +4592,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4622,7 +4622,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4652,7 +4652,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4682,7 +4682,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4712,7 +4712,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4742,7 +4742,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4772,7 +4772,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4802,7 +4802,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4832,7 +4832,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4862,7 +4862,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4892,7 +4892,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4922,7 +4922,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4952,7 +4952,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -4982,7 +4982,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -5012,7 +5012,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -5787,7 +5787,7 @@
       "exploits": [
         {
           "edb_id": "34586",
-          "description": "Mpay24 PrestaShop Payment Module 1.5 - Multiple Vulnerabilities",
+          "description": "Mpay24 PrestaShop Payment Module 1.5 - Blind SQL Injection (SQLi) / Information Disclosure",
           "date": "2014-09-08",
           "date_added": "2014-09-08",
           "date_updated": "2019-03-04",
@@ -5816,7 +5816,7 @@
       "exploits": [
         {
           "edb_id": "34586",
-          "description": "Mpay24 PrestaShop Payment Module 1.5 - Multiple Vulnerabilities",
+          "description": "Mpay24 PrestaShop Payment Module 1.5 - Blind SQL Injection (SQLi) / Information Disclosure",
           "date": "2014-09-08",
           "date_added": "2014-09-08",
           "date_updated": "2019-03-04",
@@ -6104,7 +6104,7 @@
       "exploits": [
         {
           "edb_id": "39407",
-          "description": "Viprinet Multichannel VPN Router 300 - Stored Cross-Site Scripting (XSS)",
+          "description": "Viprinet Multichannel VPN Router 300 - Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2016-02-03",
           "date_added": "2016-02-03",
           "date_updated": "2016-02-03",
@@ -6245,7 +6245,7 @@
       "exploits": [
         {
           "edb_id": "33328",
-          "description": "Skybox Security 6.3.x < 6.4.x - Multiple Denial of Service (DoS)",
+          "description": "Skybox Security 6.3.x < 6.4.x - Unauthenticated Denial of Service (DoS)",
           "date": "2014-05-12",
           "date_added": "2014-05-12",
           "date_updated": "2014-05-12",
@@ -6268,7 +6268,7 @@
         },
         {
           "edb_id": "33327",
-          "description": "Skybox Security 6.3.x < 6.4.x - Multiple Information Disclosures",
+          "description": "Skybox Security 6.3.x < 6.4.x - Unauthenticated Information Disclosure",
           "date": "2014-05-12",
           "date_added": "2014-05-12",
           "date_updated": "2014-05-12",
@@ -6297,7 +6297,7 @@
       "exploits": [
         {
           "edb_id": "33328",
-          "description": "Skybox Security 6.3.x < 6.4.x - Multiple Denial of Service (DoS)",
+          "description": "Skybox Security 6.3.x < 6.4.x - Unauthenticated Denial of Service (DoS)",
           "date": "2014-05-12",
           "date_added": "2014-05-12",
           "date_updated": "2014-05-12",
@@ -6533,7 +6533,7 @@
       "exploits": [
         {
           "edb_id": "34187",
-          "description": "Ubiquiti UbiFi/mFi/AirVision - Cross-Site Request Forgery (CSRF)",
+          "description": "Ubiquiti UniFi/mFi/AirVision - Cross-Site Request Forgery (CSRF)",
           "date": "2014-07-28",
           "date_added": "2014-07-28",
           "date_updated": "2014-07-28",
@@ -7630,7 +7630,7 @@
       "exploits": [
         {
           "edb_id": "35076",
-          "description": "HP Operations Agent - Cross-Site Scripting (XSS) iFrame Injection",
+          "description": "HP Operations Agent < 11.14 - Cross-Site Scripting (XSS) iFrame Injection",
           "date": "2014-10-27",
           "date_added": "2014-10-27",
           "date_updated": "2014-10-27",
@@ -7886,7 +7886,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -7916,7 +7916,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -7946,7 +7946,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -7976,7 +7976,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8006,7 +8006,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8036,7 +8036,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8066,7 +8066,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8096,7 +8096,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8126,7 +8126,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8156,7 +8156,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8186,7 +8186,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8216,7 +8216,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8246,7 +8246,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8276,7 +8276,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8306,7 +8306,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8336,7 +8336,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8366,7 +8366,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8396,7 +8396,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8426,7 +8426,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8456,7 +8456,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8486,7 +8486,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8516,7 +8516,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8546,7 +8546,7 @@
       "exploits": [
         {
           "edb_id": "34010",
-          "description": "Microsoft Internet Explorer 9/10 - CFormElement Use-After-Free (UAF) / Memory Corruption (PoC) (MS14-035)",
+          "description": "Microsoft Internet Explorer 9/10 - 'MS14-035' CFormElement Use-After-Free (UAF) / Memory Corruption (PoC)",
           "date": "2014-07-08",
           "date_added": "2014-07-09",
           "date_updated": "2026-12-15",
@@ -8576,7 +8576,7 @@
       "exploits": [
         {
           "edb_id": "33005",
-          "description": "WD Arkeia Virtual Appliance 10.2.9 - Local File Inclusion (LFI)",
+          "description": "WD Arkeia Virtual Appliance 7.0.3 < 10.2.9 - Local File Inclusion (LFI)",
           "date": "2014-04-24",
           "date_added": "2014-04-24",
           "date_updated": "2014-04-24",
@@ -8786,7 +8786,7 @@
       "exploits": [
         {
           "edb_id": "44687",
-          "description": "Siemens SIMATIC S7-1200 CPU - Cross-Site Scripting (XSS)",
+          "description": "Siemens SIMATIC S7-1200 CPU 2.x/3.x - Cross-Site Scripting (XSS)",
           "date": "2018-05-22",
           "date_added": "2018-05-22",
           "date_updated": "2018-05-22",
@@ -9247,7 +9247,7 @@
       "exploits": [
         {
           "edb_id": "32973",
-          "description": "Sixnet Sixview 2.4.1 - Web Console Directory Traversal",
+          "description": "Sixnet Sixview 2.4.1 - Directory Traversal",
           "date": "2014-04-22",
           "date_added": "2014-04-22",
           "date_updated": "2014-04-22",
@@ -9539,7 +9539,7 @@
       "exploits": [
         {
           "edb_id": "34132",
-          "description": "IBM GCM16/32 1.20.0.22575 - Multiple Vulnerabilities",
+          "description": "IBM GCM16/32 1.20.0.22575 - Command Injection / Arbitrary File Read / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-07-21",
           "date_added": "2014-07-21",
           "date_updated": "2014-07-21",
@@ -9572,7 +9572,7 @@
       "exploits": [
         {
           "edb_id": "34132",
-          "description": "IBM GCM16/32 1.20.0.22575 - Multiple Vulnerabilities",
+          "description": "IBM GCM16/32 1.20.0.22575 - Command Injection / Arbitrary File Read / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-07-21",
           "date_added": "2014-07-21",
           "date_updated": "2014-07-21",
@@ -9605,7 +9605,7 @@
       "exploits": [
         {
           "edb_id": "34132",
-          "description": "IBM GCM16/32 1.20.0.22575 - Multiple Vulnerabilities",
+          "description": "IBM GCM16/32 1.20.0.22575 - Command Injection / Arbitrary File Read / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-07-21",
           "date_added": "2014-07-21",
           "date_updated": "2014-07-21",
@@ -11703,7 +11703,7 @@
       "exploits": [
         {
           "edb_id": "33129",
-          "description": "Beetel 450TC2 Router - Cross-Site Request Forgery (CSRF) (Admin Password)",
+          "description": "Beetel 450TC2 Router TX6-0Q-005_retail - Admin Password Cross-Site Request Forgery (CSRF)",
           "date": "2014-04-30",
           "date_added": "2014-04-30",
           "date_updated": "2014-04-30",
@@ -11893,7 +11893,7 @@
       "exploits": [
         {
           "edb_id": "41676",
-          "description": "Centreon < 2.5.1 / Centreon Enterprise Server < 2.2 - SQL Injection (SQLi) / Command Injection (Metasploit)",
+          "description": "Centreon <= 2.5.1 / Centreon Enterprise Server <= 2.2 - SQL Injection (SQLi) / Command Injection (Metasploit)",
           "date": "2014-10-15",
           "date_added": "2017-03-23",
           "date_updated": "2017-03-23",
@@ -11949,7 +11949,7 @@
       "exploits": [
         {
           "edb_id": "41676",
-          "description": "Centreon < 2.5.1 / Centreon Enterprise Server < 2.2 - SQL Injection (SQLi) / Command Injection (Metasploit)",
+          "description": "Centreon <= 2.5.1 / Centreon Enterprise Server <= 2.2 - SQL Injection (SQLi) / Command Injection (Metasploit)",
           "date": "2014-10-15",
           "date_added": "2017-03-23",
           "date_updated": "2017-03-23",
@@ -12005,7 +12005,7 @@
       "exploits": [
         {
           "edb_id": "33493",
-          "description": "Mayan-EDms Web-Based Document Management OS System - Multiple Stored Cross-Site Scripting (XSS)",
+          "description": "Mayan-EDms Web-Based Document Management OS System 0.13 - Multiple Stored Cross-Site Scripting (XSS)",
           "date": "2014-05-24",
           "date_added": "2014-05-29",
           "date_updated": "2014-05-29",
@@ -12742,7 +12742,7 @@
       "exploits": [
         {
           "edb_id": "34007",
-          "description": "Dolibarr ERP/CRM 3.5.3 - Multiple Vulnerabilities",
+          "description": "Dolibarr ERP/CRM 3.5.3 - SQL Injection (SQLi) / Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-07-08",
           "date_added": "2014-07-08",
           "date_updated": "2018-07-13",
@@ -12779,7 +12779,7 @@
       "exploits": [
         {
           "edb_id": "34007",
-          "description": "Dolibarr ERP/CRM 3.5.3 - Multiple Vulnerabilities",
+          "description": "Dolibarr ERP/CRM 3.5.3 - SQL Injection (SQLi) / Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-07-08",
           "date_added": "2014-07-08",
           "date_updated": "2018-07-13",
@@ -13088,7 +13088,7 @@
       "exploits": [
         {
           "edb_id": "35936",
-          "description": "Microsoft Windows Server 2003 SP2 - Local Privilege Escalation (LPE) (MS14-070)",
+          "description": "Microsoft Windows Server 2003 SP2 - 'MS14-070' Local Privilege Escalation (LPE)",
           "date": "2015-01-29",
           "date_added": "2015-01-29",
           "date_updated": "2015-01-29",
@@ -13112,7 +13112,7 @@
         },
         {
           "edb_id": "37755",
-          "description": "Microsoft Windows Server 2003 SP2 - TCP/IP IOCTL Local Privilege Escalation (LPE) (MS14-070)",
+          "description": "Microsoft Windows Server 2003 SP2 - 'MS14-070' TCP/IP IOCTL Local Privilege Escalation (LPE)",
           "date": "2015-08-12",
           "date_added": "2015-08-15",
           "date_updated": "2016-10-27",
@@ -13142,7 +13142,7 @@
       "exploits": [
         {
           "edb_id": "35101",
-          "description": "Microsoft Windows - TrackPopupMenu Win32k Null Pointer Dereference (MS14-058) (Metasploit)",
+          "description": "Microsoft Windows - 'MS14-058' TrackPopupMenu Win32k Null Pointer Dereference (Metasploit)",
           "date": "2014-10-28",
           "date_added": "2014-10-28",
           "date_updated": "2014-10-28",
@@ -13214,7 +13214,7 @@
         },
         {
           "edb_id": "37064",
-          "description": "Microsoft Windows 8.0/8.1 (x64) - 'TrackPopupMenu' Local Privilege Escalation (LPE) (MS14-058)",
+          "description": "Microsoft Windows 8.0/8.1 (x64) - 'MS14-058'/'TrackPopupMenu' Local Privilege Escalation (LPE)",
           "date": "2015-05-19",
           "date_added": "2015-05-19",
           "date_updated": "2016-12-03",
@@ -13318,7 +13318,7 @@
         },
         {
           "edb_id": "35020",
-          "description": "Microsoft Windows - OLE Package Manager Code Execution (MS14-060) (Metasploit)",
+          "description": "Microsoft Windows - 'MS14-060' OLE Package Manager Code Execution (Metasploit)",
           "date": "2014-10-20",
           "date_added": "2014-10-20",
           "date_updated": "2014-10-20",
@@ -15659,7 +15659,7 @@
       "exploits": [
         {
           "edb_id": "44693",
-          "description": "Siemens SIMATIC S7-1500 CPU - Remote Denial of Service (DoS)",
+          "description": "Siemens SIMATIC S7-1500 CPU < 1.6 - Remote Denial of Service (DoS)",
           "date": "2018-05-22",
           "date_added": "2018-05-22",
           "date_updated": "2018-05-22",
@@ -16443,7 +16443,7 @@
       "exploits": [
         {
           "edb_id": "34552",
-          "description": "LoadedCommerce7 - Systemic Query Factory",
+          "description": "Loaded Commerce 7 - Systemic Query Factory",
           "date": "2014-09-07",
           "date_added": "2014-09-08",
           "date_updated": "2014-09-08",
@@ -17279,7 +17279,7 @@
       "exploits": [
         {
           "edb_id": "18221",
-          "description": "Apache - Denial of Service (DoS)",
+          "description": "Apache - 'Range' Header Denial of Service (DoS)",
           "date": "2011-12-09",
           "date_added": "2011-12-09",
           "date_updated": "2011-12-09",
@@ -17302,7 +17302,7 @@
         },
         {
           "edb_id": "17696",
-          "description": "Apache - Remote Memory Exhaustion (Denial of Service)",
+          "description": "Apache - 'Range' Remote Memory Exhaustion Denial of Service (DoS)",
           "date": "2011-08-19",
           "date_added": "2011-08-19",
           "date_updated": "2011-08-19",
@@ -18204,7 +18204,7 @@
       "exploits": [
         {
           "edb_id": "34722",
-          "description": "ClassApps SelectSurvey.net - Multiple SQL Injections (SQLi)",
+          "description": "ClassApps SelectSurvey.net 4.124.004 - 'SurveyID' Multiple SQL Injections (SQLi)",
           "date": "2014-09-20",
           "date_added": "2014-09-20",
           "date_updated": "2014-09-20",
@@ -18551,7 +18551,7 @@
       "exploits": [
         {
           "edb_id": "34525",
-          "description": "Syslog LogAnalyzer 3.6.5 - Stored Cross-Site Scripting (XSS)",
+          "description": "Syslog LogAnalyzer <= 3.6.5 - Stored Cross-Site Scripting (XSS)",
           "date": "2014-09-02",
           "date_added": "2014-09-08",
           "date_updated": "2014-09-08",
@@ -18581,7 +18581,7 @@
       "exploits": [
         {
           "edb_id": "36057",
-          "description": "IBM Endpoint Manager - Stored Cross-Site Scripting (XSS)",
+          "description": "IBM Endpoint Manager - 'url' Stored Cross-Site Scripting (XSS)",
           "date": "2015-02-11",
           "date_added": "2015-02-11",
           "date_updated": "2015-02-11",
@@ -19475,7 +19475,7 @@
       "exploits": [
         {
           "edb_id": "35474",
-          "description": "Microsoft Windows Kerberos - Privilege Escalation (MS14-068)",
+          "description": "Microsoft Windows Kerberos - 'MS14-068' Privilege Escalation",
           "date": "2014-12-05",
           "date_added": "2014-12-05",
           "date_updated": "2016-10-10",
@@ -19641,7 +19641,7 @@
         },
         {
           "edb_id": "35308",
-          "description": "Microsoft Internet Explorer OLE Pre-IE11 - Automation Array Remote Code Execution (RCE) / PowerShell VirtualAlloc (MS14-064)",
+          "description": "Microsoft Internet Explorer OLE Pre-IE11 - 'MS14-064' Automation Array Remote Code Execution (RCE) / PowerShell VirtualAlloc",
           "date": "2014-11-20",
           "date_added": "2014-11-20",
           "date_updated": "2014-11-22",
@@ -19665,7 +19665,7 @@
         },
         {
           "edb_id": "37800",
-          "description": "Microsoft Windows HTA (HTML Application) - Remote Code Execution (RCE) (MS14-064)",
+          "description": "Microsoft Windows HTA (HTML Application) - 'MS14-064' Remote Code Execution (RCE)",
           "date": "2015-08-17",
           "date_added": "2015-08-17",
           "date_updated": "2015-08-17",
@@ -19710,7 +19710,7 @@
         },
         {
           "edb_id": "38512",
-          "description": "The World Browser 3.0 Final - Remote Code Execution (RCE)",
+          "description": "TheWorld Browser 3.0 Final - Remote Code Execution (RCE)",
           "date": "2015-10-22",
           "date_added": "2015-10-23",
           "date_updated": "2015-10-23",
@@ -19785,7 +19785,7 @@
         },
         {
           "edb_id": "35236",
-          "description": "Microsoft Windows - OLE Package Manager Code Execution (MS14-064) (Metasploit)",
+          "description": "Microsoft Windows - 'MS14-064' OLE Package Manager Code Execution (Metasploit)",
           "date": "2014-11-14",
           "date_added": "2014-11-14",
           "date_updated": "2014-11-14",
@@ -19810,7 +19810,7 @@
         },
         {
           "edb_id": "35235",
-          "description": "Microsoft Windows - OLE Package Manager Code Execution (via Python) (MS14-064) (Metasploit)",
+          "description": "Microsoft Windows - 'MS14-064' OLE Package Manager Code Execution (via Python) (Metasploit)",
           "date": "2014-11-14",
           "date_added": "2014-11-14",
           "date_updated": "2014-11-14",
@@ -19983,7 +19983,7 @@
       "exploits": [
         {
           "edb_id": "34721",
-          "description": "Livefyre LiveComments Plugin - Stored Cross-Site Scripting (XSS)",
+          "description": "Livefyre LiveComments Plugin 3.0 - 'name' Stored Cross-Site Scripting (XSS)",
           "date": "2014-09-20",
           "date_added": "2014-09-20",
           "date_updated": "2014-09-20",
@@ -21635,7 +21635,7 @@
       "exploits": [
         {
           "edb_id": "34969",
-          "description": "Tenda A32 Router - Cross-Site Request Forgery (CSRF)",
+          "description": "Tenda A32 Router 5.07.53_CN - Cross-Site Request Forgery (CSRF)",
           "date": "2014-10-14",
           "date_added": "2014-10-14",
           "date_updated": "2014-10-14",
@@ -22060,7 +22060,7 @@
       "exploits": [
         {
           "edb_id": "36370",
-          "description": "HP ArcSight Logger - Arbitrary File Upload / Code Execution",
+          "description": "HP ArcSight Logger - Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2015-03-13",
           "date_added": "2015-03-16",
           "date_updated": "2015-03-16",
@@ -22178,7 +22178,7 @@
       "exploits": [
         {
           "edb_id": "43887",
-          "description": "ICU library 52 < 54 - Multiple Vulnerabilities",
+          "description": "ICU library 52 < 54 - Heap Buffer Overflow / Integer Overflow",
           "date": "2015-06-10",
           "date_added": "2018-01-25",
           "date_updated": "2018-01-25",
@@ -22205,7 +22205,7 @@
       "exploits": [
         {
           "edb_id": "43887",
-          "description": "ICU library 52 < 54 - Multiple Vulnerabilities",
+          "description": "ICU library 52 < 54 - Heap Buffer Overflow / Integer Overflow",
           "date": "2015-06-10",
           "date_added": "2018-01-25",
           "date_updated": "2018-01-25",
@@ -23587,7 +23587,7 @@
       "exploits": [
         {
           "edb_id": "35938",
-          "description": "FreeBSD - Multiple Vulnerabilities",
+          "description": "FreeBSD 10.1-RELEASE - Multiple Vulnerabilities",
           "date": "2015-01-29",
           "date_added": "2015-01-29",
           "date_updated": "2015-01-29",
@@ -25454,7 +25454,7 @@
       "exploits": [
         {
           "edb_id": "34168",
-          "description": "Pligg CMS 2.0.1 - Multiple Vulnerabilities",
+          "description": "Pligg CMS <= 2.0.1 - SQL Injection (SQLi) / Credential Disclosure / Remote Code Execution (RCE)",
           "date": "2014-07-25",
           "date_added": "2014-07-25",
           "date_updated": "2017-01-05",
@@ -26171,7 +26171,7 @@
       "exploits": [
         {
           "edb_id": "31983",
-          "description": "Plex Media Server 0.9.9.2.374-aa23a69 - Multiple Vulnerabilities",
+          "description": "Plex Media Server 0.9.9.2.374-aa23a69 - Authentication Bypass / Server-Side Request Forgery (SSRF) / Directory Traversal",
           "date": "2014-02-28",
           "date_added": "2014-02-28",
           "date_updated": "2014-02-28",
@@ -26451,7 +26451,7 @@
       "exploits": [
         {
           "edb_id": "35278",
-          "description": "Zoph 0.9.1 - Multiple Vulnerabilities",
+          "description": "Zoph <= 0.9.1 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-11-17",
           "date_added": "2014-11-17",
           "date_updated": "2014-11-17",
@@ -26483,7 +26483,7 @@
       "exploits": [
         {
           "edb_id": "35278",
-          "description": "Zoph 0.9.1 - Multiple Vulnerabilities",
+          "description": "Zoph <= 0.9.1 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS)",
           "date": "2014-11-17",
           "date_added": "2014-11-17",
           "date_updated": "2014-11-17",
@@ -26633,7 +26633,7 @@
       "exploits": [
         {
           "edb_id": "35277",
-          "description": "WebsiteBaker 2.8.3 - Multiple Vulnerabilities",
+          "description": "WebsiteBaker 2.8.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / HTTP Response Splitting",
           "date": "2014-11-17",
           "date_added": "2014-11-17",
           "date_updated": "2014-11-17",
@@ -26669,7 +26669,7 @@
       "exploits": [
         {
           "edb_id": "35277",
-          "description": "WebsiteBaker 2.8.3 - Multiple Vulnerabilities",
+          "description": "WebsiteBaker 2.8.3 - SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / HTTP Response Splitting",
           "date": "2014-11-17",
           "date_added": "2014-11-17",
           "date_updated": "2014-11-17",
@@ -26989,7 +26989,7 @@
       "exploits": [
         {
           "edb_id": "31983",
-          "description": "Plex Media Server 0.9.9.2.374-aa23a69 - Multiple Vulnerabilities",
+          "description": "Plex Media Server 0.9.9.2.374-aa23a69 - Authentication Bypass / Server-Side Request Forgery (SSRF) / Directory Traversal",
           "date": "2014-02-28",
           "date_added": "2014-02-28",
           "date_updated": "2014-02-28",
@@ -27538,7 +27538,7 @@
       "exploits": [
         {
           "edb_id": "41684",
-          "description": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Multiple Vulnerabilities (Metasploit)",
+          "description": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Remote Code Execution (RCE) (Metasploit)",
           "date": "2014-12-18",
           "date_added": "2017-03-23",
           "date_updated": "2026-11-23",
@@ -29516,7 +29516,7 @@
       "exploits": [
         {
           "edb_id": "45595",
-          "description": "FluxBB < 1.5.6 - SQL Injection (SQLi)",
+          "description": "FluxBB <= 1.5.6 - SQL Injection (SQLi)",
           "date": "2014-11-21",
           "date_added": "2018-10-12",
           "date_updated": "2018-10-12",
@@ -29839,7 +29839,7 @@
       "exploits": [
         {
           "edb_id": "34968",
-          "description": "YourMembers Plugin - Blind SQL Injection (SQLi)",
+          "description": "WordPress Plugin Your Members - Blind SQL Injection (SQLi)",
           "date": "2014-10-14",
           "date_added": "2014-10-14",
           "date_updated": "2014-10-14",
@@ -30638,7 +30638,7 @@
       "exploits": [
         {
           "edb_id": "35460",
-          "description": "WordPress Plugin CodeArt Google MP3 Player - File Disclosure Download",
+          "description": "WordPress Plugin CodeArt Google MP3 Player 1.0.11 - 'file' Directory Traversal",
           "date": "2014-12-03",
           "date_added": "2014-12-03",
           "date_updated": "2026-11-23",

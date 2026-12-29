@@ -468,7 +468,7 @@
       "exploits": [
         {
           "edb_id": "18087",
-          "description": "Microsoft Excel 2007 - '.xlb' Local Buffer Overflow (MS11-021) (Metasploit)",
+          "description": "Microsoft Excel 2007 - 'MS11-021'/'.xlb' Local Buffer Overflow (Metasploit)",
           "date": "2011-11-05",
           "date_added": "2011-11-07",
           "date_updated": "2011-11-07",
@@ -560,7 +560,7 @@
       "exploits": [
         {
           "edb_id": "35488",
-          "description": "Apple Mac OSX 10.6.x - HFS Subsystem Information Disclosure",
+          "description": "Apple Mac OS X 10.6.x - HFS Subsystem Information Disclosure",
           "date": "2011-03-21",
           "date_added": "2011-03-21",
           "date_updated": "2026-12-15",
@@ -590,7 +590,7 @@
       "exploits": [
         {
           "edb_id": "17901",
-          "description": "Apple Mac OSX < 10.6.7 - Kernel Panic (Denial of Service)",
+          "description": "Apple Mac OS X < 10.6.7 - 'i386_set_ldt()' Kernel Panic (Denial of Service)",
           "date": "2011-09-28",
           "date_added": "2011-09-28",
           "date_updated": "2026-12-15",
@@ -709,7 +709,7 @@
       "exploits": [
         {
           "edb_id": "17028",
-          "description": "HP OpenView Network Node Manager (OV NNM) - nnmRptConfig nameParams Buffer Overflow (Metasploit)",
+          "description": "HP OpenView Network Node Manager (OV NNM) - 'nnmRptConfig.exe nameParams' Buffer Overflow (Metasploit)",
           "date": "2011-03-23",
           "date_added": "2011-03-23",
           "date_updated": "2026-12-15",
@@ -772,7 +772,7 @@
       "exploits": [
         {
           "edb_id": "16984",
-          "description": "HP OpenView Performance Insight Server - Backdoor Account Code Execution (Metasploit)",
+          "description": "HP OpenView Performance Insight Server - Hard-coded Credentials / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-03-15",
           "date_added": "2011-03-16",
           "date_updated": "2026-12-15",
@@ -1005,7 +1005,7 @@
       "exploits": [
         {
           "edb_id": "15913",
-          "description": "PhpGedView 4.2.3 - Local File Inclusion (LFI)",
+          "description": "PhpGedView 4.2.3 - 'pgvaction' Local File Inclusion (LFI)",
           "date": "2011-01-05",
           "date_added": "2011-01-05",
           "date_updated": "2011-01-05",
@@ -1202,7 +1202,7 @@
       "exploits": [
         {
           "edb_id": "17004",
-          "description": "PHP 5.3.5 libzip 0.9.3 - _zip_name_locate Null Pointer Dereference",
+          "description": "PHP 5.3.5/libzip 0.9.3 - '_zip_name_locate' Null Pointer Dereference",
           "date": "2011-03-18",
           "date_added": "2011-03-18",
           "date_updated": "2011-03-18",
@@ -1573,7 +1573,7 @@
       "exploits": [
         {
           "edb_id": "15938",
-          "description": "axdcms-0.1.1 - Local File Inclusion (LFI)",
+          "description": "axdcms 0.1.1 - 'aXconf[default_language]' Local File Inclusion (LFI)",
           "date": "2011-01-08",
           "date_added": "2011-01-08",
           "date_updated": "2011-01-08",
@@ -2095,7 +2095,7 @@
       "exploits": [
         {
           "edb_id": "17026",
-          "description": "Symantec LiveUpdate Administrator Management GUI - HTML Injection",
+          "description": "Symantec LiveUpdate Administrator Management GUI - HTML Injection / Cross-Site Request Forgery (CSRF)",
           "date": "2011-03-23",
           "date_added": "2011-03-23",
           "date_updated": "2016-11-12",
@@ -2302,7 +2302,7 @@
       "exploits": [
         {
           "edb_id": "16013",
-          "description": "N-13 News 3.4 - Cross-Site Request Forgery (CSRF) (Admin Add)",
+          "description": "N-13 News 3.4 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2011-01-18",
           "date_added": "2011-01-18",
           "date_updated": "2011-01-18",
@@ -3027,7 +3027,7 @@
       "exploits": [
         {
           "edb_id": "16123",
-          "description": "Comcast DOCSIS 3.0 Business Gateways - Multiple Vulnerabilities",
+          "description": "Comcast DOCSIS 3.0 Business Gateways - Default Credentials / Cross-Site Request Forgery (CSRF) / Weak Session Management",
           "date": "2011-02-06",
           "date_added": "2011-02-06",
           "date_updated": "2011-02-06",
@@ -3058,7 +3058,7 @@
       "exploits": [
         {
           "edb_id": "16123",
-          "description": "Comcast DOCSIS 3.0 Business Gateways - Multiple Vulnerabilities",
+          "description": "Comcast DOCSIS 3.0 Business Gateways - Default Credentials / Cross-Site Request Forgery (CSRF) / Weak Session Management",
           "date": "2011-02-06",
           "date_added": "2011-02-06",
           "date_updated": "2011-02-06",
@@ -3089,7 +3089,7 @@
       "exploits": [
         {
           "edb_id": "16123",
-          "description": "Comcast DOCSIS 3.0 Business Gateways - Multiple Vulnerabilities",
+          "description": "Comcast DOCSIS 3.0 Business Gateways - Default Credentials / Cross-Site Request Forgery (CSRF) / Weak Session Management",
           "date": "2011-02-06",
           "date_added": "2011-02-06",
           "date_updated": "2011-02-06",
@@ -3237,7 +3237,7 @@
       "exploits": [
         {
           "edb_id": "16190",
-          "description": "IBM Lotus Domino LDAP - Bind Request Remote Code Execution (RCE)",
+          "description": "IBM Lotus Domino LDAP - Bind Request Remote Code Execution (RCE) (PoC)",
           "date": "2011-02-18",
           "date_added": "2011-02-18",
           "date_updated": "2026-12-15",
@@ -3322,30 +3322,6 @@
           ]
         },
         {
-          "edb_id": "19288",
-          "description": "HP Data Protector Client - EXEC_CMD Remote Code Execution (RCE)",
-          "date": "2012-06-19",
-          "date_added": "2012-06-19",
-          "date_updated": "2026-12-15",
-          "author": "Ben Turner",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-72525",
-            "ZDI-11-056"
-          ],
-          "file": "exploits/windows/remote/19288.py",
-          "application_url": "",
-          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-056/",
-          "urls": [
-            "https://www.exploit-db.com/exploits/19288"
-          ]
-        },
-        {
           "edb_id": "17345",
           "description": "HP Data Protector Client 6.11 - 'EXEC_SETUP' Remote Code Execution (RCE)",
           "date": "2011-05-29",
@@ -3366,6 +3342,30 @@
           "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-056/",
           "urls": [
             "https://www.exploit-db.com/exploits/17345"
+          ]
+        },
+        {
+          "edb_id": "19288",
+          "description": "HP Data Protector Client 6.11/6.20 - EXEC_CMD Remote Code Execution (RCE)",
+          "date": "2012-06-19",
+          "date_added": "2012-06-19",
+          "date_updated": "2026-12-15",
+          "author": "Ben Turner",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-72525",
+            "ZDI-11-056"
+          ],
+          "file": "exploits/windows/remote/19288.py",
+          "application_url": "",
+          "source_url": "http://www.zerodayinitiative.com/advisories/ZDI-11-056/",
+          "urls": [
+            "https://www.exploit-db.com/exploits/19288"
           ]
         }
       ]
@@ -3616,7 +3616,7 @@
         },
         {
           "edb_id": "17304",
-          "description": "Cisco Unified Operations Manager - Multiple Vulnerabilities",
+          "description": "Cisco Unified Operations Manager - Authenticated Blind SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2011-05-18",
           "date_added": "2011-05-18",
           "date_updated": "2011-05-18",
@@ -3654,7 +3654,7 @@
       "exploits": [
         {
           "edb_id": "17304",
-          "description": "Cisco Unified Operations Manager - Multiple Vulnerabilities",
+          "description": "Cisco Unified Operations Manager - Authenticated Blind SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2011-05-18",
           "date_added": "2011-05-18",
           "date_updated": "2011-05-18",
@@ -3715,7 +3715,7 @@
         },
         {
           "edb_id": "17304",
-          "description": "Cisco Unified Operations Manager - Multiple Vulnerabilities",
+          "description": "Cisco Unified Operations Manager - Authenticated Blind SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2011-05-18",
           "date_added": "2011-05-18",
           "date_updated": "2011-05-18",
@@ -3776,7 +3776,7 @@
         },
         {
           "edb_id": "17304",
-          "description": "Cisco Unified Operations Manager - Multiple Vulnerabilities",
+          "description": "Cisco Unified Operations Manager - Authenticated Blind SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2011-05-18",
           "date_added": "2011-05-18",
           "date_updated": "2011-05-18",
@@ -3837,7 +3837,7 @@
         },
         {
           "edb_id": "17304",
-          "description": "Cisco Unified Operations Manager - Multiple Vulnerabilities",
+          "description": "Cisco Unified Operations Manager - Authenticated Blind SQL Injection (SQLi) / Reflected Cross-Site Scripting (XSS) / Directory Traversal",
           "date": "2011-05-18",
           "date_added": "2011-05-18",
           "date_updated": "2011-05-18",
@@ -4617,7 +4617,7 @@
       "exploits": [
         {
           "edb_id": "17188",
-          "description": "IBM Tivoli Directory Server SASL - Bind Request Remote Code Execution (RCE)",
+          "description": "IBM Tivoli Directory Server - 'ber_get_int' SASL Bind Request Remote Stack Buffer Overflow Crash (PoC)",
           "date": "2011-04-19",
           "date_added": "2011-04-19",
           "date_updated": "2011-04-19",
@@ -4644,7 +4644,7 @@
       "exploits": [
         {
           "edb_id": "17448",
-          "description": "IBM Lotus Notes 8.0.x < 8.5.2 FP2 - Autonomy Keyview ('.lzh' Attachment) (Metasploit)",
+          "description": "IBM Lotus Notes 8.0.x < 8.5.2 FP2 - Autonomy Keyview '.lzh' Attachment Stack Buffer Overflow (Metasploit)",
           "date": "2011-06-23",
           "date_added": "2011-06-24",
           "date_updated": "2011-06-24",
@@ -4708,7 +4708,7 @@
       "exploits": [
         {
           "edb_id": "17830",
-          "description": "Microsoft WINS Service 5.2.3790.4520 - Memory Corruption (MS11-035)",
+          "description": "Microsoft WINS Service 5.2.3790.4520 - 'MS11-035' Memory Corruption",
           "date": "2011-09-13",
           "date_added": "2011-09-13",
           "date_updated": "2011-09-13",
@@ -4738,7 +4738,7 @@
       "exploits": [
         {
           "edb_id": "18755",
-          "description": "Microsoft Windows - 'afd.sys' Local Kernel (PoC) (MS11-046)",
+          "description": "Microsoft Windows - 'MS11-046'/'afd.sys' Local Kernel (PoC)",
           "date": "2012-04-19",
           "date_added": "2012-04-19",
           "date_updated": "2017-04-24",
@@ -4762,7 +4762,7 @@
         },
         {
           "edb_id": "40564",
-          "description": "Microsoft Windows (x86) - 'afd.sys' Local Privilege Escalation (LPE) (MS11-046)",
+          "description": "Microsoft Windows (x86) - 'MS11-046'/'afd.sys' Local Privilege Escalation (LPE)",
           "date": "2016-10-18",
           "date_added": "2016-10-18",
           "date_updated": "2017-01-31",
@@ -4791,7 +4791,7 @@
       "exploits": [
         {
           "edb_id": "20547",
-          "description": "Microsoft Internet Explorer - Time Element Memory Corruption (MS11-050)",
+          "description": "Microsoft Internet Explorer - 'MS11-050' Time Element Memory Corruption",
           "date": "2012-08-16",
           "date_added": "2012-08-16",
           "date_updated": "2017-07-14",
@@ -5597,7 +5597,7 @@
       "exploits": [
         {
           "edb_id": "17026",
-          "description": "Symantec LiveUpdate Administrator Management GUI - HTML Injection",
+          "description": "Symantec LiveUpdate Administrator Management GUI - HTML Injection / Cross-Site Request Forgery (CSRF)",
           "date": "2011-03-23",
           "date_added": "2011-03-23",
           "date_updated": "2016-11-12",
@@ -6040,7 +6040,7 @@
       "exploits": [
         {
           "edb_id": "17011",
-          "description": "Douran 3.9.7.8 - File Download/Source Code Disclosure",
+          "description": "Douran Portal 3.9.7.8 - 'download.aspx' File Download / Source Code Disclosure",
           "date": "2011-03-20",
           "date_added": "2011-03-20",
           "date_updated": "2011-03-20",
@@ -6069,7 +6069,7 @@
       "exploits": [
         {
           "edb_id": "18715",
-          "description": "Liferay XSL - Command Execution (Metasploit)",
+          "description": "Liferay XSL - Authenticated Remote Code Execution (RCE) (Metasploit)",
           "date": "2012-04-08",
           "date_added": "2012-04-08",
           "date_updated": "2012-04-08",
@@ -6497,7 +6497,7 @@
         },
         {
           "edb_id": "17098",
-          "description": "InTerra Blog Machine 1.84 - Cross-Site Scripting (XSS)",
+          "description": "InTerra Blog Machine 1.84 - 'subject' Stored Cross-Site Scripting (XSS)",
           "date": "2011-04-01",
           "date_added": "2011-04-01",
           "date_updated": "2011-04-01",
@@ -6853,6 +6853,31 @@
           ]
         },
         {
+          "edb_id": "17490",
+          "description": "HP Data Protector - 'OmniInet.exe' Opcode 20 Remote Buffer Overflow (Metasploit)",
+          "date": "2011-07-04",
+          "date_added": "2011-07-05",
+          "date_updated": "2011-07-05",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-73571"
+          ],
+          "file": "exploits/windows/remote/17490.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17490"
+          ]
+        },
+        {
           "edb_id": "17467",
           "description": "HP Data Protector - 'OmniInet.exe' Opcode 27 Buffer Overflow (Metasploit)",
           "date": "2011-07-01",
@@ -6899,31 +6924,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/17468"
           ]
-        },
-        {
-          "edb_id": "17490",
-          "description": "HP OmniInet.exe Opcode 20 - Remote Buffer Overflow (Metasploit)",
-          "date": "2011-07-04",
-          "date_added": "2011-07-05",
-          "date_updated": "2011-07-05",
-          "author": "Metasploit",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-73571"
-          ],
-          "file": "exploits/windows/remote/17490.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17490"
-          ]
         }
       ]
     },
@@ -6962,7 +6962,7 @@
       "exploits": [
         {
           "edb_id": "17401",
-          "description": "Microsoft HyperV - Persistent Denial of Service (DoS) (MS11-047)",
+          "description": "Microsoft Hyper-V - 'MS11-047'/'vmswitch.sys' Persistent Denial of Service (DoS)",
           "date": "2011-06-14",
           "date_added": "2011-06-14",
           "date_updated": "2011-06-14",
@@ -6992,7 +6992,7 @@
       "exploits": [
         {
           "edb_id": "17873",
-          "description": "Microsoft SharePoint 2007/2010 and DotNetNuke < 6 - File Disclosure (via XEE)",
+          "description": "Microsoft SharePoint 2007/2010 / DotNetNuke < 6 - XML External Entity (XXE) / Arbitrary File Read",
           "date": "2011-09-20",
           "date_added": "2011-09-20",
           "date_updated": "2026-12-15",
@@ -7190,7 +7190,7 @@
       "exploits": [
         {
           "edb_id": "17981",
-          "description": "Microsoft Windows 7 - TCP/IP Stack Denial of Service (DoS) (MS11-064)",
+          "description": "Microsoft Windows 7 - 'MS11-064' TCP/IP Stack Denial of Service (DoS)",
           "date": "2011-10-15",
           "date_added": "2011-10-15",
           "date_updated": "2011-10-15",
@@ -7278,7 +7278,7 @@
       "exploits": [
         {
           "edb_id": "17831",
-          "description": "Microsoft WINS - ECommEndDlg Input Validation Error (MS11-035/MS11-070)",
+          "description": "Microsoft WINS - 'MS11-070'/'ECommEndDlg' Input Validation Error",
           "date": "2011-09-13",
           "date_added": "2011-09-13",
           "date_updated": "2011-09-13",
@@ -7400,7 +7400,7 @@
       "exploits": [
         {
           "edb_id": "17978",
-          "description": "Microsoft Windows 7 - '.fon' Kernel-Mode Buffer Overrun (PoC) (MS11-077)",
+          "description": "Microsoft Windows 7 - 'MS11-077'/'.fon' Kernel-Mode Buffer Overrun (PoC)",
           "date": "2011-10-13",
           "date_added": "2011-10-13",
           "date_updated": "2011-10-13",
@@ -7430,7 +7430,7 @@
       "exploits": [
         {
           "edb_id": "21844",
-          "description": "Microsoft Windows - 'AfdJoinLeaf' Local Privilege Escalation (LPE) (MS11-080) (Metasploit)",
+          "description": "Microsoft Windows - 'MS11-080'/'AfdJoinLeaf' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2012-10-10",
           "date_added": "2012-10-10",
           "date_updated": "2012-10-10",
@@ -8241,7 +8241,7 @@
       "exploits": [
         {
           "edb_id": "17918",
-          "description": "Adobe Photoshop Elements 8.0 - Multiple Arbitrary Code Execution",
+          "description": "Adobe Photoshop Elements 8.0 - '.abr'/'.grd' Buffer Overflow Crash (PoC)",
           "date": "2011-10-02",
           "date_added": "2011-10-02",
           "date_updated": "2026-12-15",
@@ -8329,7 +8329,7 @@
         },
         {
           "edb_id": "17510",
-          "description": "phpMyAdmin3 (pma3) - Remote Code Execution (RCE)",
+          "description": "phpMyAdmin3 (pma3) - 'swekey.auth.lib.php' Session Manipulation / Code Injection / Remote Code Execution (RCE)",
           "date": "2011-07-08",
           "date_added": "2011-07-08",
           "date_updated": "2011-07-24",
@@ -8383,7 +8383,7 @@
         },
         {
           "edb_id": "17510",
-          "description": "phpMyAdmin3 (pma3) - Remote Code Execution (RCE)",
+          "description": "phpMyAdmin3 (pma3) - 'swekey.auth.lib.php' Session Manipulation / Code Injection / Remote Code Execution (RCE)",
           "date": "2011-07-08",
           "date_added": "2011-07-08",
           "date_updated": "2011-07-24",
@@ -8494,7 +8494,7 @@
       "exploits": [
         {
           "edb_id": "17871",
-          "description": "Cisco TelePresence SOS-11-010 - Multiple Vulnerabilities",
+          "description": "Cisco TelePresence SOS-11-010 - HTML Injection / Memory Corruption Crash / Denial of Service (DoS) (PoC)",
           "date": "2011-09-19",
           "date_added": "2011-09-19",
           "date_updated": "2011-09-19",
@@ -8525,7 +8525,7 @@
       "exploits": [
         {
           "edb_id": "17871",
-          "description": "Cisco TelePresence SOS-11-010 - Multiple Vulnerabilities",
+          "description": "Cisco TelePresence SOS-11-010 - HTML Injection / Memory Corruption Crash / Denial of Service (DoS) (PoC)",
           "date": "2011-09-19",
           "date_added": "2011-09-19",
           "date_updated": "2011-09-19",
@@ -8556,7 +8556,7 @@
       "exploits": [
         {
           "edb_id": "17871",
-          "description": "Cisco TelePresence SOS-11-010 - Multiple Vulnerabilities",
+          "description": "Cisco TelePresence SOS-11-010 - HTML Injection / Memory Corruption Crash / Denial of Service (DoS) (PoC)",
           "date": "2011-09-19",
           "date_added": "2011-09-19",
           "date_updated": "2011-09-19",
@@ -9180,7 +9180,7 @@
       "exploits": [
         {
           "edb_id": "17929",
-          "description": "Google Chrome < 14.0.835.163 - '.pdf' File Handling Memory Corruption",
+          "description": "Google Chrome < 14.0.835.163 - '.pdf' File Handling Memory Corruption Crash (PoC)",
           "date": "2011-10-04",
           "date_added": "2011-10-04",
           "date_updated": "2011-10-04",
@@ -9317,7 +9317,7 @@
       "exploits": [
         {
           "edb_id": "17769",
-          "description": "Linux Kernel 3.0.0 - 'perf_count_sw_cpu_clock' event Denial of Service (DoS)",
+          "description": "Linux Kernel 3.0.0 - 'perf_count_sw_cpu_clock' Event Denial of Service (DoS)",
           "date": "2011-09-01",
           "date_added": "2011-09-01",
           "date_updated": "2011-09-01",
@@ -9894,7 +9894,7 @@
       "exploits": [
         {
           "edb_id": "18221",
-          "description": "Apache - Denial of Service (DoS)",
+          "description": "Apache - 'Range' Header Denial of Service (DoS)",
           "date": "2011-12-09",
           "date_added": "2011-12-09",
           "date_updated": "2011-12-09",
@@ -9917,7 +9917,7 @@
         },
         {
           "edb_id": "17696",
-          "description": "Apache - Remote Memory Exhaustion (Denial of Service)",
+          "description": "Apache - 'Range' Remote Memory Exhaustion Denial of Service (DoS)",
           "date": "2011-08-19",
           "date_added": "2011-08-19",
           "date_updated": "2011-08-19",
@@ -10129,7 +10129,7 @@
       "exploits": [
         {
           "edb_id": "17969",
-          "description": "Apache mod_proxy - Reverse Proxy Exposure",
+          "description": "Apache mod_proxy - Reverse Proxy Server-Side Request Forgery (SSRF)",
           "date": "2011-10-11",
           "date_added": "2011-10-11",
           "date_updated": "2017-01-31",
@@ -10556,7 +10556,7 @@
         },
         {
           "edb_id": "17848",
-          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
+          "description": "Measuresoft ScadaPro 4.0.0 - 'xf' Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-09-16",
           "date_added": "2011-09-16",
           "date_updated": "2012-09-08",
@@ -10749,7 +10749,7 @@
         },
         {
           "edb_id": "17880",
-          "description": "eSignal and eSignal Pro 10.6.2425.1208 - File Parsing Buffer Overflow in QUO (Metasploit)",
+          "description": "eSignal/eSignal Pro <= 10.6.2425.1208 - '.quo' File Parsing Buffer Overflow (Metasploit)",
           "date": "2011-09-20",
           "date_added": "2011-09-21",
           "date_updated": "2011-09-21",
@@ -10842,7 +10842,7 @@
         },
         {
           "edb_id": "17848",
-          "description": "Measuresoft ScadaPro 4.0.0 - Remote Command Execution (Metasploit)",
+          "description": "Measuresoft ScadaPro 4.0.0 - 'xf' Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-09-16",
           "date_added": "2011-09-16",
           "date_updated": "2012-09-08",
@@ -11148,7 +11148,7 @@
       "exploits": [
         {
           "edb_id": "18262",
-          "description": "Plone and Zope - Remote Command Execution",
+          "description": "Plone/Zope - Remote Command Execution",
           "date": "2011-12-21",
           "date_added": "2011-12-21",
           "date_updated": "2011-12-22",
@@ -11499,7 +11499,7 @@
       "exploits": [
         {
           "edb_id": "18108",
-          "description": "Support Incident Tracker 3.65 - Remote Command Execution (Metasploit)",
+          "description": "Support Incident Tracker 3.65 - 'ftp_upload_file.php' Authenticated Information Disclosure / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-11-13",
           "date_added": "2011-11-13",
           "date_updated": "2011-11-13",
@@ -11531,7 +11531,7 @@
       "exploits": [
         {
           "edb_id": "18108",
-          "description": "Support Incident Tracker 3.65 - Remote Command Execution (Metasploit)",
+          "description": "Support Incident Tracker 3.65 - 'ftp_upload_file.php' Authenticated Information Disclosure / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-11-13",
           "date_added": "2011-11-13",
           "date_updated": "2011-11-13",
@@ -11996,6 +11996,29 @@
           ]
         },
         {
+          "edb_id": "17876",
+          "description": "ScriptFTP 3.3 - 'LIST' Remote Buffer Overflow",
+          "date": "2011-09-20",
+          "date_added": "2011-09-20",
+          "date_updated": "2011-09-22",
+          "author": "modpr0be",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-75633"
+          ],
+          "file": "exploits/windows/remote/17876.py",
+          "application_url": "http://www.exploit-db.comScriptFTP_3_3_setup.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17876"
+          ]
+        },
+        {
           "edb_id": "17904",
           "description": "ScriptFTP 3.3 - 'LIST' Remote Buffer Overflow (Metasploit)",
           "date": "2011-09-29",
@@ -12016,29 +12039,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/17904"
-          ]
-        },
-        {
-          "edb_id": "17876",
-          "description": "ScriptFTP 3.3 - Remote Buffer Overflow (LIST)",
-          "date": "2011-09-20",
-          "date_added": "2011-09-20",
-          "date_updated": "2011-09-22",
-          "author": "modpr0be",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-75633"
-          ],
-          "file": "exploits/windows/remote/17876.py",
-          "application_url": "http://www.exploit-db.comScriptFTP_3_3_setup.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17876"
           ]
         }
       ]
@@ -12220,7 +12220,7 @@
         },
         {
           "edb_id": "18057",
-          "description": "NJStar Communicator 3.00 - MiniSMTP Server Remote (Metasploit)",
+          "description": "NJStar Communicator 3.00 - MiniSMTP Server Remote Stack Buffer Overflow (Metasploit)",
           "date": "2011-10-31",
           "date_added": "2011-10-31",
           "date_updated": "2011-10-31",
@@ -12490,7 +12490,7 @@
       "exploits": [
         {
           "edb_id": "17992",
-          "description": "GNUBoard 4.33.02 - 'tp.php?PATH_INFO' SQL Injection (SQLi)",
+          "description": "GNUBoard 4.33.02 - 'tb.php?PATH_INFO' SQL Injection (SQLi)",
           "date": "2011-10-17",
           "date_added": "2011-10-17",
           "date_updated": "2017-10-17",
@@ -12639,7 +12639,7 @@
       "exploits": [
         {
           "edb_id": "18147",
-          "description": "bzexe (bzip2) - Race Condition",
+          "description": "bzip2 - 'bzexe' Race Condition",
           "date": "2011-11-23",
           "date_added": "2011-11-27",
           "date_updated": "2011-11-27",
@@ -13511,7 +13511,7 @@
       "exploits": [
         {
           "edb_id": "17056",
-          "description": "WordPress Plugin BackWPup - 'wpabs' Remote Code Execution (RCE)",
+          "description": "WordPress Plugin BackWPup - 'wpabs' Unauthenticated Remote Code Execution (RCE)",
           "date": "2011-03-28",
           "date_added": "2011-03-28",
           "date_updated": "2011-03-28",
@@ -13747,6 +13747,31 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "18865",
+          "description": "WikkaWiki 1.3.2 - 'User-Agent' Authenticated Spam Logging PHP Code Injection (Metasploit)",
+          "date": "2012-05-12",
+          "date_added": "2012-05-12",
+          "date_updated": "2012-06-12",
+          "author": "Metasploit",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-77391"
+          ],
+          "file": "exploits/php/webapps/18865.rb",
+          "application_url": "http://www.exploit-db.comWikka-1.3.2.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/18865"
+          ]
+        },
+        {
           "edb_id": "18177",
           "description": "WikkaWiki 1.3.2 - Multiple Vulnerabilities",
           "date": "2011-11-30",
@@ -13771,31 +13796,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18177"
-          ]
-        },
-        {
-          "edb_id": "18865",
-          "description": "WikkaWiki 1.3.2 - Spam Logging PHP Injection (Metasploit)",
-          "date": "2012-05-12",
-          "date_added": "2012-05-12",
-          "date_updated": "2012-06-12",
-          "author": "Metasploit",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-77391"
-          ],
-          "file": "exploits/php/webapps/18865.rb",
-          "application_url": "http://www.exploit-db.comWikka-1.3.2.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/18865"
           ]
         }
       ]
@@ -14624,7 +14624,7 @@
       "exploits": [
         {
           "edb_id": "17962",
-          "description": "MyBB Forum Userbar Plugin (Userbar 2.2) - SQL Injection (SQLi)",
+          "description": "MyBB Forum Userbar Plugin (Userbar 2.2) - 'image2' SQL Injection (SQLi)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-13",
@@ -15696,7 +15696,7 @@
       "exploits": [
         {
           "edb_id": "18182",
-          "description": "RhinoSoft Serv-U FTP Server < 11.1.0.5 - Jail Break",
+          "description": "Rhino Software Serv-U FTP Server < 11.1.0.5 - Jail Break",
           "date": "2011-12-01",
           "date_added": "2011-12-01",
           "date_updated": "2016-09-27",
@@ -15725,7 +15725,7 @@
       "exploits": [
         {
           "edb_id": "18117",
-          "description": "Authenex A-Key/ASAS Web Management Control 3.1.0.2 - Blind SQL Injection (SQLi)",
+          "description": "Authenex A-Key/ASAS Web Management Control 3.1.0.2 - 'username' Blind SQL Injection (SQLi)",
           "date": "2011-11-15",
           "date_added": "2011-11-19",
           "date_updated": "2017-11-06",
@@ -15889,7 +15889,7 @@
       "exploits": [
         {
           "edb_id": "18045",
-          "description": "PHP Photo Album 0.4.1.16 - Multiple Disclosure",
+          "description": "PHP Photo Album 0.4.1.16 - Cross-Site Scripting (XSS) / Directory Traversal / Code Injection",
           "date": "2011-10-29",
           "date_added": "2011-10-29",
           "date_updated": "2011-10-29",
@@ -15920,7 +15920,7 @@
       "exploits": [
         {
           "edb_id": "18045",
-          "description": "PHP Photo Album 0.4.1.16 - Multiple Disclosure",
+          "description": "PHP Photo Album 0.4.1.16 - Cross-Site Scripting (XSS) / Directory Traversal / Code Injection",
           "date": "2011-10-29",
           "date_added": "2011-10-29",
           "date_updated": "2011-10-29",
@@ -16564,7 +16564,7 @@
       "exploits": [
         {
           "edb_id": "18567",
-          "description": "HomeSeer HS2 and HomeSeer PRO - Multiple Vulnerabilities",
+          "description": "HomeSeer HS2 and HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
           "date": "2012-03-07",
           "date_added": "2012-03-07",
           "date_updated": "2012-10-13",
@@ -16623,7 +16623,7 @@
       "exploits": [
         {
           "edb_id": "18567",
-          "description": "HomeSeer HS2 and HomeSeer PRO - Multiple Vulnerabilities",
+          "description": "HomeSeer HS2 and HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
           "date": "2012-03-07",
           "date_added": "2012-03-07",
           "date_updated": "2012-10-13",
@@ -16707,7 +16707,7 @@
         },
         {
           "edb_id": "18368",
-          "description": "Linux BSD-derived Telnet Service Encryption Key ID - Remote Buffer Overflow (Metasploit)",
+          "description": "Linux BSD-derived Telnet Service - Encryption Key ID Remote Buffer Overflow (Metasploit)",
           "date": "2012-01-14",
           "date_added": "2012-01-14",
           "date_updated": "2012-01-14",
@@ -16732,7 +16732,7 @@
         },
         {
           "edb_id": "18280",
-          "description": "TelnetD encrypt_keyid - Function Pointer Overwrite",
+          "description": "TelnetD - 'encrypt_keyid' Function Pointer Overwrite / Remote Code Execution (RCE)",
           "date": "2011-12-26",
           "date_added": "2011-12-26",
           "date_updated": "2016-12-05",
@@ -16955,7 +16955,7 @@
       "exploits": [
         {
           "edb_id": "17963",
-          "description": "atvise webMI2ADS Web Server 1.0 - Multiple Vulnerabilities",
+          "description": "atvise webMI2ADS Web Server 1.0 - Directory Traversal / NULL Pointer Dereference / Denial of Service (DoS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-10",
@@ -16987,7 +16987,7 @@
       "exploits": [
         {
           "edb_id": "17963",
-          "description": "atvise webMI2ADS Web Server 1.0 - Multiple Vulnerabilities",
+          "description": "atvise webMI2ADS Web Server 1.0 - Directory Traversal / NULL Pointer Dereference / Denial of Service (DoS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-10",
@@ -17019,7 +17019,7 @@
       "exploits": [
         {
           "edb_id": "17963",
-          "description": "atvise webMI2ADS Web Server 1.0 - Multiple Vulnerabilities",
+          "description": "atvise webMI2ADS Web Server 1.0 - Directory Traversal / NULL Pointer Dereference / Denial of Service (DoS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-10",
@@ -17051,7 +17051,7 @@
       "exploits": [
         {
           "edb_id": "17963",
-          "description": "atvise webMI2ADS Web Server 1.0 - Multiple Vulnerabilities",
+          "description": "atvise webMI2ADS Web Server 1.0 - Directory Traversal / NULL Pointer Dereference / Denial of Service (DoS)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-10",
@@ -17199,7 +17199,7 @@
       "exploits": [
         {
           "edb_id": "10183",
-          "description": "Joomla! 1.5.12 TinyMCE - Remote Code Execution (RCE) (via Arbitrary File Upload)",
+          "description": "Joomla! 1.5.12 TinyMCE - Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2009-11-19",
           "date_added": "2009-11-18",
           "date_updated": "2016-11-03",
@@ -17710,7 +17710,7 @@
       "exploits": [
         {
           "edb_id": "18172",
-          "description": "CTEK SkyRouter 4200/4300 - Command Execution (Metasploit)",
+          "description": "CTEK SkyRouter 4200/4300 - 'PINGADDRESS' Unauthenticated Command Injection (Metasploit)",
           "date": "2011-11-30",
           "date_added": "2011-11-30",
           "date_updated": "2011-11-30",
@@ -19264,7 +19264,7 @@
       "exploits": [
         {
           "edb_id": "18009",
-          "description": "Pre Studio Business Cards Designer - SQL Injection (SQLi)",
+          "description": "Pre Studio Business Cards Designer - 'id' SQL Injection (SQLi)",
           "date": "2011-10-20",
           "date_added": "2011-10-20",
           "date_updated": "2011-10-20",
@@ -19355,7 +19355,7 @@
       "exploits": [
         {
           "edb_id": "18287",
-          "description": "Joomla! Component Module Simple File Upload 1.3 - Remote Code Execution (RCE)",
+          "description": "Joomla! Component Module Simple File Upload 1.3 - Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2011-12-28",
           "date_added": "2011-12-28",
           "date_updated": "2011-12-28",
@@ -20078,7 +20078,7 @@
         },
         {
           "edb_id": "18747",
-          "description": "CyberLink Power2Go - name Attribute (p2g) Stack Buffer Overflow (Metasploit)",
+          "description": "CyberLink Power2Go - '.p2g'/'name' Attribute Stack Buffer Overflow (Metasploit)",
           "date": "2012-04-18",
           "date_added": "2012-04-18",
           "date_updated": "2012-04-18",
@@ -20504,7 +20504,7 @@
       "exploits": [
         {
           "edb_id": "18056",
-          "description": "jbShop e107 7 CMS Plugin - SQL Injection (SQLi)",
+          "description": "e107 Plugin jbShop - 'item_id' SQL Injection (SQLi)",
           "date": "2011-10-31",
           "date_added": "2011-10-31",
           "date_updated": "2012-10-28",
@@ -20651,7 +20651,7 @@
       "exploits": [
         {
           "edb_id": "18292",
-          "description": "Dede CMS - SQL Injection (SQLi)",
+          "description": "DedeCMS - Multiple SQL Injections (SQLi)",
           "date": "2011-12-30",
           "date_added": "2011-12-30",
           "date_updated": "2011-12-30",
@@ -21218,7 +21218,7 @@
       "exploits": [
         {
           "edb_id": "18256",
-          "description": "IrfanView FlashPix PlugIn - Double-Free",
+          "description": "IrfanView FlashPix PlugIn - 'Free_All_Memory()' Double-Free",
           "date": "2011-12-20",
           "date_added": "2011-12-20",
           "date_updated": "2016-10-31",
@@ -21556,7 +21556,7 @@
       "exploits": [
         {
           "edb_id": "17961",
-          "description": "MyBB Advanced Forum Signatures 2.0.4 - 'afsignatures-2.0.4' SQL Injection (SQLi)",
+          "description": "MyBB Plugin Advanced Forum Signatures 2.0.4 - 'afsignatures-2.0.4' SQL Injection (SQLi)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-13",
@@ -21585,7 +21585,7 @@
       "exploits": [
         {
           "edb_id": "17961",
-          "description": "MyBB Advanced Forum Signatures 2.0.4 - 'afsignatures-2.0.4' SQL Injection (SQLi)",
+          "description": "MyBB Plugin Advanced Forum Signatures 2.0.4 - 'afsignatures-2.0.4' SQL Injection (SQLi)",
           "date": "2011-10-10",
           "date_added": "2011-10-10",
           "date_updated": "2011-10-13",
@@ -21934,31 +21934,8 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "16105",
-          "description": "quickshare file share 1.2.1 - Directory Traversal",
-          "date": "2011-02-03",
-          "date_added": "2011-02-03",
-          "date_updated": "2026-11-23",
-          "author": "modpr0be",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-70776"
-          ],
-          "file": "exploits/windows/remote/16105.txt",
-          "application_url": "http://www.exploit-db.comqfssetup.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/16105"
-          ]
-        },
-        {
           "edb_id": "18933",
-          "description": "quickshare file share 1.2.1 - Directory Traversal (Metasploit)",
+          "description": "quickshare file share 1.2.1 - Authenticated Directory Traversal / Remote Code Execution (RCE) (Metasploit)",
           "date": "2012-05-27",
           "date_added": "2012-05-27",
           "date_updated": "2026-11-23",
@@ -21979,6 +21956,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/18933"
+          ]
+        },
+        {
+          "edb_id": "16105",
+          "description": "quickshare file share 1.2.1 - Directory Traversal",
+          "date": "2011-02-03",
+          "date_added": "2011-02-03",
+          "date_updated": "2026-11-23",
+          "author": "modpr0be",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-70776"
+          ],
+          "file": "exploits/windows/remote/16105.txt",
+          "application_url": "http://www.exploit-db.comqfssetup.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/16105"
           ]
         }
       ]
@@ -22150,6 +22150,29 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "17893",
+          "description": "GTA SA-MP - 'server.cfg' Local Buffer Overflow",
+          "date": "2011-09-26",
+          "date_added": "2011-09-26",
+          "date_updated": "2026-11-23",
+          "author": "Silent_Dream",
+          "type": "local",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-83433"
+          ],
+          "file": "exploits/windows/local/17893.pl",
+          "application_url": "http://www.exploit-db.comsamp03csvr_R2-2_win32.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/17893"
+          ]
+        },
+        {
           "edb_id": "18038",
           "description": "GTA SA-MP 0.3.1.1 - 'server.cfg' Local Stack Buffer Overflow (Metasploit)",
           "date": "2011-10-26",
@@ -22173,29 +22196,6 @@
           "urls": [
             "https://www.exploit-db.com/exploits/18038"
           ]
-        },
-        {
-          "edb_id": "17893",
-          "description": "GTA SA-MP server.cfg - Local Buffer Overflow",
-          "date": "2011-09-26",
-          "date_added": "2011-09-26",
-          "date_updated": "2026-11-23",
-          "author": "Silent_Dream",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-83433"
-          ],
-          "file": "exploits/windows/local/17893.pl",
-          "application_url": "http://www.exploit-db.comsamp03csvr_R2-2_win32.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/17893"
-          ]
         }
       ]
     },
@@ -22205,7 +22205,7 @@
       "exploits": [
         {
           "edb_id": "17930",
-          "description": "Cytel Studio 9.0.0 - Multiple Vulnerabilities",
+          "description": "Cytel Studio 9.0.0 - Multiple Stack Buffer Overflows / Integer Overflow",
           "date": "2011-10-04",
           "date_added": "2011-10-04",
           "date_updated": "2026-11-23",
@@ -22378,7 +22378,7 @@
       "exploits": [
         {
           "edb_id": "17941",
-          "description": "Spreecommerce 0.60.1 - Arbitrary Command Execution (Metasploit)",
+          "description": "Spreecommerce 0.60.1 - 'search' Code Injection (Metasploit)",
           "date": "2011-10-07",
           "date_added": "2011-10-08",
           "date_updated": "2026-11-23",
@@ -22409,7 +22409,7 @@
       "exploits": [
         {
           "edb_id": "17460",
-          "description": "Kaillera - Multiple Clients Buffer Overflow",
+          "description": "Kaillera - Multiple Remote Buffer Overflows",
           "date": "2011-06-30",
           "date_added": "2011-06-30",
           "date_updated": "2026-11-23",
@@ -22662,7 +22662,7 @@
       "exploits": [
         {
           "edb_id": "17199",
-          "description": "Spreecommerce < 0.50.0 - Arbitrary Command Execution (Metasploit)",
+          "description": "Spreecommerce < 0.50.0 - 'searchlogic' Code Injection (Metasploit)",
           "date": "2011-04-21",
           "date_added": "2011-04-22",
           "date_updated": "2026-11-23",
@@ -22768,7 +22768,7 @@
       "exploits": [
         {
           "edb_id": "17149",
-          "description": "RealNetworks Arcade Games - StubbyUtil.ProcessMgr ActiveX Arbitrary Code Execution (Metasploit)",
+          "description": "RealNetworks Arcade Games - 'StubbyUtil.ProcessMgr' ActiveX Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-04-09",
           "date_added": "2011-04-11",
           "date_updated": "2026-12-11",
@@ -22793,7 +22793,7 @@
         },
         {
           "edb_id": "17105",
-          "description": "RealNetworks RealGames StubbyUtil.ProcessMgr.1 - ActiveX Control Multiple Remote Command Executions",
+          "description": "RealNetworks RealGames StubbyUtil.ProcessMgr.1 - 'StubbyUtil.ProcessMgr.1' ActiveX Control Multiple Remote Command Executions",
           "date": "2011-04-03",
           "date_added": "2011-04-03",
           "date_updated": "2026-11-23",

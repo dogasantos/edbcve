@@ -365,7 +365,7 @@
       "exploits": [
         {
           "edb_id": "8077",
-          "description": "Microsoft Internet Explorer 7 - Memory Corruption Crash (PoC) (MS09-002)",
+          "description": "Microsoft Internet Explorer 7 - 'MS09-002' Memory Corruption Crash (PoC)",
           "date": "2009-02-18",
           "date_added": "2009-02-17",
           "date_updated": "2026-12-15",
@@ -390,7 +390,7 @@
         },
         {
           "edb_id": "8082",
-          "description": "Microsoft Internet Explorer 7 (Windows 2003 SP2) - Memory Corruption (MS09-002)",
+          "description": "Microsoft Internet Explorer 7 (Windows 2003 SP2) - 'MS09-002' Memory Corruption",
           "date": "2009-02-20",
           "date_added": "2009-02-19",
           "date_updated": "2026-12-15",
@@ -415,7 +415,7 @@
         },
         {
           "edb_id": "8079",
-          "description": "Microsoft Internet Explorer 7 (Windows XP SP2) - Memory Corruption (MS09-002)",
+          "description": "Microsoft Internet Explorer 7 (Windows XP SP2) - 'MS09-002' Memory Corruption",
           "date": "2009-02-20",
           "date_added": "2009-02-19",
           "date_updated": "2026-12-15",
@@ -523,7 +523,7 @@
       "exploits": [
         {
           "edb_id": "8082",
-          "description": "Microsoft Internet Explorer 7 (Windows 2003 SP2) - Memory Corruption (MS09-002)",
+          "description": "Microsoft Internet Explorer 7 (Windows 2003 SP2) - 'MS09-002' Memory Corruption",
           "date": "2009-02-20",
           "date_added": "2009-02-19",
           "date_updated": "2026-12-15",
@@ -548,7 +548,7 @@
         },
         {
           "edb_id": "8079",
-          "description": "Microsoft Internet Explorer 7 (Windows XP SP2) - Memory Corruption (MS09-002)",
+          "description": "Microsoft Internet Explorer 7 (Windows XP SP2) - 'MS09-002' Memory Corruption",
           "date": "2009-02-20",
           "date_added": "2009-02-19",
           "date_updated": "2026-12-15",
@@ -2234,7 +2234,7 @@
       "exploits": [
         {
           "edb_id": "7850",
-          "description": "asp-project 1.0 - Insecure Cookie Method",
+          "description": "asp-project 1.0 - 'crypt' Insecure Cookie Method",
           "date": "2009-01-22",
           "date_added": "2009-01-21",
           "date_updated": "2017-01-23",
@@ -2547,7 +2547,7 @@
       "exploits": [
         {
           "edb_id": "8026",
-          "description": "Webmobo WB News 2.1.1 - config[installdir] Remote File Inclusion (RFI)",
+          "description": "Webmobo WB News 2.1.1 - 'config[installdir]' Remote File Inclusion (RFI)",
           "date": "2009-02-09",
           "date_added": "2009-02-08",
           "date_updated": "",
@@ -2641,7 +2641,7 @@
       "exploits": [
         {
           "edb_id": "7880",
-          "description": "ClickAuction - Authentication Bypass",
+          "description": "ClickAuction - 'login.asp' Authentication Bypass",
           "date": "2009-01-26",
           "date_added": "2009-01-25",
           "date_updated": "",
@@ -3063,7 +3063,7 @@
       "exploits": [
         {
           "edb_id": "7758",
-          "description": "Dark Age CMS 0.2c Beta - Authentication Bypass",
+          "description": "Dark Age CMS 0.2c Beta - 'username' SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-01-13",
           "date_added": "2009-01-12",
           "date_updated": "",
@@ -4075,7 +4075,7 @@
       "exploits": [
         {
           "edb_id": "7840",
-          "description": "Joomla! Component Com BazaarBuilder Shopping Cart 5.0 - SQL Injection (SQLi)",
+          "description": "Joomla! Component BazaarBuilder Shopping Cart 5.0 - 'cid' SQL Injection (SQLi)",
           "date": "2009-01-21",
           "date_added": "2009-01-20",
           "date_updated": "",
@@ -4270,7 +4270,7 @@
       "exploits": [
         {
           "edb_id": "7915",
-          "description": "Motorola Wimax modem CPEi300 - File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "Motorola Wimax modem CPEi300 - 'page' Authenticated Directory Traversal / Cross-Site Scripting (XSS)",
           "date": "2009-01-29",
           "date_added": "2009-01-28",
           "date_updated": "",
@@ -4300,7 +4300,7 @@
       "exploits": [
         {
           "edb_id": "7915",
-          "description": "Motorola Wimax modem CPEi300 - File Disclosure / Cross-Site Scripting (XSS)",
+          "description": "Motorola Wimax modem CPEi300 - 'page' Authenticated Directory Traversal / Cross-Site Scripting (XSS)",
           "date": "2009-01-29",
           "date_added": "2009-01-28",
           "date_updated": "",
@@ -4828,7 +4828,7 @@
       "exploits": [
         {
           "edb_id": "7787",
-          "description": "DMXReady Secure Document Library 1.1 - SQL Injection (SQLi)",
+          "description": "DMXReady Secure Document Library 1.1 - 'cid' SQL Injection (SQLi)",
           "date": "2009-01-14",
           "date_added": "2009-01-13",
           "date_updated": "",
@@ -5154,7 +5154,7 @@
       "exploits": [
         {
           "edb_id": "7963",
-          "description": "MyDesing Sayac 2.0 - Authentication Bypass",
+          "description": "MyDesing Sayac 2.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-02-03",
           "date_added": "2009-02-02",
           "date_updated": "",
@@ -5660,7 +5660,7 @@
       "exploits": [
         {
           "edb_id": "7953",
-          "description": "ClickCart 6.0 - Authentication Bypass",
+          "description": "ClickCart 6.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-02-03",
           "date_added": "2009-02-02",
           "date_updated": "",
@@ -6383,7 +6383,7 @@
       "exploits": [
         {
           "edb_id": "7744",
-          "description": "Virtual Guestbook 2.1 - Remote Database Disclosure",
+          "description": "Virtual Guestbook 2.1 - 'guestbook.mdb' Remote Database Disclosure",
           "date": "2009-01-13",
           "date_added": "2009-01-12",
           "date_updated": "",
@@ -6959,7 +6959,7 @@
       "exploits": [
         {
           "edb_id": "8037",
-          "description": "ProFTPD - 'mod_mysql' Authentication Bypass",
+          "description": "ProFTPD - 'mod_mysql' SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-02-10",
           "date_added": "2009-02-09",
           "date_updated": "2016-10-27",
@@ -7012,7 +7012,7 @@
       "exploits": [
         {
           "edb_id": "8037",
-          "description": "ProFTPD - 'mod_mysql' Authentication Bypass",
+          "description": "ProFTPD - 'mod_mysql' SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-02-10",
           "date_added": "2009-02-09",
           "date_updated": "2016-10-27",
@@ -7230,7 +7230,7 @@
       "exploits": [
         {
           "edb_id": "14693",
-          "description": "Microsoft Word - Record Parsing Buffer Overflow (MS09-027)",
+          "description": "Microsoft Word - 'MS09-027' Record Parsing Buffer Overflow",
           "date": "2010-08-20",
           "date_added": "2010-08-20",
           "date_updated": "2010-08-20",
@@ -7758,7 +7758,7 @@
       "exploits": [
         {
           "edb_id": "7999",
-          "description": "Simple PHP News 1.0 - Remote Command Execution",
+          "description": "Simple PHP News 1.0 - 'post' Code Injection / Remote Code Execution (RCE)",
           "date": "2009-02-06",
           "date_added": "2009-02-05",
           "date_updated": "",
@@ -7903,7 +7903,7 @@
       "exploits": [
         {
           "edb_id": "7999",
-          "description": "Simple PHP News 1.0 - Remote Command Execution",
+          "description": "Simple PHP News 1.0 - 'post' Code Injection / Remote Code Execution (RCE)",
           "date": "2009-02-06",
           "date_added": "2009-02-05",
           "date_updated": "",
@@ -8098,7 +8098,7 @@
         },
         {
           "edb_id": "16672",
-          "description": "Adobe - JBIG2Decode Memory Corruption (Metasploit) (2)",
+          "description": "Adobe Reader <= 9.0.0 - 'JBIG2Decode' Memory Corruption (Metasploit) (2)",
           "date": "2010-09-25",
           "date_added": "2010-09-25",
           "date_updated": "2026-12-15",
@@ -8124,7 +8124,7 @@
         },
         {
           "edb_id": "16593",
-          "description": "Adobe - JBIG2Decode Memory Corruption (Metasploit) (1)",
+          "description": "Adobe Reader <= 9.0.0 - 'JBIG2Decode' Memory Corruption (Metasploit) (1)",
           "date": "2010-06-15",
           "date_added": "2010-06-15",
           "date_updated": "2026-12-15",
@@ -8478,7 +8478,7 @@
         },
         {
           "edb_id": "8430",
-          "description": "OpenBSD 4.5 - IP datagram Null Pointer Deref Denial of Service (DoS)",
+          "description": "OpenBSD 4.5 - IP Datagram Null Pointer Dereference Denial of Service (DoS)",
           "date": "2009-04-14",
           "date_added": "2009-04-13",
           "date_updated": "",
@@ -8715,7 +8715,7 @@
         },
         {
           "edb_id": "33479",
-          "description": "Apple Mac OSX 10.x - 'libc/strtod(3)' Memory Corruption Crash (PoC)",
+          "description": "Apple Mac OS X 10.x - 'libc/strtod(3)' Memory Corruption Crash (PoC)",
           "date": "2010-01-08",
           "date_added": "2010-01-08",
           "date_updated": "2014-05-23",
@@ -8797,7 +8797,7 @@
       "exploits": [
         {
           "edb_id": "19137",
-          "description": "Wyse - Machine Remote Power Off (Denial of Service) (Metasploit)",
+          "description": "Wyse - Machine Remote Power Off Denial of Service (DoS) (Metasploit)",
           "date": "2012-06-14",
           "date_added": "2012-06-14",
           "date_updated": "2017-04-01",
@@ -8829,7 +8829,7 @@
       "exploits": [
         {
           "edb_id": "19137",
-          "description": "Wyse - Machine Remote Power Off (Denial of Service) (Metasploit)",
+          "description": "Wyse - Machine Remote Power Off Denial of Service (DoS) (Metasploit)",
           "date": "2012-06-14",
           "date_added": "2012-06-14",
           "date_updated": "2017-04-01",
@@ -9054,7 +9054,7 @@
       "exploits": [
         {
           "edb_id": "7635",
-          "description": "ASPThai.Net WebBoard 6.0 - SQL Injection (SQLi)",
+          "description": "ASPThai.Net WebBoard 6.0 - 'bview.asp' SQL Injection (SQLi)",
           "date": "2009-01-01",
           "date_added": "2008-12-31",
           "date_updated": "2017-01-11",
@@ -9202,7 +9202,7 @@
       "exploits": [
         {
           "edb_id": "9006",
-          "description": "HP Data Protector 4.00-SP1b43064 - Remote Memory Leak/Denial of Service (DoS)",
+          "description": "HP Data Protector 4.00-SP1b43064 - Remote Memory Leak / Denial of Service (DoS)",
           "date": "2009-06-23",
           "date_added": "2009-06-22",
           "date_updated": "2016-11-09",
@@ -9225,7 +9225,7 @@
         },
         {
           "edb_id": "9007",
-          "description": "HP Data Protector 4.00-SP1b43064 - Remote Memory Leak/Denial of Service (DoS) (Metasploit)",
+          "description": "HP Data Protector 4.00-SP1b43064 - Remote Memory Leak / Denial of Service (DoS) (Metasploit)",
           "date": "2009-06-23",
           "date_added": "2009-06-22",
           "date_updated": "2016-11-09",
@@ -9283,7 +9283,7 @@
       "exploits": [
         {
           "edb_id": "7746",
-          "description": "Joomla! Component gigCalendar 1.0 - SQL Injection (SQLi)",
+          "description": "Joomla! Component gigCalendar 1.0 - 'gigcal_gigs_id' SQL Injection (SQLi)",
           "date": "2009-01-13",
           "date_added": "2009-01-12",
           "date_updated": "2017-01-17",
@@ -10743,7 +10743,7 @@
       "exploits": [
         {
           "edb_id": "8201",
-          "description": "Foxit Reader 3.0 (Build 1301) - PDF Universal Buffer Overflow",
+          "description": "Foxit Reader 3.0 (Build 1301) - PDF Universal SEH Buffer Overflow",
           "date": "2009-03-13",
           "date_added": "2009-03-12",
           "date_updated": "",
@@ -11293,7 +11293,7 @@
       "exploits": [
         {
           "edb_id": "8165",
-          "description": "Blue Eye CMS 1.0.0 - Remote Cookie SQL Injection (SQLi)",
+          "description": "Blue Eye CMS 1.0.0 - 'BlueEyeCMS_login' Remote Cookie SQL Injection (SQLi)",
           "date": "2009-03-06",
           "date_added": "2009-03-05",
           "date_updated": "",
@@ -11572,7 +11572,7 @@
       "exploits": [
         {
           "edb_id": "16154",
-          "description": "Horde - 'Horde_Image::factory' Driver Argument Local File Inclusion (LFI)",
+          "description": "Horde 3.3.2 - 'Horde_Image::factory' Driver Argument Local File Inclusion (LFI)",
           "date": "2011-02-11",
           "date_added": "2011-02-11",
           "date_updated": "2011-02-11",
@@ -11682,7 +11682,7 @@
         },
         {
           "edb_id": "8934",
-          "description": "Apple iTunes 8.1.1.10 (Windows) - 'itms/itcp' Remote Buffer Overflow",
+          "description": "Apple iTunes 8.1.1.10 (Windows) - 'itms/itpc' Remote Buffer Overflow",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "2026-12-15",
@@ -11968,7 +11968,7 @@
       "exploits": [
         {
           "edb_id": "8212",
-          "description": "RhinoSoft Serv-U FTP Server 7.4.0.1 - 'SMNT' Authenticated Denial of Service (DoS)",
+          "description": "Rhino Software Serv-U FTP Server 7.4.0.1 - 'SMNT' Authenticated Denial of Service (DoS)",
           "date": "2009-03-16",
           "date_added": "2009-03-15",
           "date_updated": "2016-12-26",
@@ -12479,7 +12479,7 @@
       "exploits": [
         {
           "edb_id": "8211",
-          "description": "RhinoSoft Serv-U FTP Server 7.4.0.1 - 'MKD' Create Arbitrary Directories",
+          "description": "Rhino Software Serv-U FTP Server 7.4.0.1 - 'MKD' Authenticated Directory Traversal / Arbitrary Directory Creation",
           "date": "2009-03-16",
           "date_added": "2009-03-15",
           "date_updated": "2016-12-26",
@@ -13223,7 +13223,7 @@
       "exploits": [
         {
           "edb_id": "8247",
-          "description": "Hannon Hill Cascade Server - Authenticated Command Execution",
+          "description": "Hannon Hill Cascade Server - Authenticated XSLT Remote Code Execution (RCE)",
           "date": "2009-03-19",
           "date_added": "2009-03-18",
           "date_updated": "",
@@ -13252,7 +13252,7 @@
       "exploits": [
         {
           "edb_id": "8206",
-          "description": "GeoVision LiveAudio - ActiveX Remote Freed-Memory Access",
+          "description": "GeoVision LiveAudio - 'GetAudioPlayingTime()' ActiveX Remote Use-After-Free (UAF)",
           "date": "2009-03-13",
           "date_added": "2009-03-12",
           "date_updated": "",
@@ -13334,7 +13334,7 @@
         },
         {
           "edb_id": "16537",
-          "description": "Microsoft Office Web Components (OWC) Spreadsheet 10/11 - msDataSourceObject Memory Corruption (MS09-043) (Metasploit)",
+          "description": "Microsoft Office Web Components (OWC) Spreadsheet 10/11 - 'MS09-043' msDataSourceObject Memory Corruption (Metasploit)",
           "date": "2010-07-20",
           "date_added": "2010-07-20",
           "date_updated": "2016-10-27",
@@ -14107,7 +14107,7 @@
       "exploits": [
         {
           "edb_id": "8324",
-          "description": "Podcast Generator 1.1 - Remote Code Execution (RCE)",
+          "description": "Podcast Generator 1.1 - 'delete.php' Unauthenticated Arbitrary File Deletion / 'recent' Code Injection / Remote Code Execution (RCE)",
           "date": "2009-03-31",
           "date_added": "2009-03-30",
           "date_updated": "2016-11-23",
@@ -14224,7 +14224,7 @@
       "exploits": [
         {
           "edb_id": "8324",
-          "description": "Podcast Generator 1.1 - Remote Code Execution (RCE)",
+          "description": "Podcast Generator 1.1 - 'delete.php' Unauthenticated Arbitrary File Deletion / 'recent' Code Injection / Remote Code Execution (RCE)",
           "date": "2009-03-31",
           "date_added": "2009-03-30",
           "date_updated": "2016-11-23",
@@ -15177,7 +15177,7 @@
       "exploits": [
         {
           "edb_id": "8382",
-          "description": "WebFileExplorer 3.1 - Authentication Bypass",
+          "description": "WebFileExplorer 3.1 - 'id' SQL Injection (SQLi) / Authentication Bypass / Remote Code Execution (RCE)",
           "date": "2009-04-09",
           "date_added": "2009-04-08",
           "date_updated": "",
@@ -15361,7 +15361,7 @@
       "exploits": [
         {
           "edb_id": "8418",
-          "description": "ASP Product Catalog 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
+          "description": "ASP Product Catalog 1.0 - 'keywords' Reflected Cross-Site Scripting (XSS) / 'aspProductCatalog.mdb' Database Disclosure",
           "date": "2009-04-13",
           "date_added": "2009-04-12",
           "date_updated": "",
@@ -15391,7 +15391,7 @@
       "exploits": [
         {
           "edb_id": "8418",
-          "description": "ASP Product Catalog 1.0 - Cross-Site Scripting (XSS) / File Disclosure",
+          "description": "ASP Product Catalog 1.0 - 'keywords' Reflected Cross-Site Scripting (XSS) / 'aspProductCatalog.mdb' Database Disclosure",
           "date": "2009-04-13",
           "date_added": "2009-04-12",
           "date_updated": "",
@@ -15421,7 +15421,7 @@
       "exploits": [
         {
           "edb_id": "8382",
-          "description": "WebFileExplorer 3.1 - Authentication Bypass",
+          "description": "WebFileExplorer 3.1 - 'id' SQL Injection (SQLi) / Authentication Bypass / Remote Code Execution (RCE)",
           "date": "2009-04-09",
           "date_added": "2009-04-08",
           "date_updated": "",
@@ -16241,7 +16241,7 @@
       "exploits": [
         {
           "edb_id": "12456",
-          "description": "chCounter - indirect SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "chCounter - Indirect SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-04-29",
           "date_added": "2010-04-28",
           "date_updated": "",
@@ -16557,7 +16557,7 @@
       "exploits": [
         {
           "edb_id": "12456",
-          "description": "chCounter - indirect SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "chCounter - Indirect SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-04-29",
           "date_added": "2010-04-28",
           "date_updated": "",
@@ -16853,7 +16853,7 @@
       "exploits": [
         {
           "edb_id": "16370",
-          "description": "Motorola Timbuktu 8.6.6 - PlughNTCommand Named Pipe Buffer Overflow (Metasploit)",
+          "description": "Motorola Timbuktu 8.6.6 - 'PlughNTCommand' Named Pipe Stack Buffer Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2011-03-07",
@@ -17257,7 +17257,7 @@
         },
         {
           "edb_id": "17699",
-          "description": "Symantec System Center Alert Management System - 'xfr.exe' Arbitrary Command Execution (Metasploit)",
+          "description": "Symantec System Center Alert Management System - 'xfr.exe' Remote Code Execution (RCE) (Metasploit)",
           "date": "2011-08-19",
           "date_added": "2011-08-20",
           "date_updated": "2011-08-20",
@@ -17453,7 +17453,7 @@
       "exploits": [
         {
           "edb_id": "12520",
-          "description": "OCS Inventory NG Server 1.3.1 - 'LOGIN' Remote Authentication Bypass",
+          "description": "OCS Inventory NG Server 1.3.1 - 'login' Unauthenticated SQL Injection (SQLi) / Remote Authentication Bypass",
           "date": "2010-05-06",
           "date_added": "2010-05-05",
           "date_updated": "",
@@ -18214,7 +18214,7 @@
       "exploits": [
         {
           "edb_id": "8570",
-          "description": "Adobe 8.1.4/9.1 - 'customDictionaryOpen()' Code Execution",
+          "description": "Adobe Reader 8.1.4/9.1 - 'customDictionaryOpen()' Remote Code Execution (RCE)",
           "date": "2009-04-29",
           "date_added": "2009-04-28",
           "date_updated": "2026-12-15",
@@ -18476,7 +18476,7 @@
       "exploits": [
         {
           "edb_id": "8529",
-          "description": "Xigla Absolute Form Processor XE-V 1.5 - Insecure Cookie Handling",
+          "description": "Xigla Software Absolute Form Processor XE-V 1.5 - Insecure Cookie Handling",
           "date": "2009-04-24",
           "date_added": "2009-04-23",
           "date_updated": "",
@@ -18534,7 +18534,7 @@
       "exploits": [
         {
           "edb_id": "8317",
-          "description": "X-Forum 0.6.2 - Remote Command Execution",
+          "description": "X-Forum 0.6.2 - 'cookie_username' SQL Injection (SQLi) / Authentication Bypass / Code Injection / Remote Code Execution (RCE)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -18652,7 +18652,7 @@
       "exploits": [
         {
           "edb_id": "8317",
-          "description": "X-Forum 0.6.2 - Remote Command Execution",
+          "description": "X-Forum 0.6.2 - 'cookie_username' SQL Injection (SQLi) / Authentication Bypass / Code Injection / Remote Code Execution (RCE)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -18909,7 +18909,7 @@
       "exploits": [
         {
           "edb_id": "16542",
-          "description": "Microsoft OWC Spreadsheet - HTMLURL Buffer Overflow (MS09-043) (Metasploit)",
+          "description": "Microsoft OWC Spreadsheet - 'MS09-043'/'HTMLURL' Buffer Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2011-03-10",
@@ -19018,7 +19018,7 @@
         },
         {
           "edb_id": "9893",
-          "description": "Microsoft Internet Explorer 5/6/7 - Memory Corruption (MS09-054)",
+          "description": "Microsoft Internet Explorer 5/6/7 - 'MS09-054' Memory Corruption Crash (PoC)",
           "date": "2009-10-15",
           "date_added": "2009-10-14",
           "date_updated": "",
@@ -21775,7 +21775,7 @@
       "exploits": [
         {
           "edb_id": "8650",
-          "description": "TYPSoft FTP Server 1.11 - 'ABORT' Remote Denial of Service (DoS)",
+          "description": "TYPSoft FTP Server 1.11 - 'ABOR' Remote Denial of Service (DoS)",
           "date": "2009-05-11",
           "date_added": "2009-05-10",
           "date_updated": "",
@@ -22305,7 +22305,7 @@
       "exploits": [
         {
           "edb_id": "8737",
-          "description": "vidshare pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "VidShare Pro - 'catid' SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-05-19",
           "date_added": "2009-05-18",
           "date_updated": "",
@@ -22335,7 +22335,7 @@
       "exploits": [
         {
           "edb_id": "8737",
-          "description": "vidshare pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "VidShare Pro - 'catid' SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2009-05-19",
           "date_added": "2009-05-18",
           "date_updated": "",
@@ -23100,7 +23100,7 @@
       "exploits": [
         {
           "edb_id": "8658",
-          "description": "PHP recommend 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
+          "description": "Php Recommend <= 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
           "date": "2009-05-11",
           "date_added": "2009-05-10",
           "date_updated": "",
@@ -23131,7 +23131,7 @@
       "exploits": [
         {
           "edb_id": "8658",
-          "description": "PHP recommend 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
+          "description": "Php Recommend <= 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
           "date": "2009-05-11",
           "date_added": "2009-05-10",
           "date_updated": "",
@@ -23162,7 +23162,7 @@
       "exploits": [
         {
           "edb_id": "8658",
-          "description": "PHP recommend 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
+          "description": "Php Recommend <= 1.3 - Authentication Bypass / Remote File Inclusion (RFI) / Code Injection",
           "date": "2009-05-11",
           "date_added": "2009-05-10",
           "date_updated": "",
@@ -23528,7 +23528,7 @@
       "exploits": [
         {
           "edb_id": "8708",
-          "description": "my-gesuad 0.9.14 - Authentication Bypass / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "my-gesuad 0.9.14 - Authentication Bypass / Multiple SQL Injections (SQLi) / Multiple Cross-Site Scripting (XSS)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -23566,7 +23566,7 @@
       "exploits": [
         {
           "edb_id": "8708",
-          "description": "my-gesuad 0.9.14 - Authentication Bypass / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "my-gesuad 0.9.14 - Authentication Bypass / Multiple SQL Injections (SQLi) / Multiple Cross-Site Scripting (XSS)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -23772,7 +23772,7 @@
       "exploits": [
         {
           "edb_id": "8672",
-          "description": "MaxCMS 2.0 - 'm_username' Arbitrary Create Admin",
+          "description": "MaxCMS 2.0 - 'm_username' Add Admin SQL Injection (SQLi)",
           "date": "2009-05-13",
           "date_added": "2009-05-12",
           "date_updated": "",
@@ -23988,7 +23988,7 @@
       "exploits": [
         {
           "edb_id": "8708",
-          "description": "my-gesuad 0.9.14 - Authentication Bypass / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "my-gesuad 0.9.14 - Authentication Bypass / Multiple SQL Injections (SQLi) / Multiple Cross-Site Scripting (XSS)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -24026,7 +24026,7 @@
       "exploits": [
         {
           "edb_id": "8794",
-          "description": "Mozilla Firefox - unclamped Loop Denial of Service (DoS)",
+          "description": "Mozilla Firefox - Unclamped Loop Denial of Service (DoS)",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -24107,7 +24107,7 @@
         },
         {
           "edb_id": "8777",
-          "description": "Soulseek 157 NS x/156.x - Remote Distributed Search Code Execution",
+          "description": "Soulseek 157 NS x/156.x - Distributed Search Remote SEH Buffer Overflow Crash (PoC)",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -24207,7 +24207,7 @@
         },
         {
           "edb_id": "8772",
-          "description": "Nullsoft Winamp 5.55 - MAKI script Universal Integer Overflow",
+          "description": "Nullsoft Winamp 5.55 - MAKI Script Universal Integer Overflow",
           "date": "2009-05-22",
           "date_added": "2009-05-21",
           "date_updated": "",
@@ -25591,7 +25591,7 @@
       "exploits": [
         {
           "edb_id": "8858",
-          "description": "propertymax pro free - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "propertymax pro free - SQL Injection (SQLi) / Authentication Bypass / 'pl' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-06-02",
           "date_added": "2009-06-01",
           "date_updated": "",
@@ -25621,7 +25621,7 @@
       "exploits": [
         {
           "edb_id": "8858",
-          "description": "propertymax pro free - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "propertymax pro free - SQL Injection (SQLi) / Authentication Bypass / 'pl' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-06-02",
           "date_added": "2009-06-01",
           "date_updated": "",
@@ -25709,7 +25709,7 @@
       "exploits": [
         {
           "edb_id": "8781",
-          "description": "DokuWiki 2009-02-14 - Local File Inclusion (LFI)",
+          "description": "DokuWiki 2009-02-14 - 'config_cascade' Local File Inclusion (LFI)",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -25732,7 +25732,7 @@
         },
         {
           "edb_id": "8812",
-          "description": "DokuWiki 2009-02-14 - Temporary/Remote File Inclusion (RFI)",
+          "description": "DokuWiki 2009-02-14 - 'config_cascade' Remote File Inclusion (RFI) / Local File Inclusion (LFI)",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -25906,7 +25906,7 @@
       "exploits": [
         {
           "edb_id": "9652",
-          "description": "Oracle Secure Backup Server 10.3.0.1.0 - Authentication Bypass / Remote Code Injection",
+          "description": "Oracle Secure Backup Server 10.3.0.1.0 - 'uname' Authentication Bypass / 'vollist' Remote Command Injection",
           "date": "2009-09-14",
           "date_added": "2009-09-13",
           "date_updated": "2026-12-15",
@@ -25937,7 +25937,7 @@
       "exploits": [
         {
           "edb_id": "9652",
-          "description": "Oracle Secure Backup Server 10.3.0.1.0 - Authentication Bypass / Remote Code Injection",
+          "description": "Oracle Secure Backup Server 10.3.0.1.0 - 'uname' Authentication Bypass / 'vollist' Remote Command Injection",
           "date": "2009-09-14",
           "date_added": "2009-09-13",
           "date_updated": "2026-12-15",
@@ -25993,7 +25993,7 @@
         },
         {
           "edb_id": "9905",
-          "description": "Oracle Database 10.1.0.5 < 10.2.0.4 - AUTH_SESSKEY Length Validation Remote Buffer Overflow",
+          "description": "Oracle Database 10.1.0.5 < 10.2.0.4 - 'AUTH_SESSKEY' Length Validation Remote Buffer Overflow Crash (PoC)",
           "date": "2009-10-30",
           "date_added": "2009-10-29",
           "date_updated": "",
@@ -26338,7 +26338,7 @@
       "exploits": [
         {
           "edb_id": "8901",
-          "description": "virtue news - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Virtue News - 'nid' SQL Injection (SQLi) / 'nid' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-06-08",
           "date_added": "2009-06-07",
           "date_updated": "",
@@ -26368,7 +26368,7 @@
       "exploits": [
         {
           "edb_id": "8901",
-          "description": "virtue news - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "Virtue News - 'nid' SQL Injection (SQLi) / 'nid' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-06-08",
           "date_added": "2009-06-07",
           "date_updated": "",
@@ -27758,7 +27758,7 @@
       "exploits": [
         {
           "edb_id": "8935",
-          "description": "Zip Store Chat 4.0/5.0 - Authentication Bypass",
+          "description": "Zip Store Chat 4.0/5.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "",
@@ -27818,7 +27818,7 @@
       "exploits": [
         {
           "edb_id": "8949",
-          "description": "SugarCRM 5.2.0e - Remote Code Execution (RCE)",
+          "description": "SugarCRM 5.2.0e - 'safeAttachmentName()' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -27847,7 +27847,7 @@
       "exploits": [
         {
           "edb_id": "8939",
-          "description": "phpWebThings 1.5.2 - MD5 Hash Retrieve/File Disclosure",
+          "description": "phpWebThings 1.5.2 - 'id' SQL Injection (SQLi) / Directory Traversal",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "",
@@ -27876,7 +27876,7 @@
       "exploits": [
         {
           "edb_id": "8937",
-          "description": "campus virtual-lms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "campus virtual-lms - Reflected Cross-Site Scripting (XSS) / 'id' SQL Injection (SQLi)",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "",
@@ -27909,7 +27909,7 @@
       "exploits": [
         {
           "edb_id": "8937",
-          "description": "campus virtual-lms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "campus virtual-lms - Reflected Cross-Site Scripting (XSS) / 'id' SQL Injection (SQLi)",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "",
@@ -27942,7 +27942,7 @@
       "exploits": [
         {
           "edb_id": "8937",
-          "description": "campus virtual-lms - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "campus virtual-lms - Reflected Cross-Site Scripting (XSS) / 'id' SQL Injection (SQLi)",
           "date": "2009-06-12",
           "date_added": "2009-06-11",
           "date_updated": "",
@@ -28626,7 +28626,7 @@
       "exploits": [
         {
           "edb_id": "8965",
-          "description": "vBulletin Radio and TV Player AddOn - HTML Injection",
+          "description": "vBulletin Radio and TV Player AddOn - Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2009-06-15",
           "date_added": "2009-06-14",
           "date_updated": "",
@@ -28775,7 +28775,7 @@
       "exploits": [
         {
           "edb_id": "8990",
-          "description": "phpDatingClub 3.7 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) Injection",
+          "description": "phpDatingClub 3.7 - 'sform[day]' SQL Injection (SQLi) / 'page' Cross-Site Scripting (XSS)",
           "date": "2009-06-22",
           "date_added": "2009-06-21",
           "date_updated": "2016-12-14",
@@ -28805,7 +28805,7 @@
       "exploits": [
         {
           "edb_id": "8990",
-          "description": "phpDatingClub 3.7 - SQL Injection (SQLi) / Cross-Site Scripting (XSS) Injection",
+          "description": "phpDatingClub 3.7 - 'sform[day]' SQL Injection (SQLi) / 'page' Cross-Site Scripting (XSS)",
           "date": "2009-06-22",
           "date_added": "2009-06-21",
           "date_updated": "2016-12-14",
@@ -29602,7 +29602,7 @@
       "exploits": [
         {
           "edb_id": "8743",
-          "description": "Joomla! Component Casino 0.3.1 - Multiple SQL Injections (SQLi) s",
+          "description": "Joomla! Component Casino 0.3.1 - Multiple SQL Injections (SQLi)",
           "date": "2009-05-20",
           "date_added": "2009-05-19",
           "date_updated": "",
@@ -29633,7 +29633,7 @@
       "exploits": [
         {
           "edb_id": "8756",
-          "description": "asp inline Corporate Calendar - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "asp inline Corporate Calendar - 'order' SQL Injection (SQLi) / 'keyword' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-05-21",
           "date_added": "2009-05-20",
           "date_updated": "",
@@ -29663,7 +29663,7 @@
       "exploits": [
         {
           "edb_id": "8756",
-          "description": "asp inline Corporate Calendar - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "asp inline Corporate Calendar - 'order' SQL Injection (SQLi) / 'keyword' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-05-21",
           "date_added": "2009-05-20",
           "date_updated": "",
@@ -29693,7 +29693,7 @@
       "exploits": [
         {
           "edb_id": "8756",
-          "description": "asp inline Corporate Calendar - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "asp inline Corporate Calendar - 'order' SQL Injection (SQLi) / 'keyword' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-05-21",
           "date_added": "2009-05-20",
           "date_updated": "",
@@ -30006,7 +30006,7 @@
         },
         {
           "edb_id": "16788",
-          "description": "Adobe ColdFusion 8.0.1 - Arbitrary File Upload / Execution (Metasploit)",
+          "description": "Adobe ColdFusion 8.0.1 - 'CurrentFolder' Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2010-11-24",
           "date_added": "2010-11-24",
           "date_updated": "2011-03-09",
@@ -30096,7 +30096,7 @@
       "exploits": [
         {
           "edb_id": "9039",
-          "description": "cPanel - 'lastvisit.html Domain' Authenticated Arbitrary File Disclosure",
+          "description": "cPanel - 'lastvisit.html?domain' Authenticated Directory Traversal",
           "date": "2009-06-29",
           "date_added": "2009-06-28",
           "date_updated": "2016-12-30",
@@ -30125,7 +30125,7 @@
       "exploits": [
         {
           "edb_id": "9058",
-          "description": "PunBB Extension Vote For Us 1.0.1 - Blind SQL Injection (SQLi)",
+          "description": "PunBB Extension Vote For Us 1.0.1 - 'out' Blind SQL Injection (SQLi)",
           "date": "2009-06-30",
           "date_added": "2009-06-29",
           "date_updated": "",
@@ -30281,7 +30281,7 @@
         },
         {
           "edb_id": "9861",
-          "description": "Nagios3 - 'statuswml.cgi' Command Injection (Metasploit)",
+          "description": "Nagios3 - 'statuswml.cgi' Authenticated Command Injection (Metasploit)",
           "date": "2009-10-30",
           "date_added": "2009-10-29",
           "date_updated": "",
@@ -30540,7 +30540,7 @@
       "exploits": [
         {
           "edb_id": "9055",
-          "description": "PunBB Affiliates Mod 1.1 - Blind SQL Injection (SQLi)",
+          "description": "PunBB Affiliates Mod <= 1.1 - 'out' Blind SQL Injection (SQLi)",
           "date": "2009-06-30",
           "date_added": "2009-06-29",
           "date_updated": "",
@@ -31201,7 +31201,7 @@
       "exploits": [
         {
           "edb_id": "9079",
-          "description": "Opial 1.0 - Authentication Bypass",
+          "description": "Opial 1.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-07-02",
           "date_added": "2009-07-01",
           "date_updated": "",
@@ -31259,7 +31259,7 @@
       "exploits": [
         {
           "edb_id": "9074",
-          "description": "Sourcefire 3D Sensor & Defense Center 4.8.x - Privilege Escalation",
+          "description": "Sourcefire 3D Sensor/Defense Center 4.8.x - 'user.cgi' Privilege Escalation",
           "date": "2009-07-02",
           "date_added": "2009-07-01",
           "date_updated": "",
@@ -31679,7 +31679,7 @@
       "exploits": [
         {
           "edb_id": "9024",
-          "description": "ForumPal FE 1.1 - Authentication Bypass",
+          "description": "ForumPal FE 1.1 - 'login.asp' SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-06-26",
           "date_added": "2009-06-25",
           "date_updated": "",
@@ -31767,7 +31767,7 @@
       "exploits": [
         {
           "edb_id": "9051",
-          "description": "jax formmailer 3.0.0 - Remote File Inclusion (RFI)",
+          "description": "jax formmailer 3.0.0 - 'BASE_DIR[jax_formmailer]' Remote File Inclusion (RFI)",
           "date": "2009-06-30",
           "date_added": "2009-06-29",
           "date_updated": "",
@@ -31972,7 +31972,7 @@
       "exploits": [
         {
           "edb_id": "9079",
-          "description": "Opial 1.0 - Authentication Bypass",
+          "description": "Opial 1.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-07-02",
           "date_added": "2009-07-01",
           "date_updated": "",
@@ -32181,7 +32181,7 @@
       "exploits": [
         {
           "edb_id": "9030",
-          "description": "Joomla! Component com_K2 -q 1.0.1b - 'category' SQL Injection (SQLi)",
+          "description": "Joomla! Component com_K2 1.0.1b - 'category' SQL Injection (SQLi)",
           "date": "2009-06-29",
           "date_added": "2009-06-28",
           "date_updated": "",
@@ -32756,7 +32756,7 @@
         },
         {
           "edb_id": "12333",
-          "description": "cms (id) 5.0 - SQL Injection (SQLi)",
+          "description": "cms (id) 5.0 - 'IndustryID' SQL Injection (SQLi)",
           "date": "2010-04-22",
           "date_added": "2010-04-21",
           "date_updated": "",
@@ -32959,7 +32959,7 @@
       "exploits": [
         {
           "edb_id": "8558",
-          "description": "MIM: InfiniX 1.2.003 - Multiple SQL Injections (SQLi)",
+          "description": "MIM:InfiniX 1.2.003 - Multiple SQL Injections (SQLi)",
           "date": "2009-04-28",
           "date_added": "2009-04-27",
           "date_updated": "",
@@ -33145,7 +33145,7 @@
         },
         {
           "edb_id": "9137",
-          "description": "Mozilla Firefox 3.5 - Font tags Remote Buffer Overflow",
+          "description": "Mozilla Firefox 3.5 - Font Tags Remote Buffer Overflow",
           "date": "2009-07-13",
           "date_added": "2009-07-12",
           "date_updated": "2026-12-15",
@@ -33200,7 +33200,7 @@
         },
         {
           "edb_id": "9137",
-          "description": "Mozilla Firefox 3.5 - Font tags Remote Buffer Overflow",
+          "description": "Mozilla Firefox 3.5 - Font Tags Remote Buffer Overflow",
           "date": "2009-07-13",
           "date_added": "2009-07-12",
           "date_updated": "2026-12-15",
@@ -33421,7 +33421,7 @@
       "exploits": [
         {
           "edb_id": "10068",
-          "description": "Microsoft Windows Server 2000 < 2008 - Embedded OpenType Font Engine Remote Code Execution (RCE) (MS09-065) (Metasploit)",
+          "description": "Microsoft Windows Server 2000 < 2008 - 'MS09-065' Embedded OpenType Font Engine Integer Overflow Crash (PoC) (Metasploit)",
           "date": "2009-11-12",
           "date_added": "2009-11-11",
           "date_updated": "",
@@ -33477,7 +33477,7 @@
         },
         {
           "edb_id": "17476",
-          "description": "Microsoft IIS 7.0 FTP Server - Stack Exhaustion Denial of Service (DoS) (MS09-053) (Metasploit)",
+          "description": "Microsoft IIS 7.0 FTP Server - 'MS09-053' Stack Exhaustion Denial of Service (DoS) (Metasploit)",
           "date": "2011-07-03",
           "date_added": "2011-07-03",
           "date_updated": "2011-07-03",
@@ -33509,7 +33509,7 @@
       "exploits": [
         {
           "edb_id": "14674",
-          "description": "Microsoft Windows - 'srv2.sys' SMB Negotiate ProcessID Function Table Dereference (MS09-050)",
+          "description": "Microsoft Windows - 'MS09-050'/'srv2.sys' SMB Negotiate ProcessID Function Table Dereference",
           "date": "2010-08-17",
           "date_added": "2010-08-17",
           "date_updated": "2010-08-17",
@@ -33538,7 +33538,7 @@
       "exploits": [
         {
           "edb_id": "40280",
-          "description": "Microsoft Windows - 'srv2.sys' SMB Code Execution (Python) (MS09-050)",
+          "description": "Microsoft Windows - 'MS09-050'/'srv2.sys' SMB Code Execution (Python)",
           "date": "2016-02-26",
           "date_added": "2016-08-22",
           "date_updated": "2016-12-09",
@@ -33561,7 +33561,7 @@
         },
         {
           "edb_id": "14674",
-          "description": "Microsoft Windows - 'srv2.sys' SMB Negotiate ProcessID Function Table Dereference (MS09-050)",
+          "description": "Microsoft Windows - 'MS09-050'/'srv2.sys' SMB Negotiate ProcessID Function Table Dereference",
           "date": "2010-08-17",
           "date_added": "2010-08-17",
           "date_updated": "2010-08-17",
@@ -33882,7 +33882,7 @@
       "exploits": [
         {
           "edb_id": "9093",
-          "description": "Microsoft Windows Live Messenger Plus! Fileserver 1.0 - Directory Traversal",
+          "description": "Microsoft Windows Live Messenger Plus! FileServer 1.0 - '!cd' Authenticated Directory Traversal",
           "date": "2009-07-09",
           "date_added": "2009-07-08",
           "date_updated": "",
@@ -35151,7 +35151,7 @@
       "exploits": [
         {
           "edb_id": "8852",
-          "description": "ASP Football Pool 2.3 - Remote Database Disclosure",
+          "description": "ASP Football Pool 2.3 - 'NFL.mdb' Remote Database Disclosure",
           "date": "2009-06-01",
           "date_added": "2009-05-31",
           "date_updated": "",
@@ -35415,7 +35415,7 @@
       "exploits": [
         {
           "edb_id": "9295",
-          "description": "Firebird SQL - op_connect_request main listener shutdown",
+          "description": "Firebird SQL - 'op_connect_request' Unauthenticated Denial of Service (DoS)",
           "date": "2009-07-28",
           "date_added": "2009-07-27",
           "date_updated": "",
@@ -35808,7 +35808,7 @@
       "exploits": [
         {
           "edb_id": "9134",
-          "description": "FreeBSD 6/8 - ata Device Local Denial of Service (DoS)",
+          "description": "FreeBSD 6/8 - 'IOCATAREQUEST' ata Device Local Denial of Service (DoS)",
           "date": "2009-07-13",
           "date_added": "2009-07-12",
           "date_updated": "",
@@ -36050,7 +36050,7 @@
         },
         {
           "edb_id": "10055",
-          "description": "HP Multiple LaserJet Printer - Cross-Site Scripting (XSS)",
+          "description": "HP Multiple LaserJet Printer - 'Product_URL'/'Tech_URL' Stored Cross-Site Scripting (XSS)",
           "date": "2009-07-04",
           "date_added": "2009-07-03",
           "date_updated": "",
@@ -36103,7 +36103,7 @@
         },
         {
           "edb_id": "10099",
-          "description": "Hewlett-Packard (HP) Power Manager Administration Power Manager Administration - Universal Buffer Overflow",
+          "description": "Hewlett-Packard (HP) Power Manager Administration - Universal Buffer Overflow",
           "date": "2009-11-16",
           "date_added": "2009-11-15",
           "date_updated": "2026-12-15",
@@ -36513,7 +36513,7 @@
       "exploits": [
         {
           "edb_id": "16930",
-          "description": "ToolTalk - rpc.ttdbserverd _tt_internal_realpath Buffer Overflow (AIX) (Metasploit)",
+          "description": "ToolTalk rpc.ttdbserverd (AIX) - '_tt_internal_realpath' Buffer Overflow (Metasploit)",
           "date": "2010-11-11",
           "date_added": "2010-11-11",
           "date_updated": "2011-03-06",
@@ -36714,7 +36714,7 @@
       "exploits": [
         {
           "edb_id": "12109",
-          "description": "Multiple Vendor 'librpc.dll' Signedness Error - Remote Code Execution (RCE)",
+          "description": "Multiple Vendor - 'librpc.dll' Signedness Error Remote Stack Buffer Overflow Crash (PoC)",
           "date": "2010-04-08",
           "date_added": "2010-04-07",
           "date_updated": "2026-12-15",
@@ -36746,7 +36746,7 @@
       "exploits": [
         {
           "edb_id": "12109",
-          "description": "Multiple Vendor 'librpc.dll' Signedness Error - Remote Code Execution (RCE)",
+          "description": "Multiple Vendor - 'librpc.dll' Signedness Error Remote Stack Buffer Overflow Crash (PoC)",
           "date": "2010-04-08",
           "date_added": "2010-04-07",
           "date_updated": "2026-12-15",
@@ -36777,29 +36777,6 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "6421",
-          "description": "WordPress Core 2.6.1 - Admin Takeover (SQL Column Truncation)",
-          "date": "2008-09-10",
-          "date_added": "2008-09-09",
-          "date_updated": "2026-12-11",
-          "author": "iso^kpsbr",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-56971"
-          ],
-          "file": "exploits/php/webapps/6421.php",
-          "application_url": "http://www.exploit-db.comwordpress-2.6.1.zip",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/6421"
-          ]
-        },
-        {
           "edb_id": "6397",
           "description": "WordPress Core 2.6.1 - SQL Column Truncation",
           "date": "2008-09-07",
@@ -36820,6 +36797,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/6397"
+          ]
+        },
+        {
+          "edb_id": "6421",
+          "description": "WordPress Core 2.6.1 - SQL Column Truncation Admin Takeover",
+          "date": "2008-09-10",
+          "date_added": "2008-09-09",
+          "date_updated": "2026-12-11",
+          "author": "iso^kpsbr",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-56971"
+          ],
+          "file": "exploits/php/webapps/6421.php",
+          "application_url": "http://www.exploit-db.comwordpress-2.6.1.zip",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/6421"
           ]
         },
         {
@@ -37021,7 +37021,7 @@
       "exploits": [
         {
           "edb_id": "9297",
-          "description": "ultrize timesheet 1.2.2 - Remote File Inclusion (RFI)",
+          "description": "ultrize timesheet 1.2.2 - 'config[include_dir]' Remote File Inclusion (RFI)",
           "date": "2009-07-28",
           "date_added": "2009-07-27",
           "date_updated": "",
@@ -37050,7 +37050,7 @@
       "exploits": [
         {
           "edb_id": "9219",
-          "description": "powerUpload 2.4 - (Authentication Bypass) Insecure Cookie Handling",
+          "description": "powerUpload 2.4 - 'myadminname' Insecure Cookie Handling / Authentication Bypass",
           "date": "2009-07-20",
           "date_added": "2009-07-19",
           "date_updated": "",
@@ -37247,7 +37247,7 @@
       "exploits": [
         {
           "edb_id": "9262",
-          "description": "garagesalesjunkie - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "garagesalesjunkie - 'key' SQL Injection (SQLi) / 'key' Cross-Site Scripting (XSS)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -37277,7 +37277,7 @@
       "exploits": [
         {
           "edb_id": "9262",
-          "description": "garagesalesjunkie - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "garagesalesjunkie - 'key' SQL Injection (SQLi) / 'key' Cross-Site Scripting (XSS)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -37606,7 +37606,7 @@
       "exploits": [
         {
           "edb_id": "9289",
-          "description": "PunBB Reputation.php Mod 2.0.4 - Blind SQL Injection (SQLi)",
+          "description": "PunBB Reputation.php Mod 2.0.4 - 'poster' Authenticated Blind SQL Injection (SQLi)",
           "date": "2009-07-28",
           "date_added": "2009-07-27",
           "date_updated": "",
@@ -39568,7 +39568,7 @@
         },
         {
           "edb_id": "16740",
-          "description": "Microsoft IIS FTP Server - NLST Response Overflow (MS09-053) (Metasploit)",
+          "description": "Microsoft IIS FTP Server - 'MS09-053' NLST Response Stack Buffer Overflow (Metasploit)",
           "date": "2010-11-12",
           "date_added": "2010-11-12",
           "date_updated": "2011-03-10",
@@ -39718,7 +39718,7 @@
       "exploits": [
         {
           "edb_id": "9517",
-          "description": "Lotus note connector for BlackBerry Manager 5.0.0.11 - ActiveX Denial of Service (DoS)",
+          "description": "Lotus note connector for BlackBerry Manager 5.0.0.11 - 'lnresobject.dll' ActiveX Denial of Service (DoS)",
           "date": "2009-08-25",
           "date_added": "2009-08-24",
           "date_updated": "",
@@ -40313,7 +40313,7 @@
       "exploits": [
         {
           "edb_id": "16789",
-          "description": "Adobe RoboHelp Server 8 - Arbitrary File Upload / Execution (Metasploit)",
+          "description": "Adobe RoboHelp Server 8 - Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
           "date": "2010-11-24",
           "date_added": "2010-11-24",
           "date_updated": "2026-12-15",
@@ -40537,7 +40537,7 @@
         },
         {
           "edb_id": "9594",
-          "description": "Microsoft Windows Vista/7 - SMB2.0 Negotiate Protocol Request Remote Blue Screen of Death (MS09-050)",
+          "description": "Microsoft Windows Vista/7 - 'MS09-050' SMB2.0 Negotiate Protocol Request Remote Blue Screen of Death",
           "date": "2009-09-09",
           "date_added": "2009-09-08",
           "date_updated": "2026-12-16",
@@ -40557,6 +40557,52 @@
           "source_url": "http://blogs.technet.com/msrc/archive/2009/09/08/microsoft-security-advisory-975497-released.aspx",
           "urls": [
             "https://www.exploit-db.com/exploits/9594"
+          ]
+        },
+        {
+          "edb_id": "40280",
+          "description": "Microsoft Windows - 'MS09-050'/'srv2.sys' SMB Code Execution (Python)",
+          "date": "2016-02-26",
+          "date_added": "2016-08-22",
+          "date_updated": "2016-12-09",
+          "author": "ohnozzy",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS09-050"
+          ],
+          "file": "exploits/windows/remote/40280.py",
+          "application_url": "",
+          "source_url": "https://github.com/ohnozzy/Exploit/blob/3805e38e389ea222eba109ace10a835805c012f9/MS09_050.py",
+          "urls": [
+            "https://www.exploit-db.com/exploits/40280"
+          ]
+        },
+        {
+          "edb_id": "14674",
+          "description": "Microsoft Windows - 'MS09-050'/'srv2.sys' SMB Negotiate ProcessID Function Table Dereference",
+          "date": "2010-08-17",
+          "date_added": "2010-08-17",
+          "date_updated": "2010-08-17",
+          "author": "Piotr Bania",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "smb2_exploit_release.zip",
+          "references": [
+            "MS09-050"
+          ],
+          "file": "exploits/windows/remote/14674.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/14674"
           ]
         },
         {
@@ -40583,52 +40629,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16363"
-          ]
-        },
-        {
-          "edb_id": "40280",
-          "description": "Microsoft Windows - 'srv2.sys' SMB Code Execution (Python) (MS09-050)",
-          "date": "2016-02-26",
-          "date_added": "2016-08-22",
-          "date_updated": "2016-12-09",
-          "author": "ohnozzy",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS09-050"
-          ],
-          "file": "exploits/windows/remote/40280.py",
-          "application_url": "",
-          "source_url": "https://github.com/ohnozzy/Exploit/blob/3805e38e389ea222eba109ace10a835805c012f9/MS09_050.py",
-          "urls": [
-            "https://www.exploit-db.com/exploits/40280"
-          ]
-        },
-        {
-          "edb_id": "14674",
-          "description": "Microsoft Windows - 'srv2.sys' SMB Negotiate ProcessID Function Table Dereference (MS09-050)",
-          "date": "2010-08-17",
-          "date_added": "2010-08-17",
-          "date_updated": "2010-08-17",
-          "author": "Piotr Bania",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "smb2_exploit_release.zip",
-          "references": [
-            "MS09-050"
-          ],
-          "file": "exploits/windows/remote/14674.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/14674"
           ]
         }
       ]
@@ -40754,7 +40754,7 @@
       "exploits": [
         {
           "edb_id": "12028",
-          "description": "PHP-Fusion dsmsf Mod Downloads - SQL Injection (SQLi)",
+          "description": "PHP-Fusion dsmsf Mod Downloads - 'view_id' SQL Injection (SQLi)",
           "date": "2010-04-03",
           "date_added": "2010-04-02",
           "date_updated": "2016-11-22",
@@ -40866,7 +40866,7 @@
         },
         {
           "edb_id": "16625",
-          "description": "Microsoft Excel - Malformed FEATHEADER Record (MS09-067) (Metasploit)",
+          "description": "Microsoft Excel - 'MS09-067' Malformed FEATHEADER Record Memory Corruption (Metasploit)",
           "date": "2010-09-25",
           "date_added": "2010-09-25",
           "date_updated": "2026-12-15",
@@ -42243,7 +42243,7 @@
       "exploits": [
         {
           "edb_id": "9471",
-          "description": "CBAuthority - ClickBank Affiliate Management SQL Injection (SQLi)",
+          "description": "CBAuthority - 'id' SQL Injection (SQLi)",
           "date": "2009-08-18",
           "date_added": "2009-08-17",
           "date_updated": "",
@@ -42466,7 +42466,7 @@
       "exploits": [
         {
           "edb_id": "9276",
-          "description": "Joomla! Component IXXO Cart! Standalone and - SQL Injection (SQLi)",
+          "description": "Joomla! Component IXXO Cart! Standalone and - 'parent' SQL Injection (SQLi)",
           "date": "2009-07-27",
           "date_added": "2009-07-26",
           "date_updated": "",
@@ -43669,7 +43669,7 @@
       "exploits": [
         {
           "edb_id": "9715",
-          "description": "Zainu 1.0 - SQL Injection (SQLi)",
+          "description": "Zainu 1.0 - 'album_id' SQL Injection (SQLi)",
           "date": "2009-09-18",
           "date_added": "2009-09-17",
           "date_updated": "",
@@ -43990,7 +43990,7 @@
       "exploits": [
         {
           "edb_id": "9646",
-          "description": "Siemens Gigaset SE361 WLAN - Remote Reboot (Denial of Service)",
+          "description": "Siemens Gigaset SE361 WLAN - Remote Reboot Denial of Service (DoS)",
           "date": "2009-09-11",
           "date_added": "2009-09-10",
           "date_updated": "",
@@ -44051,7 +44051,7 @@
       "exploits": [
         {
           "edb_id": "9728",
-          "description": "ProdLer 2.0 - Remote File Inclusion (RFI)",
+          "description": "ProdLer 2.0 - 'sPath' Remote File Inclusion (RFI)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -44109,7 +44109,7 @@
       "exploits": [
         {
           "edb_id": "9727",
-          "description": "CMScontrol (Content Management Portal Solutions) - SQL Injection (SQLi)",
+          "description": "CMScontrol (Content Management Portal Solutions) - 'id_menu' SQL Injection (SQLi)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -44200,7 +44200,7 @@
       "exploits": [
         {
           "edb_id": "9726",
-          "description": "cP Creator 2.7.1 - SQL Injection (SQLi)",
+          "description": "cP Creator 2.7.1 - 'tickets' SQL Injection (SQLi)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -44319,7 +44319,7 @@
       "exploits": [
         {
           "edb_id": "9732",
-          "description": "Joomla! Component com_jinc 0.2 - 'newsid' Blind SQL Injection (SQLi)",
+          "description": "Joomla! Component com_jinc 0.2 - 'newsid' Authenticated Blind SQL Injection (SQLi)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -44407,7 +44407,7 @@
       "exploits": [
         {
           "edb_id": "9659",
-          "description": "Portable E.M Magic Morph 1.95b - '.MOR' File Stack Buffer Overflow",
+          "description": "Portable E.M Magic Morph 1.95b - '.MOR' File Stack Buffer Overflow Crash (PoC)",
           "date": "2009-09-14",
           "date_added": "2009-09-13",
           "date_updated": "",
@@ -44494,7 +44494,7 @@
       "exploits": [
         {
           "edb_id": "9640",
-          "description": "gyro 5.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "gyro 5.0 - 'cid' SQL Injection (SQLi) / 'cid' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-09-11",
           "date_added": "2009-09-10",
           "date_updated": "",
@@ -44524,7 +44524,7 @@
       "exploits": [
         {
           "edb_id": "9640",
-          "description": "gyro 5.0 - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "gyro 5.0 - 'cid' SQL Injection (SQLi) / 'cid' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-09-11",
           "date_added": "2009-09-10",
           "date_updated": "",
@@ -44884,7 +44884,7 @@
       "exploits": [
         {
           "edb_id": "9613",
-          "description": "FTPShell Client 4.1 RC2 - Remote Buffer Overflow (Universal)",
+          "description": "FTPShell Client 4.1 RC2 - Universal Remote Buffer Overflow",
           "date": "2009-09-09",
           "date_added": "2009-09-08",
           "date_updated": "",
@@ -45703,7 +45703,7 @@
       "exploits": [
         {
           "edb_id": "9832",
-          "description": "Joomla!/Mambo Component Tupinambis - SQL Injection (SQLi)",
+          "description": "Joomla!/Mambo Component Tupinambis 1.0 - SQL Injection (SQLi)",
           "date": "2009-09-22",
           "date_added": "2009-09-21",
           "date_updated": "2016-12-06",
@@ -45939,7 +45939,7 @@
       "exploits": [
         {
           "edb_id": "9733",
-          "description": "Joomla! Component com_mytube (user_id) 1.0 Beta - Blind SQL Injection (SQLi)",
+          "description": "Joomla! Component com_mytube 1.0 Beta - 'user_id' Blind SQL Injection (SQLi)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -46356,7 +46356,7 @@
       "exploits": [
         {
           "edb_id": "9729",
-          "description": "Loggix Project 9.4.5 - Multiple Remote File Inclusions (RFI)",
+          "description": "Loggix Project 9.4.5 - 'pathToIndex' Multiple Remote File Inclusions (RFI)",
           "date": "2009-09-21",
           "date_added": "2009-09-20",
           "date_updated": "",
@@ -46528,7 +46528,7 @@
       "exploits": [
         {
           "edb_id": "9834",
-          "description": "BPLawyerCaseDocuments - SQL Injection (SQLi)",
+          "description": "BPLawyerCaseDocuments 1.0 - SQL Injection (SQLi)",
           "date": "2009-09-22",
           "date_added": "2009-09-21",
           "date_updated": "",
@@ -46616,7 +46616,7 @@
       "exploits": [
         {
           "edb_id": "9841",
-          "description": "BPHolidayLettings 1.0 - Blind SQL Injection (SQLi)",
+          "description": "BPHolidayLettings 1.0 - 'rid'/'tid' Blind SQL Injection (SQLi)",
           "date": "2009-09-22",
           "date_added": "2009-09-21",
           "date_updated": "",
@@ -47007,7 +47007,7 @@
       "exploits": [
         {
           "edb_id": "9312",
-          "description": "d.net CMS - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "d.net CMS - Local File Inclusion (LFI) / Multiple SQL Injections (SQLi)",
           "date": "2009-07-30",
           "date_added": "2009-07-29",
           "date_updated": "",
@@ -47038,7 +47038,7 @@
       "exploits": [
         {
           "edb_id": "9312",
-          "description": "d.net CMS - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "d.net CMS - Local File Inclusion (LFI) / Multiple SQL Injections (SQLi)",
           "date": "2009-07-30",
           "date_added": "2009-07-29",
           "date_updated": "",
@@ -48049,7 +48049,7 @@
       "exploits": [
         {
           "edb_id": "10211",
-          "description": "Autodesk SoftImage Scene TOC - Arbitrary Command Execution",
+          "description": "Autodesk Softimage - 'Scene TOC' Arbitrary Command Execution",
           "date": "2009-11-23",
           "date_added": "2009-11-22",
           "date_updated": "",
@@ -48130,7 +48130,7 @@
       "exploits": [
         {
           "edb_id": "10213",
-          "description": "Autodesk Maya Script - Nodes Arbitrary Command Execution",
+          "description": "Autodesk Maya - 'Script Nodes' Arbitrary Command Execution",
           "date": "2009-11-23",
           "date_added": "2009-11-22",
           "date_updated": "",
@@ -48690,7 +48690,7 @@
       "exploits": [
         {
           "edb_id": "9804",
-          "description": "XM Easy Personal FTP Server 5.8.0 - Denial of Service (DoS) (Metasploit)",
+          "description": "XM Easy Personal FTP Server 5.8.0 - 'LIST' Authenticated Denial of Service (DoS) (Metasploit)",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "",
@@ -48837,7 +48837,7 @@
       "exploits": [
         {
           "edb_id": "9992",
-          "description": "AOL 9.1 SuperBuddy - ActiveX Control Remote Code Execution (RCE)",
+          "description": "AOL 9.1 SuperBuddy - 'SetSuperBuddy' ActiveX Control Remote Code Execution (RCE)",
           "date": "2009-10-01",
           "date_added": "2009-09-30",
           "date_updated": "",
@@ -49011,7 +49011,7 @@
       "exploits": [
         {
           "edb_id": "9625",
-          "description": "nullam blog 0.1.2 - Local File Inclusion (LFI) / File Disclosure / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "nullam blog 0.1.2 - Multiple Vulnerabilities",
           "date": "2009-09-10",
           "date_added": "2009-09-09",
           "date_updated": "",
@@ -49042,7 +49042,7 @@
       "exploits": [
         {
           "edb_id": "9625",
-          "description": "nullam blog 0.1.2 - Local File Inclusion (LFI) / File Disclosure / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "nullam blog 0.1.2 - Multiple Vulnerabilities",
           "date": "2009-09-10",
           "date_added": "2009-09-09",
           "date_updated": "",
@@ -49073,7 +49073,7 @@
       "exploits": [
         {
           "edb_id": "9625",
-          "description": "nullam blog 0.1.2 - Local File Inclusion (LFI) / File Disclosure / SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
+          "description": "nullam blog 0.1.2 - Multiple Vulnerabilities",
           "date": "2009-09-10",
           "date_added": "2009-09-09",
           "date_updated": "",
@@ -49133,7 +49133,7 @@
       "exploits": [
         {
           "edb_id": "9697",
-          "description": "Joomla! Component com_foobla_suggestions (idea_id) 1.5.11 - SQL Injection (SQLi)",
+          "description": "Joomla! Component com_foobla_suggestions 1.5.11 - 'idea_id' SQL Injection (SQLi)",
           "date": "2009-09-16",
           "date_added": "2009-09-15",
           "date_updated": "",
@@ -50116,6 +50116,30 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "10094",
+          "description": "IBM Rational RequisitePro 7.10 - 'ReqWebHelp' Multiple Reflected Cross-Site Scripting (XSS)",
+          "date": "2009-10-15",
+          "date_added": "2009-10-14",
+          "date_updated": "",
+          "author": "IBM",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-59089",
+            "OSVDB-59088"
+          ],
+          "file": "exploits/jsp/webapps/10094.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/10094"
+          ]
+        },
+        {
           "edb_id": "33292",
           "description": "IBM Rational RequisitePro 7.10 - 'ReqWebHelp/advanced/workingSet.jsp?operation' Cross-Site Scripting (XSS)",
           "date": "2009-10-15",
@@ -50159,30 +50183,6 @@
           "source_url": "https://www.securityfocus.com/bid/36721/info",
           "urls": [
             "https://www.exploit-db.com/exploits/33293"
-          ]
-        },
-        {
-          "edb_id": "10094",
-          "description": "IBM Rational RequisitePro 7.10 / ReqWebHelp - Multiple Cross-Site Scripting (XSS)",
-          "date": "2009-10-15",
-          "date_added": "2009-10-14",
-          "date_updated": "",
-          "author": "IBM",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-59089",
-            "OSVDB-59088"
-          ],
-          "file": "exploits/jsp/webapps/10094.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/10094"
           ]
         }
       ]
@@ -50311,7 +50311,7 @@
       "exploits": [
         {
           "edb_id": "9981",
-          "description": "Websense Email Security - Cross-Site Scripting (XSS)",
+          "description": "Websense Email Security 7.1 - Cross-Site Scripting (XSS)",
           "date": "2009-10-20",
           "date_added": "2009-10-19",
           "date_updated": "",
@@ -50755,7 +50755,7 @@
       "exploits": [
         {
           "edb_id": "9979",
-          "description": "Vivvo CMS 4.1.5.1 - File Disclosure",
+          "description": "Vivvo CMS 4.1.5.1 - 'files.php' Unauthenticated Directory Traversal",
           "date": "2009-10-22",
           "date_added": "2009-10-21",
           "date_updated": "",
@@ -51176,7 +51176,7 @@
       "exploits": [
         {
           "edb_id": "9884",
-          "description": "GPG2/Kleopatra 2.0.11 - Malformed Certificate",
+          "description": "GPG2/Kleopatra 2.0.11 - Malformed Certificate Buffer Overflow Crash (PoC)",
           "date": "2009-10-21",
           "date_added": "2009-10-20",
           "date_updated": "",
@@ -51205,7 +51205,7 @@
       "exploits": [
         {
           "edb_id": "9876",
-          "description": "DeDeCMS 5.1 - 'arcurl' SQL Injection (SQLi)",
+          "description": "DedeCMS 5.1 - 'arcurl' SQL Injection (SQLi)",
           "date": "2009-10-14",
           "date_added": "2009-10-13",
           "date_updated": "",
@@ -51577,7 +51577,7 @@
       "exploits": [
         {
           "edb_id": "10209",
-          "description": "Everfocus 1.4 - EDSR Remote Authentication Bypass",
+          "description": "Everfocus 1.4 - Remote Authentication Bypass",
           "date": "2009-10-14",
           "date_added": "2009-10-13",
           "date_updated": "",
@@ -51606,7 +51606,7 @@
       "exploits": [
         {
           "edb_id": "9967",
-          "description": "Microsoft SharePoint 2007 - Team Services Source Code Disclosure",
+          "description": "Microsoft SharePoint 2007 - Team Services 'download.aspx' Source Code Disclosure",
           "date": "2009-10-26",
           "date_added": "2009-10-25",
           "date_updated": "",
@@ -51770,7 +51770,7 @@
       "exploits": [
         {
           "edb_id": "9957",
-          "description": "Pegasus Mail Client 4.51 - Remote Buffer Overflow",
+          "description": "Pegasus Mail Client 4.51 - Remote Buffer Overflow Crash (PoC)",
           "date": "2009-10-23",
           "date_added": "2009-10-22",
           "date_updated": "",
@@ -51799,7 +51799,7 @@
       "exploits": [
         {
           "edb_id": "10176",
-          "description": "HP OpenView Network Node Manager (OV NNM) 7.53 - Invalid DB Error Code",
+          "description": "HP OpenView Network Node Manager (OV NNM) 7.53 - 'ovdbrun.exe' Unauthenticated Invalid DB Error Code Remote Denial of Service (DoS)",
           "date": "2009-11-17",
           "date_added": "2009-11-16",
           "date_updated": "",
@@ -52345,7 +52345,7 @@
       "exploits": [
         {
           "edb_id": "16298",
-          "description": "Sun Java - JRE AWT setDiffICM Buffer Overflow (Metasploit)",
+          "description": "Sun Java JRE - AWT 'setDiffICM' Buffer Overflow (Metasploit)",
           "date": "2010-09-20",
           "date_added": "2010-09-20",
           "date_updated": "2026-12-15",
@@ -52785,7 +52785,7 @@
       "exploits": [
         {
           "edb_id": "11529",
-          "description": "Adobe (Multiple Products) - XML External Entity (XXE) / XML Injection",
+          "description": "Adobe (Multiple Products) - 'HTTPChannel' XML External Entity (XXE) / XML Injection",
           "date": "2010-02-22",
           "date_added": "2010-02-21",
           "date_updated": "2026-12-15",
@@ -53328,7 +53328,7 @@
       "exploits": [
         {
           "edb_id": "16775",
-          "description": "RhinoSoft Serv-U FTP Server 9.0.0.5 - 'Session' Cookie Buffer Overflow (Metasploit)",
+          "description": "Rhino Software Serv-U FTP Server 9.0.0.5 - 'Session' Cookie Buffer Overflow (Metasploit)",
           "date": "2010-03-10",
           "date_added": "2010-03-10",
           "date_updated": "2016-09-27",
@@ -53802,7 +53802,7 @@
       "exploits": [
         {
           "edb_id": "9852",
-          "description": "Home FTP Server 1.10.1.139 - 'SITE INDEX' Remote Denial of Service (DoS)",
+          "description": "Home FTP Server 1.10.1.139 - 'SITE INDEX' Authenticated Remote Denial of Service (DoS)",
           "date": "2009-11-16",
           "date_added": "2009-11-15",
           "date_updated": "",
@@ -53860,7 +53860,7 @@
       "exploits": [
         {
           "edb_id": "10189",
-          "description": "Betsy CMS versions 3.5 - Local File Inclusion (LFI)",
+          "description": "Betsy CMS 3.5 - 'popup' Local File Inclusion (LFI)",
           "date": "2009-11-21",
           "date_added": "2009-11-20",
           "date_updated": "",
@@ -53889,7 +53889,7 @@
       "exploits": [
         {
           "edb_id": "10177",
-          "description": "Joomla! Extension iF Portfolio Nexus - SQL Injection (SQLi)",
+          "description": "Joomla! Component iF Portfolio Nexus - 'id' SQL Injection (SQLi)",
           "date": "2009-11-18",
           "date_added": "2009-11-17",
           "date_updated": "",
@@ -54063,7 +54063,7 @@
       "exploits": [
         {
           "edb_id": "10219",
-          "description": "phptraverse 0.8.0 - Remote File Inclusion (RFI)",
+          "description": "phptraverse 0.8.0 - 'GLOBALS[BASE]' Remote File Inclusion (RFI)",
           "date": "2009-11-24",
           "date_added": "2009-11-23",
           "date_updated": "",
@@ -54384,7 +54384,7 @@
       "exploits": [
         {
           "edb_id": "10226",
-          "description": "Serenity Audio Player Playlist - '.m3u' Local Buffer Overflow",
+          "description": "Serenity Audio Player <= 3.2.3 - '.m3u' Playlist Local Buffer Overflow",
           "date": "2009-11-25",
           "date_added": "2009-11-24",
           "date_updated": "",
@@ -54502,7 +54502,7 @@
       "exploits": [
         {
           "edb_id": "10223",
-          "description": "TYPSoft FTP Server 1.10 - APPE DELE Denial of Service (DoS)",
+          "description": "TYPSoft FTP Server 1.10 - 'APPE'/'DELE' Authenticated Denial of Service (DoS)",
           "date": "2009-11-24",
           "date_added": "2009-11-23",
           "date_updated": "2016-09-27",
@@ -54700,7 +54700,7 @@
       "exploits": [
         {
           "edb_id": "10244",
-          "description": "Artifex MuPDF < 20091125231942 - 'pdf_shade4.c' Multiple Stack Buffer Overflows",
+          "description": "Artifex MuPDF < 20091125231942 - 'pdf_shade4.c' Multiple Stack Buffer Overflow Crashes (PoC)",
           "date": "2009-11-28",
           "date_added": "2009-11-27",
           "date_updated": "",
@@ -56023,7 +56023,7 @@
       "exploits": [
         {
           "edb_id": "10276",
-          "description": "Huawei MT882 Modem/Router - Multiple Vulnerabilities",
+          "description": "Huawei MT882 Modem/Router - Multiple Cross-Site Scripting (XSS)",
           "date": "2009-12-03",
           "date_added": "2009-12-02",
           "date_updated": "",
@@ -56060,7 +56060,7 @@
       "exploits": [
         {
           "edb_id": "10276",
-          "description": "Huawei MT882 Modem/Router - Multiple Vulnerabilities",
+          "description": "Huawei MT882 Modem/Router - Multiple Cross-Site Scripting (XSS)",
           "date": "2009-12-03",
           "date_added": "2009-12-02",
           "date_updated": "",
@@ -56097,7 +56097,7 @@
       "exploits": [
         {
           "edb_id": "8864",
-          "description": "My Mini Bill - 'orderid' SQL Injection (SQLi)",
+          "description": "My Mini Bill - 'orderid' Authenticated SQL Injection (SQLi)",
           "date": "2009-06-03",
           "date_added": "2009-06-02",
           "date_updated": "",
@@ -56242,7 +56242,7 @@
       "exploits": [
         {
           "edb_id": "8856",
-          "description": "flashlight free edition - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "Flashlight Free Edition - 'action' Local File Inclusion (LFI) / 'id' SQL Injection (SQLi)",
           "date": "2009-06-02",
           "date_added": "2009-06-01",
           "date_updated": "",
@@ -56272,7 +56272,7 @@
       "exploits": [
         {
           "edb_id": "8856",
-          "description": "flashlight free edition - Local File Inclusion (LFI) / SQL Injection (SQLi)",
+          "description": "Flashlight Free Edition - 'action' Local File Inclusion (LFI) / 'id' SQL Injection (SQLi)",
           "date": "2009-06-02",
           "date_added": "2009-06-01",
           "date_updated": "",
@@ -56447,7 +56447,7 @@
       "exploits": [
         {
           "edb_id": "10269",
-          "description": "Haihaisoft Universal Player 1.4.8.0 - 'URL' Property ActiveX Buffer Overflow",
+          "description": "Haihaisoft Universal Player 1.4.8.0 - 'URL' Property ActiveX Buffer Overflow Crash (PoC)",
           "date": "2009-12-01",
           "date_added": "2009-11-30",
           "date_updated": "",
@@ -56534,7 +56534,7 @@
       "exploits": [
         {
           "edb_id": "10233",
-          "description": "phpBazar-2.1.1fix - Remote Administration-Panel",
+          "description": "phpBazar 2.1.1fix - 'admin.php' Remote Missing Authentication",
           "date": "2009-11-25",
           "date_added": "2009-11-24",
           "date_updated": "",
@@ -57399,7 +57399,7 @@
       "exploits": [
         {
           "edb_id": "33382",
-          "description": "SmartMedia Module 0.85 Beta for XOOPS - 'categoryId' Cross-Site Scripting (XSS)",
+          "description": "XOOPS Module SmartMedia 0.85 Beta - 'categoryId' Cross-Site Scripting (XSS)",
           "date": "2009-11-30",
           "date_added": "2009-11-30",
           "date_updated": "2014-05-16",
@@ -57428,7 +57428,7 @@
       "exploits": [
         {
           "edb_id": "33381",
-          "description": "Content Module 0.5 for XOOPS - 'id' SQL Injection (SQLi)",
+          "description": "XOOPS Module Content 0.5 - 'id' SQL Injection (SQLi)",
           "date": "2009-11-30",
           "date_added": "2009-11-30",
           "date_updated": "2014-05-16",
@@ -57834,7 +57834,7 @@
       "exploits": [
         {
           "edb_id": "10534",
-          "description": "Rumba XM - Cross-Site Scripting (XSS)",
+          "description": "Rumba XM - 'index.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-12-17",
           "date_added": "2009-12-16",
           "date_updated": "",
@@ -57951,7 +57951,7 @@
       "exploits": [
         {
           "edb_id": "10535",
-          "description": "WordPress Plugin Pyrmont 2.x - SQL Injection (SQLi)",
+          "description": "WordPress Plugin Pyrmont 2.x - 'id' SQL Injection (SQLi)",
           "date": "2009-12-18",
           "date_added": "2009-12-17",
           "date_updated": "2015-07-12",
@@ -60165,7 +60165,7 @@
       "exploits": [
         {
           "edb_id": "9400",
-          "description": "logoshows bbs 2.0 - File Disclosure / Insecure Cookie Handling",
+          "description": "logoshows bbs 2.0 - 'globepersonnel.mdb' Database Disclosure / Insecure Cookie Handling",
           "date": "2009-08-07",
           "date_added": "2009-08-06",
           "date_updated": "",
@@ -60195,7 +60195,7 @@
       "exploits": [
         {
           "edb_id": "9400",
-          "description": "logoshows bbs 2.0 - File Disclosure / Insecure Cookie Handling",
+          "description": "logoshows bbs 2.0 - 'globepersonnel.mdb' Database Disclosure / Insecure Cookie Handling",
           "date": "2009-08-07",
           "date_added": "2009-08-06",
           "date_updated": "",
@@ -61224,7 +61224,7 @@
       "exploits": [
         {
           "edb_id": "9874",
-          "description": "Cherokee Web server 0.5.4 - Denial of Service (DoS)",
+          "description": "Cherokee Web Server 0.5.4 - 'AUX' Denial of Service (DoS)",
           "date": "2009-10-26",
           "date_added": "2009-10-25",
           "date_updated": "",
@@ -61594,7 +61594,7 @@
       "exploits": [
         {
           "edb_id": "9955",
-          "description": "Overland Guardian OS 5.1.041 - Local Privilege Escalation (LPE)",
+          "description": "Overland GuardianOS 5.1.041 - 'less' Local Privilege Escalation (LPE)",
           "date": "2009-10-20",
           "date_added": "2009-10-19",
           "date_updated": "",
@@ -61623,7 +61623,7 @@
       "exploits": [
         {
           "edb_id": "9887",
-          "description": "Mortbay jetty 6.x < 7.x - Cross-Site Scripting (XSS) / Information Disclosure / Injection",
+          "description": "Mortbay Jetty 6.x < 7.x - Stored / Reflected Cross-Site Scripting (XSS) / Information Disclosure / Escape Sequence Injection",
           "date": "2009-10-26",
           "date_added": "2009-10-25",
           "date_updated": "",
@@ -62480,7 +62480,7 @@
       "exploits": [
         {
           "edb_id": "9717",
-          "description": "Xerver HTTP Server 4.32 - Remote Denial of Service (DoS)",
+          "description": "Xerver HTTP Server 4.32 - Unauthenticated Remote Denial of Service (DoS)",
           "date": "2009-09-18",
           "date_added": "2009-09-17",
           "date_updated": "",
@@ -62510,7 +62510,7 @@
       "exploits": [
         {
           "edb_id": "9717",
-          "description": "Xerver HTTP Server 4.32 - Remote Denial of Service (DoS)",
+          "description": "Xerver HTTP Server 4.32 - Unauthenticated Remote Denial of Service (DoS)",
           "date": "2009-09-18",
           "date_added": "2009-09-17",
           "date_updated": "",
@@ -62704,7 +62704,7 @@
       "exploits": [
         {
           "edb_id": "8785",
-          "description": "Cute Editor ASP.NET - Remote File Disclosure",
+          "description": "Cute Editor ASP.NET - 'file' Directory Traversal",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -62922,7 +62922,7 @@
       "exploits": [
         {
           "edb_id": "8791",
-          "description": "WordPress Plugin Lytebox - 'wp-lytebox' Local File Inclusion (LFI)",
+          "description": "WordPress Plugin Lytebox - 'pg' Local File Inclusion (LFI) / Remote Code Execution (RCE)",
           "date": "2009-05-26",
           "date_added": "2009-05-25",
           "date_updated": "",
@@ -63071,7 +63071,7 @@
       "exploits": [
         {
           "edb_id": "10653",
-          "description": "Winn Guestbook 2.4 / Winn.ws - Cross-Site Scripting (XSS)",
+          "description": "Winn Guestbook 2.4 / Winn.ws - 'index.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-12-25",
           "date_added": "2009-12-24",
           "date_updated": "",
@@ -63100,7 +63100,7 @@
       "exploits": [
         {
           "edb_id": "10754",
-          "description": "Joomla! Component com_if_nexus - Remote File Inclusion (RFI)",
+          "description": "Joomla! Component com_if_nexus - 'controller' Local File Inclusion (LFI)",
           "date": "2009-12-28",
           "date_added": "2009-12-27",
           "date_updated": "",
@@ -63212,7 +63212,7 @@
       "exploits": [
         {
           "edb_id": "9185",
-          "description": "good/bad vote - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
+          "description": "Good/Bad Vote - 'id' Cross-Site Scripting (XSS) / 'id' Local File Inclusion (LFI)",
           "date": "2009-07-17",
           "date_added": "2009-07-16",
           "date_updated": "",
@@ -63242,7 +63242,7 @@
       "exploits": [
         {
           "edb_id": "9185",
-          "description": "good/bad vote - Cross-Site Scripting (XSS) / Local File Inclusion (LFI)",
+          "description": "Good/Bad Vote - 'id' Cross-Site Scripting (XSS) / 'id' Local File Inclusion (LFI)",
           "date": "2009-07-17",
           "date_added": "2009-07-16",
           "date_updated": "",
@@ -64174,7 +64174,7 @@
       "exploits": [
         {
           "edb_id": "9347",
-          "description": "Arab Portal 2.2 - 'mod.php' Local File Inclusion (LFI)",
+          "description": "Arab Portal 2.2 - 'setup.php?module' Local File Inclusion (LFI)",
           "date": "2009-08-03",
           "date_added": "2009-08-02",
           "date_updated": "2017-01-02",
@@ -64556,7 +64556,7 @@
         },
         {
           "edb_id": "9857",
-          "description": "AfterLogic WebMail Pro 4.7.10 - Cross-Site Scripting (XSS)",
+          "description": "AfterLogic WebMail Pro 4.7.10 - 'history-storage.aspx' Cross-Site Scripting (XSS)",
           "date": "2009-10-05",
           "date_added": "2009-10-04",
           "date_updated": "",
@@ -65414,7 +65414,7 @@
       "exploits": [
         {
           "edb_id": "10201",
-          "description": "TEKUVA - Password Reminder Authentication Bypass",
+          "description": "TEKUVA Password Reminder 1.0.0.1 - Authentication Bypass",
           "date": "2009-11-21",
           "date_added": "2009-11-20",
           "date_updated": "",
@@ -65626,7 +65626,7 @@
       "exploits": [
         {
           "edb_id": "8319",
-          "description": "family connection 1.8.1 - Multiple Vulnerabilities",
+          "description": "family connection 1.8.1 - Blind SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -66358,7 +66358,7 @@
         },
         {
           "edb_id": "12402",
-          "description": "Kasseler CMS 2.0.5 - Bypass / Download Backup",
+          "description": "Kasseler CMS 2.0.5 - 'backup.php' Missing Authentication / Database Disclosure / Cross-Site Scripting (XSS)",
           "date": "2010-04-26",
           "date_added": "2010-04-25",
           "date_updated": "",
@@ -66445,7 +66445,7 @@
       "exploits": [
         {
           "edb_id": "10444",
-          "description": "Scriptsez mini Hosting Panel - Cross-Site Request Forgery (CSRF) (Change Admin Settings)",
+          "description": "Scriptsez mini Hosting Panel - Change Admin Settings Cross-Site Request Forgery (CSRF)",
           "date": "2009-12-14",
           "date_added": "2009-12-13",
           "date_updated": "2015-07-12",
@@ -66474,7 +66474,7 @@
       "exploits": [
         {
           "edb_id": "10433",
-          "description": "Mail Manager Pro - Cross-Site Request Forgery (CSRF) (Change Admin Password)",
+          "description": "Mail Manager Pro - Change Admin Password Cross-Site Request Forgery (CSRF)",
           "date": "2009-12-14",
           "date_added": "2009-12-13",
           "date_updated": "",
@@ -66503,7 +66503,7 @@
       "exploits": [
         {
           "edb_id": "10438",
-          "description": "AdManagerPro - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "AdManagerPro - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2009-12-14",
           "date_added": "2009-12-13",
           "date_updated": "",
@@ -67145,7 +67145,7 @@
       "exploits": [
         {
           "edb_id": "9399",
-          "description": "Logoshows BBS 2.0 - Authentication Bypass",
+          "description": "Logoshows BBS 2.0 - 'globepersonnel_login.asp' SQL Injection (SQLi) / Authentication Bypass",
           "date": "2009-08-07",
           "date_added": "2009-08-06",
           "date_updated": "",
@@ -67598,7 +67598,7 @@
       "exploits": [
         {
           "edb_id": "10406",
-          "description": "AccStatistics 1.1 - Cross-Site Request Forgery (CSRF) (Change Admin Settings)",
+          "description": "AccStatistics 1.1 - Change Admin Settings Cross-Site Request Forgery (CSRF)",
           "date": "2009-12-13",
           "date_added": "2009-12-12",
           "date_updated": "",
@@ -68088,7 +68088,7 @@
         },
         {
           "edb_id": "14204",
-          "description": "Esoftpro Online Guestbook Pro - Multiple Vulnerabilities",
+          "description": "Esoftpro Online Guestbook Pro - SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2010-07-04",
           "date_added": "2010-07-04",
           "date_updated": "2010-07-04",
@@ -68117,7 +68117,7 @@
       "exploits": [
         {
           "edb_id": "8819",
-          "description": "small pirate 2.1 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "small pirate 2.1 - Stored Cross-Site Scripting (XSS) / Multiple SQL Injections (SQLi)",
           "date": "2009-05-29",
           "date_added": "2009-05-28",
           "date_updated": "2026-11-23",
@@ -68150,7 +68150,7 @@
       "exploits": [
         {
           "edb_id": "8819",
-          "description": "small pirate 2.1 - Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+          "description": "small pirate 2.1 - Stored Cross-Site Scripting (XSS) / Multiple SQL Injections (SQLi)",
           "date": "2009-05-29",
           "date_added": "2009-05-28",
           "date_updated": "2026-11-23",
@@ -69543,7 +69543,7 @@
       "exploits": [
         {
           "edb_id": "9956",
-          "description": "Palm Pre WebOS 1.1 - Denial of Service (DoS)",
+          "description": "Palm Pre WebOS 1.1 - 'LunaSysMgr' Denial of Service (DoS)",
           "date": "2009-10-14",
           "date_added": "2009-10-13",
           "date_updated": "",
@@ -69990,7 +69990,7 @@
         },
         {
           "edb_id": "14013",
-          "description": "UFO: Alien Invasion 2.2.1 - Arbitrary Code Execution",
+          "description": "UFO: Alien Invasion 2.2.1 - 'Irc_Proto_ParseServerMsg()' Buffer Overflow / Remote Code Execution (RCE)",
           "date": "2010-06-24",
           "date_added": "2010-06-24",
           "date_updated": "2026-11-23",

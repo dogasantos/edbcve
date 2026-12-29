@@ -35,7 +35,7 @@
       "exploits": [
         {
           "edb_id": "52085",
-          "description": "Extensive VC Addons for WPBakery page builder 1.9.0 - Remote Code Execution (RCE)",
+          "description": "Extensive VC Addons for WPBakery page builder 1.9.0 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2025-03-19",
           "date_added": "2025-03-19",
           "date_updated": "2025-03-19",
@@ -143,7 +143,7 @@
       "exploits": [
         {
           "edb_id": "51956",
-          "description": "Elementor Website Builder < 3.12.2 - Admin+ SQL Injection (SQLi)",
+          "description": "WordPress Plugin Elementor Website Builder < 3.12.2 - Admin+ SQL Injection (SQLi)",
           "date": "2024-04-02",
           "date_added": "2024-04-02",
           "date_updated": "2026-11-23",
@@ -758,7 +758,7 @@
       "exploits": [
         {
           "edb_id": "51603",
-          "description": "ABB FlowX 4.00 - Exposure of Sensitive Information",
+          "description": "ABB FlowX < 4.00 - Information Disclosure",
           "date": "2023-07-19",
           "date_added": "2023-07-19",
           "date_updated": "2023-07-19",
@@ -785,7 +785,7 @@
       "exploits": [
         {
           "edb_id": "51677",
-          "description": "TP-Link Archer AX21 - Unauthenticated Command Injection",
+          "description": "TP-Link Archer AX21 - 'country' Unauthenticated Command Injection",
           "date": "2023-08-10",
           "date_added": "2023-08-10",
           "date_updated": "2023-08-10",
@@ -1111,7 +1111,7 @@
       "exploits": [
         {
           "edb_id": "51658",
-          "description": "Wordpress Plugin EventON Calendar 4.4 - Unauthenticated Event Access",
+          "description": "WordPress Plugin EventON 4.4 - Unauthenticated Event Access",
           "date": "2023-08-04",
           "date_added": "2023-08-04",
           "date_updated": "2023-08-04",
@@ -1138,7 +1138,7 @@
       "exploits": [
         {
           "edb_id": "51513",
-          "description": "Sales Tracker Management System 1.0 - Multiple Vulnerabilities",
+          "description": "Sales Tracker Management System 1.0 - Stored HTML Injection",
           "date": "2023-06-13",
           "date_added": "2023-06-13",
           "date_updated": "2023-06-19",
@@ -1192,7 +1192,7 @@
       "exploits": [
         {
           "edb_id": "51659",
-          "description": "Wordpress Plugin EventON Calendar 4.4 - Unauthenticated Post Access via Insecure Direct Object Reference (IDOR)",
+          "description": "WordPress Plugin EventON 4.4 - Unauthenticated Post Access via Insecure Direct Object Reference (IDOR)",
           "date": "2023-08-04",
           "date_added": "2023-08-04",
           "date_updated": "2023-08-04",
@@ -1300,7 +1300,7 @@
       "exploits": [
         {
           "edb_id": "52393",
-          "description": "Ultimate Member WordPress Plugin 2.6.6 - Privilege Escalation",
+          "description": "WordPress Plugin Ultimate Member 2.6.6 - Privilege Escalation",
           "date": "2025-08-03",
           "date_added": "2025-08-03",
           "date_updated": "2025-08-18",
@@ -2077,7 +2077,7 @@
       "exploits": [
         {
           "edb_id": "51737",
-          "description": "Media Library Assistant Wordpress Plugin - Remote Code Execution (RCE) / Local File Inclusion (LFI)",
+          "description": "WordPress Plugin Media Library Assistant - Unauthenticated Remote Code Execution (RCE) / Local File Inclusion (LFI)",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2023-10-09",
@@ -2158,7 +2158,7 @@
       "exploits": [
         {
           "edb_id": "51899",
-          "description": "WordPress File Upload Plugin < 4.23.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin WordPress File Upload < 4.23.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2024-03-18",
           "date_added": "2024-03-18",
           "date_updated": "2026-11-23",
@@ -2293,7 +2293,7 @@
       "exploits": [
         {
           "edb_id": "52127",
-          "description": "Royal Elementor Addons and Templates 1.3.78 - Unauthenticated Arbitrary File Upload",
+          "description": "WordPress Plugin Royal Elementor Addons and Templates 1.3.78 - Unauthenticated Arbitrary File Upload",
           "date": "2025-04-05",
           "date_added": "2025-04-05",
           "date_updated": "2025-04-05",
@@ -2401,7 +2401,7 @@
       "exploits": [
         {
           "edb_id": "51858",
-          "description": "Neontext Wordpress Plugin - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Neon Text 1.0 - 'neontext_box' Stored Cross-Site Scripting (XSS)",
           "date": "2024-03-05",
           "date_added": "2024-03-05",
           "date_updated": "2026-11-23",
@@ -2536,7 +2536,7 @@
       "exploits": [
         {
           "edb_id": "51915",
-          "description": "Hitachi Vantara HNAS SMU 14.8.7825 - Information Disclosure",
+          "description": "Hitachi Vantara HNAS SMU < 14.8.7825.01 - Information Disclosure",
           "date": "2024-03-20",
           "date_added": "2024-03-20",
           "date_updated": "2024-03-20",
@@ -2563,7 +2563,7 @@
       "exploits": [
         {
           "edb_id": "52486",
-          "description": "WordPress Backup Migration 1.3.7 - Remote Command Execution (Metasploit)",
+          "description": "WordPress Plugin Backup Migration 1.3.7 - Remote Command Execution (Metasploit)",
           "date": "2026-03-03",
           "date_added": "2026-03-03",
           "date_updated": "2026-03-03",
@@ -2725,7 +2725,7 @@
       "exploits": [
         {
           "edb_id": "51460",
-          "description": "DB Elettronica Telecomunicazioni SpA Screen SFT DAB 600/C - Unauthenticated Information Disclosure (userManager.cgx)",
+          "description": "DB Elettronica Telecomunicazioni SpA Screen SFT DAB 600/C 1.9.3 - 'userManager.cgx' Unauthenticated Information Disclosure",
           "date": "2023-05-23",
           "date_added": "2023-05-23",
           "date_updated": "2026-12-15",
@@ -2895,7 +2895,7 @@
       "exploits": [
         {
           "edb_id": "51904",
-          "description": "Atlassian Confluence < 8.5.3 - Remote Code Execution (RCE)",
+          "description": "Atlassian Confluence 8.0 <= 8.5.3 - Remote Code Execution (RCE)",
           "date": "2024-03-18",
           "date_added": "2024-03-18",
           "date_updated": "2026-11-23",
@@ -3111,7 +3111,7 @@
       "exploits": [
         {
           "edb_id": "51264",
-          "description": "Provide Server v.14.4 XSS - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+          "description": "Provide Server 14.4 - Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
           "date": "2023-04-05",
           "date_added": "2023-04-05",
           "date_updated": "2023-04-05",
@@ -3219,7 +3219,7 @@
       "exploits": [
         {
           "edb_id": "51235",
-          "description": "Paid Memberships Pro 2.9.8 (WordPress Plugin) - Unauthenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin Paid Memberships Pro 2.9.8 - Unauthenticated SQL Injection (SQLi)",
           "date": "2023-04-03",
           "date_added": "2023-04-03",
           "date_updated": "2023-04-24",
@@ -4139,7 +4139,7 @@
       "exploits": [
         {
           "edb_id": "52035",
-          "description": "Progress Sitefinity 15.0 - Cross-Site Scripting (XSS)",
+          "description": "Progress Sitefinity < 15.0.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2024-06-03",
           "date_added": "2024-06-03",
           "date_updated": "2024-06-03",
@@ -4382,7 +4382,7 @@
       "exploits": [
         {
           "edb_id": "51669",
-          "description": "Pyro CMS 3.9 - 'description_en' Authenticated Server-Side Template Injection (SSTI) / Remote Code Execution (RCE)",
+          "description": "PyroCMS 3.9 - 'description_en' Authenticated Server-Side Template Injection (SSTI) / Remote Code Execution (RCE)",
           "date": "2023-08-08",
           "date_added": "2023-08-08",
           "date_updated": "2023-08-08",
@@ -4895,7 +4895,7 @@
       "exploits": [
         {
           "edb_id": "51787",
-          "description": "Elasticsearch - StackOverflow Denial of Service (DoS)",
+          "description": "Elasticsearch 8.5.3 - Stack Overflow Denial of Service (DoS)",
           "date": "2024-02-09",
           "date_added": "2024-02-09",
           "date_updated": "2026-11-23",
@@ -6035,7 +6035,7 @@
       "exploits": [
         {
           "edb_id": "51720",
-          "description": "Techview LA-5570 Wireless Gateway Home Automation Controller - Multiple Vulnerabilities",
+          "description": "Techview LA-5570 Wireless Gateway Home Automation Controller 1.0.19_T53 - Multiple Vulnerabilities",
           "date": "2023-09-08",
           "date_added": "2023-09-08",
           "date_updated": "2023-09-08",
@@ -6509,7 +6509,7 @@
       "exploits": [
         {
           "edb_id": "51511",
-          "description": "projectworlds Online Examination System Project 1.0 - 'update.php' Cross-Site Request Forgery (CSRF)",
+          "description": "Projectworlds Online Examination System Project 1.0 - 'update.php' Cross-Site Request Forgery (CSRF)",
           "date": "2023-06-13",
           "date_added": "2023-06-13",
           "date_updated": "2026-11-23",
@@ -6725,7 +6725,7 @@
       "exploits": [
         {
           "edb_id": "51524",
-          "description": "projectworlds Online Art gallery project 1.0 - Unauthenticated Arbitrary File Upload",
+          "description": "Projectworlds Online Art gallery project 1.0 - Unauthenticated Arbitrary File Upload",
           "date": "2023-06-15",
           "date_added": "2023-06-15",
           "date_updated": "2026-11-23",
@@ -6862,7 +6862,7 @@
       "exploits": [
         {
           "edb_id": "51898",
-          "description": "vm2 - sandbox escape",
+          "description": "vm2 <= 3.9.19 - Sandbox Escape",
           "date": "2024-03-16",
           "date_added": "2024-03-16",
           "date_updated": "2026-12-15",
@@ -7792,7 +7792,7 @@
       "exploits": [
         {
           "edb_id": "51884",
-          "description": "JetBrains TeamCity 2023.05.3 - Remote Code Execution (RCE)",
+          "description": "JetBrains TeamCity < 2023.05.4 - Authentication Bypass",
           "date": "2024-03-14",
           "date_added": "2024-03-14",
           "date_updated": "2024-03-14",
@@ -7927,7 +7927,7 @@
       "exploits": [
         {
           "edb_id": "51709",
-          "description": "D-Link DPH-400SE - Exposure of Sensitive Information",
+          "description": "D-Link DPH-400SE FRU2.2.15.8 - Information Disclosure",
           "date": "2023-09-04",
           "date_added": "2023-09-04",
           "date_updated": "2026-11-23",
@@ -8282,7 +8282,7 @@
       "exploits": [
         {
           "edb_id": "51865",
-          "description": "GLiNet - Router Authentication Bypass",
+          "description": "GL.iNet 4.3.7 - Authentication Bypass",
           "date": "2024-03-06",
           "date_added": "2024-03-06",
           "date_updated": "2026-11-23",
@@ -8556,7 +8556,7 @@
       "exploits": [
         {
           "edb_id": "51862",
-          "description": "Customer Support System 1.0 - Multiple SQL Injections (SQLi)",
+          "description": "Customer Support System 1.0 - Authenticated Multiple SQL Injections (SQLi)",
           "date": "2024-03-06",
           "date_added": "2024-03-06",
           "date_updated": "2026-11-24",
@@ -9386,7 +9386,7 @@
       "exploits": [
         {
           "edb_id": "51647",
-          "description": "JLex GuestBook 1.6.4 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component JLex GuestBook 1.6.4 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-08-04",
           "date_added": "2023-08-04",
           "date_updated": "2026-11-23",
@@ -9683,7 +9683,7 @@
       "exploits": [
         {
           "edb_id": "51582",
-          "description": "Ateme TITAN File 3.9 - Server-Side Request Forgery (SSRF) File Enumeration",
+          "description": "Ateme TITAN File 3.9 - Authenticated Server-Side Request Forgery (SSRF) File Enumeration",
           "date": "2023-07-11",
           "date_added": "2023-07-11",
           "date_updated": "2026-12-15",
@@ -12789,7 +12789,7 @@
       "exploits": [
         {
           "edb_id": "51739",
-          "description": "Wordpress Sonaar Music Plugin 4.7 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin MP3 Audio Player by Sonaar 4.7 - Stored Cross-Site Scripting (XSS)",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2026-11-23",
@@ -12816,7 +12816,7 @@
       "exploits": [
         {
           "edb_id": "51789",
-          "description": "Wordpress Seotheme - Unauthenticated Remote Code Execution (RCE)",
+          "description": "WordPress Seotheme - Unauthenticated Remote Code Execution (RCE)",
           "date": "2024-02-09",
           "date_added": "2024-02-09",
           "date_updated": "2026-11-23",
@@ -12870,7 +12870,7 @@
       "exploits": [
         {
           "edb_id": "51595",
-          "description": "Joomla! com_booking component 2.4.9 - Information Disclosure (Account enumeration)",
+          "description": "Joomla! Component ARTIO Booking 2.4.9 - Information Disclosure (Account enumeration)",
           "date": "2023-07-19",
           "date_added": "2023-07-19",
           "date_updated": "2026-11-23",
@@ -12951,7 +12951,7 @@
       "exploits": [
         {
           "edb_id": "51645",
-          "description": "Joomla JLex Review 6.0.1 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component JLex Review 6.0.1 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-08-04",
           "date_added": "2023-08-04",
           "date_updated": "2026-11-23",
@@ -12978,7 +12978,7 @@
       "exploits": [
         {
           "edb_id": "51640",
-          "description": "Joomla iProperty Real Estate 4.1.1 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component iProperty Real Estate 4.1.1 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-07-31",
           "date_added": "2023-07-31",
           "date_updated": "2026-11-23",
@@ -13005,7 +13005,7 @@
       "exploits": [
         {
           "edb_id": "51631",
-          "description": "Joomla VirtueMart Shopping Cart 4.0.12 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component VirtueMart 4.0.12 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-07-28",
           "date_added": "2023-07-28",
           "date_updated": "2026-11-23",
@@ -13032,7 +13032,7 @@
       "exploits": [
         {
           "edb_id": "51638",
-          "description": "Joomla Solidres 2.13.3 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component Solidres 2.13.3 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-07-31",
           "date_added": "2023-07-31",
           "date_updated": "2026-11-23",
@@ -13059,7 +13059,7 @@
       "exploits": [
         {
           "edb_id": "51629",
-          "description": "Joomla HikaShop 4.7.4 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Joomla! Component HikaShop 4.7.4 - Reflected Cross-Site Scripting (XSS)",
           "date": "2023-07-28",
           "date_added": "2023-07-28",
           "date_updated": "2026-11-23",

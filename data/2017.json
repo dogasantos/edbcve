@@ -419,7 +419,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -665,7 +665,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -696,7 +696,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -727,7 +727,7 @@
       "exploits": [
         {
           "edb_id": "41607",
-          "description": "Microsoft Windows - COM Session Moniker Local Privilege Escalation (LPE) (MS17-012)",
+          "description": "Microsoft Windows - 'MS17-012' COM Session Moniker Local Privilege Escalation (LPE)",
           "date": "2017-03-15",
           "date_added": "2017-03-15",
           "date_updated": "2017-03-15",
@@ -785,7 +785,7 @@
       "exploits": [
         {
           "edb_id": "41645",
-          "description": "Microsoft Windows Kernel - Registry Hive Loading Crashes in 'nt!nt'!HvpGetBinMemAlloc / 'nt!ExpFindAndRemoveTagBigPages' (MS17-017)",
+          "description": "Microsoft Windows Kernel - 'MS17-017' Registry Hive Loading Crashes in 'nt!nt'!HvpGetBinMemAlloc / 'nt!ExpFindAndRemoveTagBigPages'",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -845,7 +845,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -876,7 +876,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -907,7 +907,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -938,7 +938,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -969,7 +969,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1000,7 +1000,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1031,7 +1031,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1062,7 +1062,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1093,7 +1093,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1124,7 +1124,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1155,7 +1155,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1186,7 +1186,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1217,7 +1217,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1248,7 +1248,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1279,7 +1279,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1310,7 +1310,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1341,7 +1341,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1372,7 +1372,7 @@
       "exploits": [
         {
           "edb_id": "41655",
-          "description": "Microsoft Windows - Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads (MS17-011)",
+          "description": "Microsoft Windows - 'MS17-011' Uniscribe Font Processing Multiple Heap Out-of-Bounds and Wild Reads",
           "date": "2017-03-20",
           "date_added": "2017-03-20",
           "date_updated": "2017-03-20",
@@ -1452,7 +1452,7 @@
         },
         {
           "edb_id": "43970",
-          "description": "Microsoft Windows - 'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit) (MS17-010)",
+          "description": "Microsoft Windows - 'MS17-010'/'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-05-18",
@@ -1572,7 +1572,7 @@
         },
         {
           "edb_id": "42315",
-          "description": "Microsoft Windows 7/8.1/2008 R2/2012 R2/2016 R2 - 'EternalBlue' SMB Remote Code Execution (RCE) (MS17-010)",
+          "description": "Microsoft Windows 7/8.1/2008 R2/2012 R2/2016 R2 - 'MS17-010'/'EternalBlue' SMB Remote Code Execution (RCE)",
           "date": "2017-07-11",
           "date_added": "2017-07-11",
           "date_updated": "2019-03-28",
@@ -1766,7 +1766,7 @@
         },
         {
           "edb_id": "43970",
-          "description": "Microsoft Windows - 'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit) (MS17-010)",
+          "description": "Microsoft Windows - 'MS17-010'/'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-05-18",
@@ -1865,7 +1865,7 @@
         },
         {
           "edb_id": "43970",
-          "description": "Microsoft Windows - 'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit) (MS17-010)",
+          "description": "Microsoft Windows - 'MS17-010'/'EternalRomance'/'EternalSynergy'/'EternalChampion' SMB Remote Code Execution (RCE) (Metasploit)",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-05-18",
@@ -8133,7 +8133,7 @@
       "exploits": [
         {
           "edb_id": "40983",
-          "description": "D-Link DI-524 - Cross-Site Request Forgery (CSRF)",
+          "description": "D-Link DI-524 9.01 - Cross-Site Request Forgery (CSRF)",
           "date": "2016-12-09",
           "date_added": "2017-01-01",
           "date_updated": "2017-03-14",
@@ -8644,7 +8644,7 @@
       "exploits": [
         {
           "edb_id": "41299",
-          "description": "D-Link DIR-600M - Cross-Site Request Forgery (CSRF)",
+          "description": "D-Link DIR-600M 3.03 - Cross-Site Request Forgery (CSRF)",
           "date": "2017-02-10",
           "date_added": "2017-02-10",
           "date_updated": "2026-11-23",
@@ -10300,7 +10300,7 @@
       "exploits": [
         {
           "edb_id": "41502",
-          "description": "EPSON TMNet WebConfig 1.00 - Cross-Site Scripting (XSS)",
+          "description": "EPSON TMNet WebConfig 1.00 - Stored Cross-Site Scripting (XSS)",
           "date": "2017-03-03",
           "date_added": "2017-03-05",
           "date_updated": "2017-03-05",
@@ -11066,7 +11066,7 @@
       "exploits": [
         {
           "edb_id": "42305",
-          "description": "NfSen < 1.3.7 / AlienVault OSSIM < 5.3.6 - Local Privilege Escalation (LPE)",
+          "description": "NfSen <= 1.3.7 / AlienVault OSSIM <= 5.3.6 - Local Privilege Escalation (LPE)",
           "date": "2017-07-10",
           "date_added": "2017-07-10",
           "date_updated": "2017-07-10",
@@ -12757,7 +12757,7 @@
         },
         {
           "edb_id": "44157",
-          "description": "Disk Pulse Enterprise 10.4.18 - 'Import Command' SEH Buffer Overflow",
+          "description": "DiskPulse Enterprise 10.4.18 - 'Import Command' SEH Buffer Overflow",
           "date": "2018-02-21",
           "date_added": "2018-02-21",
           "date_updated": "2018-02-21",
@@ -12921,7 +12921,7 @@
       "exploits": [
         {
           "edb_id": "41821",
-          "description": "D-Link DIR-615 - Cross-Site Request Forgery (CSRF)",
+          "description": "D-Link DIR-615 T1 20.09 - Cross-Site Request Forgery (CSRF)",
           "date": "2017-04-05",
           "date_added": "2017-04-05",
           "date_updated": "2017-04-05",
@@ -13169,7 +13169,7 @@
       "exploits": [
         {
           "edb_id": "41829",
-          "description": "Intellinet NFC-30IR Camera - Multiple Vulnerabilities",
+          "description": "Intellinet NFC-30IR Camera LM.1.6.16.05 - Authenticated Arbitrary File Read / Hard-coded Credentials",
           "date": "2017-04-07",
           "date_added": "2017-04-07",
           "date_updated": "2017-04-07",
@@ -13196,7 +13196,7 @@
       "exploits": [
         {
           "edb_id": "41829",
-          "description": "Intellinet NFC-30IR Camera - Multiple Vulnerabilities",
+          "description": "Intellinet NFC-30IR Camera LM.1.6.16.05 - Authenticated Arbitrary File Read / Hard-coded Credentials",
           "date": "2017-04-07",
           "date_added": "2017-04-07",
           "date_updated": "2017-04-07",
@@ -16175,7 +16175,7 @@
       "exploits": [
         {
           "edb_id": "42547",
-          "description": "Wireless Repeater BE126 - Local File Inclusion (LFI)",
+          "description": "Wireless Repeater BE126 1.0 - Local File Inclusion (LFI)",
           "date": "2017-08-23",
           "date_added": "2017-08-24",
           "date_updated": "2017-08-28",
@@ -17397,7 +17397,7 @@
       "exploits": [
         {
           "edb_id": "42075",
-          "description": "Aries QWR-1104 Wireless-N Router - Cross-Site Scripting (XSS)",
+          "description": "Aries QWR-1104 Wireless-N Router WRC.253.2.0913 - Cross-Site Scripting (XSS)",
           "date": "2017-05-26",
           "date_added": "2017-05-26",
           "date_updated": "2026-11-23",
@@ -18953,7 +18953,7 @@
       "exploits": [
         {
           "edb_id": "50702",
-          "description": "PHP Unit 4.8.28 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "PHPUnit 4.8.28 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2022-02-02",
           "date_added": "2022-02-02",
           "date_updated": "2022-02-02",
@@ -19413,7 +19413,7 @@
       "exploits": [
         {
           "edb_id": "43594",
-          "description": "Oracle PeopleSoft 8.5x - Remote Code Execution (RCE)",
+          "description": "Oracle PeopleSoft 8.54/8.55/8.56 - Remote Code Execution (RCE)",
           "date": "2018-01-15",
           "date_added": "2018-01-15",
           "date_updated": "2018-01-15",
@@ -20575,7 +20575,7 @@
       "exploits": [
         {
           "edb_id": "42408",
-          "description": "SOL.Connect ISET-mpp meter 1.2.4.2 - SQL Injection (SQLi)",
+          "description": "SOL.Connect ISET-mpp meter 1.2.4.2 - 'user' SQL Injection (SQLi)",
           "date": "2017-08-01",
           "date_added": "2017-08-01",
           "date_updated": "2017-08-01",
@@ -22589,7 +22589,7 @@
       "exploits": [
         {
           "edb_id": "42518",
-          "description": "NoviFlow NoviWare < NW400.2.6 - Multiple Vulnerabilities",
+          "description": "NoviFlow NoviWare <= NW400.2.6 - Multiple Vulnerabilities",
           "date": "2017-08-18",
           "date_added": "2017-08-18",
           "date_updated": "2017-08-23",
@@ -22616,7 +22616,7 @@
       "exploits": [
         {
           "edb_id": "42518",
-          "description": "NoviFlow NoviWare < NW400.2.6 - Multiple Vulnerabilities",
+          "description": "NoviFlow NoviWare <= NW400.2.6 - Multiple Vulnerabilities",
           "date": "2017-08-18",
           "date_added": "2017-08-18",
           "date_updated": "2017-08-23",
@@ -22643,7 +22643,7 @@
       "exploits": [
         {
           "edb_id": "42518",
-          "description": "NoviFlow NoviWare < NW400.2.6 - Multiple Vulnerabilities",
+          "description": "NoviFlow NoviWare <= NW400.2.6 - Multiple Vulnerabilities",
           "date": "2017-08-18",
           "date_added": "2017-08-18",
           "date_updated": "2017-08-23",
@@ -22670,7 +22670,7 @@
       "exploits": [
         {
           "edb_id": "42449",
-          "description": "RealTime RWR-3G-100 Router - Cross-Site Request Forgery (CSRF) (Change Admin Password)",
+          "description": "RealTime RWR-3G-100 Router 1.0.56 - Change Admin Password Cross-Site Request Forgery (CSRF)",
           "date": "2017-08-12",
           "date_added": "2017-08-13",
           "date_updated": "2026-11-23",
@@ -23208,7 +23208,7 @@
       "exploits": [
         {
           "edb_id": "44060",
-          "description": "QNAP HelpDesk < 1.1.12 - SQL Injection (SQLi)",
+          "description": "QNAP HelpDesk <= 1.1.12 - SQL Injection (SQLi)",
           "date": "2017-10-09",
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
@@ -23549,27 +23549,6 @@
       "exploit_count": 4,
       "exploits": [
         {
-          "edb_id": "42560",
-          "description": "Disk Pulse Enterprise 9.9.16 - Remote SEH Buffer Overflow",
-          "date": "2017-08-25",
-          "date_added": "2017-08-28",
-          "date_updated": "2026-11-23",
-          "author": "Nipun Jaswal",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/remote/42560.py",
-          "application_url": "http://www.exploit-db.comdiskpulseent_setup_v9.9.16.exe",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/42560"
-          ]
-        },
-        {
           "edb_id": "42558",
           "description": "Disk Savvy Enterprise 9.9.14 - Remote SEH Buffer Overflow",
           "date": "2017-08-25",
@@ -23588,6 +23567,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/42558"
+          ]
+        },
+        {
+          "edb_id": "42560",
+          "description": "DiskPulse Enterprise 9.9.16 - Remote SEH Buffer Overflow",
+          "date": "2017-08-25",
+          "date_added": "2017-08-28",
+          "date_updated": "2026-11-23",
+          "author": "Nipun Jaswal",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/42560.py",
+          "application_url": "http://www.exploit-db.comdiskpulseent_setup_v9.9.16.exe",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/42560"
           ]
         },
         {
@@ -23640,7 +23640,7 @@
       "exploits": [
         {
           "edb_id": "42608",
-          "description": "Wireless Repeater BE126 - Remote Code Execution (RCE)",
+          "description": "Wireless Repeater BE126 1.0 - Remote Code Execution (RCE)",
           "date": "2017-09-04",
           "date_added": "2017-09-04",
           "date_updated": "2017-09-04",
@@ -23715,7 +23715,7 @@
         },
         {
           "edb_id": "43022",
-          "description": "TP-Link WR940N - Authenticated Remote Code",
+          "description": "TP-Link WR940N - Authenticated Remote Code Execution (RCE)",
           "date": "2017-10-17",
           "date_added": "2017-10-20",
           "date_updated": "2017-10-20",
@@ -24984,7 +24984,7 @@
       "exploits": [
         {
           "edb_id": "42633",
-          "description": "Roteador Wireless Intelbras WRN150 - Cross-Site Scripting (XSS)",
+          "description": "Roteador Wireless Intelbras WRN150 - Stored Cross-Site Scripting (XSS)",
           "date": "2017-09-07",
           "date_added": "2017-09-08",
           "date_updated": "2017-09-08",
@@ -25470,7 +25470,7 @@
       "exploits": [
         {
           "edb_id": "42794",
-          "description": "WordPress Plugin Content Timeline - SQL Injection (SQLi)",
+          "description": "WordPress Plugin Content Timeline 4.4.2 - SQL Injection (SQLi)",
           "date": "2017-09-16",
           "date_added": "2017-09-27",
           "date_updated": "2017-09-27",
@@ -26146,7 +26146,7 @@
       "exploits": [
         {
           "edb_id": "42798",
-          "description": "Mojoomla SMSmaster - 'id' Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin SMSmaster - 'id' Authenticated SQL Injection (SQLi)",
           "date": "2017-09-26",
           "date_added": "2017-09-27",
           "date_updated": "2017-09-28",
@@ -27248,7 +27248,7 @@
       "exploits": [
         {
           "edb_id": "43023",
-          "description": "TP-Link TL-MR3220 - Cross-Site Scripting (XSS)",
+          "description": "TP-Link TL-MR3220 - 'Description' Cross-Site Scripting (XSS)",
           "date": "2017-10-12",
           "date_added": "2017-10-23",
           "date_updated": "2017-10-23",
@@ -27387,7 +27387,7 @@
       "exploits": [
         {
           "edb_id": "42979",
-          "description": "E-Sic Software livre CMS - 'q' SQL Injection (SQLi)",
+          "description": "E-Sic Software livre CMS 1.0 - 'q' SQL Injection (SQLi)",
           "date": "2017-10-12",
           "date_added": "2017-10-13",
           "date_updated": "2026-12-11",
@@ -27441,7 +27441,7 @@
       "exploits": [
         {
           "edb_id": "42981",
-          "description": "E-Sic Software livre CMS - 'cpfcnpj' SQL Injection (SQLi)",
+          "description": "E-Sic Software livre CMS 1.0 - 'cpfcnpj' SQL Injection (SQLi)",
           "date": "2017-10-12",
           "date_added": "2017-10-13",
           "date_updated": "2026-12-11",
@@ -27522,7 +27522,7 @@
       "exploits": [
         {
           "edb_id": "42982",
-          "description": "E-Sic Software livre CMS - 'f' SQL Injection (SQLi)",
+          "description": "E-Sic Software livre CMS 1.0 - 'f' SQL Injection (SQLi)",
           "date": "2017-10-12",
           "date_added": "2017-10-13",
           "date_updated": "2026-12-11",
@@ -27875,7 +27875,7 @@
       "exploits": [
         {
           "edb_id": "43452",
-          "description": "Disk Pulse Enterprise 10.1.18 - Denial of Service (DoS)",
+          "description": "DiskPulse Enterprise 10.1.18 - Denial of Service (DoS)",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2018-01-08",
@@ -27896,7 +27896,7 @@
         },
         {
           "edb_id": "43589",
-          "description": "Flexense Disk Pulse Enterprise 10.1.18 - Remote Buffer Overflow",
+          "description": "Flexense DiskPulse Enterprise 10.1.18 - Remote Buffer Overflow",
           "date": "2018-01-15",
           "date_added": "2018-01-15",
           "date_updated": "2018-01-15",
@@ -30373,7 +30373,7 @@
       "exploits": [
         {
           "edb_id": "43158",
-          "description": "Icon Time Systems RTC-1000 Firmware 2.5.7458 - Cross-Site Scripting (XSS)",
+          "description": "Icon Time Systems RTC-1000 Firmware <= 2.5.7458 - 'nameFirst' Stored Cross-Site Scripting (XSS)",
           "date": "2017-11-17",
           "date_added": "2017-11-19",
           "date_updated": "2017-11-22",
@@ -30456,7 +30456,7 @@
       "exploits": [
         {
           "edb_id": "43150",
-          "description": "Vonage VDV23 - Cross-Site Scripting (XSS)",
+          "description": "Vonage VDV23 3.2.11-0.9.40 - Stored Cross-Site Scripting (XSS)",
           "date": "2017-11-16",
           "date_added": "2017-11-16",
           "date_updated": "2017-11-19",
@@ -30510,7 +30510,7 @@
       "exploits": [
         {
           "edb_id": "43460",
-          "description": "FiberHome LM53Q1 - Multiple Vulnerabilities",
+          "description": "FiberHome LM53Q1 VH519R05C01S38 - Multiple Vulnerabilities",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2018-01-08",
@@ -30537,7 +30537,7 @@
       "exploits": [
         {
           "edb_id": "43460",
-          "description": "FiberHome LM53Q1 - Multiple Vulnerabilities",
+          "description": "FiberHome LM53Q1 VH519R05C01S38 - Multiple Vulnerabilities",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2018-01-08",
@@ -30564,7 +30564,7 @@
       "exploits": [
         {
           "edb_id": "43460",
-          "description": "FiberHome LM53Q1 - Multiple Vulnerabilities",
+          "description": "FiberHome LM53Q1 VH519R05C01S38 - Multiple Vulnerabilities",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2018-01-08",
@@ -30946,7 +30946,7 @@
       "exploits": [
         {
           "edb_id": "43324",
-          "description": "Accesspress Anonymous Post Pro < 3.2.0 - Arbitrary File Upload",
+          "description": "WordPress Plugin AccessPress Anonymous Post Pro < 3.2.0 - Arbitrary File Upload",
           "date": "2017-12-12",
           "date_added": "2017-12-12",
           "date_updated": "2017-12-12",
@@ -31528,7 +31528,7 @@
       "exploits": [
         {
           "edb_id": "43211",
-          "description": "Techno Portfolio Management Panel - 'id' SQL Injection (SQLi)",
+          "description": "Techno Portfolio Management Panel 1.0 - 'id' SQL Injection (SQLi)",
           "date": "2017-12-05",
           "date_added": "2017-12-05",
           "date_updated": "2017-12-06",
@@ -34738,7 +34738,7 @@
       "exploits": [
         {
           "edb_id": "43590",
-          "description": "PerfexCRM 1.9.7 - 'elfinder_init' Arbitrary File Upload / Remote Code Execution (RCE)",
+          "description": "Perfex CRM 1.9.7 - 'elfinder_init' Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2018-01-15",
           "date_added": "2018-01-15",
           "date_updated": "2018-01-15",
@@ -35025,7 +35025,7 @@
       "exploits": [
         {
           "edb_id": "43935",
-          "description": "systemd (systemd-tmpfiles) < 236 - 'fs.protected_hardlinks=0' Local Privilege Escalation (LPE)",
+          "description": "systemd (systemd-tmpfiles) <= 236 - 'fs.protected_hardlinks=0' Local Privilege Escalation (LPE)",
           "date": "2018-01-29",
           "date_added": "2018-01-31",
           "date_updated": "2018-01-31",
@@ -36634,7 +36634,7 @@
       "exploits": [
         {
           "edb_id": "42788",
-          "description": "FLIR Thermal Camera FC-S/PT - Command Injection",
+          "description": "FLIR Thermal Camera FC-S/PT - Authenticated Command Injection",
           "date": "2017-09-25",
           "date_added": "2017-09-26",
           "date_updated": "2026-12-15",
@@ -36779,7 +36779,7 @@
       "exploits": [
         {
           "edb_id": "43400",
-          "description": "Telesquare SKT LTE Router SDT-CS3B1 - Cross-Site Request Forgery (CSRF)",
+          "description": "Telesquare SKT LTE Router SDT-CS3B1 1.2.0 - Cross-Site Request Forgery (CSRF)",
           "date": "2017-12-27",
           "date_added": "2017-12-27",
           "date_updated": "2026-12-15",
@@ -36808,7 +36808,7 @@
       "exploits": [
         {
           "edb_id": "43401",
-          "description": "Telesquare SKT LTE Router SDT-CS3B1 - Denial of Service (DoS)",
+          "description": "Telesquare SKT LTE Router SDT-CS3B1 1.2.0 - Denial of Service (DoS)",
           "date": "2017-12-27",
           "date_added": "2017-12-27",
           "date_updated": "2026-12-15",

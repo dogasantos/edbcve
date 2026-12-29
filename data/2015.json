@@ -38,7 +38,7 @@
       "exploits": [
         {
           "edb_id": "37098",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-010)",
+          "description": "Microsoft Windows - 'MS15-010' Local Privilege Escalation (LPE)",
           "date": "2015-05-25",
           "date_added": "2015-06-01",
           "date_updated": "2015-06-01",
@@ -72,7 +72,7 @@
       "exploits": [
         {
           "edb_id": "35811",
-          "description": "Microsoft Windows < 8.1 (x86/x64) - User Profile Service Local Privilege Escalation (LPE) (MS15-003)",
+          "description": "Microsoft Windows < 8.1 (x86/x64) - 'MS15-003' User Profile Service Local Privilege Escalation (LPE)",
           "date": "2015-01-18",
           "date_added": "2015-01-23",
           "date_updated": "2015-01-23",
@@ -101,7 +101,7 @@
       "exploits": [
         {
           "edb_id": "47558",
-          "description": "Microsoft Windows Server 2012 - 'Group Policy' Remote Code Execution (RCE) (MS15-011)",
+          "description": "Microsoft Windows Server 2012 - 'MS15-011'/'Group Policy' Remote Code Execution (RCE)",
           "date": "2019-10-29",
           "date_added": "2019-10-29",
           "date_updated": "2026-12-15",
@@ -130,7 +130,7 @@
       "exploits": [
         {
           "edb_id": "47559",
-          "description": "Microsoft Windows Server 2012 - 'Group Policy' Security Feature Bypass (MS15-014)",
+          "description": "Microsoft Windows Server 2012 - 'MS15-014'/'Group Policy' Security Feature Bypass",
           "date": "2019-10-29",
           "date_added": "2019-10-29",
           "date_updated": "2026-12-15",
@@ -159,7 +159,7 @@
       "exploits": [
         {
           "edb_id": "35983",
-          "description": "Microsoft Remote Desktop Services - Web Proxy IE Sandbox Escape (MS15-004) (Metasploit)",
+          "description": "Microsoft Remote Desktop Services - 'MS15-004' Web Proxy IE Sandbox Escape (Metasploit)",
           "date": "2015-02-03",
           "date_added": "2015-02-03",
           "date_updated": "2015-02-03",
@@ -249,7 +249,7 @@
       "exploits": [
         {
           "edb_id": "39035",
-          "description": "Microsoft Windows 8.1 - 'win32k' Local Privilege Escalation (LPE) (MS15-010)",
+          "description": "Microsoft Windows 8.1 - 'MS15-010'/'win32k' Local Privilege Escalation (LPE)",
           "date": "2015-12-18",
           "date_added": "2015-12-18",
           "date_updated": "2016-02-03",
@@ -339,7 +339,7 @@
       "exploits": [
         {
           "edb_id": "36336",
-          "description": "Microsoft Windows - Text Services Memory Corruption (MS15-020)",
+          "description": "Microsoft Windows - 'MS15-020' Text Services Memory Corruption",
           "date": "2015-03-11",
           "date_added": "2015-03-11",
           "date_updated": "2015-04-07",
@@ -400,7 +400,7 @@
       "exploits": [
         {
           "edb_id": "37657",
-          "description": "Microsoft Word 2007 - Local Machine Zone Code Execution (MS15-022)",
+          "description": "Microsoft Word 2007 - 'MS15-022' Local Machine Zone Code Execution",
           "date": "2015-07-20",
           "date_added": "2015-07-20",
           "date_updated": "2015-07-20",
@@ -1384,31 +1384,8 @@
       "exploit_count": 3,
       "exploits": [
         {
-          "edb_id": "35751",
-          "description": "D-Link DSL-2730B Modem - 'Lancfg2get.cgi Stored Cross-Site Scripting (XSS)",
-          "date": "2015-01-11",
-          "date_added": "2015-01-18",
-          "date_updated": "2015-01-18",
-          "author": "XLabs Security",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-117574"
-          ],
-          "file": "exploits/hardware/webapps/35751.pl",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/35751"
-          ]
-        },
-        {
           "edb_id": "35750",
-          "description": "D-Link DSL-2730B Modem - Cross-Site Scripting (XSS) Injection Stored DnsProxy.cmd",
+          "description": "D-Link DSL-2730B Modem GE 1.01 - 'dnsProxy.cmd' Stored Cross-Site Scripting (XSS)",
           "date": "2015-01-11",
           "date_added": "2015-01-18",
           "date_updated": "2015-01-18",
@@ -1430,8 +1407,31 @@
           ]
         },
         {
+          "edb_id": "35751",
+          "description": "D-Link DSL-2730B Modem GE 1.01 - 'lancfg2get.cgi' Stored Cross-Site Scripting (XSS)",
+          "date": "2015-01-11",
+          "date_added": "2015-01-18",
+          "date_updated": "2015-01-18",
+          "author": "XLabs Security",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-117574"
+          ],
+          "file": "exploits/hardware/webapps/35751.pl",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/35751"
+          ]
+        },
+        {
           "edb_id": "35747",
-          "description": "D-Link DSL-2730B Modem - Cross-Site Scripting (XSS) Injection Stored Wlsecrefresh.wl & Wlsecurity.wl",
+          "description": "D-Link DSL-2730B Modem GE 1.01 - 'wlsecrefresh.wl'/'wlsecurity.wl' Stored Cross-Site Scripting (XSS)",
           "date": "2015-01-11",
           "date_added": "2015-01-11",
           "date_updated": "2015-01-18",
@@ -1490,7 +1490,7 @@
       "exploits": [
         {
           "edb_id": "35679",
-          "description": "e107 2 Bootstrap CMS - Cross-Site Scripting (XSS)",
+          "description": "e107 Bootstrap CMS 2.0.0 - Cross-Site Scripting (XSS)",
           "date": "2015-01-03",
           "date_added": "2015-01-03",
           "date_updated": "2015-01-03",
@@ -1615,7 +1615,7 @@
       "exploits": [
         {
           "edb_id": "36814",
-          "description": "Apple Mac OSX - Local Memory Corruption Crash (PoC)",
+          "description": "Apple Mac OS X - Local Memory Corruption Crash (PoC)",
           "date": "2015-04-21",
           "date_added": "2015-04-21",
           "date_updated": "2026-12-15",
@@ -2483,7 +2483,7 @@
       "exploits": [
         {
           "edb_id": "37172",
-          "description": "Aruba ClearPass Policy Manager - Stored Cross-Site Scripting (XSS)",
+          "description": "Aruba ClearPass Policy Manager 6.4 - 'username' Stored Cross-Site Scripting (XSS)",
           "date": "2015-06-01",
           "date_added": "2015-06-01",
           "date_updated": "2015-06-01",
@@ -2570,7 +2570,7 @@
       "exploits": [
         {
           "edb_id": "35767",
-          "description": "Gecko CMS 2.3 - Multiple Vulnerabilities",
+          "description": "Gecko CMS 2.2/2.3 - Cross-Site Request Forgery (CSRF) / Stored / Reflected Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2015-01-13",
           "date_added": "2015-01-13",
           "date_updated": "2026-12-15",
@@ -2604,7 +2604,7 @@
       "exploits": [
         {
           "edb_id": "35767",
-          "description": "Gecko CMS 2.3 - Multiple Vulnerabilities",
+          "description": "Gecko CMS 2.2/2.3 - Cross-Site Request Forgery (CSRF) / Stored / Reflected Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2015-01-13",
           "date_added": "2015-01-13",
           "date_updated": "2026-12-15",
@@ -2638,7 +2638,7 @@
       "exploits": [
         {
           "edb_id": "35767",
-          "description": "Gecko CMS 2.3 - Multiple Vulnerabilities",
+          "description": "Gecko CMS 2.2/2.3 - Cross-Site Request Forgery (CSRF) / Stored / Reflected Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
           "date": "2015-01-13",
           "date_added": "2015-01-13",
           "date_updated": "2026-12-15",
@@ -3206,7 +3206,7 @@
         },
         {
           "edb_id": "36206",
-          "description": "Persistent Systems Client Automation - Command Injection Remote Code Execution (RCE) (Metasploit)",
+          "description": "Persistent Systems Client Automation 7.9/8.1/9.0/9.1 - Command Injection Remote Code Execution (RCE) (Metasploit)",
           "date": "2015-02-27",
           "date_added": "2015-02-27",
           "date_updated": "2026-12-15",
@@ -3656,7 +3656,7 @@
         },
         {
           "edb_id": "41697",
-          "description": "SixApart MovableType < 5.2.12 - Storable Perl Code Execution (Metasploit)",
+          "description": "Six Apart Movable Type < 5.2.12 - Storable Perl Code Execution (Metasploit)",
           "date": "2015-02-11",
           "date_added": "2017-03-23",
           "date_updated": "2017-03-23",
@@ -3682,30 +3682,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "36776",
-          "description": "Microsoft Windows - 'HTTP.sys' HTTP Request Parsing Denial of Service (DoS) (MS15-034)",
-          "date": "2015-04-16",
-          "date_added": "2015-04-16",
-          "date_updated": "2015-04-16",
-          "author": "laurent gaffie",
-          "type": "dos",
-          "platform": "windows",
-          "port": "80",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-120629",
-            "MS15-034"
-          ],
-          "file": "exploits/windows/dos/36776.py",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/36776"
-          ]
-        },
-        {
           "edb_id": "36773",
           "description": "Microsoft Windows - 'MS15-034' 'HTTP.sys' Remote Code Execution (RCE) (PoC)",
           "date": "2015-04-15",
@@ -3728,6 +3704,30 @@
           "urls": [
             "https://www.exploit-db.com/exploits/36773"
           ]
+        },
+        {
+          "edb_id": "36776",
+          "description": "Microsoft Windows - 'MS15-034'/'HTTP.sys' HTTP Request Parsing Denial of Service (DoS)",
+          "date": "2015-04-16",
+          "date_added": "2015-04-16",
+          "date_updated": "2015-04-16",
+          "author": "laurent gaffie",
+          "type": "dos",
+          "platform": "windows",
+          "port": "80",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-120629",
+            "MS15-034"
+          ],
+          "file": "exploits/windows/dos/36776.py",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/36776"
+          ]
         }
       ]
     },
@@ -3737,7 +3737,7 @@
       "exploits": [
         {
           "edb_id": "37052",
-          "description": "Microsoft Windows - 'CNG.SYS' Kernel Security Feature Bypass (MS15-052)",
+          "description": "Microsoft Windows - 'MS15-052'/'CNG.SYS' Kernel Security Feature Bypass",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2015-05-21",
@@ -3767,7 +3767,7 @@
       "exploits": [
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -3802,7 +3802,7 @@
       "exploits": [
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -3837,7 +3837,7 @@
       "exploits": [
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -3872,7 +3872,7 @@
       "exploits": [
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -3907,7 +3907,7 @@
       "exploits": [
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -3968,7 +3968,7 @@
         },
         {
           "edb_id": "37049",
-          "description": "Microsoft Windows - Local Privilege Escalation (LPE) (MS15-051)",
+          "description": "Microsoft Windows - 'MS15-051' Local Privilege Escalation (LPE)",
           "date": "2015-05-18",
           "date_added": "2015-05-21",
           "date_updated": "2019-03-28",
@@ -4003,7 +4003,7 @@
       "exploits": [
         {
           "edb_id": "38274",
-          "description": "Microsoft Windows Kernel - Null Pointer Dereference with Window Station and Clipboard (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' Null Pointer Dereference with Window Station and Clipboard",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4033,7 +4033,7 @@
       "exploits": [
         {
           "edb_id": "38265",
-          "description": "Microsoft Windows Kernel - Bitmap Handling Use-After-Free (UAF) (MS15-061) (1)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' Bitmap Handling Use-After-Free (UAF) (1)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4056,7 +4056,7 @@
         },
         {
           "edb_id": "38275",
-          "description": "Microsoft Windows Kernel - Bitmap Handling Use-After-Free (UAF) (MS15-061) (2)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' Bitmap Handling Use-After-Free (UAF) (2)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4086,7 +4086,7 @@
       "exploits": [
         {
           "edb_id": "38273",
-          "description": "Microsoft Windows Kernel - WindowStation Use-After-Free (UAF) (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' WindowStation Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4116,7 +4116,7 @@
       "exploits": [
         {
           "edb_id": "38272",
-          "description": "Microsoft Windows Kernel - Brush Object Use-After-Free (UAF) (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' Brush Object Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4146,7 +4146,7 @@
       "exploits": [
         {
           "edb_id": "38271",
-          "description": "Microsoft Windows Kernel - 'SURFOBJ' Null Pointer Dereference (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061'/'SURFOBJ' Null Pointer Dereference",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4170,7 +4170,7 @@
         },
         {
           "edb_id": "38270",
-          "description": "Microsoft Windows Kernel - 'win32k!vSolidFillRect' Buffer Overflow (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061'/'win32k!vSolidFillRect' Buffer Overflow",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4199,7 +4199,7 @@
       "exploits": [
         {
           "edb_id": "38269",
-          "description": "Microsoft Windows Kernel - 'HmgAllocateObjectAttr' Use-After-Free (UAF) (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061'/'HmgAllocateObjectAttr' Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4229,7 +4229,7 @@
       "exploits": [
         {
           "edb_id": "38268",
-          "description": "Microsoft Windows Kernel - Pool Buffer Overflow Drawing Caption Bar (MS15-061)",
+          "description": "Microsoft Windows Kernel - 'MS15-061' Pool Buffer Overflow Drawing Caption Bar",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4877,7 +4877,7 @@
       "exploits": [
         {
           "edb_id": "36604",
-          "description": "WebGate WinRDS 2.0.8 - 'PlaySiteAllChannel' Stack Buffer Overflow",
+          "description": "WEBGATE WinRDS 2.0.8 - 'PlaySiteAllChannel' Stack Buffer Overflow",
           "date": "2015-04-02",
           "date_added": "2015-04-02",
           "date_updated": "2026-12-15",
@@ -4907,7 +4907,7 @@
         },
         {
           "edb_id": "36517",
-          "description": "WebGate WinRDS 2.0.8 - 'StopSiteAllChannel' Stack Buffer Overflow",
+          "description": "WEBGATE WinRDS 2.0.8 - 'StopSiteAllChannel' Stack Buffer Overflow",
           "date": "2015-03-27",
           "date_added": "2015-03-27",
           "date_updated": "2026-12-15",
@@ -4943,7 +4943,7 @@
       "exploits": [
         {
           "edb_id": "36505",
-          "description": "WebGate eDVR Manager - 'LoadImage' Remote Stack Buffer Overflow",
+          "description": "WEBGATE eDVR Manager - 'LoadImage' Remote Stack Buffer Overflow",
           "date": "2015-03-26",
           "date_added": "2015-03-26",
           "date_updated": "2026-12-15",
@@ -4971,7 +4971,7 @@
         },
         {
           "edb_id": "36607",
-          "description": "WebGate eDVR Manager 2.6.4 - 'Connect' Stack Buffer Overflow",
+          "description": "WEBGATE eDVR Manager 2.6.4 - 'Connect' Stack Buffer Overflow",
           "date": "2015-04-02",
           "date_added": "2015-04-02",
           "date_updated": "2026-12-15",
@@ -4999,7 +4999,7 @@
         },
         {
           "edb_id": "36602",
-          "description": "WebGate WESP SDK 1.2 - 'ChangePassword' Stack Buffer Overflow",
+          "description": "WEBGATE WESP SDK 1.2 - 'ChangePassword' Stack Buffer Overflow",
           "date": "2015-04-02",
           "date_added": "2015-04-02",
           "date_updated": "2026-12-15",
@@ -5033,7 +5033,7 @@
       "exploits": [
         {
           "edb_id": "36603",
-          "description": "WebGate eDVR Manager 2.6.4 - 'AudioOnlySiteChannel' Stack Buffer Overflow",
+          "description": "WEBGATE eDVR Manager 2.6.4 - 'AudioOnlySiteChannel' Stack Buffer Overflow",
           "date": "2015-04-02",
           "date_added": "2015-04-02",
           "date_updated": "2026-12-15",
@@ -5067,7 +5067,7 @@
         },
         {
           "edb_id": "36606",
-          "description": "WebGate eDVR Manager 2.6.4 - 'SiteChannel' Stack Buffer Overflow",
+          "description": "WEBGATE eDVR Manager 2.6.4 - 'SiteChannel' Stack Buffer Overflow",
           "date": "2015-04-02",
           "date_added": "2015-04-02",
           "date_updated": "2026-12-15",
@@ -5101,7 +5101,7 @@
         },
         {
           "edb_id": "36519",
-          "description": "WebGate eDVR Manager 2.6.4 - 'SiteName' Stack Buffer Overflow",
+          "description": "WEBGATE eDVR Manager 2.6.4 - 'SiteName' Stack Buffer Overflow",
           "date": "2015-03-27",
           "date_added": "2015-03-27",
           "date_updated": "2026-12-15",
@@ -5141,7 +5141,7 @@
       "exploits": [
         {
           "edb_id": "36518",
-          "description": "WebGate Control Center 4.8.7 - 'GetThumbnail' Stack Buffer Overflow",
+          "description": "WEBGATE Control Center 4.8.7 - 'GetThumbnail' Stack Buffer Overflow",
           "date": "2015-03-27",
           "date_added": "2015-03-27",
           "date_updated": "2026-12-15",
@@ -6399,7 +6399,7 @@
       "exploits": [
         {
           "edb_id": "38267",
-          "description": "Microsoft Windows Kernel - 'UserCommitDesktopMemory' Use-After-Free (UAF) (MS15-073)",
+          "description": "Microsoft Windows Kernel - 'MS15-073'/'UserCommitDesktopMemory' Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -6429,7 +6429,7 @@
       "exploits": [
         {
           "edb_id": "38266",
-          "description": "Microsoft Windows Kernel - 'DeferWindowPos' Use-After-Free (UAF) (MS15-073)",
+          "description": "Microsoft Windows Kernel - 'MS15-073'/'DeferWindowPos' Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -6459,7 +6459,7 @@
       "exploits": [
         {
           "edb_id": "37768",
-          "description": "Microsoft Windows 8.1 - DCOM DCE/RPC NTLM Reflection Local Privilege Escalation (LPE) (MS15-076)",
+          "description": "Microsoft Windows 8.1 - 'MS15-076' DCOM DCE/RPC NTLM Reflection Local Privilege Escalation (LPE)",
           "date": "2015-08-13",
           "date_added": "2015-08-13",
           "date_updated": "2015-08-13",
@@ -6518,7 +6518,7 @@
       "exploits": [
         {
           "edb_id": "38222",
-          "description": "Microsoft Windows 8.1 x64 - Font Driver Buffer Overflow (MS15-078) (Metasploit)",
+          "description": "Microsoft Windows 8.1 x64 - 'MS15-078' Font Driver Buffer Overflow (Metasploit)",
           "date": "2015-09-17",
           "date_added": "2015-09-17",
           "date_updated": "2026-12-16",
@@ -6610,7 +6610,7 @@
       "exploits": [
         {
           "edb_id": "38222",
-          "description": "Microsoft Windows 8.1 x64 - Font Driver Buffer Overflow (MS15-078) (Metasploit)",
+          "description": "Microsoft Windows 8.1 x64 - 'MS15-078' Font Driver Buffer Overflow (Metasploit)",
           "date": "2015-09-17",
           "date_added": "2015-09-17",
           "date_updated": "2026-12-16",
@@ -6964,7 +6964,7 @@
       "exploits": [
         {
           "edb_id": "37912",
-          "description": "Microsoft Office 2007 - 'mso.dll' Arbitrary Free (MS15-081)",
+          "description": "Microsoft Office 2007 - 'MS15-081'/'mso.dll' Arbitrary Free",
           "date": "2015-08-21",
           "date_added": "2015-08-21",
           "date_updated": "2015-08-21",
@@ -7082,7 +7082,7 @@
       "exploits": [
         {
           "edb_id": "38279",
-          "description": "Microsoft Windows Kernel - Use-After-Free (UAF) with Printer Device Contexts (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097' Use-After-Free (UAF) with Printer Device Contexts",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -7142,7 +7142,7 @@
       "exploits": [
         {
           "edb_id": "38151",
-          "description": "Microsoft Windows Media Center - Command Execution (MS15-100)",
+          "description": "Microsoft Windows Media Center - 'MS15-100' Command Execution",
           "date": "2015-09-11",
           "date_added": "2015-09-11",
           "date_updated": "2015-09-11",
@@ -7165,7 +7165,7 @@
         },
         {
           "edb_id": "38195",
-          "description": "Microsoft Windows Media Center - MCL (MS15-100) (Metasploit)",
+          "description": "Microsoft Windows Media Center - 'MS15-100' MCL (Metasploit)",
           "date": "2015-09-15",
           "date_added": "2015-09-15",
           "date_updated": "2015-09-15",
@@ -7197,7 +7197,7 @@
       "exploits": [
         {
           "edb_id": "38217",
-          "description": "Microsoft Office 2007 - 'OGL.dll' ValidateBitmapInfo Bounds Check Failure (MS15-097)",
+          "description": "Microsoft Office 2007 - 'MS15-097'/'OGL.dll' ValidateBitmapInfo Bounds Check Failure",
           "date": "2015-09-16",
           "date_added": "2015-09-16",
           "date_updated": "2015-09-16",
@@ -7227,7 +7227,7 @@
       "exploits": [
         {
           "edb_id": "38276",
-          "description": "Microsoft Windows Kernel - 'FlashWindowEx' Memory Corruption (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097'/'FlashWindowEx' Memory Corruption",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -7257,7 +7257,7 @@
       "exploits": [
         {
           "edb_id": "38307",
-          "description": "Microsoft Windows Kernel - 'NtGdiBitBlt' Buffer Overflow (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097'/'NtGdiBitBlt' Buffer Overflow",
           "date": "2015-09-24",
           "date_added": "2015-09-24",
           "date_updated": "2015-09-24",
@@ -7280,7 +7280,7 @@
         },
         {
           "edb_id": "38280",
-          "description": "Microsoft Windows Kernel - 'NtGdiStretchBlt' Pool Buffer Overflow (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097'/'NtGdiStretchBlt' Pool Buffer Overflow",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -7310,7 +7310,7 @@
       "exploits": [
         {
           "edb_id": "38278",
-          "description": "Microsoft Windows Kernel - Use-After-Free (UAF) with Cursor Object (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097' Use-After-Free (UAF) with Cursor Object",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -7340,7 +7340,7 @@
       "exploits": [
         {
           "edb_id": "38277",
-          "description": "Microsoft Windows Kernel - 'bGetRealizedBrush' Use-After-Free (UAF) (MS15-097)",
+          "description": "Microsoft Windows Kernel - 'MS15-097'/'bGetRealizedBrush' Use-After-Free (UAF)",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -7519,7 +7519,7 @@
       "exploits": [
         {
           "edb_id": "38199",
-          "description": "Microsoft Windows - NtUserGetClipboardAccessToken Token Leak (MS15-097)",
+          "description": "Microsoft Windows - 'MS15-097' NtUserGetClipboardAccessToken Token Leak",
           "date": "2015-09-15",
           "date_added": "2015-09-15",
           "date_updated": "2026-12-16",
@@ -7579,7 +7579,7 @@
       "exploits": [
         {
           "edb_id": "38474",
-          "description": "Microsoft Windows 10 - Sandboxed Mount Reparse Point Creation Mitigation Bypass (MS15-111)",
+          "description": "Microsoft Windows 10 - 'MS15-111' Sandboxed Mount Reparse Point Creation Mitigation Bypass",
           "date": "2015-10-15",
           "date_added": "2015-10-15",
           "date_updated": "2015-10-15",
@@ -7608,7 +7608,7 @@
       "exploits": [
         {
           "edb_id": "38580",
-          "description": "Microsoft Windows - NtCreateLowBoxToken Handle Capture Local Denial of Service (DoS) / Privilege Escalation (MS15-111)",
+          "description": "Microsoft Windows - 'MS15-111' NtCreateLowBoxToken Handle Capture Local Denial of Service (DoS) / Privilege Escalation",
           "date": "2015-10-30",
           "date_added": "2015-10-30",
           "date_updated": "2015-11-02",
@@ -12384,7 +12384,7 @@
       "exploits": [
         {
           "edb_id": "37772",
-          "description": "Mozilla Firefox < 39.03 - 'pdf.js' Same Origin Policy",
+          "description": "Mozilla Firefox < 39.0.3 - 'pdf.js' Same Origin Policy Bypass",
           "date": "2015-08-15",
           "date_added": "2015-08-15",
           "date_updated": "2026-12-15",
@@ -12414,7 +12414,7 @@
       "exploits": [
         {
           "edb_id": "37423",
-          "description": "DeDeCMS < 5.7-sp1 - 'install/index.php' Variable Overwrite / Remote Code Execution (RCE)",
+          "description": "DedeCMS < 5.7-sp1 - 'install/index.php' Variable Overwrite / Remote Code Execution (RCE)",
           "date": "2015-06-29",
           "date_added": "2015-07-05",
           "date_updated": "2015-07-05",
@@ -12994,7 +12994,7 @@
       "exploits": [
         {
           "edb_id": "37257",
-          "description": "FiverrScript - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "FiverrScript 7.2 - Cross-Site Request Forgery (CSRF) (Add Admin)",
           "date": "2015-06-10",
           "date_added": "2015-06-10",
           "date_updated": "2015-06-10",
@@ -15593,7 +15593,7 @@
       "exploits": [
         {
           "edb_id": "44667",
-          "description": "Siemens SIMATIC S7-1200 CPU - Cross-Site Request Forgery (CSRF)",
+          "description": "Siemens SIMATIC S7-1200 CPU < 4.1.3 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-05-21",
           "date_added": "2018-05-21",
           "date_updated": "2018-06-15",
@@ -15974,7 +15974,7 @@
       "exploits": [
         {
           "edb_id": "38292",
-          "description": "refbase 0.9.6 - Multiple Vulnerabilities",
+          "description": "refbase 0.9.6 - Multiple SQL Injections (SQLi) / Remote Code Execution (RCE)",
           "date": "2015-09-23",
           "date_added": "2015-09-23",
           "date_updated": "2015-09-23",
@@ -16007,7 +16007,7 @@
       "exploits": [
         {
           "edb_id": "38292",
-          "description": "refbase 0.9.6 - Multiple Vulnerabilities",
+          "description": "refbase 0.9.6 - Multiple SQL Injections (SQLi) / Remote Code Execution (RCE)",
           "date": "2015-09-23",
           "date_added": "2015-09-23",
           "date_updated": "2015-09-23",
@@ -16153,7 +16153,7 @@
       "exploits": [
         {
           "edb_id": "38793",
-          "description": "Microsoft Windows - 'ndis.sys' IOCTL 0x170034 ('ndis!ndisNsiGetIfNameForIfIndex') Pool Buffer Overflow (MS15-117)",
+          "description": "Microsoft Windows - 'MS15-117'/'ndis.sys' IOCTL 0x170034 ('ndis!ndisNsiGetIfNameForIfIndex') Pool Buffer Overflow",
           "date": "2015-11-23",
           "date_added": "2015-11-23",
           "date_updated": "2015-11-23",
@@ -16183,7 +16183,7 @@
       "exploits": [
         {
           "edb_id": "38796",
-          "description": "Microsoft Windows Kernel - Device Contexts and NtGdiSelectBitmap Use-After-Free (UAF) (MS15-115)",
+          "description": "Microsoft Windows Kernel - 'MS15-115' Device Contexts and NtGdiSelectBitmap Use-After-Free (UAF)",
           "date": "2015-11-23",
           "date_added": "2015-11-23",
           "date_updated": "2015-11-23",
@@ -16213,7 +16213,7 @@
       "exploits": [
         {
           "edb_id": "38795",
-          "description": "Microsoft Windows - Race Condition DestroySMWP Use-After-Free (UAF) (MS15-115)",
+          "description": "Microsoft Windows - 'MS15-115' Race Condition DestroySMWP Use-After-Free (UAF)",
           "date": "2015-11-23",
           "date_added": "2015-11-23",
           "date_updated": "2015-11-23",
@@ -16243,7 +16243,7 @@
       "exploits": [
         {
           "edb_id": "38794",
-          "description": "Microsoft Windows - Cursor Object Memory Leak (MS15-115)",
+          "description": "Microsoft Windows - 'MS15-115' Cursor Object Memory Leak",
           "date": "2015-11-23",
           "date_added": "2015-11-23",
           "date_updated": "2015-11-23",
@@ -16333,7 +16333,7 @@
       "exploits": [
         {
           "edb_id": "38912",
-          "description": "Microsoft Windows Media Center - '.Link' File Incorrectly Resolved Reference (MS15-134)",
+          "description": "Microsoft Windows Media Center - 'MS15-134'/'.Link' File Incorrectly Resolved Reference",
           "date": "2015-12-09",
           "date_added": "2015-12-09",
           "date_updated": "2015-12-09",
@@ -16390,7 +16390,7 @@
         },
         {
           "edb_id": "38918",
-          "description": "Microsoft Office/COM Object - 'els.dll' DLL Planting (MS15-132)",
+          "description": "Microsoft Office/COM Object - 'MS15-132'/'els.dll' DLL Planting",
           "date": "2015-12-09",
           "date_added": "2015-12-09",
           "date_updated": "2026-12-16",
@@ -16477,7 +16477,7 @@
         },
         {
           "edb_id": "38968",
-          "description": "Microsoft Office/COM Object - DLL Planting with 'comsvcs.dll' Delay Load of 'mqrt.dll' (MS15-132)",
+          "description": "Microsoft Office/COM Object - 'MS15-132' DLL Planting with 'comsvcs.dll' Delay Load of 'mqrt.dll'",
           "date": "2015-12-14",
           "date_added": "2015-12-14",
           "date_updated": "2015-12-14",
@@ -17634,7 +17634,7 @@
       "exploits": [
         {
           "edb_id": "38034",
-          "description": "Cyberoam Firewall CR500iNG-XP 10.6.2 MR-1 - Blind SQL Injection (SQLi)",
+          "description": "Cyberoam Firewall CR500iNG-XP <= 10.6.2 MR-1 - 'username' Blind SQL Injection (SQLi)",
           "date": "2015-08-31",
           "date_added": "2015-08-31",
           "date_updated": "2015-08-31",
@@ -17978,7 +17978,7 @@
       "exploits": [
         {
           "edb_id": "38098",
-          "description": "JSPMySQL Administrador - Multiple Vulnerabilities",
+          "description": "JSPMySQL Administrador - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
           "date": "2015-09-07",
           "date_added": "2015-09-07",
           "date_updated": "2015-09-07",
@@ -18008,7 +18008,7 @@
       "exploits": [
         {
           "edb_id": "38098",
-          "description": "JSPMySQL Administrador - Multiple Vulnerabilities",
+          "description": "JSPMySQL Administrador - Cross-Site Request Forgery (CSRF) / Cross-Site Scripting (XSS)",
           "date": "2015-09-07",
           "date_added": "2015-09-07",
           "date_updated": "2015-09-07",
@@ -18129,7 +18129,7 @@
       "exploits": [
         {
           "edb_id": "38369",
-          "description": "Bosch Security Systems Dinion NBN-498 - Web Interface XML Injection",
+          "description": "Bosch Security Systems Dinion NBN-498 4.54.0026 - XML Injection",
           "date": "2015-10-01",
           "date_added": "2015-10-01",
           "date_updated": "2015-10-01",
@@ -19480,7 +19480,7 @@
       "exploits": [
         {
           "edb_id": "38292",
-          "description": "refbase 0.9.6 - Multiple Vulnerabilities",
+          "description": "refbase 0.9.6 - Multiple SQL Injections (SQLi) / Remote Code Execution (RCE)",
           "date": "2015-09-23",
           "date_added": "2015-09-23",
           "date_updated": "2015-09-23",
@@ -19513,7 +19513,7 @@
       "exploits": [
         {
           "edb_id": "38292",
-          "description": "refbase 0.9.6 - Multiple Vulnerabilities",
+          "description": "refbase 0.9.6 - Multiple SQL Injections (SQLi) / Remote Code Execution (RCE)",
           "date": "2015-09-23",
           "date_added": "2015-09-23",
           "date_updated": "2015-09-23",
@@ -19784,7 +19784,7 @@
       "exploits": [
         {
           "edb_id": "39559",
-          "description": "TeamPass 2.1.24 - Multiple Vulnerabilities",
+          "description": "TeamPass <= 2.1.24 - Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / SQL Injection (SQLi)",
           "date": "2016-03-14",
           "date_added": "2016-03-14",
           "date_updated": "2016-03-14",
@@ -19811,7 +19811,7 @@
       "exploits": [
         {
           "edb_id": "39559",
-          "description": "TeamPass 2.1.24 - Multiple Vulnerabilities",
+          "description": "TeamPass <= 2.1.24 - Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / SQL Injection (SQLi)",
           "date": "2016-03-14",
           "date_added": "2016-03-14",
           "date_updated": "2016-03-14",
@@ -19838,7 +19838,7 @@
       "exploits": [
         {
           "edb_id": "39559",
-          "description": "TeamPass 2.1.24 - Multiple Vulnerabilities",
+          "description": "TeamPass <= 2.1.24 - Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF) / SQL Injection (SQLi)",
           "date": "2016-03-14",
           "date_added": "2016-03-14",
           "date_updated": "2016-03-14",
@@ -21927,7 +21927,7 @@
       "exploits": [
         {
           "edb_id": "39266",
-          "description": "SeaWell Networks Spectrum - Multiple Vulnerabilities",
+          "description": "SeaWell Networks Spectrum 02.05.00 - Default Credentials / Directory Traversal / Missing Authorization",
           "date": "2016-01-18",
           "date_added": "2016-01-18",
           "date_updated": "2016-01-18",
@@ -21958,7 +21958,7 @@
       "exploits": [
         {
           "edb_id": "39266",
-          "description": "SeaWell Networks Spectrum - Multiple Vulnerabilities",
+          "description": "SeaWell Networks Spectrum 02.05.00 - Default Credentials / Directory Traversal / Missing Authorization",
           "date": "2016-01-18",
           "date_added": "2016-01-18",
           "date_updated": "2016-01-18",
@@ -21989,7 +21989,7 @@
       "exploits": [
         {
           "edb_id": "39266",
-          "description": "SeaWell Networks Spectrum - Multiple Vulnerabilities",
+          "description": "SeaWell Networks Spectrum 02.05.00 - Default Credentials / Directory Traversal / Missing Authorization",
           "date": "2016-01-18",
           "date_added": "2016-01-18",
           "date_updated": "2016-01-18",
@@ -22020,7 +22020,7 @@
       "exploits": [
         {
           "edb_id": "39475",
-          "description": "QuickHeal 16.00 - 'webssx.sys' Driver Memory Corruption Crash (PoC)",
+          "description": "Quick Heal 16.00 - 'webssx.sys' Driver Memory Corruption Crash (PoC)",
           "date": "2016-02-19",
           "date_added": "2016-02-19",
           "date_updated": "2016-02-19",
@@ -23731,7 +23731,7 @@
       "exploits": [
         {
           "edb_id": "42444",
-          "description": "Red-Gate SQL Monitor < 3.10 / < 4.2 - Authentication Bypass",
+          "description": "Redgate SQL Monitor < 3.10 / < 4.2 - Authentication Bypass",
           "date": "2017-08-10",
           "date_added": "2017-08-10",
           "date_updated": "2017-08-14",

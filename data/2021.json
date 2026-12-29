@@ -326,7 +326,7 @@
       "exploits": [
         {
           "edb_id": "49478",
-          "description": "Tenda AC5 AC1200 Wireless - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
+          "description": "Tenda AC5 AC1200 Wireless 15.03.06.47_multi - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
           "date": "2021-01-26",
           "date_added": "2021-01-26",
           "date_updated": "2021-01-26",
@@ -1219,7 +1219,7 @@
       "exploits": [
         {
           "edb_id": "49930",
-          "description": "Products.PluggableAuthService 2.6.0 - Open Redirect",
+          "description": "Products.PluggableAuthService < 2.6.1 - 'came_from' Open Redirect",
           "date": "2021-06-02",
           "date_added": "2021-06-02",
           "date_updated": "2026-12-15",
@@ -1643,7 +1643,7 @@
       "exploits": [
         {
           "edb_id": "50289",
-          "description": "Facebook ParlAI 1.0.0 - Deserialization of Untrusted Data in parlai",
+          "description": "Facebook ParlAI < 1.1.0 - Deserialization of Untrusted Data",
           "date": "2021-09-13",
           "date_added": "2021-09-13",
           "date_updated": "2026-12-15",
@@ -1672,7 +1672,7 @@
       "exploits": [
         {
           "edb_id": "50082",
-          "description": "Wordpress Plugin Modern Events Calendar 5.16.2 - Authenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Modern Events Calendar < 5.16.5 - Authenticated Remote Code Execution (RCE)",
           "date": "2021-07-02",
           "date_added": "2021-07-02",
           "date_updated": "2021-07-02",
@@ -1699,7 +1699,7 @@
       "exploits": [
         {
           "edb_id": "50084",
-          "description": "Wordpress Plugin Modern Events Calendar 5.16.2 - Unauthenticated Event export",
+          "description": "WordPress Plugin Modern Events Calendar < 5.16.5 - Unauthenticated Event Export",
           "date": "2021-07-02",
           "date_added": "2021-07-02",
           "date_updated": "2021-07-02",
@@ -1726,7 +1726,7 @@
       "exploits": [
         {
           "edb_id": "50093",
-          "description": "Wordpress Plugin Backup Guard 1.5.8 - Authenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Backup Guard < 1.6.0 - Authenticated Remote Code Execution (RCE)",
           "date": "2021-07-05",
           "date_added": "2021-07-05",
           "date_updated": "2021-07-05",
@@ -2077,7 +2077,7 @@
       "exploits": [
         {
           "edb_id": "49912",
-          "description": "WordPress Plugin LifterLMS 4.21.0 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin LifterLMS < 4.21.1 - 'State' Stored Cross-Site Scripting (XSS)",
           "date": "2021-05-28",
           "date_added": "2021-05-28",
           "date_updated": "2021-05-28",
@@ -2131,7 +2131,7 @@
       "exploits": [
         {
           "edb_id": "50115",
-          "description": "Wordpress Plugin SP Project & Document Manager 4.21 - Authenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin SP Project & Document Manager 4.21 - Authenticated Remote Code Execution (RCE)",
           "date": "2021-07-08",
           "date_added": "2021-07-08",
           "date_updated": "2026-11-23",
@@ -2374,7 +2374,7 @@
       "exploits": [
         {
           "edb_id": "50520",
-          "description": "WordPress Plugin WPSchoolPress 2.1.16 - Multiple Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin WPSchoolPress < 2.1.17 - Multiple Stored Cross-Site Scripting (XSS)",
           "date": "2021-11-15",
           "date_added": "2021-11-15",
           "date_updated": "2021-11-15",
@@ -2455,7 +2455,7 @@
       "exploits": [
         {
           "edb_id": "50766",
-          "description": "WordPress Plugin Perfect Survey - Unauthenticated 1.5.1 - SQL Injection (SQLi)",
+          "description": "WordPress Plugin Perfect Survey < 1.5.2 - Unauthenticated SQL Injection (SQLi)",
           "date": "2022-02-21",
           "date_added": "2022-02-21",
           "date_updated": "2022-02-21",
@@ -2482,7 +2482,7 @@
       "exploits": [
         {
           "edb_id": "50695",
-          "description": "Wordpress Plugin Download Monitor WordPress V 4.4.4 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin Download Monitor 4.4.4 - Authenticated SQL Injection (SQLi)",
           "date": "2022-02-02",
           "date_added": "2022-02-02",
           "date_updated": "2022-02-02",
@@ -2725,7 +2725,7 @@
       "exploits": [
         {
           "edb_id": "50617",
-          "description": "WordPress Plugin Contact Form Entries 1.1.6 - Unauthenticated Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Contact Form Entries < 1.1.7 - 'Client-IP' Unauthenticated Stored Cross-Site Scripting (XSS)",
           "date": "2022-01-05",
           "date_added": "2022-01-05",
           "date_updated": "2026-11-23",
@@ -3097,7 +3097,7 @@
       "exploits": [
         {
           "edb_id": "50068",
-          "description": "Atlassian Jira Server Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
+          "description": "Atlassian Jira Server/Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
           "date": "2021-06-28",
           "date_added": "2021-06-28",
           "date_updated": "2021-10-29",
@@ -3367,7 +3367,7 @@
       "exploits": [
         {
           "edb_id": "49529",
-          "description": "Jenzabar 9.2.2 - 'query' Reflected Cross-Site Scripting (XSS)",
+          "description": "Jenzabar 9.2.0 <= 9.2.2 - 'query' Reflected Cross-Site Scripting (XSS)",
           "date": "2021-02-08",
           "date_added": "2021-02-08",
           "date_updated": "2021-02-08",
@@ -4512,7 +4512,7 @@
       "exploits": [
         {
           "edb_id": "49763",
-          "description": "CITSmart ITSM 9.1.2.27 - 'query' Authenticated Time-based Blind SQL Injection (SQLi)",
+          "description": "CITSmart ITSM < 9.1.2.28 - 'query' Authenticated Time-Based Blind SQL Injection (SQLi)",
           "date": "2021-04-14",
           "date_added": "2021-04-14",
           "date_updated": "2021-04-14",
@@ -4707,7 +4707,7 @@
       "exploits": [
         {
           "edb_id": "49659",
-          "description": "VestaCP 0.9.8 - File Upload Cross-Site Request Forgery (CSRF)",
+          "description": "VestaCP <= 0.9.8-27 - File Upload Cross-Site Request Forgery (CSRF)",
           "date": "2021-03-17",
           "date_added": "2021-03-17",
           "date_updated": "2021-03-17",
@@ -5577,7 +5577,7 @@
       "exploits": [
         {
           "edb_id": "49775",
-          "description": "Multilaser Router RE018 AC1200 - Cross-Site Request Forgery (CSRF) (Enable Remote Access)",
+          "description": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Cross-Site Request Forgery (CSRF) (Enable Remote Access)",
           "date": "2021-04-21",
           "date_added": "2021-04-21",
           "date_updated": "2021-04-26",
@@ -6117,7 +6117,7 @@
       "exploits": [
         {
           "edb_id": "50394",
-          "description": "Maian-Cart 3.8 - 'elfinder' Unauthenticated Remote Code Execution (RCE)",
+          "description": "Maian Cart 3.8 - 'elfinder' Unauthenticated Remote Code Execution (RCE)",
           "date": "2021-10-08",
           "date_added": "2021-10-08",
           "date_updated": "2021-10-08",
@@ -7091,7 +7091,7 @@
       "exploits": [
         {
           "edb_id": "50080",
-          "description": "AKCP sensorProbe SPX476 - Multiple Cross-Site Scripting (XSS)",
+          "description": "AKCP sensorProbe SPX476 < SP480-20210624 - Multiple Stored Cross-Site Scripting (XSS)",
           "date": "2021-07-02",
           "date_added": "2021-07-02",
           "date_updated": "2021-07-02",
@@ -7577,7 +7577,7 @@
       "exploits": [
         {
           "edb_id": "50694",
-          "description": "Chamilo LMS 1.11.14 - Account Takeover",
+          "description": "Chamilo LMS 1.11.14 - Stored Cross-Site Scripting (XSS)",
           "date": "2022-02-02",
           "date_added": "2022-02-02",
           "date_updated": "2022-02-02",
@@ -7922,7 +7922,7 @@
       "exploits": [
         {
           "edb_id": "50580",
-          "description": "Wordpress Plugin Catch Themes Demo Import 1.6.1 - Authenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Catch Themes Demo Import 1.6.1 - Authenticated Remote Code Execution (RCE)",
           "date": "2021-12-09",
           "date_added": "2021-12-09",
           "date_updated": "2026-11-23",
@@ -7976,7 +7976,7 @@
       "exploits": [
         {
           "edb_id": "50097",
-          "description": "perfexcrm 1.10 - 'State' Stored Cross-Site Scripting (XSS)",
+          "description": "Perfex CRM 1.10 - 'State' Stored Cross-Site Scripting (XSS)",
           "date": "2021-07-06",
           "date_added": "2021-07-06",
           "date_updated": "2026-12-11",
@@ -10617,7 +10617,7 @@
         },
         {
           "edb_id": "51183",
-          "description": "ManageEngine AD Manager Plus 7122 - 'Log4Shell' Remote Code Execution (RCE)",
+          "description": "ManageEngine ADManager Plus 7122 - 'Log4Shell' Remote Code Execution (RCE)",
           "date": "2023-04-01",
           "date_added": "2023-04-01",
           "date_updated": "2026-12-18",
@@ -11907,7 +11907,7 @@
       "exploits": [
         {
           "edb_id": "50935",
-          "description": "Telesquare TLR-2005KSH - Arbitrary File Delete",
+          "description": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Delete",
           "date": "2022-05-12",
           "date_added": "2022-05-12",
           "date_updated": "2022-05-12",
@@ -13118,7 +13118,7 @@
       "exploits": [
         {
           "edb_id": "50408",
-          "description": "Cypress Solutions CTM-200 2.7.1 - Root Remote OS Command Injection",
+          "description": "Cypress Solutions CTM-200 2.7.1 - Authenticated Root Remote OS Command Injection",
           "date": "2021-10-13",
           "date_added": "2021-10-13",
           "date_updated": "2026-12-15",
@@ -14445,7 +14445,7 @@
       "exploits": [
         {
           "edb_id": "50211",
-          "description": "GeoVision Geowebserver 5.3.3 - Local File Inclusion (LFI)",
+          "description": "GeoVision Geowebserver <= 5.3.3 - Directory Traversal / Cross-Site Scripting (XSS)",
           "date": "2021-08-17",
           "date_added": "2021-08-17",
           "date_updated": "2026-11-23",
@@ -16139,27 +16139,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49712",
-          "description": "'customhs_js_content' - 'customhs_js_content' Cross-Site Request Forgery (CSRF)",
-          "date": "2021-03-26",
-          "date_added": "2021-03-26",
-          "date_updated": "2026-12-11",
-          "author": "Abhishek Joshi",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49712.html",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49712"
-          ]
-        },
-        {
           "edb_id": "49816",
           "description": "GetSimple CMS Custom JS 0.1 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS) / Remote Code Execution (RCE)",
           "date": "2021-05-03",
@@ -16178,6 +16157,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/49816"
+          ]
+        },
+        {
+          "edb_id": "49712",
+          "description": "GetSimple CMS Plugin Custom JS 0.1 - 'customhs_js_content' Cross-Site Request Forgery (CSRF)",
+          "date": "2021-03-26",
+          "date_added": "2021-03-26",
+          "date_updated": "2026-12-11",
+          "author": "Abhishek Joshi",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49712.html",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49712"
           ]
         }
       ]
@@ -17667,7 +17667,7 @@
       "exploits": [
         {
           "edb_id": "50447",
-          "description": "Balbooa Joomla Forms Builder 2.0.6 - Unauthenticated SQL Injection (SQLi)",
+          "description": "Joomla! Component Balbooa Joomla Forms Builder 2.0.6 - Unauthenticated SQL Injection (SQLi)",
           "date": "2021-10-25",
           "date_added": "2021-10-25",
           "date_updated": "2026-11-23",
@@ -17721,7 +17721,7 @@
       "exploits": [
         {
           "edb_id": "50378",
-          "description": "Wordpress Plugin TheCartPress 1.5.3.6 - Unauthenticated Privilege Escalation",
+          "description": "WordPress Plugin TheCartPress 1.5.3.6 - Unauthenticated Privilege Escalation",
           "date": "2021-10-05",
           "date_added": "2021-10-05",
           "date_updated": "2026-11-23",
@@ -18120,7 +18120,7 @@
       "exploits": [
         {
           "edb_id": "49407",
-          "description": "OpenCart 3.0.36 - ATO via Cross-Site Request Forgery (CSRF)",
+          "description": "OpenCart 3.0.3.6 - Cross-Site Request Forgery (CSRF) / Account Takeover",
           "date": "2021-01-11",
           "date_added": "2021-01-11",
           "date_updated": "2026-11-23",
@@ -18579,7 +18579,7 @@
       "exploits": [
         {
           "edb_id": "49839",
-          "description": "Wordpress Plugin WP Super Edit 2.5.4 - Remote File Upload",
+          "description": "WordPress Plugin WP Super Edit 2.5.4 - Remote File Upload",
           "date": "2021-05-06",
           "date_added": "2021-05-06",
           "date_updated": "2026-11-23",
@@ -18660,7 +18660,7 @@
       "exploits": [
         {
           "edb_id": "49866",
-          "description": "Podcast Generator 3.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
+          "description": "Podcast Generator < 3.1.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
           "date": "2021-05-14",
           "date_added": "2021-05-14",
           "date_updated": "2026-11-23",

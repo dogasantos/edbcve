@@ -92,6 +92,31 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "47220",
+          "description": "Cisco Adaptive Security Appliance - Directory Traversal (Metasploit)",
+          "date": "2019-08-12",
+          "date_added": "2019-08-12",
+          "date_updated": "2026-12-15",
+          "author": "Angelo Ruwantha",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "443",
+          "verified": false,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "cisco-sa-20180606-asaftd"
+          ],
+          "file": "exploits/hardware/webapps/47220.rb",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/47220"
+          ]
+        },
+        {
           "edb_id": "44956",
           "description": "Cisco Adaptive Security Appliance - Path Traversal",
           "date": "2018-06-28",
@@ -114,31 +139,6 @@
           "source_url": "https://github.com/yassineaboukir/CVE-2018-0296",
           "urls": [
             "https://www.exploit-db.com/exploits/44956"
-          ]
-        },
-        {
-          "edb_id": "47220",
-          "description": "Cisco Adaptive Security Appliance - Path Traversal (Metasploit)",
-          "date": "2019-08-12",
-          "date_added": "2019-08-12",
-          "date_updated": "2026-12-15",
-          "author": "Angelo Ruwantha",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "443",
-          "verified": false,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "cisco-sa-20180606-asaftd"
-          ],
-          "file": "exploits/hardware/webapps/47220.rb",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/47220"
           ]
         }
       ]
@@ -296,7 +296,7 @@
       "exploits": [
         {
           "edb_id": "45015",
-          "description": "QNAP Qcenter Virtual Appliance - Multiple Vulnerabilities",
+          "description": "QNAP Qcenter Virtual Appliance 1.6.1056/1.6.1075 - Credential Disclosure / Multiple Command Injections",
           "date": "2018-07-13",
           "date_added": "2018-07-13",
           "date_updated": "2018-07-13",
@@ -347,7 +347,7 @@
       "exploits": [
         {
           "edb_id": "45015",
-          "description": "QNAP Qcenter Virtual Appliance - Multiple Vulnerabilities",
+          "description": "QNAP Qcenter Virtual Appliance 1.6.1056/1.6.1075 - Credential Disclosure / Multiple Command Injections",
           "date": "2018-07-13",
           "date_added": "2018-07-13",
           "date_updated": "2018-07-13",
@@ -398,7 +398,7 @@
       "exploits": [
         {
           "edb_id": "45015",
-          "description": "QNAP Qcenter Virtual Appliance - Multiple Vulnerabilities",
+          "description": "QNAP Qcenter Virtual Appliance 1.6.1056/1.6.1075 - Credential Disclosure / Multiple Command Injections",
           "date": "2018-07-13",
           "date_added": "2018-07-13",
           "date_updated": "2018-07-13",
@@ -425,7 +425,7 @@
       "exploits": [
         {
           "edb_id": "45015",
-          "description": "QNAP Qcenter Virtual Appliance - Multiple Vulnerabilities",
+          "description": "QNAP Qcenter Virtual Appliance 1.6.1056/1.6.1075 - Credential Disclosure / Multiple Command Injections",
           "date": "2018-07-13",
           "date_added": "2018-07-13",
           "date_updated": "2018-07-13",
@@ -452,7 +452,7 @@
       "exploits": [
         {
           "edb_id": "45015",
-          "description": "QNAP Qcenter Virtual Appliance - Multiple Vulnerabilities",
+          "description": "QNAP Qcenter Virtual Appliance 1.6.1056/1.6.1075 - Credential Disclosure / Multiple Command Injections",
           "date": "2018-07-13",
           "date_added": "2018-07-13",
           "date_updated": "2018-07-13",
@@ -479,7 +479,7 @@
       "exploits": [
         {
           "edb_id": "45348",
-          "description": "QNAP Photo Station 5.7.0 - Cross-Site Scripting (XSS)",
+          "description": "QNAP Photo Station <= 5.7.0 - Cross-Site Scripting (XSS)",
           "date": "2018-09-07",
           "date_added": "2018-09-07",
           "date_updated": "2018-09-07",
@@ -3893,7 +3893,7 @@
       "exploits": [
         {
           "edb_id": "45048",
-          "description": "Apple JavaScript Core - Arbitrary Code Execution",
+          "description": "Apple JavaScriptCore - Arbitrary Code Execution",
           "date": "2018-07-11",
           "date_added": "2018-07-18",
           "date_updated": "2018-07-18",
@@ -5502,7 +5502,7 @@
       "exploits": [
         {
           "edb_id": "43479",
-          "description": "WordPress Plugin Events Calendar - 'event_id' SQL Injection (SQLi)",
+          "description": "WordPress Plugin Events Calendar 1.0 - 'event_id' SQL Injection (SQLi)",
           "date": "2018-01-10",
           "date_added": "2018-01-10",
           "date_updated": "2018-01-10",
@@ -6130,7 +6130,7 @@
       "exploits": [
         {
           "edb_id": "43898",
-          "description": "Dodocool DC38 N300 - Cross-Site Request Forgery (CSRF)",
+          "description": "Dodocool DC38 N300 RTN2-AW.GD.R3465.1.20161103 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-01-26",
           "date_added": "2018-01-26",
           "date_updated": "2018-01-26",
@@ -7945,7 +7945,7 @@
       "exploits": [
         {
           "edb_id": "43981",
-          "description": "Netis WF2419 Router - Cross-Site Scripting (XSS)",
+          "description": "Netis WF2419 Router 3.2.41381 - Cross-Site Scripting (XSS)",
           "date": "2018-02-05",
           "date_added": "2018-02-05",
           "date_updated": "2018-02-05",
@@ -8757,7 +8757,7 @@
       "exploits": [
         {
           "edb_id": "44043",
-          "description": "iBall WRA150N - Multiple Vulnerabilities",
+          "description": "iBall WRA150N 1.2.6 build 110401 Rel.47776n - Hard-coded Credentials / Command Injection",
           "date": "2018-01-29",
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
@@ -8813,7 +8813,7 @@
       "exploits": [
         {
           "edb_id": "43919",
-          "description": "Netis WF2419 Router - Cross-Site Request Forgery (CSRF)",
+          "description": "Netis WF2419 Router 2.2.36123 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-01-28",
           "date_added": "2018-01-28",
           "date_updated": "2026-11-23",
@@ -9890,7 +9890,7 @@
       "exploits": [
         {
           "edb_id": "44016",
-          "description": "Multi Language Olx Clone Script - Cross-Site Scripting (XSS)",
+          "description": "Multi Language Olx Clone Script 2.0.6 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-02-10",
           "date_added": "2018-02-10",
           "date_updated": "2018-02-10",
@@ -10220,7 +10220,7 @@
       "exploits": [
         {
           "edb_id": "44219",
-          "description": "D-Link DIR-600M Wireless - Cross-Site Scripting (XSS)",
+          "description": "D-Link DIR-600M Wireless 3.01 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-03-02",
           "date_added": "2018-03-02",
           "date_updated": "2018-03-02",
@@ -11131,7 +11131,7 @@
       "exploits": [
         {
           "edb_id": "46102",
-          "description": "ZTE MF65 BD_HDV6MF65V1.0.0B05 - Cross-Site Scripting (XSS)",
+          "description": "ZTE MF65 BD_HDV6MF65V1.0.0B05 - 'cmd' Reflected Cross-Site Scripting (XSS)",
           "date": "2019-01-09",
           "date_added": "2019-01-09",
           "date_updated": "2019-01-09",
@@ -13371,7 +13371,7 @@
       "exploits": [
         {
           "edb_id": "47975",
-          "description": "Microsoft Windows 10 - Theme API 'ThemePack' File Parsing",
+          "description": "Microsoft Windows 10 - Theme API 'ThemePack' File Parsing Directory Traversal",
           "date": "2020-01-29",
           "date_added": "2020-01-29",
           "date_updated": "2020-01-29",
@@ -14399,7 +14399,7 @@
       "exploits": [
         {
           "edb_id": "44320",
-          "description": "Coship RT3052 Wireless Router - Stored Cross-Site Scripting (XSS)",
+          "description": "Coship RT3052 Wireless Router 4.0.0.48 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-03-20",
           "date_added": "2018-03-20",
           "date_updated": "2018-04-18",
@@ -15131,7 +15131,7 @@
       "exploits": [
         {
           "edb_id": "44375",
-          "description": "Systematic SitAware - NVG Denial of Service (DoS)",
+          "description": "Systematic SitAware 6.4 SP2 - NVG Denial of Service (DoS)",
           "date": "2018-03-30",
           "date_added": "2018-03-30",
           "date_updated": "2018-03-30",
@@ -15854,7 +15854,7 @@
       "exploits": [
         {
           "edb_id": "49036",
-          "description": "ASUS TM-AC1900 - Arbitrary Command Execution (Metasploit)",
+          "description": "ASUS TM-AC1900 - Authenticated Arbitrary Command Execution (Metasploit)",
           "date": "2020-11-13",
           "date_added": "2020-11-13",
           "date_updated": "2026-11-23",
@@ -16501,7 +16501,7 @@
       "exploits": [
         {
           "edb_id": "44447",
-          "description": "Joomla! Convert Forms 2.0.3 - Formula Injection (CSV Injection)",
+          "description": "Joomla! Component Convert Forms 2.0.3 - Formula Injection (CSV Injection)",
           "date": "2018-04-12",
           "date_added": "2018-04-12",
           "date_updated": "2018-04-16",
@@ -17222,7 +17222,7 @@
       "exploits": [
         {
           "edb_id": "44503",
-          "description": "UK Cookie Consent - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin UK Cookie Consent 2.3.9 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-04-24",
           "date_added": "2018-04-24",
           "date_updated": "2018-04-24",
@@ -17384,7 +17384,7 @@
       "exploits": [
         {
           "edb_id": "44547",
-          "description": "MyBB Threads to Link Plugin 1.3 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Threads to Link 1.3 - Cross-Site Scripting (XSS)",
           "date": "2018-04-26",
           "date_added": "2018-04-26",
           "date_updated": "2018-04-26",
@@ -17692,7 +17692,7 @@
       "exploits": [
         {
           "edb_id": "44608",
-          "description": "MyBB Latest Posts on Profile Plugin 1.1 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Latest Posts on Profile 1.1 - Cross-Site Scripting (XSS)",
           "date": "2018-05-10",
           "date_added": "2018-05-10",
           "date_updated": "2018-05-10",
@@ -18652,7 +18652,7 @@
       "exploits": [
         {
           "edb_id": "44867",
-          "description": "WordPress Plugin Pie Register < 3.0.9 - Blind SQL Injection (SQLi)",
+          "description": "WordPress Plugin Pie Register <= 3.0.9 - 'order' Blind SQL Injection (SQLi)",
           "date": "2018-06-11",
           "date_added": "2018-06-11",
           "date_updated": "2018-06-12",
@@ -18706,7 +18706,7 @@
       "exploits": [
         {
           "edb_id": "44624",
-          "description": "MyBB Admin Notes Plugin 1.1 - Cross-Site Request Forgery (CSRF)",
+          "description": "MyBB Plugin Admin Notes 1.1 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-05-16",
           "date_added": "2018-05-16",
           "date_updated": "2026-11-23",
@@ -19175,7 +19175,7 @@
       "exploits": [
         {
           "edb_id": "44754",
-          "description": "MyBB Moderator Log Notes Plugin 1.1 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Moderator Log Notes 1.1 - Cross-Site Scripting (XSS)",
           "date": "2018-05-25",
           "date_added": "2018-05-25",
           "date_updated": "2026-11-23",
@@ -19343,7 +19343,7 @@
       "exploits": [
         {
           "edb_id": "46720",
-          "description": "ASUS HG100 - Denial of Service (DoS)",
+          "description": "ASUS HG100 1.05.12 - Denial of Service (DoS)",
           "date": "2019-04-17",
           "date_added": "2019-04-17",
           "date_updated": "2026-11-23",
@@ -19372,7 +19372,7 @@
       "exploits": [
         {
           "edb_id": "45224",
-          "description": "MyBB Moderator Log Notes Plugin 1.1 - Cross-Site Request Forgery (CSRF)",
+          "description": "MyBB Plugin Moderator Log Notes 1.1 - Cross-Site Request Forgery (CSRF)",
           "date": "2018-08-20",
           "date_added": "2018-08-20",
           "date_updated": "2018-08-27",
@@ -19888,7 +19888,7 @@
       "exploits": [
         {
           "edb_id": "44839",
-          "description": "Brother HL Series Printers 1.15 - Cross-Site Scripting (XSS)",
+          "description": "Brother HL Series Printers 1.15 - 'url' Reflected Cross-Site Scripting (XSS)",
           "date": "2018-06-04",
           "date_added": "2018-06-05",
           "date_updated": "2018-06-05",
@@ -19942,7 +19942,7 @@
       "exploits": [
         {
           "edb_id": "44831",
-          "description": "EMS Master Calendar < 8.0.0.20180520 - Cross-Site Scripting (XSS)",
+          "description": "EMS Master Calendar < 8.0.0.20180520 - Reflected Cross-Site Scripting (XSS)",
           "date": "2018-06-04",
           "date_added": "2018-06-04",
           "date_updated": "2018-06-05",
@@ -20158,7 +20158,7 @@
       "exploits": [
         {
           "edb_id": "44833",
-          "description": "MyBB Recent Threads Plugin 1.0 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Recent Threads 1.0 - Cross-Site Scripting (XSS)",
           "date": "2018-06-05",
           "date_added": "2018-06-05",
           "date_updated": "2018-06-05",
@@ -20212,7 +20212,7 @@
       "exploits": [
         {
           "edb_id": "45942",
-          "description": "NEC Univerge Sv9100 WebPro - 6.00 - Predictable Session ID / Clear Text Password Storage",
+          "description": "NEC Univerge Sv9100 WebPro 6.00.00 - Predictable Session ID / Clear Text Password Storage",
           "date": "2018-12-04",
           "date_added": "2018-12-04",
           "date_updated": "2018-12-04",
@@ -20241,7 +20241,7 @@
       "exploits": [
         {
           "edb_id": "45942",
-          "description": "NEC Univerge Sv9100 WebPro - 6.00 - Predictable Session ID / Clear Text Password Storage",
+          "description": "NEC Univerge Sv9100 WebPro 6.00.00 - Predictable Session ID / Clear Text Password Storage",
           "date": "2018-12-04",
           "date_added": "2018-12-04",
           "date_updated": "2018-12-04",
@@ -21271,7 +21271,7 @@
       "exploits": [
         {
           "edb_id": "44985",
-          "description": "PolarisOffice 2017 8 - Remote Code Execution (RCE)",
+          "description": "Polaris Office 2017 8 - Remote Code Execution (RCE)",
           "date": "2018-07-06",
           "date_added": "2018-07-06",
           "date_updated": "2018-07-06",
@@ -22476,7 +22476,7 @@
       "exploits": [
         {
           "edb_id": "45970",
-          "description": "TP-Link wireless router Archer C1200 - Cross-Site Scripting (XSS)",
+          "description": "TP-Link wireless router Archer C1200 - Reflected Cross-Site Scripting (XSS)",
           "date": "2018-12-11",
           "date_added": "2018-12-11",
           "date_updated": "2018-12-12",
@@ -23401,7 +23401,7 @@
       "exploits": [
         {
           "edb_id": "45057",
-          "description": "MyBB New Threads Plugin 1.1 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin New Threads 1.1 - Cross-Site Scripting (XSS)",
           "date": "2018-07-19",
           "date_added": "2018-07-19",
           "date_updated": "2018-07-19",
@@ -23546,7 +23546,7 @@
       "exploits": [
         {
           "edb_id": "45336",
-          "description": "Tenda ADSL Router D152 - Cross-Site Scripting (XSS)",
+          "description": "Tenda ADSL Router D152 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-09-05",
           "date_added": "2018-09-05",
           "date_updated": "2018-09-06",
@@ -23629,7 +23629,7 @@
       "exploits": [
         {
           "edb_id": "46384",
-          "description": "MyBB Trash Bin Plugin 1.1.3 - Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+          "description": "MyBB Plugin Trash Bin 1.1.3 - Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
           "date": "2019-02-15",
           "date_added": "2019-02-15",
           "date_updated": "2019-02-15",
@@ -23986,7 +23986,7 @@
       "exploits": [
         {
           "edb_id": "46347",
-          "description": "MyBB Bans List 1.0 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Ban List 1.0 - Cross-Site Scripting (XSS)",
           "date": "2019-02-11",
           "date_added": "2019-02-11",
           "date_updated": "2026-11-23",
@@ -24150,7 +24150,7 @@
       "exploits": [
         {
           "edb_id": "45178",
-          "description": "MyBB Thank You/Like Plugin 3.0.0 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Thank You/Like System 3.0.0 - Cross-Site Scripting (XSS)",
           "date": "2018-08-10",
           "date_added": "2018-08-10",
           "date_updated": "2018-08-10",
@@ -24828,7 +24828,7 @@
       "exploits": [
         {
           "edb_id": "45242",
-          "description": "Geutebrueck re_porter 16 - Cross-Site Scripting (XSS)",
+          "description": "Geutebrueck re_porter 16 - Reflected Cross-Site Scripting (XSS)",
           "date": "2018-08-22",
           "date_added": "2018-08-22",
           "date_updated": "2018-08-22",
@@ -27180,27 +27180,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "49627",
-          "description": "Joomla JCK Editor 6.4.4 - 'parent' SQL Injection (SQLi)",
-          "date": "2021-03-08",
-          "date_added": "2021-03-08",
-          "date_updated": "2021-03-08",
-          "author": "Nicholas Ferreira",
-          "type": "webapps",
-          "platform": "php",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/php/webapps/49627.php",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/49627"
-          ]
-        },
-        {
           "edb_id": "45423",
           "description": "Joomla! Component JCK Editor 6.4.4 - 'parent' SQL Injection (SQLi)",
           "date": "2018-09-17",
@@ -27221,6 +27200,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/45423"
+          ]
+        },
+        {
+          "edb_id": "49627",
+          "description": "Joomla! Plugin JCK Editor 6.4.4 - 'parent' SQL Injection (SQLi)",
+          "date": "2021-03-08",
+          "date_added": "2021-03-08",
+          "date_updated": "2021-03-08",
+          "author": "Nicholas Ferreira",
+          "type": "webapps",
+          "platform": "php",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/php/webapps/49627.php",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/49627"
           ]
         }
       ]
@@ -31618,7 +31618,7 @@
       "exploits": [
         {
           "edb_id": "45780",
-          "description": "PHP Proxy 3.0.3 - Local File Inclusion (LFI)",
+          "description": "PHP-Proxy 3.0.3 - Local File Inclusion (LFI)",
           "date": "2018-11-05",
           "date_added": "2018-11-05",
           "date_updated": "2018-11-26",
@@ -36181,7 +36181,7 @@
       "exploits": [
         {
           "edb_id": "44739",
-          "description": "ASP.NET jVideo Kit - 'query' SQL Injection (SQLi)",
+          "description": "ASP.NET jVideo Kit 1.0 - 'query' SQL Injection (SQLi)",
           "date": "2018-05-24",
           "date_added": "2018-05-24",
           "date_updated": "2026-11-23",
@@ -37344,7 +37344,7 @@
       "exploits": [
         {
           "edb_id": "45179",
-          "description": "MyBB Like Plugin 3.0.0 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Thank You/Like System 3.0.0 - Cross-Site Scripting (XSS)",
           "date": "2018-08-10",
           "date_added": "2018-08-10",
           "date_updated": "2026-11-23",
@@ -37400,7 +37400,7 @@
       "exploits": [
         {
           "edb_id": "44186",
-          "description": "MyBB My Arcade Plugin 1.3 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin My Arcade 1.3 - Cross-Site Scripting (XSS)",
           "date": "2018-02-27",
           "date_added": "2018-02-27",
           "date_updated": "2026-11-23",
@@ -38509,7 +38509,7 @@
       "exploits": [
         {
           "edb_id": "45250",
-          "description": "Editorsoftware StyleWriter 4 1.0 - Buffer Overflow Crash (PoC)",
+          "description": "Editor Software StyleWriter 4 1.0 - Buffer Overflow Crash (PoC)",
           "date": "2018-08-23",
           "date_added": "2018-08-23",
           "date_updated": "2026-11-23",
@@ -38536,7 +38536,7 @@
       "exploits": [
         {
           "edb_id": "45245",
-          "description": "Ezbsystems Softdisk 3.0.3 - 'Registration Name' Buffer Overflow Crash (PoC)",
+          "description": "EZB Systems Softdisk 3.0.3 - 'Registration Name' Buffer Overflow Crash (PoC)",
           "date": "2018-08-22",
           "date_added": "2018-08-22",
           "date_updated": "2026-11-23",
@@ -38563,7 +38563,7 @@
       "exploits": [
         {
           "edb_id": "45241",
-          "description": "Ezbsystems Easyboot 6.6.0 - Buffer Overflow Crash (PoC)",
+          "description": "EZB Systems EasyBoot 6.6.0 - Buffer Overflow Crash (PoC)",
           "date": "2018-08-22",
           "date_added": "2018-08-22",
           "date_updated": "2026-11-23",
@@ -39063,7 +39063,7 @@
       "exploits": [
         {
           "edb_id": "44432",
-          "description": "Buddypress Xprofile Custom Fields Type 2.6.3 - Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Buddypress Xprofile Custom Fields Type 2.6.3 - Remote Code Execution (RCE)",
           "date": "2018-04-09",
           "date_added": "2018-04-09",
           "date_updated": "2026-11-23",
@@ -39090,7 +39090,7 @@
       "exploits": [
         {
           "edb_id": "44420",
-          "description": "MyBB Plugin Recent Threads On Index - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Recent Threads On Index 17.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2018-04-09",
           "date_added": "2018-04-09",
           "date_updated": "2026-11-23",
@@ -39532,7 +39532,7 @@
       "exploits": [
         {
           "edb_id": "44433",
-          "description": "WooCommerce CSV-Importer-Plugin 3.3.6 - Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Woocommerce CSV importer 3.3.6 - Remote Code Execution (RCE)",
           "date": "2018-04-09",
           "date_added": "2018-04-09",
           "date_updated": "2026-11-23",
@@ -40721,7 +40721,7 @@
       "exploits": [
         {
           "edb_id": "45304",
-          "description": "Nord VPN 6.14.31 - Buffer Overflow Crash (PoC)",
+          "description": "NordVPN 6.14.31 - Buffer Overflow Crash (PoC)",
           "date": "2018-08-30",
           "date_added": "2018-08-30",
           "date_updated": "2026-11-23",
@@ -42946,7 +42946,7 @@
       "exploits": [
         {
           "edb_id": "45055",
-          "description": "MODx Revolution < 2.6.4 - Remote Code Execution (RCE)",
+          "description": "MODx Revolution <= 2.6.4 - Remote Code Execution (RCE)",
           "date": "2018-07-18",
           "date_added": "2018-07-18",
           "date_updated": "2026-11-23",
@@ -42973,7 +42973,7 @@
       "exploits": [
         {
           "edb_id": "52175",
-          "description": "MiniCMS 1.1 - Cross-Site Scripting (XSS)",
+          "description": "MiniCMS 1.1 - 'date' Cross-Site Scripting (XSS)",
           "date": "2025-04-11",
           "date_added": "2025-04-11",
           "date_updated": "2025-04-13",

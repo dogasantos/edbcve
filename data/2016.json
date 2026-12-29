@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "39311",
-          "description": "Microsoft Windows - 'NtCreateObjectDirectoryEx' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux (MS16-008)",
+          "description": "Microsoft Windows - 'MS16-008'/'NtCreateObjectDirectoryEx' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux",
           "date": "2016-01-25",
           "date_added": "2016-01-25",
           "date_updated": "2016-01-25",
@@ -38,7 +38,7 @@
       "exploits": [
         {
           "edb_id": "39311",
-          "description": "Microsoft Windows - 'NtCreateObjectDirectoryEx' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux (MS16-008)",
+          "description": "Microsoft Windows - 'MS16-008'/'NtCreateObjectDirectoryEx' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux",
           "date": "2016-01-25",
           "date_added": "2016-01-25",
           "date_updated": "2016-01-25",
@@ -62,7 +62,7 @@
         },
         {
           "edb_id": "39310",
-          "description": "Microsoft Windows - 'NtImpersonateAnonymousToken' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux (MS16-008)",
+          "description": "Microsoft Windows - 'MS16-008'/'NtImpersonateAnonymousToken' Sandboxed Mount Reparse Point Creation Mitigation Bypass Redux",
           "date": "2016-01-25",
           "date_added": "2016-01-25",
           "date_updated": "2016-01-25",
@@ -91,7 +91,7 @@
       "exploits": [
         {
           "edb_id": "39232",
-          "description": "Microsoft Windows - 'devenum.dll!DeviceMoniker::Load()' Heap Corruption Buffer Underflow (MS16-007)",
+          "description": "Microsoft Windows - 'MS16-007'/'devenum.dll!DeviceMoniker::Load()' Heap Corruption Buffer Underflow",
           "date": "2016-01-13",
           "date_added": "2016-01-13",
           "date_updated": "2026-12-15",
@@ -121,7 +121,7 @@
       "exploits": [
         {
           "edb_id": "39233",
-          "description": "Microsoft Office/COM Object - 'WMALFXGFXDSP.dll' DLL Planting (MS16-007)",
+          "description": "Microsoft Office/COM Object - 'MS16-007'/'WMALFXGFXDSP.dll' DLL Planting",
           "date": "2016-01-13",
           "date_added": "2016-01-13",
           "date_updated": "2016-09-06",
@@ -151,7 +151,7 @@
       "exploits": [
         {
           "edb_id": "40039",
-          "description": "Microsoft Windows 7 SP1 (x86) - Local Privilege Escalation (LPE) (MS16-014)",
+          "description": "Microsoft Windows 7 SP1 (x86) - 'MS16-014' Local Privilege Escalation (LPE)",
           "date": "2016-06-29",
           "date_added": "2016-06-29",
           "date_updated": "2026-12-11",
@@ -267,7 +267,7 @@
       "exploits": [
         {
           "edb_id": "39788",
-          "description": "Microsoft Windows 7 - 'WebDAV' Local Privilege Escalation (LPE) (MS16-016)",
+          "description": "Microsoft Windows 7 - 'MS16-016'/'WebDAV' Local Privilege Escalation (LPE)",
           "date": "2016-05-09",
           "date_added": "2016-05-09",
           "date_updated": "2016-10-10",
@@ -290,7 +290,7 @@
         },
         {
           "edb_id": "40085",
-          "description": "Microsoft Windows 7 SP1 - 'mrxdav.sys' WebDAV Local Privilege Escalation (LPE) (MS16-016) (Metasploit)",
+          "description": "Microsoft Windows 7 SP1 - 'MS16-016'/'mrxdav.sys' WebDAV Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2016-07-11",
           "date_added": "2016-07-11",
           "date_updated": "2016-12-14",
@@ -374,7 +374,7 @@
       "exploits": [
         {
           "edb_id": "40600",
-          "description": "Microsoft Windows Kernel - Registry Hive Loading Negative RtlMoveMemory Size in 'nt!CmpCheckValueList' (MS16-124)",
+          "description": "Microsoft Windows Kernel - 'MS16-124' Registry Hive Loading Negative RtlMoveMemory Size in 'nt!CmpCheckValueList'",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-21",
@@ -403,7 +403,7 @@
       "exploits": [
         {
           "edb_id": "40574",
-          "description": "Microsoft Windows - DeviceApi CMApi User Hive Impersonation Local Privilege Escalation (LPE) (MS16-124)",
+          "description": "Microsoft Windows - 'MS16-124' DeviceApi CMApi User Hive Impersonation Local Privilege Escalation (LPE)",
           "date": "2016-10-18",
           "date_added": "2016-10-18",
           "date_updated": "2016-10-21",
@@ -432,7 +432,7 @@
       "exploits": [
         {
           "edb_id": "40573",
-          "description": "Microsoft Windows - DeviceApi CMApi PiCMOpenDeviceKey Arbitrary Registry Key Write Local Privilege Escalation (LPE) (MS16-124)",
+          "description": "Microsoft Windows - 'MS16-124' DeviceApi CMApi PiCMOpenDeviceKey Arbitrary Registry Key Write Local Privilege Escalation (LPE)",
           "date": "2016-10-18",
           "date_added": "2016-10-18",
           "date_updated": "2016-10-21",
@@ -461,7 +461,7 @@
       "exploits": [
         {
           "edb_id": "40608",
-          "description": "Microsoft Windows - NtLoadKeyEx Read Only Hive Arbitrary File Write Local Privilege Escalation (LPE) (MS16-124)",
+          "description": "Microsoft Windows - 'MS16-124' NtLoadKeyEx Read Only Hive Arbitrary File Write Local Privilege Escalation (LPE)",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-31",
@@ -571,7 +571,7 @@
         },
         {
           "edb_id": "40107",
-          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 (x86/x64) - Secondary Logon Handle Local Privilege Escalation (LPE) (MS16-032) (Metasploit)",
+          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 (x86/x64) - 'MS16-032' Secondary Logon Handle Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2016-07-13",
           "date_added": "2016-07-13",
           "date_updated": "2016-07-13",
@@ -596,7 +596,7 @@
         },
         {
           "edb_id": "39719",
-          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 R2 (x86/x64) - Local Privilege Escalation (LPE) (MS16-032) (PowerShell)",
+          "description": "Microsoft Windows 7 < 10 / 2008 < 2012 R2 (x86/x64) - 'MS16-032' Local Privilege Escalation (LPE) (PowerShell)",
           "date": "2016-04-21",
           "date_added": "2016-04-21",
           "date_updated": "2017-02-10",
@@ -619,7 +619,7 @@
         },
         {
           "edb_id": "39574",
-          "description": "Microsoft Windows 8.1/10 (x86) - Secondary Logon Standard Handles Missing Sanitization Local Privilege Escalation (LPE) (MS16-032)",
+          "description": "Microsoft Windows 8.1/10 (x86) - 'MS16-032' Secondary Logon Standard Handles Missing Sanitization Local Privilege Escalation (LPE)",
           "date": "2016-03-21",
           "date_added": "2016-03-21",
           "date_updated": "2017-01-31",
@@ -681,7 +681,7 @@
       "exploits": [
         {
           "edb_id": "39562",
-          "description": "Microsoft Internet Explorer - Read AV in 'MSHTML!Layout::LayoutBuilderDivider::BuildPageLayout' (MS16-023)",
+          "description": "Microsoft Internet Explorer - 'MS16-023' Read AV in 'MSHTML!Layout::LayoutBuilderDivider::BuildPageLayout'",
           "date": "2016-03-14",
           "date_added": "2016-03-14",
           "date_updated": "2016-03-14",
@@ -827,7 +827,7 @@
       "exploits": [
         {
           "edb_id": "39712",
-          "description": "Microsoft Windows Kernel - DrawMenuBarTemp Wild-Write (MS16-039)",
+          "description": "Microsoft Windows Kernel - 'MS16-039' DrawMenuBarTemp Wild-Write",
           "date": "2016-04-20",
           "date_added": "2016-04-20",
           "date_updated": "2016-04-20",
@@ -856,7 +856,7 @@
       "exploits": [
         {
           "edb_id": "39743",
-          "description": "Microsoft Windows Kernel - 'win32k.sys' TTF Processing EBLC / EBSC Tables Pool Corruption (MS16-039)",
+          "description": "Microsoft Windows Kernel - 'MS16-039'/'win32k.sys' TTF Processing EBLC / EBSC Tables Pool Corruption",
           "date": "2016-04-28",
           "date_added": "2016-04-28",
           "date_updated": "2016-04-28",
@@ -885,7 +885,7 @@
       "exploits": [
         {
           "edb_id": "39740",
-          "description": "Microsoft Windows 8.1 - CSRSS BaseSrvCheckVDM Session 0 Process Creation Privilege Escalation (MS16-048)",
+          "description": "Microsoft Windows 8.1 - 'MS16-048' CSRSS BaseSrvCheckVDM Session 0 Process Creation Privilege Escalation",
           "date": "2016-04-27",
           "date_added": "2016-04-27",
           "date_updated": "2016-04-27",
@@ -943,7 +943,7 @@
       "exploits": [
         {
           "edb_id": "39832",
-          "description": "Microsoft Windows - 'gdi32.dll' Multiple 'EMF CREATECOLORSPACEW' Record Handling (MS16-055)",
+          "description": "Microsoft Windows - 'MS16-055'/'gdi32.dll' Multiple 'EMF CREATECOLORSPACEW' Record Handling",
           "date": "2016-05-17",
           "date_added": "2016-05-17",
           "date_updated": "2016-05-17",
@@ -972,7 +972,7 @@
       "exploits": [
         {
           "edb_id": "39833",
-          "description": "Microsoft Windows - 'gdi32.dll' Multiple 'EMF COMMENT_MULTIFORMATS' Record Handling (MS16-055)",
+          "description": "Microsoft Windows - 'MS16-055'/'gdi32.dll' Multiple 'EMF COMMENT_MULTIFORMATS' Record Handling",
           "date": "2016-05-17",
           "date_added": "2016-05-17",
           "date_updated": "2016-05-17",
@@ -1030,7 +1030,7 @@
       "exploits": [
         {
           "edb_id": "39959",
-          "description": "Microsoft Windows 7 - win32k Bitmap Use-After-Free (UAF) (MS16-062) (1)",
+          "description": "Microsoft Windows 7 - 'MS16-062' win32k Bitmap Use-After-Free (UAF) (1)",
           "date": "2016-06-15",
           "date_added": "2016-06-15",
           "date_updated": "2016-06-15",
@@ -1059,7 +1059,7 @@
       "exploits": [
         {
           "edb_id": "39960",
-          "description": "Microsoft Windows 7 - win32k Bitmap Use-After-Free (UAF) (MS16-062) (2)",
+          "description": "Microsoft Windows 7 - 'MS16-062' win32k Bitmap Use-After-Free (UAF) (2)",
           "date": "2016-06-15",
           "date_added": "2016-06-15",
           "date_updated": "2026-12-15",
@@ -1177,7 +1177,7 @@
       "exploits": [
         {
           "edb_id": "40039",
-          "description": "Microsoft Windows 7 SP1 (x86) - Local Privilege Escalation (LPE) (MS16-014)",
+          "description": "Microsoft Windows 7 SP1 (x86) - 'MS16-014' Local Privilege Escalation (LPE)",
           "date": "2016-06-29",
           "date_added": "2016-06-29",
           "date_updated": "2026-12-11",
@@ -6730,7 +6730,7 @@
       "exploits": [
         {
           "edb_id": "39990",
-          "description": "Microsoft Windows - 'gdi32.dll' Multiple DIB-Related EMF Record Handlers Heap Out-of-Bounds Reads/Memory Disclosure (MS16-074)",
+          "description": "Microsoft Windows - 'MS16-074'/'gdi32.dll' Multiple DIB-Related EMF Record Handlers Heap Out-of-Bounds Reads/Memory Disclosure",
           "date": "2016-06-21",
           "date_added": "2016-06-21",
           "date_updated": "2016-06-21",
@@ -6788,7 +6788,7 @@
       "exploits": [
         {
           "edb_id": "39991",
-          "description": "Microsoft Windows Kernel - 'ATMFD.dll' NamedEscape 0x250C Pool Corruption (MS16-074)",
+          "description": "Microsoft Windows Kernel - 'MS16-074'/'ATMFD.dll' NamedEscape 0x250C Pool Corruption",
           "date": "2016-06-21",
           "date_added": "2016-06-21",
           "date_updated": "2016-06-21",
@@ -7145,7 +7145,7 @@
       "exploits": [
         {
           "edb_id": "40224",
-          "description": "Microsoft Word 2007/2010/2013/2016 - Out-of-Bounds Read Code Execution (MS16-099)",
+          "description": "Microsoft Word 2007/2010/2013/2016 - 'MS16-099' Out-of-Bounds Read Code Execution",
           "date": "2016-08-10",
           "date_added": "2016-08-10",
           "date_updated": "2016-08-10",
@@ -7174,7 +7174,7 @@
       "exploits": [
         {
           "edb_id": "40238",
-          "description": "Microsoft Word 2013/2016 - sprmSdyaTop Denial of Service (DoS) (MS16-099)",
+          "description": "Microsoft Word 2013/2016 - 'MS16-099' sprmSdyaTop Denial of Service (DoS)",
           "date": "2016-08-16",
           "date_added": "2016-08-16",
           "date_updated": "2016-08-16",
@@ -7320,7 +7320,7 @@
       "exploits": [
         {
           "edb_id": "40430",
-          "description": "Microsoft Windows 10 10586 - RegLoadAppKey Hive Enumeration Local Privilege Escalation (LPE) (MS16-111)",
+          "description": "Microsoft Windows 10 10586 - 'MS16-111' RegLoadAppKey Hive Enumeration Local Privilege Escalation (LPE)",
           "date": "2016-09-26",
           "date_added": "2016-09-26",
           "date_updated": "2016-09-26",
@@ -7349,7 +7349,7 @@
       "exploits": [
         {
           "edb_id": "40601",
-          "description": "Microsoft Windows Kernel - Registry Hive Loading Relative Arbitrary Read in 'nt!RtlValidRelativeSecurityDescriptor' (MS16-123)",
+          "description": "Microsoft Windows Kernel - 'MS16-123' Registry Hive Loading Relative Arbitrary Read in 'nt!RtlValidRelativeSecurityDescriptor'",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-21",
@@ -7407,7 +7407,7 @@
       "exploits": [
         {
           "edb_id": "40607",
-          "description": "Microsoft Windows Edge/Internet Explorer - Isolated Private Namespace Insecure Boundary Descriptor Local Privilege Escalation (LPE) (MS16-118)",
+          "description": "Microsoft Windows Edge/Internet Explorer - 'MS16-118' Isolated Private Namespace Insecure Boundary Descriptor Local Privilege Escalation (LPE)",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2026-12-16",
@@ -7437,7 +7437,7 @@
       "exploits": [
         {
           "edb_id": "40606",
-          "description": "Microsoft Windows Edge/Internet Explorer - Isolated Private Namespace Insecure DACL Local Privilege Escalation (LPE) (MS16-118)",
+          "description": "Microsoft Windows Edge/Internet Explorer - 'MS16-118' Isolated Private Namespace Insecure DACL Local Privilege Escalation (LPE)",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2026-12-16",
@@ -10040,7 +10040,7 @@
       "exploits": [
         {
           "edb_id": "47892",
-          "description": "Apache Tomcat proprietaryEvaluate 9.0.0.M1 - Sandbox Escape",
+          "description": "Apache Tomcat 9.0.0.M1 - 'proprietaryEvaluate' Sandbox Escape",
           "date": "2020-01-08",
           "date_added": "2020-01-08",
           "date_updated": "2026-11-23",
@@ -11208,7 +11208,7 @@
       "exploits": [
         {
           "edb_id": "40751",
-          "description": "vBulletin 3.6.0 < 4.2.3 - 'ForumRunner' SQL Injection (SQLi)",
+          "description": "vBulletin 3.6.0 <= 4.2.3 - 'ForumRunner' SQL Injection (SQLi)",
           "date": "2015-08-25",
           "date_added": "2016-11-10",
           "date_updated": "2017-07-29",
@@ -11851,7 +11851,7 @@
       "exploits": [
         {
           "edb_id": "40888",
-          "description": "OpenSSH 7.2 - Denial of Service (DoS)",
+          "description": "OpenSSH < 7.3 - Denial of Service (DoS)",
           "date": "2016-12-07",
           "date_added": "2016-12-07",
           "date_updated": "2016-12-07",
@@ -12752,7 +12752,7 @@
       "exploits": [
         {
           "edb_id": "40572",
-          "description": "Microsoft Windows - DFS Client Driver Arbitrary Drive Mapping Local Privilege Escalation (LPE) (MS16-123)",
+          "description": "Microsoft Windows - 'MS16-123' DFS Client Driver Arbitrary Drive Mapping Local Privilege Escalation (LPE)",
           "date": "2016-10-18",
           "date_added": "2016-10-18",
           "date_updated": "2016-10-21",
@@ -12781,7 +12781,7 @@
       "exploits": [
         {
           "edb_id": "40562",
-          "description": "Microsoft Windows Diagnostics Hub - DLL Load Local Privilege Escalation (LPE) (MS16-125)",
+          "description": "Microsoft Windows Diagnostics Hub - 'MS16-125' DLL Load Local Privilege Escalation (LPE)",
           "date": "2016-10-17",
           "date_added": "2016-10-17",
           "date_updated": "2016-10-17",
@@ -12810,7 +12810,7 @@
       "exploits": [
         {
           "edb_id": "40604",
-          "description": "Microsoft Edge - 'Array.join' Information Disclosure (MS16-119)",
+          "description": "Microsoft Edge - 'MS16-119'/'Array.join' Information Disclosure",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-21",
@@ -12868,7 +12868,7 @@
       "exploits": [
         {
           "edb_id": "40603",
-          "description": "Microsoft Edge - 'Function.apply' Information Disclosure (MS16-119)",
+          "description": "Microsoft Edge - 'MS16-119'/'Function.apply' Information Disclosure",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-23",
@@ -13119,7 +13119,7 @@
       "exploits": [
         {
           "edb_id": "40765",
-          "description": "Microsoft Windows - VHDMP Arbitrary Physical Disk Cloning Local Privilege Escalation (LPE) (MS16-138)",
+          "description": "Microsoft Windows - 'MS16-138' VHDMP Arbitrary Physical Disk Cloning Local Privilege Escalation (LPE)",
           "date": "2016-11-15",
           "date_added": "2016-11-15",
           "date_updated": "2016-11-15",
@@ -13148,7 +13148,7 @@
       "exploits": [
         {
           "edb_id": "40764",
-          "description": "Microsoft Windows - VHDMP ZwDeleteFile Arbitrary File Deletion Local Privilege Escalation (LPE) (MS16-138)",
+          "description": "Microsoft Windows - 'MS16-138' VHDMP ZwDeleteFile Arbitrary File Deletion Local Privilege Escalation (LPE)",
           "date": "2016-11-15",
           "date_added": "2016-11-15",
           "date_updated": "2016-11-15",
@@ -13177,7 +13177,7 @@
       "exploits": [
         {
           "edb_id": "40763",
-          "description": "Microsoft Windows - VHDMP Arbitrary File Creation Local Privilege Escalation (LPE) (MS16-138)",
+          "description": "Microsoft Windows - 'MS16-138' VHDMP Arbitrary File Creation Local Privilege Escalation (LPE)",
           "date": "2016-11-15",
           "date_added": "2016-11-15",
           "date_updated": "2016-11-15",
@@ -13206,7 +13206,7 @@
       "exploits": [
         {
           "edb_id": "40744",
-          "description": "Microsoft Windows - LSASS SMB NTLM Exchange Null-Pointer Dereference (MS16-137)",
+          "description": "Microsoft Windows - 'MS16-137' LSASS SMB NTLM Exchange Null-Pointer Dereference",
           "date": "2016-11-09",
           "date_added": "2016-11-09",
           "date_updated": "2016-11-09",
@@ -13398,7 +13398,7 @@
       "exploits": [
         {
           "edb_id": "40947",
-          "description": "Microsoft Edge - SIMD.toLocaleString Uninitialized Memory (MS16-145)",
+          "description": "Microsoft Edge - 'MS16-145' SIMD.toLocaleString Uninitialized Memory",
           "date": "2016-12-21",
           "date_added": "2016-12-21",
           "date_updated": "2016-12-21",
@@ -14355,7 +14355,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -14382,7 +14382,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -14409,7 +14409,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -14436,7 +14436,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -14463,7 +14463,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -14490,7 +14490,7 @@
       "exploits": [
         {
           "edb_id": "40911",
-          "description": "McAfee Virus Scan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
+          "description": "McAfee VirusScan Enterprise for Linux 1.9.2 < 2.0.2 - Remote Code Execution (RCE)",
           "date": "2016-12-13",
           "date_added": "2016-12-13",
           "date_updated": "2017-01-11",
@@ -16122,7 +16122,7 @@
       "exploits": [
         {
           "edb_id": "41415",
-          "description": "SonicWall 8.1.0.2-14sv - 'extensionsettings.cgi' Remote Command Injection (Metasploit)",
+          "description": "SonicWall SRA 8.1.0.2-14sv - 'extensionsettings.cgi' Remote Command Injection (Metasploit)",
           "date": "2016-12-25",
           "date_added": "2017-02-21",
           "date_updated": "2017-02-21",
@@ -16149,7 +16149,7 @@
       "exploits": [
         {
           "edb_id": "41416",
-          "description": "SonicWall 8.1.0.2-14sv - 'viewcert.cgi' Remote Command Injection (Metasploit)",
+          "description": "SonicWall SRA 8.1.0.2-14sv - 'viewcert.cgi' Remote Command Injection (Metasploit)",
           "date": "2016-12-24",
           "date_added": "2017-02-21",
           "date_updated": "2017-02-21",
@@ -16287,7 +16287,7 @@
       "exploits": [
         {
           "edb_id": "42062",
-          "description": "Sophos Cyberoam - Cross-Site Scripting (XSS)",
+          "description": "Sophos Cyberoam <= 10.6.4 - Cross-Site Scripting (XSS)",
           "date": "2017-05-25",
           "date_added": "2017-05-25",
           "date_updated": "2017-07-03",
@@ -16557,7 +16557,7 @@
         },
         {
           "edb_id": "41996",
-          "description": "Vanilla Forums < 2.3 - Remote Code Execution (RCE)",
+          "description": "Vanilla Forums <= 2.3 - Remote Code Execution (RCE)",
           "date": "2017-05-11",
           "date_added": "2017-05-12",
           "date_updated": "2017-05-12",
@@ -16685,7 +16685,7 @@
         },
         {
           "edb_id": "40986",
-          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
+          "description": "PHPMailer < 5.2.20 / SwiftMailer <= 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
           "date_added": "2017-01-02",
           "date_updated": "2017-01-02",
@@ -16754,7 +16754,7 @@
       "exploits": [
         {
           "edb_id": "40986",
-          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
+          "description": "PHPMailer < 5.2.20 / SwiftMailer <= 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
           "date_added": "2017-01-02",
           "date_updated": "2017-01-02",
@@ -16919,7 +16919,7 @@
         },
         {
           "edb_id": "40986",
-          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
+          "description": "PHPMailer < 5.2.20 / SwiftMailer <= 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
           "date_added": "2017-01-02",
           "date_updated": "2017-01-02",
@@ -16967,7 +16967,7 @@
       "exploits": [
         {
           "edb_id": "41996",
-          "description": "Vanilla Forums < 2.3 - Remote Code Execution (RCE)",
+          "description": "Vanilla Forums <= 2.3 - Remote Code Execution (RCE)",
           "date": "2017-05-11",
           "date_added": "2017-05-12",
           "date_updated": "2017-05-12",
@@ -16994,7 +16994,7 @@
       "exploits": [
         {
           "edb_id": "40986",
-          "description": "PHPMailer < 5.2.20 / SwiftMailer < 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
+          "description": "PHPMailer < 5.2.20 / SwiftMailer <= 5.4.5-DEV/Zend Framework/zend-mail < 2.4.11 - 'AIO' 'PwnScriptum' Remote Code Execution (RCE)",
           "date": "2017-01-02",
           "date_added": "2017-01-02",
           "date_updated": "2017-01-02",
@@ -17036,7 +17036,7 @@
         },
         {
           "edb_id": "40972",
-          "description": "SwiftMailer < 5.4.5-DEV - Remote Code Execution (RCE)",
+          "description": "SwiftMailer <= 5.4.5-DEV - Remote Code Execution (RCE)",
           "date": "2016-12-28",
           "date_added": "2016-12-28",
           "date_updated": "2016-12-28",
@@ -17389,7 +17389,7 @@
       "exploits": [
         {
           "edb_id": "39709",
-          "description": "pfSense Community Edition 2.2.6 - Multiple Vulnerabilities",
+          "description": "pfSense Community Edition <= 2.2.6 - Command Injection / Stored / Reflected Cross-Site Scripting (XSS)",
           "date": "2016-04-18",
           "date_added": "2016-04-18",
           "date_updated": "2026-11-23",
@@ -17607,7 +17607,7 @@
       "exploits": [
         {
           "edb_id": "39564",
-          "description": "AKIPS Network Monitor 15.37 through 16.5 - OS Command Injection",
+          "description": "AKIPS Network Monitor 15.37 <= 16.5 - 'username' OS Command Injection",
           "date": "2016-03-16",
           "date_added": "2016-03-16",
           "date_updated": "2026-11-23",
@@ -18872,7 +18872,7 @@
       "exploits": [
         {
           "edb_id": "40540",
-          "description": "NETGATE AMITI Antivirus 23.0.305 - Unquoted Service Path Local Privilege Escalation (LPE)",
+          "description": "NETGATE Technologies Amiti Antivirus 23.0.305 - Unquoted Service Path Local Privilege Escalation (LPE)",
           "date": "2016-10-15",
           "date_added": "2016-10-17",
           "date_updated": "2026-11-23",

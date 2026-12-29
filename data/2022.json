@@ -62,7 +62,7 @@
       "exploits": [
         {
           "edb_id": "50830",
-          "description": "Wordpress Plugin iQ Block Country 1.2.13 - Authenticated Arbitrary File Deletion via Zip Slip",
+          "description": "WordPress Plugin iQ Block Country 1.2.12 - Authenticated Arbitrary File Deletion via Zip Slip",
           "date": "2022-03-21",
           "date_added": "2022-03-21",
           "date_updated": "2026-11-23",
@@ -710,7 +710,7 @@
       "exploits": [
         {
           "edb_id": "51025",
-          "description": "Wordpress Plugin ImageMagick-Engine 1.7.4 - Authenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin ImageMagick Engine 1.7.4 - Authenticated Remote Code Execution (RCE)",
           "date": "2022-10-17",
           "date_added": "2022-10-17",
           "date_updated": "2026-11-23",
@@ -926,7 +926,7 @@
       "exploits": [
         {
           "edb_id": "51241",
-          "description": "Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
           "date": "2023-04-05",
           "date_added": "2023-04-05",
           "date_updated": "2023-04-05",
@@ -1001,7 +1001,7 @@
         },
         {
           "edb_id": "52048",
-          "description": "WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2024-06-14",
           "date_added": "2024-06-14",
           "date_updated": "2026-11-23",
@@ -1028,7 +1028,7 @@
       "exploits": [
         {
           "edb_id": "51043",
-          "description": "Translatepress Multilinugal WordPress plugin < 2.3.3 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin TranslatePress < 2.3.3 - Authenticated SQL Injection (SQLi)",
           "date": "2023-03-25",
           "date_added": "2023-03-25",
           "date_updated": "2023-06-26",
@@ -1055,7 +1055,7 @@
       "exploits": [
         {
           "edb_id": "51042",
-          "description": "NEX-Forms WordPress plugin < 7.9.7 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin NEX-Forms < 7.9.7 - Authenticated SQL Injection (SQLi)",
           "date": "2023-03-25",
           "date_added": "2023-03-25",
           "date_updated": "2023-07-04",
@@ -1373,7 +1373,7 @@
       "exploits": [
         {
           "edb_id": "50775",
-          "description": "Dbltek GoIP - Local File Inclusion (LFI)",
+          "description": "Dbltek GoIP GHSFVT-1.1-67-5 - Local File Inclusion (LFI)",
           "date": "2022-02-21",
           "date_added": "2022-02-21",
           "date_updated": "2026-11-23",
@@ -2477,7 +2477,7 @@
       "exploits": [
         {
           "edb_id": "50915",
-          "description": "Anuko Time Tracker - Authenticated SQL Injection (SQLi)",
+          "description": "Anuko Time Tracker 1.20.0.5640 - 'date' Authenticated SQL Injection (SQLi)",
           "date": "2022-05-11",
           "date_added": "2022-05-11",
           "date_updated": "2026-12-15",
@@ -2756,7 +2756,7 @@
       "exploits": [
         {
           "edb_id": "51711",
-          "description": "WP Statistics Plugin 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
+          "description": "WordPress Plugin WP Statistics 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
           "date": "2023-09-04",
           "date_added": "2023-09-04",
           "date_updated": "2023-09-04",
@@ -3350,7 +3350,7 @@
       "exploits": [
         {
           "edb_id": "50817",
-          "description": "Sony playmemories home - 'PMBDeviceInfoProvider' Unquoted Service Path",
+          "description": "Sony PlayMemories Home 6.0 - 'PMBDeviceInfoProvider' Unquoted Service Path",
           "date": "2022-03-10",
           "date_added": "2022-03-10",
           "date_updated": "2026-11-23",
@@ -4930,7 +4930,7 @@
       "exploits": [
         {
           "edb_id": "50989",
-          "description": "Wavlink WN533A8 - Cross-Site Scripting (XSS)",
+          "description": "Wavlink WN533A8 M33A8.V5030.190716 - 'login_page' Cross-Site Scripting (XSS)",
           "date": "2022-08-01",
           "date_added": "2022-08-01",
           "date_updated": "2022-08-01",
@@ -5393,7 +5393,7 @@
       "exploits": [
         {
           "edb_id": "51011",
-          "description": "Airspan AirSpot 5410 0.3.4.1 - Remote Code Execution (RCE)",
+          "description": "Airspan AirSpot 5410 <= 0.3.4.1-4 - Remote Code Execution (RCE)",
           "date": "2022-09-20",
           "date_added": "2022-09-20",
           "date_updated": "2022-09-20",
@@ -5582,7 +5582,7 @@
       "exploits": [
         {
           "edb_id": "52240",
-          "description": "FLIR AX8 1.46.16 - Remote Command Injection",
+          "description": "FLIR AX8 <= 1.46.16 - Remote Command Injection",
           "date": "2025-04-16",
           "date_added": "2025-04-16",
           "date_updated": "2026-12-15",
@@ -6157,7 +6157,7 @@
       "exploits": [
         {
           "edb_id": "51053",
-          "description": "D-Link DIR 819 A1 - Denial of Service (DoS)",
+          "description": "D-Link DIR 819 A1 1.06 - Denial of Service (DoS)",
           "date": "2023-03-25",
           "date_added": "2023-03-25",
           "date_updated": "2023-03-25",
@@ -7071,7 +7071,7 @@
       "exploits": [
         {
           "edb_id": "51218",
-          "description": "Red-Gate SQL Monitor 12.1.31.893 - Cross-Site Scripting (XSS)",
+          "description": "Redgate SQL Monitor 12.1.31.893 - Cross-Site Scripting (XSS)",
           "date": "2023-04-03",
           "date_added": "2023-04-03",
           "date_updated": "2023-04-03",

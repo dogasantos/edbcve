@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "52560",
-          "description": "Ninja Forms Uploads - Unauthenticated PHP File Upload",
+          "description": "Ninja Forms Uploads 3.3.24 - Unauthenticated Arbitrary File Upload",
           "date": "2026-05-13",
           "date_added": "2026-05-13",
           "date_updated": "2026-05-13",
@@ -64,7 +64,7 @@
       "exploits": [
         {
           "edb_id": "52598",
-          "description": "Prodigy Commerce 3.3.0 - Local File Inclusion (LFI)",
+          "description": "WordPress Plugin Prodigy Commerce 3.3.0 - 'parameters[template_name]' Unauthenticated Local File Inclusion (LFI)",
           "date": "2026-05-29",
           "date_added": "2026-05-29",
           "date_updated": "2026-05-29",
@@ -91,7 +91,7 @@
       "exploits": [
         {
           "edb_id": "52596",
-          "description": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Quick Playground 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2026-05-29",
           "date_added": "2026-05-29",
           "date_updated": "2026-05-29",
@@ -172,7 +172,7 @@
       "exploits": [
         {
           "edb_id": "52609",
-          "description": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
+          "description": "WordPress Plugin Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
           "date": "2026-06-05",
           "date_added": "2026-06-05",
           "date_updated": "2026-06-05",
@@ -199,7 +199,7 @@
       "exploits": [
         {
           "edb_id": "52636",
-          "description": "Planyo_Online_Reservation_System 3.0 - Arbitrary File Read via Server-Side Request Forgery (SSRF)",
+          "description": "WordPress Plugin Planyo online reservation system 3.0 - Arbitrary File Read via Server-Side Request Forgery (SSRF)",
           "date": "2026-08-11",
           "date_added": "2026-08-11",
           "date_updated": "2026-08-11",
@@ -226,7 +226,7 @@
       "exploits": [
         {
           "edb_id": "52642",
-          "description": "WooCommerce 1.5.0 - Unauthenticated Arbitrary File Upload",
+          "description": "WordPress Plugin Pix for WooCommerce 1.5.0 - Unauthenticated Arbitrary File Upload",
           "date": "2026-08-17",
           "date_added": "2026-08-17",
           "date_updated": "2026-08-17",
@@ -363,7 +363,7 @@
       "exploits": [
         {
           "edb_id": "52575",
-          "description": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
+          "description": "WordPress Plugin Temporary Login 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
           "date": "2026-05-26",
           "date_added": "2026-05-26",
           "date_updated": "2026-05-26",
@@ -446,7 +446,7 @@
       "exploits": [
         {
           "edb_id": "52614",
-          "description": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin KeepInMind Dashboard Notes 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
           "date": "2026-07-06",
           "date_added": "2026-07-06",
           "date_updated": "2026-07-06",
@@ -502,7 +502,7 @@
       "exploits": [
         {
           "edb_id": "52668",
-          "description": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
+          "description": "WordPress Plugin miniOrange SAML Single Sign On 5.4.3 - Unauthenticated Authentication Bypass",
           "date": "2026-09-01",
           "date_added": "2026-09-01",
           "date_updated": "2026-09-01",
@@ -792,7 +792,7 @@
       "exploits": [
         {
           "edb_id": "52625",
-          "description": "MCPJam Inspector - Remote Code Execution (RCE)",
+          "description": "MCPJam Inspector <= 1.4.2 - Remote Code Execution (RCE)",
           "date": "2026-07-07",
           "date_added": "2026-07-07",
           "date_updated": "2026-12-15",
@@ -1105,7 +1105,7 @@
       "exploits": [
         {
           "edb_id": "52671",
-          "description": "Payload CMS 3.72.0 - Blind SQL Injection (SQLi)",
+          "description": "Payload CMS < 3.73.0 - Blind SQL Injection (SQLi)",
           "date": "2026-09-01",
           "date_added": "2026-09-01",
           "date_updated": "2026-12-15",
@@ -1306,7 +1306,7 @@
       "exploits": [
         {
           "edb_id": "52536",
-          "description": "JUNG Smart Visu Server 1.1.1050 - Dos",
+          "description": "JUNG Smart Visu Server 1.1.1050 - Unauthenticated Denial of Service (DoS)",
           "date": "2026-04-30",
           "date_added": "2026-04-30",
           "date_updated": "2026-12-15",
@@ -1836,7 +1836,7 @@
       "exploits": [
         {
           "edb_id": "52581",
-          "description": "MeiG Smart FORGE_SLT711 - OS Command Injection",
+          "description": "MeiG Smart FORGE_SLT711 MDM9607.LE.1.0-00110-STD.PROD-1 - Unauthenticated OS Command Injection",
           "date": "2026-05-27",
           "date_added": "2026-05-27",
           "date_updated": "2026-05-27",
@@ -2320,7 +2320,7 @@
       "exploits": [
         {
           "edb_id": "52582",
-          "description": "scramble - Remote Code Execution (RCE)",
+          "description": "scramble 0.13.2 < 0.13.22 - Remote Code Execution (RCE)",
           "date": "2026-05-27",
           "date_added": "2026-05-27",
           "date_updated": "2026-12-15",
@@ -2378,7 +2378,7 @@
       "exploits": [
         {
           "edb_id": "52589",
-          "description": "Wing FTP Server 8.1.3 - Authenticated Remote Code Execution (RCE)",
+          "description": "Wing FTP Server 8.1.2 - Authenticated Remote Code Execution (RCE)",
           "date": "2026-05-29",
           "date_added": "2026-05-29",
           "date_updated": "2026-05-29",
@@ -2604,7 +2604,7 @@
       "exploits": [
         {
           "edb_id": "52645",
-          "description": "Joomla JCE_2.9.15 - Remote Code Execution (RCE)",
+          "description": "Joomla! Component JCE 2.9.15 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2026-08-17",
           "date_added": "2026-08-17",
           "date_updated": "2026-08-17",
@@ -2625,7 +2625,7 @@
         },
         {
           "edb_id": "52630",
-          "description": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "Joomla! Component JCE 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2026-08-10",
           "date_added": "2026-08-10",
           "date_updated": "2026-08-10",
@@ -2652,7 +2652,7 @@
       "exploits": [
         {
           "edb_id": "52617",
-          "description": "Joomla Extension 4.1.4 - PHP Object Injection",
+          "description": "Joomla! Component SP LMS 4.1.4 - PHP Object Injection",
           "date": "2026-07-06",
           "date_added": "2026-07-06",
           "date_updated": "2026-07-06",
@@ -2789,7 +2789,7 @@
       "exploits": [
         {
           "edb_id": "52665",
-          "description": "C-MOR 6.0104 - Cross-Site Scripting (XSS)",
+          "description": "C-MOR <= 6.0104 - Cross-Site Scripting (XSS)",
           "date": "2026-08-31",
           "date_added": "2026-08-31",
           "date_updated": "2026-08-31",
@@ -3208,7 +3208,7 @@
       "exploits": [
         {
           "edb_id": "52626",
-          "description": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
+          "description": "Joomla! Component Page Builder CK 3.5.10 - Arbitrary File Upload",
           "date": "2026-07-08",
           "date_added": "2026-07-08",
           "date_updated": "2026-07-08",
@@ -3343,7 +3343,7 @@
       "exploits": [
         {
           "edb_id": "52633",
-          "description": "OrkesConductor 3.30.2 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "Orkes Conductor 3.30.2 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2026-08-10",
           "date_added": "2026-08-10",
           "date_updated": "2026-08-10",
@@ -3397,7 +3397,7 @@
       "exploits": [
         {
           "edb_id": "52640",
-          "description": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
           "date": "2026-08-11",
           "date_added": "2026-08-11",
           "date_updated": "2026-08-11",

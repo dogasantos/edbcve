@@ -246,7 +246,7 @@
       "exploits": [
         {
           "edb_id": "20469",
-          "description": "Endymion MailMan 3.0.x - Arbitrary Command Execution",
+          "description": "Endymion MailMan 3.0.x - 'ALTERNATE_TEMPLATES' Command Injection",
           "date": "2000-12-06",
           "date_added": "2000-12-06",
           "date_updated": "2012-08-13",
@@ -304,7 +304,7 @@
       "exploits": [
         {
           "edb_id": "20497",
-          "description": "Leif M. Wright everythingform.cgi 2.0 - Arbitrary Command Execution",
+          "description": "Leif M. Wright everythingform.cgi 2.0 - 'config' Command Injection",
           "date": "2000-12-11",
           "date_added": "2000-12-11",
           "date_updated": "2012-08-14",
@@ -362,7 +362,7 @@
       "exploits": [
         {
           "edb_id": "20504",
-          "description": "Leif M. Wright - 'ad.cgi' 1.0 Unchecked Input",
+          "description": "Leif M. Wright ad.cgi 1.0 - 'file' Command Injection",
           "date": "2000-12-11",
           "date_added": "2000-12-11",
           "date_updated": "2012-08-14",
@@ -501,7 +501,7 @@
       "exploits": [
         {
           "edb_id": "20492",
-          "description": "ssldump 0.9 b1 - Format String",
+          "description": "ssldump 0.9 b1 - Format String Crash (PoC)",
           "date": "2000-12-11",
           "date_added": "2000-12-11",
           "date_updated": "2012-08-13",
@@ -675,7 +675,7 @@
       "exploits": [
         {
           "edb_id": "20466",
-          "description": "Apache 1.3 + PHP 3 - File Disclosure",
+          "description": "Apache 1.3/PHP 3 - Directory Traversal",
           "date": "2000-12-06",
           "date_added": "2000-12-06",
           "date_updated": "2012-08-13",
@@ -733,7 +733,7 @@
       "exploits": [
         {
           "edb_id": "20490",
-          "description": "BitchX IRC Client 1.0 c17 - DNS Buffer Overflow",
+          "description": "BitchX IRC Client 1.0 c17 - 'ar_procanswer()' DNS Buffer Overflow Crash (PoC)",
           "date": "2000-12-04",
           "date_added": "2000-12-04",
           "date_updated": "2012-08-13",
@@ -791,7 +791,7 @@
       "exploits": [
         {
           "edb_id": "20470",
-          "description": "IBM DB2 - Universal Database for Windows NT 6.1/7.1 SQL Denial of Service (DoS)",
+          "description": "IBM DB2 Universal Database 6.1/7.1 (Windows NT) - SQL Denial of Service (DoS)",
           "date": "2000-12-05",
           "date_added": "2000-12-05",
           "date_updated": "2012-08-13",
@@ -901,7 +901,7 @@
       "exploits": [
         {
           "edb_id": "20514",
-          "description": "Sun Solaris 2.5.1/2.6/7.0/8 - patchadd Race Condition",
+          "description": "Sun Solaris 2.5.1/2.6/7.0/8 - 'patchadd' Race Condition",
           "date": "2000-12-18",
           "date_added": "2000-12-18",
           "date_updated": "2012-08-14",
@@ -1516,7 +1516,7 @@
       "exploits": [
         {
           "edb_id": "20557",
-          "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+          "description": "Omnicron OmniHTTPd 2.0.7 - 'statsconfig.pl' File Corruption / Code Injection",
           "date": "2001-08-01",
           "date_added": "2001-08-01",
           "date_updated": "2012-08-16",
@@ -1545,7 +1545,7 @@
       "exploits": [
         {
           "edb_id": "20557",
-          "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+          "description": "Omnicron OmniHTTPd 2.0.7 - 'statsconfig.pl' File Corruption / Code Injection",
           "date": "2001-08-01",
           "date_added": "2001-08-01",
           "date_updated": "2012-08-16",
@@ -1632,7 +1632,7 @@
       "exploits": [
         {
           "edb_id": "20533",
-          "description": "eXtropia bbs_forum.cgi 1.0 - Arbitrary Command Execution",
+          "description": "eXtropia bbs_forum.cgi 1.0 - 'read' Directory Traversal",
           "date": "2001-01-07",
           "date_added": "2001-01-07",
           "date_updated": "2012-08-14",
@@ -1713,7 +1713,7 @@
         },
         {
           "edb_id": "244",
-          "description": "ProFTPD 1.2.0 pre10 - Remote Denial of Service (DoS)",
+          "description": "ProFTPD 1.2.0 pre10 - Remote Memory Leak Denial of Service (DoS)",
           "date": "2001-01-12",
           "date_added": "2001-01-11",
           "date_updated": "2017-08-29",
@@ -1736,7 +1736,7 @@
         },
         {
           "edb_id": "241",
-          "description": "ProFTPD 1.2.0 rc2 - Memory Leakage",
+          "description": "ProFTPD 1.2.0 rc2 - 'SIZE' Remote Memory Leak Denial of Service (DoS)",
           "date": "2001-01-03",
           "date_added": "2001-01-02",
           "date_updated": "2017-08-29",
@@ -1877,7 +1877,7 @@
       "exploits": [
         {
           "edb_id": "20243",
-          "description": "Microsoft Windows Script Host 5.1/5.5 - 'GetObject()' File Disclosure",
+          "description": "Microsoft Windows Script Host 5.1/5.5 - 'GetObject()' Arbitrary File Read",
           "date": "2000-09-26",
           "date_added": "2000-09-26",
           "date_updated": "2026-12-15",
@@ -2109,7 +2109,7 @@
         },
         {
           "edb_id": "317",
-          "description": "Resolv+ 'RESOLV_HOST_CONF' - Linux Library Command Execution",
+          "description": "Resolv+ - 'RESOLV_HOST_CONF' Local Arbitrary File Read",
           "date": "1996-01-01",
           "date_added": "1995-12-31",
           "date_updated": "2017-11-22",
@@ -2660,7 +2660,7 @@
       "exploits": [
         {
           "edb_id": "20623",
-          "description": "carey internets services commerce.cgi 2.0.1 - Directory Traversal",
+          "description": "Carey Internet Services Commerce.cgi 2.0.1 - 'page' Directory Traversal",
           "date": "2001-02-12",
           "date_added": "2001-02-12",
           "date_updated": "2012-08-18",
@@ -2689,7 +2689,7 @@
       "exploits": [
         {
           "edb_id": "20625",
-          "description": "SilverPlatter WebSPIRS 3.3.1 - File Disclosure",
+          "description": "SilverPlatter WebSPIRS 3.3.1 - 'sp.nextform' Directory Traversal",
           "date": "2001-02-12",
           "date_added": "2001-02-12",
           "date_updated": "2012-08-18",
@@ -2718,7 +2718,7 @@
       "exploits": [
         {
           "edb_id": "20628",
-          "description": "his software auktion 1.62 - Directory Traversal",
+          "description": "HIS Software Auktion 1.62 - 'menue' Directory Traversal",
           "date": "2001-02-12",
           "date_added": "2001-02-12",
           "date_updated": "2012-08-18",
@@ -3008,7 +3008,7 @@
       "exploits": [
         {
           "edb_id": "20648",
-          "description": "Sun Solaris 2.6/7.0/8 - snmpXdmid Buffer Overflow",
+          "description": "Sun Solaris 2.6/7.0/8 - 'snmpXdmid' Buffer Overflow",
           "date": "2001-03-15",
           "date_added": "2001-03-15",
           "date_updated": "2012-08-20",
@@ -3031,7 +3031,7 @@
         },
         {
           "edb_id": "20649",
-          "description": "Sun Solaris 2.6/7.0/8 - snmpXdmid Buffer Overflow (Metasploit)",
+          "description": "Sun Solaris 2.6/7.0/8 - 'snmpXdmid' Buffer Overflow (Metasploit)",
           "date": "2001-03-15",
           "date_added": "2001-03-15",
           "date_updated": "2012-08-20",
@@ -3089,32 +3089,8 @@
       "exploit_count": 7,
       "exploits": [
         {
-          "edb_id": "20815",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (1)",
-          "date": "2001-05-01",
-          "date_added": "2001-05-01",
-          "date_updated": "2026-12-15",
-          "author": "storm",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS01-023",
-            "OSVDB-3323"
-          ],
-          "file": "exploits/windows/remote/20815.pl",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2674/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20815"
-          ]
-        },
-        {
           "edb_id": "20816",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (2)",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (1)",
           "date": "2001-05-01",
           "date_added": "2001-05-01",
           "date_updated": "2026-12-15",
@@ -3137,32 +3113,8 @@
           ]
         },
         {
-          "edb_id": "20817",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (3)",
-          "date": "2005-02-02",
-          "date_added": "2005-02-02",
-          "date_updated": "2026-12-15",
-          "author": "styx",
-          "type": "remote",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS01-023",
-            "OSVDB-3323"
-          ],
-          "file": "exploits/windows/remote/20817.c",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/2674/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/20817"
-          ]
-        },
-        {
           "edb_id": "20818",
-          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (4)",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow (2)",
           "date": "2001-05-01",
           "date_added": "2001-05-01",
           "date_updated": "2026-12-15",
@@ -3185,8 +3137,56 @@
           ]
         },
         {
+          "edb_id": "20815",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow Crash (PoC) (1)",
+          "date": "2001-05-01",
+          "date_added": "2001-05-01",
+          "date_updated": "2026-12-15",
+          "author": "storm",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS01-023",
+            "OSVDB-3323"
+          ],
+          "file": "exploits/windows/remote/20815.pl",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2674/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20815"
+          ]
+        },
+        {
+          "edb_id": "20817",
+          "description": "Microsoft IIS 5.0 - '.printer' ISAPI Extension Buffer Overflow Crash (PoC) (2)",
+          "date": "2005-02-02",
+          "date_added": "2005-02-02",
+          "date_updated": "2026-12-15",
+          "author": "styx",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS01-023",
+            "OSVDB-3323"
+          ],
+          "file": "exploits/windows/remote/20817.c",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/2674/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/20817"
+          ]
+        },
+        {
           "edb_id": "16469",
-          "description": "Microsoft IIS 5.0 - Printer Host Header Overflow (MS01-023) (Metasploit)",
+          "description": "Microsoft IIS 5.0 - 'MS01-023' Printer Host Header Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2018-12-10",
@@ -3370,7 +3370,7 @@
       "exploits": [
         {
           "edb_id": "20601",
-          "description": "iweb hyperseek 2000 - Directory Traversal",
+          "description": "iweb hyperseek 2000 - 'show' Directory Traversal",
           "date": "2001-01-28",
           "date_added": "2001-01-28",
           "date_updated": "2012-08-17",
@@ -3515,7 +3515,7 @@
       "exploits": [
         {
           "edb_id": "20723",
-          "description": "Gene6 BPFTP FTP Server 2.0 - User Credentials Disclosure",
+          "description": "Gene6 BPFTP FTP Server 2.0 - 'SIZE' Authenticated Credential Disclosure",
           "date": "2001-04-03",
           "date_added": "2001-04-03",
           "date_updated": "2012-08-22",
@@ -3602,7 +3602,7 @@
       "exploits": [
         {
           "edb_id": "289",
-          "description": "sendtemp.pl - Read Access to Files",
+          "description": "W3C Amaya - 'sendtemp.pl' Directory Traversal",
           "date": "2001-03-04",
           "date_added": "2001-03-03",
           "date_updated": "",
@@ -3631,7 +3631,7 @@
       "exploits": [
         {
           "edb_id": "20660",
-          "description": "KICQ 1.0 - Arbitrary Command Execution",
+          "description": "KICQ 1.0 - Command Injection",
           "date": "2001-02-14",
           "date_added": "2001-02-14",
           "date_updated": "2012-08-20",
@@ -3892,7 +3892,7 @@
       "exploits": [
         {
           "edb_id": "20661",
-          "description": "jarle aase war ftpd 1.67 b04 - Directory Traversal",
+          "description": "jarle aase war ftpd 1.67 b04 - 'dir' Authenticated Directory Traversal",
           "date": "2001-03-06",
           "date_added": "2001-03-06",
           "date_updated": "2012-08-20",
@@ -4066,7 +4066,7 @@
       "exploits": [
         {
           "edb_id": "20637",
-          "description": "itafrica webactive 1.0 - Directory Traversal",
+          "description": "ITAfrica WEBactive 1.0 - Directory Traversal",
           "date": "2001-02-16",
           "date_added": "2001-02-16",
           "date_updated": "2012-08-18",
@@ -4313,7 +4313,7 @@
       "exploits": [
         {
           "edb_id": "20618",
-          "description": "IBM Net.Commerce 2.0/3.x/4.x - orderdspc.d2w order_rn Option SQL Injection (SQLi)",
+          "description": "IBM Net.Commerce 2.0/3.x/4.x - 'orderdspc.d2w'/'order_rn' SQL Injection (SQLi)",
           "date": "2001-02-05",
           "date_added": "2001-02-05",
           "date_updated": "2012-08-18",
@@ -4613,7 +4613,7 @@
         },
         {
           "edb_id": "16467",
-          "description": "Microsoft IIS/PWS - CGI Filename Double Decode Command Execution (MS01-026) (Metasploit)",
+          "description": "Microsoft IIS/PWS - 'MS01-026' CGI Filename Double Decode Command Execution (Metasploit)",
           "date": "2011-01-08",
           "date_added": "2011-01-08",
           "date_updated": "2011-03-10",
@@ -4645,7 +4645,7 @@
       "exploits": [
         {
           "edb_id": "20846",
-          "description": "Microsoft IIS 4.0/5.0 - FTP Denial of Service (DoS) (MS01-026)",
+          "description": "Microsoft IIS 4.0/5.0 - 'MS01-026' FTP Denial of Service (DoS)",
           "date": "2000-05-14",
           "date_added": "2000-05-14",
           "date_updated": "2012-08-26",
@@ -4793,7 +4793,7 @@
       "exploits": [
         {
           "edb_id": "20697",
-          "description": "DG/UX 4.20 lpsched - 'Error Message' Local Buffer Overflow",
+          "description": "DG/UX 4.20 lpsched - 'lpsched' Error Message Local Buffer Overflow",
           "date": "2001-03-19",
           "date_added": "2001-03-19",
           "date_updated": "2012-08-20",
@@ -4909,7 +4909,7 @@
       "exploits": [
         {
           "edb_id": "20769",
-          "description": "Siemens Reliant UNIX 5.4 - ppd -T Race Condition",
+          "description": "Siemens Reliant UNIX 5.4 - 'ppd -T' Symbolic Link Arbitrary File Overwrite",
           "date": "2001-04-14",
           "date_added": "2001-04-14",
           "date_updated": "2012-08-24",
@@ -5025,7 +5025,7 @@
       "exploits": [
         {
           "edb_id": "20722",
-          "description": "Caucho Technology Resin 1.2/1.3 - JavaBean Disclosure",
+          "description": "Caucho Technology Resin 1.2/1.3 - '.jsp' JavaBean Disclosure",
           "date": "2001-04-03",
           "date_added": "2001-04-03",
           "date_updated": "2012-08-22",
@@ -5083,7 +5083,7 @@
       "exploits": [
         {
           "edb_id": "20684",
-          "description": "Sun Solaris 2.5/2.6/7.0/8 tip - Local Buffer Overflow",
+          "description": "Sun Solaris 2.5/2.6/7.0/8 - 'tip' Local Buffer Overflow",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-20",
@@ -5288,7 +5288,7 @@
       "exploits": [
         {
           "edb_id": "16285",
-          "description": "NTP daemon readvar - Remote Buffer Overflow (Metasploit)",
+          "description": "NTP daemon - 'readvar' Remote Buffer Overflow (Metasploit)",
           "date": "2010-08-25",
           "date_added": "2010-08-25",
           "date_updated": "2011-03-06",
@@ -5336,7 +5336,7 @@
         },
         {
           "edb_id": "9940",
-          "description": "NTPd 4.0.99j-k readvar - Remote Buffer Overflow (Metasploit)",
+          "description": "NTPd 4.0.99j-k - 'readvar' Remote Buffer Overflow (Metasploit)",
           "date": "2001-04-04",
           "date_added": "2001-04-03",
           "date_updated": "2016-10-27",
@@ -5425,7 +5425,7 @@
       "exploits": [
         {
           "edb_id": "20764",
-          "description": "Sun Solaris 2.6 - FTP Core Dump Shadow Password Recovery",
+          "description": "Sun Solaris 2.6 - 'CWD ~' FTP Core Dump Shadow Password Recovery",
           "date": "2001-04-17",
           "date_added": "2001-04-17",
           "date_updated": "2012-08-24",
@@ -5483,7 +5483,7 @@
       "exploits": [
         {
           "edb_id": "20751",
-          "description": "Sun Solaris 7.0/8 - IPCS Timezone Buffer Overflow",
+          "description": "Sun Solaris 7.0/8 - 'ipcs' Timezone Buffer Overflow",
           "date": "2001-04-12",
           "date_added": "2001-04-12",
           "date_updated": "2012-08-22",
@@ -5686,7 +5686,7 @@
       "exploits": [
         {
           "edb_id": "20663",
-          "description": "WhitSoft SlimServe ftpd 1.0/2.0 - Directory Traversal",
+          "description": "WhitSoft SlimServe FTPd 1.0/2.0 - Directory Traversal",
           "date": "2001-02-28",
           "date_added": "2001-02-28",
           "date_updated": "2012-08-20",
@@ -5964,7 +5964,7 @@
       "exploits": [
         {
           "edb_id": "20793",
-          "description": "RobTex Viking Server 1.0.7 - Relative Path Webroot Escaping",
+          "description": "RobTex Viking Server 1.0.7 - Directory Traversal",
           "date": "2001-04-23",
           "date_added": "2001-04-23",
           "date_updated": "2012-08-25",
@@ -5993,7 +5993,7 @@
       "exploits": [
         {
           "edb_id": "20691",
-          "description": "FTPFS 0.1.1/0.2.1/0.2.2 - mount Buffer Overflow",
+          "description": "FTPFS 0.1.1/0.2.1/0.2.2 - 'mount' Buffer Overflow",
           "date": "2001-03-13",
           "date_added": "2001-03-13",
           "date_updated": "2012-08-20",
@@ -6190,7 +6190,7 @@
       "exploits": [
         {
           "edb_id": "20820",
-          "description": "Nullsoft Winamp 2.x - AIP Buffer Overflow",
+          "description": "Nullsoft Winamp 2.x - '.aip' Buffer Overflow",
           "date": "2001-04-29",
           "date_added": "2001-04-29",
           "date_updated": "2012-09-02",
@@ -6302,7 +6302,7 @@
         },
         {
           "edb_id": "20980",
-          "description": "Oracle 8i - TNS Listener Buffer Overflow",
+          "description": "Oracle 8i TNS Listener - Unauthenticated SEH Buffer Overflow",
           "date": "2001-07-20",
           "date_added": "2001-07-20",
           "date_updated": "2012-09-01",
@@ -6354,7 +6354,7 @@
         },
         {
           "edb_id": "16472",
-          "description": "Microsoft IIS 5.0 - IDQ Path Overflow (MS01-033) (Metasploit)",
+          "description": "Microsoft IIS 5.0 - 'MS01-033' IDQ Path Overflow (Metasploit)",
           "date": "2010-06-15",
           "date_added": "2010-06-15",
           "date_updated": "2011-03-10",
@@ -6513,7 +6513,7 @@
       "exploits": [
         {
           "edb_id": "20890",
-          "description": "Aladdin Knowledge Systems eSafe Gateway 3.0 - HTML tag Script-filtering Bypass",
+          "description": "Aladdin Knowledge Systems eSafe Gateway 3.0 - HTML Tag Script-Filtering Bypass",
           "date": "2001-05-29",
           "date_added": "2001-05-29",
           "date_updated": "2012-08-28",
@@ -6571,7 +6571,7 @@
       "exploits": [
         {
           "edb_id": "20891",
-          "description": "Aladdin Knowledge Systems eSafe Gateway 3.0 - Unicode Script-filtering Bypass",
+          "description": "Aladdin Knowledge Systems eSafe Gateway 3.0 - Unicode Script-Filtering Bypass",
           "date": "2001-05-29",
           "date_added": "2001-05-29",
           "date_updated": "2012-09-02",
@@ -6629,7 +6629,7 @@
       "exploits": [
         {
           "edb_id": "20885",
-          "description": "Sun Solaris 8 mailtool - Local Buffer Overflow",
+          "description": "Sun Solaris 8 mailtool - 'OPENWINHOME' Local Buffer Overflow",
           "date": "2001-06-01",
           "date_added": "2001-06-01",
           "date_updated": "2012-08-28",
@@ -6839,7 +6839,7 @@
       "exploits": [
         {
           "edb_id": "21024",
-          "description": "Sun Solaris 2.6/7.0 - DTMail Mail Environment Variable Buffer Overflow",
+          "description": "Sun Solaris 2.6/7.0 - 'dtmail'/'MAIL' Environment Variable Buffer Overflow",
           "date": "2001-07-24",
           "date_added": "2001-07-24",
           "date_updated": "2012-09-03",
@@ -7117,7 +7117,7 @@
       "exploits": [
         {
           "edb_id": "20822",
-          "description": "Vixie Cron crontab 3.0 - Privilege Lowering Failure (1)",
+          "description": "Vixie Cron 3.0 - 'crontab' Privilege Lowering Failure (1)",
           "date": "2001-05-07",
           "date_added": "2001-05-07",
           "date_updated": "2012-08-26",
@@ -7140,7 +7140,7 @@
         },
         {
           "edb_id": "20823",
-          "description": "Vixie Cron crontab 3.0 - Privilege Lowering Failure (2)",
+          "description": "Vixie Cron 3.0 - 'crontab' Privilege Lowering Failure (2)",
           "date": "2001-07-05",
           "date_added": "2001-07-05",
           "date_updated": "2012-08-26",
@@ -7354,7 +7354,7 @@
       "exploits": [
         {
           "edb_id": "20824",
-          "description": "Cisco Catalyst 2900 12.0 - '5.2'XU SNMP Empty UDP Packet Denial of Service (DoS)",
+          "description": "Cisco Catalyst 2900 12.0 - SNMP Empty UDP Packet Denial of Service (DoS)",
           "date": "2001-05-03",
           "date_added": "2001-05-03",
           "date_updated": "2017-01-24",
@@ -7644,7 +7644,7 @@
       "exploits": [
         {
           "edb_id": "20696",
-          "description": "Alt-N MDaemon 3.5.6/5.0.7/6.x - IMAP Denial of Service (DoS)",
+          "description": "Alt-N MDaemon 3.5.6/5.0.7/6.x - 'SELECT'/'EXAMINE' Authenticated IMAP Denial of Service (DoS)",
           "date": "2001-03-23",
           "date_added": "2001-03-23",
           "date_updated": "2012-08-20",
@@ -7783,7 +7783,7 @@
       "exploits": [
         {
           "edb_id": "20767",
-          "description": "Sun Solaris 2.5/2.6/7.0/8 - kcms_configure KCMS_PROFILES Buffer Overflow (1)",
+          "description": "Sun Solaris 2.5/2.6/7.0/8 - 'kcms_configure'/'KCMS_PROFILES' Buffer Overflow (1)",
           "date": "1999-12-01",
           "date_added": "1999-12-01",
           "date_updated": "2017-11-15",
@@ -7806,7 +7806,7 @@
         },
         {
           "edb_id": "20768",
-          "description": "Sun Solaris 2.5/2.6/7.0/8 - kcms_configure KCMS_PROFILES Buffer Overflow (2)",
+          "description": "Sun Solaris 2.5/2.6/7.0/8 - 'kcms_configure'/'KCMS_PROFILES' Buffer Overflow (2)",
           "date": "1999-12-01",
           "date_added": "1999-12-01",
           "date_updated": "2017-11-15",
@@ -7974,7 +7974,7 @@
       "exploits": [
         {
           "edb_id": "20850",
-          "description": "Pacific Software Carello 1.2.1 Shopping Cart - Command Execution",
+          "description": "Pacific Software Carello Shopping Cart 1.2.1 - 'VBEXE' Command Execution",
           "date": "2001-05-14",
           "date_added": "2001-05-14",
           "date_updated": "2012-08-26",
@@ -8032,7 +8032,7 @@
       "exploits": [
         {
           "edb_id": "20883",
-          "description": "Faust Informatics FreeStyle Chat 4.1 SR2 MS-DOS Device Name - Denial of Service (DoS)",
+          "description": "Faust Informatics FreeStyle Chat 4.1 SR2 - 'AUX' MS-DOS Device Name Denial of Service (DoS)",
           "date": "2001-05-25",
           "date_added": "2001-05-25",
           "date_updated": "2012-08-28",
@@ -8496,7 +8496,7 @@
       "exploits": [
         {
           "edb_id": "21118",
-          "description": "Microsoft Internet Explorer 5 - Zone Spoofing (MS01-051)",
+          "description": "Microsoft Internet Explorer 5 - 'MS01-051' Zone Spoofing",
           "date": "2001-10-10",
           "date_added": "2001-10-10",
           "date_updated": "2026-12-16",
@@ -8665,7 +8665,7 @@
       "exploits": [
         {
           "edb_id": "20910",
-          "description": "TransSoft Broker FTP Server 3.0/4.0/4.7/5.x - CWD Buffer Overflow",
+          "description": "TransSoft Broker FTP Server 3.0/4.0/4.7/5.x - 'CWD' Authenticated Buffer Overflow Crash (PoC)",
           "date": "2001-06-10",
           "date_added": "2001-06-10",
           "date_updated": "2012-08-29",
@@ -8810,7 +8810,7 @@
       "exploits": [
         {
           "edb_id": "20945",
-          "description": "Sun SunVTS 4.x - PTExec Buffer Overflow",
+          "description": "Sun SunVTS 4.x - 'ptexec' Buffer Overflow Crash (PoC)",
           "date": "2001-06-21",
           "date_added": "2001-06-21",
           "date_updated": "2012-08-30",
@@ -8839,7 +8839,7 @@
       "exploits": [
         {
           "edb_id": "20946",
-          "description": "Cerberus FTP Server 1.x - Buffer Overflow (Denial of Service) (PoC)",
+          "description": "Cerberus FTP Server 1.x - Unauthenticated Buffer Overflow (Denial of Service) (PoC)",
           "date": "2001-06-21",
           "date_added": "2001-06-21",
           "date_updated": "2017-05-12",
@@ -9234,7 +9234,7 @@
       "exploits": [
         {
           "edb_id": "20896",
-          "description": "OReilly Software WebBoard 4.10.30 - Pager Hostile JavaScript",
+          "description": "OReilly Software WebBoard 4.10.30 - 'Pager' Cross-Site Scripting (XSS)",
           "date": "2001-06-02",
           "date_added": "2001-06-02",
           "date_updated": "2012-08-29",
@@ -9649,7 +9649,7 @@
       "exploits": [
         {
           "edb_id": "20879",
-          "description": "SCO OpenServer 5.0.5/5.0.6 / HP-UX 10/11 / Solaris 2.6/7.0/8 - rpc.yppasswdd Buffer Overrun",
+          "description": "SCO OpenServer 5.0.5/5.0.6 / HP-UX 10/11 / Solaris 2.6/7.0/8 - 'rpc.yppasswdd' Buffer Overrun",
           "date": "2001-05-10",
           "date_added": "2001-05-10",
           "date_updated": "2012-09-02",
@@ -9878,7 +9878,7 @@
         },
         {
           "edb_id": "346",
-          "description": "Sun Solaris /bin/login (SPARC/x86) - Remote Code Execution (RCE)",
+          "description": "Sun Solaris (SPARC/x86) - '/bin/login' Remote Code Execution (RCE)",
           "date": "2001-12-20",
           "date_added": "2001-12-19",
           "date_updated": "2016-12-05",
@@ -10049,7 +10049,7 @@
       "exploits": [
         {
           "edb_id": "10033",
-          "description": "Irix LPD tagprinter - Command Execution (Metasploit)",
+          "description": "Irix LPD - 'tagprinter' Command Injection (Metasploit)",
           "date": "2001-09-01",
           "date_added": "2001-08-31",
           "date_updated": "2017-04-01",
@@ -10136,7 +10136,7 @@
       "exploits": [
         {
           "edb_id": "21008",
-          "description": "Interactive story 1.3 - Directory Traversal",
+          "description": "Interactive Story 1.3 - 'next' Directory Traversal",
           "date": "2001-07-15",
           "date_added": "2001-07-15",
           "date_updated": "2016-11-25",
@@ -10461,7 +10461,7 @@
       "exploits": [
         {
           "edb_id": "21045",
-          "description": "Oracle OTRCREP Oracle 8/9 - Home Environment Variable Buffer Overflow",
+          "description": "Oracle 8/9 - 'otrcrep'/'ORACLE_HOME' Environment Variable Buffer Overflow",
           "date": "2001-08-02",
           "date_added": "2001-08-02",
           "date_updated": "2012-09-03",
@@ -10519,7 +10519,7 @@
       "exploits": [
         {
           "edb_id": "21128",
-          "description": "NSI Rwhoisd 1.5 - Remote Format String",
+          "description": "NSI Rwhoisd 1.5 - '-soa' Remote Format String",
           "date": "2001-04-17",
           "date_added": "2001-04-17",
           "date_updated": "2012-09-07",
@@ -10635,7 +10635,7 @@
       "exploits": [
         {
           "edb_id": "21151",
-          "description": "Horde IMP 2.2.x - Session Hijacking",
+          "description": "Horde IMP 2.2.x - 'message' Reflected Cross-Site Scripting (XSS)",
           "date": "2001-11-09",
           "date_added": "2001-11-09",
           "date_updated": "2012-09-08",
@@ -10831,7 +10831,7 @@
       "exploits": [
         {
           "edb_id": "21155",
-          "description": "PHP-Nuke Network Tool 0.2 Addon - MetaCharacter Filtering Command Execution",
+          "description": "PHP-Nuke Network Tool 0.2 Addon - Command Injection",
           "date": "2001-11-16",
           "date_added": "2001-11-16",
           "date_updated": "2012-09-08",
@@ -11213,7 +11213,7 @@
       "exploits": [
         {
           "edb_id": "21044",
-          "description": "Oracle 8/9i - DBSNMP Oracle Home Environment Variable Buffer Overflow",
+          "description": "Oracle 8/9i - 'dbsnmp'/'ORACLE_HOME' Environment Variable Buffer Overflow",
           "date": "2001-08-02",
           "date_added": "2001-08-02",
           "date_updated": "2012-09-03",
@@ -11352,7 +11352,7 @@
       "exploits": [
         {
           "edb_id": "21074",
-          "description": "glFTPd 1.x - 'LIST' Denial of Service (DoS)",
+          "description": "glFTPd 1.x - 'LIST' Authenticated Denial of Service (DoS)",
           "date": "2001-08-17",
           "date_added": "2001-08-17",
           "date_updated": "2016-09-05",
@@ -11491,7 +11491,7 @@
       "exploits": [
         {
           "edb_id": "21113",
-          "description": "Microsoft Index Server 2.0 - File Information / Full Path Disclosure",
+          "description": "Microsoft Index Server 2.0 - 'SQLQHit.asp' Information Disclosure / Full Path Disclosure",
           "date": "2001-09-14",
           "date_added": "2001-09-14",
           "date_updated": "2012-09-06",
@@ -11549,7 +11549,7 @@
       "exploits": [
         {
           "edb_id": "1170",
-          "description": "Debian 2.2 /usr/bin/pileup - Local Privilege Escalation (LPE)",
+          "description": "Debian 2.2 /usr/bin/pileup - '/usr/bin/pileup' Local Privilege Escalation (LPE)",
           "date": "2001-07-13",
           "date_added": "2001-07-12",
           "date_updated": "2017-01-31",
@@ -11607,7 +11607,7 @@
       "exploits": [
         {
           "edb_id": "21101",
-          "description": "Merit AAA RADIUS Server 3.8 - rlmadmin Symbolic Link",
+          "description": "Merit AAA RADIUS Server 3.8 - 'rlmadmin' Symbolic Link Arbitrary File Read",
           "date": "2001-09-07",
           "date_added": "2001-09-07",
           "date_updated": "2012-09-05",
@@ -11885,7 +11885,7 @@
       "exploits": [
         {
           "edb_id": "21037",
-          "description": "GNU groff 1.1x - xploitation via LPD",
+          "description": "GNU groff 1.1x - 'pic' LPD Format String / Remote Code Execution (RCE)",
           "date": "2001-06-23",
           "date_added": "2001-06-23",
           "date_updated": "2012-09-03",
@@ -11943,7 +11943,7 @@
       "exploits": [
         {
           "edb_id": "21043",
-          "description": "GNU findutils 4.0/4.1 - Locate Arbitrary Command Execution",
+          "description": "GNU findutils 4.0/4.1 - 'locate' Arbitrary Code Execution",
           "date": "2001-08-01",
           "date_added": "2001-08-01",
           "date_updated": "2012-09-03",
@@ -12140,7 +12140,7 @@
       "exploits": [
         {
           "edb_id": "20994",
-          "description": "Cobalt Raq3 PopRelayD - Arbitrary SMTP Relay",
+          "description": "Cobalt RaQ3 poprelayd - Arbitrary SMTP Relay",
           "date": "2001-07-04",
           "date_added": "2001-07-04",
           "date_updated": "2012-09-02",
@@ -12169,7 +12169,7 @@
       "exploits": [
         {
           "edb_id": "20974",
-          "description": "Sun Solaris 2.6/2.6/7.0/8 whodo - Local Buffer Overflow",
+          "description": "Sun Solaris 2.6/2.6/7.0/8 - 'whodo' Local Buffer Overflow",
           "date": "2001-06-01",
           "date_added": "2001-06-01",
           "date_updated": "2012-09-01",
@@ -12325,7 +12325,7 @@
       "exploits": [
         {
           "edb_id": "20965",
-          "description": "IBM AIX 4.3/5.1 - diagrpt Arbitrary Privileged Program Execution",
+          "description": "IBM AIX 4.3/5.1 - 'diagrpt' Arbitrary Privileged Program Execution",
           "date": "2003-05-23",
           "date_added": "2003-05-23",
           "date_updated": "2012-08-31",
@@ -12470,7 +12470,7 @@
       "exploits": [
         {
           "edb_id": "21107",
-          "description": "Digital Unix 4.0 - MSGCHK MH_PROFILE Symbolic Link",
+          "description": "Digital Unix 4.0 - 'msgchk' Symbolic Link Arbitrary File Read",
           "date": "2001-09-10",
           "date_added": "2001-09-10",
           "date_updated": "2012-09-05",
@@ -12644,7 +12644,7 @@
       "exploits": [
         {
           "edb_id": "21110",
-          "description": "EFTP Server 2.0.7.337 - Directory Existence / File Existence",
+          "description": "EFTP Server 2.0.7.337 - 'SIZE' Authenticated Directory Existence / File Existence",
           "date": "2001-09-12",
           "date_added": "2001-09-12",
           "date_updated": "2012-09-06",
@@ -12812,7 +12812,7 @@
       "exploits": [
         {
           "edb_id": "21075",
-          "description": "SuSE 6.3/6.4/7.0 sdb - Arbitrary Command Execution",
+          "description": "SuSE 6.3/6.4/7.0 sdb - 'Referer' Directory Traversal / Command Injection",
           "date": "2001-08-02",
           "date_added": "2001-08-02",
           "date_updated": "2012-09-04",
@@ -12957,7 +12957,7 @@
       "exploits": [
         {
           "edb_id": "1251",
-          "description": "TYPSoft FTP Server 1.11 - 'RETR' Denial of Service (DoS)",
+          "description": "TYPSoft FTP Server 1.11 - 'RETR' Authenticated Denial of Service (DoS)",
           "date": "2005-10-14",
           "date_added": "2005-10-13",
           "date_updated": "2016-06-07",
@@ -13237,7 +13237,7 @@
       "exploits": [
         {
           "edb_id": "21174",
-          "description": "Denicomp Winsock RSHD/NT Standard Error 2.20.00 - Denial of Service (DoS)",
+          "description": "Denicomp Winsock RSHD/NT 2.20.00 - Standard Error Port Denial of Service (DoS)",
           "date": "2001-12-10",
           "date_added": "2001-12-10",
           "date_updated": "2012-09-09",
@@ -13260,7 +13260,7 @@
         },
         {
           "edb_id": "21175",
-          "description": "Denicomp Winsock RSHD/NT Standard Error 2.21.00 - Denial of Service (DoS)",
+          "description": "Denicomp Winsock RSHD/NT 2.21.00 - Standard Error Port Denial of Service (DoS)",
           "date": "2001-12-10",
           "date_added": "2001-12-10",
           "date_updated": "2012-09-09",
@@ -13318,7 +13318,7 @@
       "exploits": [
         {
           "edb_id": "21177",
-          "description": "Microsoft IIS 5.0 - False Content-Length Field Denial of Service (DoS)",
+          "description": "Microsoft IIS 5.0 - False 'Content-Length' Field Denial of Service (DoS)",
           "date": "2001-12-11",
           "date_added": "2001-12-11",
           "date_updated": "2012-09-09",
@@ -13463,7 +13463,7 @@
       "exploits": [
         {
           "edb_id": "21184",
-          "description": "Agora.CGI 3.x/4.0 - Debug Mode Cross-Site Scripting (XSS)",
+          "description": "Agora.cgi 3.x/4.0 - Debug Mode 'cart_id' Reflected Cross-Site Scripting (XSS)",
           "date": "2001-12-17",
           "date_added": "2001-12-17",
           "date_updated": "2012-09-09",
@@ -13521,7 +13521,7 @@
       "exploits": [
         {
           "edb_id": "21194",
-          "description": "Abe Timmerman - 'zml.cgi' File Disclosure",
+          "description": "Abe Timmerman zml.cgi - 'file' Directory Traversal",
           "date": "2001-12-31",
           "date_added": "2001-12-31",
           "date_updated": "2012-09-09",
@@ -13805,7 +13805,7 @@
       "exploits": [
         {
           "edb_id": "20982",
-          "description": "Active Classifieds 1.0 - Arbitrary Code Execution",
+          "description": "Active Classifieds 1.0 - 'table_width' Unauthenticated Code Injection",
           "date": "2001-06-28",
           "date_added": "2001-06-28",
           "date_updated": "2012-09-01",
@@ -13923,7 +13923,7 @@
       "exploits": [
         {
           "edb_id": "20782",
-          "description": "Microsoft Internet Explorer 5.0/5.5 / OE 5.5 - XML Stylesheets Active Scripting",
+          "description": "Microsoft Internet Explorer 5.0/5.5 / Outlook Express 5.5 - XML Stylesheets Active Scripting Bypass",
           "date": "2001-04-20",
           "date_added": "2001-04-20",
           "date_updated": "2012-08-24",
@@ -14098,7 +14098,7 @@
       "exploits": [
         {
           "edb_id": "20916",
-          "description": "cgiCentral WebStore 400 - Arbitrary Command Execution",
+          "description": "cgiCentral WebStore 400 - 'ws_mail.cgi' Command Injection",
           "date": "2001-05-06",
           "date_added": "2001-05-06",
           "date_updated": "2012-08-29",
@@ -14127,7 +14127,7 @@
       "exploits": [
         {
           "edb_id": "20914",
-          "description": "cgiCentral WebStore 400 - Administrator Authentication Bypass",
+          "description": "cgiCentral WebStore 400 - 'userfile' Administrator Authentication Bypass",
           "date": "2001-05-06",
           "date_added": "2001-05-06",
           "date_updated": "2012-08-29",
@@ -14382,7 +14382,7 @@
       "exploits": [
         {
           "edb_id": "20984",
-          "description": "Apple Mac OSX 10 - nidump Password File Disclosure",
+          "description": "Apple Mac OS X 10 - 'nidump' Credential Disclosure",
           "date": "2001-06-26",
           "date_added": "2001-06-26",
           "date_updated": "2012-09-01",
@@ -14521,7 +14521,7 @@
       "exploits": [
         {
           "edb_id": "21046",
-          "description": "phpBB 1.4 - SQL Query Manipulation",
+          "description": "phpBB 1.4 - 'viewemail' Authenticated SQL Injection (SQLi)",
           "date": "2001-08-03",
           "date_added": "2001-08-03",
           "date_updated": "2012-09-03",
@@ -14672,7 +14672,7 @@
       "exploits": [
         {
           "edb_id": "20690",
-          "description": "WU-FTPD 2.4/2.5/2.6 / Trolltech ftpd 1.2 / ProFTPD 1.2 / BeroFTPD 1.3.4 FTP - glob Expansion",
+          "description": "WU-FTPD 2.4/2.5/2.6 / Trolltech ftpd 1.2 / ProFTPD 1.2 / BeroFTPD 1.3.4 - 'glob' Expansion Denial of Service (DoS)",
           "date": "2001-03-15",
           "date_added": "2001-03-15",
           "date_updated": "2012-08-20",
@@ -14788,7 +14788,7 @@
       "exploits": [
         {
           "edb_id": "21166",
-          "description": "PHP-Nuke 1.0/2.5/3.0/4.x/5.x/6.x/7.x - 'modules.php' Multiple Cross-Site Scripting (XSS)",
+          "description": "PHP-Nuke 1.0/2.5/3.0/4.x/5.x/6.x/7.x - 'modules.php?ttitle' Reflected Cross-Site Scripting (XSS)",
           "date": "2001-12-03",
           "date_added": "2001-12-03",
           "date_updated": "2012-09-08",
@@ -15043,7 +15043,7 @@
       "exploits": [
         {
           "edb_id": "20969",
-          "description": "Sun Solaris 8 libsldap - Local Buffer Overflow (1)",
+          "description": "Sun Solaris 8 libsldap - 'LDAP_OPTIONS' Local Buffer Overflow (1)",
           "date": "2001-06-26",
           "date_added": "2001-06-26",
           "date_updated": "2012-08-31",
@@ -15066,7 +15066,7 @@
         },
         {
           "edb_id": "20970",
-          "description": "Sun Solaris 8 libsldap - Local Buffer Overflow (2)",
+          "description": "Sun Solaris 8 libsldap - 'LDAP_OPTIONS' Local Buffer Overflow (2)",
           "date": "2001-06-27",
           "date_added": "2001-06-27",
           "date_updated": "2012-08-31",
@@ -15199,7 +15199,7 @@
       "exploits": [
         {
           "edb_id": "21039",
-          "description": "AnalogX SimpleServer:WWW 1.0.7/1.0.8/1.13 - Hex Encoded URL Directory Traversal",
+          "description": "AnalogX SimpleServer:WWW 1.0.7/1.0.8/1.13 - Hex Encoded URL Directory Traversal / Remote Code Execution (RCE)",
           "date": "2001-07-26",
           "date_added": "2001-07-26",
           "date_updated": "2012-09-03",

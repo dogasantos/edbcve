@@ -143,7 +143,7 @@
       "exploits": [
         {
           "edb_id": "52248",
-          "description": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
           "date": "2025-04-16",
           "date_added": "2025-04-16",
           "date_updated": "2025-04-16",
@@ -170,7 +170,7 @@
       "exploits": [
         {
           "edb_id": "52247",
-          "description": "Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
           "date": "2025-04-16",
           "date_added": "2025-04-16",
           "date_updated": "2025-04-16",
@@ -361,7 +361,7 @@
       "exploits": [
         {
           "edb_id": "52126",
-          "description": "Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
           "date": "2025-04-05",
           "date_added": "2025-04-05",
           "date_updated": "2025-04-05",
@@ -469,7 +469,7 @@
       "exploits": [
         {
           "edb_id": "52009",
-          "description": "iboss Secure Web Gateway - Stored Cross-Site Scripting (XSS)",
+          "description": "iboss Secure Web Gateway - 'redirectUrl' Stored Cross-Site Scripting (XSS)",
           "date": "2024-05-08",
           "date_added": "2024-05-08",
           "date_updated": "2026-11-23",
@@ -951,7 +951,7 @@
       "exploits": [
         {
           "edb_id": "52122",
-          "description": "Microchip TimeProvider 4100 Grandmaster (Data plot modules) 2.4.6 - SQL Injection (SQLi)",
+          "description": "Microchip TimeProvider 4100 Grandmaster (Data plot modules) 2.4.6 - 'channelId' SQL Injection (SQLi)",
           "date": "2025-04-05",
           "date_added": "2025-04-05",
           "date_updated": "2025-04-13",
@@ -1005,7 +1005,7 @@
       "exploits": [
         {
           "edb_id": "52171",
-          "description": "LearnPress WordPress LMS Plugin 4.2.7 - SQL Injection (SQLi)",
+          "description": "WordPress Plugin LearnPress 4.2.7 - SQL Injection (SQLi)",
           "date": "2025-04-11",
           "date_added": "2025-04-11",
           "date_updated": "2025-04-13",
@@ -1167,7 +1167,7 @@
       "exploits": [
         {
           "edb_id": "52643",
-          "description": "D-Link DNS_340L - OS Command Injection",
+          "description": "D-Link DNS-340L - 'name' Unauthenticated OS Command Injection",
           "date": "2026-08-17",
           "date_added": "2026-08-17",
           "date_updated": "2026-08-17",
@@ -1304,7 +1304,7 @@
       "exploits": [
         {
           "edb_id": "52368",
-          "description": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin WP Publications 1.2 - Stored Cross-Site Scripting (XSS)",
           "date": "2025-07-16",
           "date_added": "2025-07-16",
           "date_updated": "2025-07-16",
@@ -1331,7 +1331,7 @@
       "exploits": [
         {
           "edb_id": "52265",
-          "description": "KiviCare Clinic & Patient Management System (EHR) 3.6.4 - Unauthenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin KiviCare Clinic & Patient Management System (EHR) <= 3.6.4 - Unauthenticated SQL Injection (SQLi)",
           "date": "2025-04-18",
           "date_added": "2025-04-18",
           "date_updated": "2025-04-18",
@@ -1358,7 +1358,7 @@
       "exploits": [
         {
           "edb_id": "52194",
-          "description": "Pimcore 11.4.2 - Stored Cross-Site Scripting (XSS)",
+          "description": "Pimcore 11.4.2 - Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2025-04-14",
           "date_added": "2025-04-14",
           "date_updated": "2026-12-15",
@@ -1416,7 +1416,7 @@
       "exploits": [
         {
           "edb_id": "52259",
-          "description": "Hunk Companion Plugin 1.9.0 - Unauthenticated Plugin Installation",
+          "description": "WordPress Plugin Hunk Companion 1.9.0 - Unauthenticated Plugin Installation",
           "date": "2025-04-18",
           "date_added": "2025-04-18",
           "date_updated": "2025-04-18",
@@ -2689,7 +2689,7 @@
       "exploits": [
         {
           "edb_id": "52619",
-          "description": "WordPress Bricks Builder Theme - Remote Code Execution (RCE)",
+          "description": "WordPress Theme Bricks Builder <= 1.9.6 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2026-07-07",
           "date_added": "2026-07-07",
           "date_updated": "2026-07-07",
@@ -3042,7 +3042,7 @@
       "exploits": [
         {
           "edb_id": "51867",
-          "description": "Numbas < 7.3 - Remote Code Execution (RCE)",
+          "description": "Numbas < 7.3 - Authenticated Remote Code Execution (RCE)",
           "date": "2024-03-10",
           "date_added": "2024-03-10",
           "date_updated": "2024-03-10",
@@ -3231,7 +3231,7 @@
       "exploits": [
         {
           "edb_id": "52328",
-          "description": "LiteSpeed Cache WordPress Plugin 6.3.0.1 - Privilege Escalation",
+          "description": "WordPress Plugin LiteSpeed Cache 6.3.0.1 - Privilege Escalation",
           "date": "2025-06-15",
           "date_added": "2025-06-15",
           "date_updated": "2025-06-15",
@@ -3474,7 +3474,7 @@
       "exploits": [
         {
           "edb_id": "52513",
-          "description": "Atlona ATOMERX21 - Authenticated Command Injection",
+          "description": "Atlona AT-OME-RX21 - Authenticated Command Injection",
           "date": "2026-04-29",
           "date_added": "2026-04-29",
           "date_updated": "2026-04-29",
@@ -3665,7 +3665,7 @@
       "exploits": [
         {
           "edb_id": "52024",
-          "description": "BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
+          "description": "WordPress Plugin BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
           "date": "2024-05-31",
           "date_added": "2024-05-31",
           "date_updated": "2026-11-23",
@@ -3802,7 +3802,7 @@
       "exploits": [
         {
           "edb_id": "52019",
-          "description": "Wordpress Theme XStore 9.3.8 - SQL Injection (SQLi)",
+          "description": "WordPress Theme XStore 9.3.8 - SQL Injection (SQLi)",
           "date": "2024-05-19",
           "date_added": "2024-05-19",
           "date_updated": "2024-05-19",
@@ -4666,7 +4666,7 @@
       "exploits": [
         {
           "edb_id": "52076",
-          "description": "Invesalius3 - Remote Code Execution (RCE)",
+          "description": "Invesalius3 3.1.99991 <= 3.1.99998 - Remote Code Execution (RCE)",
           "date": "2024-08-28",
           "date_added": "2024-08-28",
           "date_updated": "2026-12-11",
@@ -4747,7 +4747,7 @@
       "exploits": [
         {
           "edb_id": "52099",
-          "description": "LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
+          "description": "WordPress Plugin LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
           "date": "2025-03-28",
           "date_added": "2025-03-28",
           "date_updated": "2025-04-13",
@@ -5545,7 +5545,7 @@
       "exploits": [
         {
           "edb_id": "52357",
-          "description": "Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
+          "description": "WordPress Plugin Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
           "date": "2025-07-08",
           "date_added": "2025-07-08",
           "date_updated": "2025-07-08",
@@ -6332,7 +6332,7 @@
       "exploits": [
         {
           "edb_id": "52365",
-          "description": "SugarCRM 14.0.0 - SSRF/Code Injection",
+          "description": "SugarCRM 14.0.0 - Server-Side Request Forgery (SSRF) / Code Injection",
           "date": "2025-07-16",
           "date_added": "2025-07-16",
           "date_updated": "2025-07-16",
@@ -7144,7 +7144,7 @@
       "exploits": [
         {
           "edb_id": "51919",
-          "description": "SPA-Cart CMS - Stored Cross-Site Scripting (XSS)",
+          "description": "SPA-Cart CMS 1.9.0.3 - 'descr' Stored Cross-Site Scripting (XSS)",
           "date": "2024-03-25",
           "date_added": "2024-03-25",
           "date_updated": "2026-11-23",
@@ -7279,7 +7279,7 @@
       "exploits": [
         {
           "edb_id": "51909",
-          "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+          "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2024-03-18",
           "date_added": "2024-03-18",
           "date_updated": "2026-12-11",
@@ -7360,7 +7360,7 @@
       "exploits": [
         {
           "edb_id": "51909",
-          "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+          "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2024-03-18",
           "date_added": "2024-03-18",
           "date_updated": "2026-12-11",
@@ -7387,7 +7387,7 @@
       "exploits": [
         {
           "edb_id": "51909",
-          "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+          "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2024-03-18",
           "date_added": "2024-03-18",
           "date_updated": "2026-12-11",
@@ -7441,7 +7441,7 @@
       "exploits": [
         {
           "edb_id": "51811",
-          "description": "Online Shopping System Advanced - SQL Injection (SQLi)",
+          "description": "Online Shopping System Advanced 1.0 - 'cm' SQL Injection (SQLi)",
           "date": "2024-02-26",
           "date_added": "2024-02-26",
           "date_updated": "2026-11-23",
@@ -7551,7 +7551,7 @@
       "exploits": [
         {
           "edb_id": "51998",
-          "description": "Wordpress Plugin Background Image Cropper 1.2 - Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Background Image Cropper 1.2 - Remote Code Execution (RCE)",
           "date": "2024-04-21",
           "date_added": "2024-04-21",
           "date_updated": "2026-11-23",
@@ -7578,7 +7578,7 @@
       "exploits": [
         {
           "edb_id": "51969",
-          "description": "Wordpress Theme Travelscape 1.0.3 - Arbitrary File Upload",
+          "description": "WordPress Theme Travelscape 1.0.3 - Arbitrary File Upload",
           "date": "2024-04-08",
           "date_added": "2024-04-08",
           "date_updated": "2026-11-23",

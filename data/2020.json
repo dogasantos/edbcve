@@ -881,7 +881,7 @@
       "exploits": [
         {
           "edb_id": "48722",
-          "description": "Cisco Adaptive Security Appliance Software 9.11 - Local File Inclusion (LFI)",
+          "description": "Cisco Adaptive Security Appliance Software 9.11 - Unauthenticated Directory Traversal",
           "date": "2020-07-28",
           "date_added": "2020-07-28",
           "date_updated": "2026-12-15",
@@ -951,7 +951,7 @@
         },
         {
           "edb_id": "48871",
-          "description": "Cisco ASA and FTD 9.6.4.42 - Path Traversal",
+          "description": "Cisco ASA and FTD 9.6.4.42 - Directory Traversal",
           "date": "2020-10-12",
           "date_added": "2020-10-12",
           "date_updated": "2026-12-15",
@@ -1553,7 +1553,7 @@
       "exploits": [
         {
           "edb_id": "48247",
-          "description": "UCM6202 1.0.18.13 - Remote Command Injection",
+          "description": "Grandstream UCM6202 1.0.18.13 - Remote Command Injection",
           "date": "2020-03-24",
           "date_added": "2020-03-24",
           "date_updated": "2020-03-24",
@@ -1580,7 +1580,7 @@
       "exploits": [
         {
           "edb_id": "48271",
-          "description": "Grandstream UCM6200 Series WebSocket 1.0.20.20 - 'user_password' SQL Injection (SQLi)",
+          "description": "Grandstream UCM6200 Series WebSocket <= 1.0.20.20 - 'user_password' SQL Injection (SQLi)",
           "date": "2020-03-31",
           "date_added": "2020-03-31",
           "date_updated": "2026-11-23",
@@ -2295,7 +2295,7 @@
       "exploits": [
         {
           "edb_id": "48030",
-          "description": "WordPress Plugin LearnDash LMS 3.1.2 - Reflective Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin LearnDash LMS 3.1.2 - Reflected Cross-Site Scripting (XSS)",
           "date": "2020-02-10",
           "date_added": "2020-02-10",
           "date_updated": "2020-02-12",
@@ -4214,7 +4214,7 @@
       "exploits": [
         {
           "edb_id": "48040",
-          "description": "CHIYU BF430 TCP IP Converter - Stored Cross-Site Scripting (XSS)",
+          "description": "CHIYU BF430 TCP IP Converter - 'TF_submask' Stored Cross-Site Scripting (XSS)",
           "date": "2020-02-11",
           "date_added": "2020-02-11",
           "date_updated": "2020-02-12",
@@ -4484,7 +4484,7 @@
       "exploits": [
         {
           "edb_id": "48155",
-          "description": "TP-Link TL-WR849N - Remote Code Execution (RCE)",
+          "description": "TP-Link TL-WR849N 0.9.1 4.16 - Authenticated Remote Code Execution (RCE)",
           "date": "2020-03-02",
           "date_added": "2020-03-02",
           "date_updated": "2020-03-02",
@@ -4592,7 +4592,7 @@
       "exploits": [
         {
           "edb_id": "50178",
-          "description": "ApacheOfBiz 17.12.01 - Remote Command Execution (RCE)",
+          "description": "Apache OFBiz 17.12.01 - Remote Command Execution (RCE)",
           "date": "2021-08-04",
           "date_added": "2021-08-04",
           "date_updated": "2021-10-29",
@@ -4877,7 +4877,7 @@
       "exploits": [
         {
           "edb_id": "47887",
-          "description": "projectworlds Online Book Store 1.0 - 'admin_add.php' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+          "description": "Projectworlds Online Book Store 1.0 - 'admin_add.php' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2020-01-08",
           "date_added": "2020-01-08",
           "date_updated": "2026-11-23",
@@ -5012,7 +5012,7 @@
       "exploits": [
         {
           "edb_id": "48212",
-          "description": "CentOS WebPanel 7 - 'term' SQL Injection (SQLi)",
+          "description": "CentOS Web Panel 7 - 'term' SQL Injection (SQLi)",
           "date": "2020-03-13",
           "date_added": "2020-03-13",
           "date_updated": "2020-03-18",
@@ -5201,7 +5201,7 @@
       "exploits": [
         {
           "edb_id": "50405",
-          "description": "Keycloak 12.0.1 - 'request_uri ' Unauthenticated Blind Server-Side Request Forgery (SSRF)",
+          "description": "Keycloak 12.0.1 - 'request_uri' Unauthenticated Blind Server-Side Request Forgery (SSRF)",
           "date": "2021-10-13",
           "date_added": "2021-10-13",
           "date_updated": "2021-10-13",
@@ -6071,7 +6071,7 @@
       "exploits": [
         {
           "edb_id": "50420",
-          "description": "Wordpress Plugin Duplicator 1.3.26 - Unauthenticated Arbitrary File Read",
+          "description": "WordPress Plugin Duplicator 1.3.26 - Unauthenticated Arbitrary File Read",
           "date": "2021-10-18",
           "date_added": "2021-10-18",
           "date_updated": "2021-10-18",
@@ -6842,7 +6842,7 @@
       "exploits": [
         {
           "edb_id": "48500",
-          "description": "OpenEDX platform Ironwood 2.5 - Remote Code Execution (RCE)",
+          "description": "Open edX platform Ironwood 2.5 - Remote Code Execution (RCE)",
           "date": "2020-05-21",
           "date_added": "2020-05-21",
           "date_updated": "2020-05-21",
@@ -7989,7 +7989,7 @@
       "exploits": [
         {
           "edb_id": "48653",
-          "description": "BSA Radar 1.6.7234.24750 - Cross-Site Request Forgery (CSRF) (Change Password)",
+          "description": "BSA Radar <= 1.6.7234.24750 - Missing Authorization / Stored Cross-Site Scripting (XSS)",
           "date": "2020-07-08",
           "date_added": "2020-07-08",
           "date_updated": "2020-07-08",
@@ -8151,7 +8151,7 @@
       "exploits": [
         {
           "edb_id": "48724",
-          "description": "Wordpress Plugin Maintenance Mode by SeedProd 5.1.1 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Maintenance Mode by SeedProd 5.1.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-07-29",
           "date_added": "2020-07-29",
           "date_updated": "2020-07-29",
@@ -8282,7 +8282,7 @@
       "exploits": [
         {
           "edb_id": "49755",
-          "description": "PrestaShop 1.7.6.7 - 'location' Blind SQL Injection (SQLi)",
+          "description": "PrestaShop 1.7.5.0 < 1.7.6.8 - 'location' Blind SQL Injection (SQLi)",
           "date": "2021-04-09",
           "date_added": "2021-04-09",
           "date_updated": "2026-12-15",
@@ -9227,7 +9227,7 @@
       "exploits": [
         {
           "edb_id": "48744",
-          "description": "Artica Proxy 4.3.0 - Authentication Bypass",
+          "description": "Artica Proxy 4.3.0 - Authentication Bypass / Command Injection",
           "date": "2020-08-13",
           "date_added": "2020-08-13",
           "date_updated": "2020-08-13",
@@ -10466,7 +10466,7 @@
       "exploits": [
         {
           "edb_id": "49962",
-          "description": "Wordpress Plugin wpDiscuz 7.0.4 - Unauthenticated Arbitrary File Upload",
+          "description": "WordPress Plugin wpDiscuz 7.0.4 - Unauthenticated Arbitrary File Upload",
           "date": "2021-06-07",
           "date_added": "2021-06-07",
           "date_updated": "2021-06-07",
@@ -10621,27 +10621,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "48900",
-          "description": "HiSilicon Video Encoders - Remote Code Execution (RCE) via Unauthenticated Command Injection",
-          "date": "2020-10-19",
-          "date_added": "2020-10-19",
-          "date_updated": "2020-10-19",
-          "author": "Alexei Kojenov",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/hardware/webapps/48900.sh",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/48900"
-          ]
-        },
-        {
           "edb_id": "48901",
           "description": "HiSilicon video encoders - Remote Code Execution (RCE) via Unauthenticated Upload of malicious firmware",
           "date": "2020-10-19",
@@ -10660,6 +10639,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/48901"
+          ]
+        },
+        {
+          "edb_id": "48900",
+          "description": "HiSilicon Video Encoders - Unauthenticated Command Injection / Remote Code Execution (RCE)",
+          "date": "2020-10-19",
+          "date_added": "2020-10-19",
+          "date_updated": "2020-10-19",
+          "author": "Alexei Kojenov",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/hardware/webapps/48900.sh",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/48900"
           ]
         }
       ]
@@ -11015,7 +11015,7 @@
       "exploits": [
         {
           "edb_id": "49441",
-          "description": "osTicket 1.14.2 - Server-Side Request Forgery (SSRF)",
+          "description": "osTicket < 1.14.3 - Server-Side Request Forgery (SSRF)",
           "date": "2021-01-19",
           "date_added": "2021-01-19",
           "date_updated": "2021-01-19",
@@ -11279,7 +11279,7 @@
       "exploits": [
         {
           "edb_id": "48773",
-          "description": "SymphonyCMS 3.0.0 - Stored Cross-Site Scripting (XSS)",
+          "description": "Symphony CMS 3.0.0 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-08-28",
           "date_added": "2020-08-28",
           "date_updated": "2026-12-11",
@@ -11522,7 +11522,7 @@
       "exploits": [
         {
           "edb_id": "48811",
-          "description": "Joomla! paGO Commerce 2.5.9.0 - 'filter_published' Authenticated SQL Injection (SQLi)",
+          "description": "Joomla! Component paGO Commerce 2.5.9.0 - 'filter_published' Authenticated SQL Injection (SQLi)",
           "date": "2020-09-14",
           "date_added": "2020-09-14",
           "date_updated": "2026-11-23",
@@ -11576,7 +11576,7 @@
       "exploits": [
         {
           "edb_id": "48830",
-          "description": "projectworlds Visitor Management System in PHP 1.0 - 'myform.php' Stored Cross-Site Scripting (XSS)",
+          "description": "Projectworlds Visitor Management System in PHP 1.0 - 'myform.php' Stored Cross-Site Scripting (XSS)",
           "date": "2020-09-24",
           "date_added": "2020-09-24",
           "date_updated": "2026-11-23",
@@ -12228,7 +12228,7 @@
       "exploits": [
         {
           "edb_id": "49110",
-          "description": "Ruckus IoT Controller (Ruckus vRIoT) 1.5.1.0.21 - Remote Code Execution (RCE)",
+          "description": "Ruckus IoT Controller (Ruckus vRIoT) <= 1.5.1.0.21 - Remote Code Execution (RCE)",
           "date": "2020-11-27",
           "date_added": "2020-11-27",
           "date_updated": "2026-11-23",
@@ -12498,7 +12498,7 @@
       "exploits": [
         {
           "edb_id": "48948",
-          "description": "Genexis Platinum-4410 - 'SSID' Stored Cross-Site Scripting (XSS)",
+          "description": "Genexis Platinum-4410 P4410-V2-1.28 - 'SSID' Stored Cross-Site Scripting (XSS)",
           "date": "2020-10-26",
           "date_added": "2020-10-26",
           "date_updated": "2026-11-23",
@@ -12714,7 +12714,7 @@
       "exploits": [
         {
           "edb_id": "48972",
-          "description": "Genexis Platinum-4410 P4410-V2-1.28 - Cross-Site Request Forgery (CSRF) to Reboot",
+          "description": "Genexis Platinum-4410 P4410-V2-1.28 - Reboot Cross-Site Request Forgery (CSRF)",
           "date": "2020-10-29",
           "date_added": "2020-10-29",
           "date_updated": "2026-11-23",
@@ -13248,7 +13248,7 @@
       "exploits": [
         {
           "edb_id": "49189",
-          "description": "Wordpress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
+          "description": "WordPress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
           "date": "2020-12-04",
           "date_added": "2020-12-04",
           "date_updated": "2020-12-04",
@@ -13275,7 +13275,7 @@
       "exploits": [
         {
           "edb_id": "49189",
-          "description": "Wordpress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
+          "description": "WordPress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
           "date": "2020-12-04",
           "date_added": "2020-12-04",
           "date_updated": "2020-12-04",
@@ -13302,7 +13302,7 @@
       "exploits": [
         {
           "edb_id": "49189",
-          "description": "Wordpress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
+          "description": "WordPress Plugin Canto 1.3.0 - Unauthenticated Blind Server-Side Request Forgery (SSRF)",
           "date": "2020-12-04",
           "date_added": "2020-12-04",
           "date_updated": "2020-12-04",
@@ -13356,7 +13356,7 @@
       "exploits": [
         {
           "edb_id": "49622",
-          "description": "TOTVS Fluig 1.7.0 - Path Traversal",
+          "description": "TOTVS Fluig 1.7.0 - Directory Traversal",
           "date": "2021-03-05",
           "date_added": "2021-03-05",
           "date_updated": "2026-11-23",
@@ -13410,7 +13410,7 @@
       "exploits": [
         {
           "edb_id": "48969",
-          "description": "projectworlds Online Examination System 1.0 - 'name' Stored Cross-Site Scripting (XSS)",
+          "description": "Projectworlds Online Examination System 1.0 - 'name' Stored Cross-Site Scripting (XSS)",
           "date": "2020-10-29",
           "date_added": "2020-10-29",
           "date_updated": "2026-11-23",
@@ -14544,7 +14544,7 @@
       "exploits": [
         {
           "edb_id": "49181",
-          "description": "Coastercms 5.8.18 - Stored Cross-Site Scripting (XSS)",
+          "description": "Coaster CMS 5.8.18 - Stored Cross-Site Scripting (XSS)",
           "date": "2020-12-03",
           "date_added": "2020-12-03",
           "date_updated": "2026-11-23",
@@ -15828,7 +15828,7 @@
       "exploits": [
         {
           "edb_id": "52371",
-          "description": "Simple File List WordPress Plugin 4.2.2 - File Upload to Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Simple File List 4.2.2 - File Upload to Remote Code Execution (RCE)",
           "date": "2025-07-22",
           "date_added": "2025-07-22",
           "date_updated": "2025-07-22",
@@ -16135,7 +16135,7 @@
       "exploits": [
         {
           "edb_id": "48843",
-          "description": "BrightSign Digital Signage Diagnostic Web Server 8.2.26 - Unauthenticated Server-Side Request Forgery (SSRF)",
+          "description": "BrightSign Digital Signage Diagnostic Web Server <= 8.2.26 - Unauthenticated Server-Side Request Forgery (SSRF)",
           "date": "2020-10-01",
           "date_added": "2020-10-01",
           "date_updated": "2026-12-15",
@@ -17030,7 +17030,7 @@
       "exploits": [
         {
           "edb_id": "49186",
-          "description": "Sony BRAVIA Digital Signage 1.7.8 - Unauthenticated Remote File Inclusion (RFI)",
+          "description": "Sony BRAVIA Digital Signage <= 1.7.8 - Unauthenticated Remote File Inclusion (RFI)",
           "date": "2020-12-03",
           "date_added": "2020-12-03",
           "date_updated": "2026-12-15",
@@ -17115,7 +17115,7 @@
       "exploits": [
         {
           "edb_id": "50012",
-          "description": "Flexense Disk Pulse 13.6.14 - Multiple Unquoted Service Path",
+          "description": "Flexense DiskPulse 13.6.14 - Multiple Unquoted Service Path",
           "date": "2021-06-16",
           "date_added": "2021-06-16",
           "date_updated": "2026-11-23",
@@ -18411,7 +18411,7 @@
       "exploits": [
         {
           "edb_id": "49141",
-          "description": "EPSON Status Monitor 3 'EPSON_PM_RPCV4_06' - Unquoted Service Path",
+          "description": "EPSON Status Monitor 3 8.0 - 'EPSON_PM_RPCV4_06' Unquoted Service Path",
           "date": "2020-12-01",
           "date_added": "2020-12-01",
           "date_updated": "2026-11-23",
@@ -18891,7 +18891,7 @@
       "exploits": [
         {
           "edb_id": "48790",
-          "description": "Nord VPN-6.31.13.0 - 'nordvpn-service' Unquoted Service Path",
+          "description": "NordVPN-6.31.13.0 - 'nordvpn-service' Unquoted Service Path",
           "date": "2020-09-04",
           "date_added": "2020-09-04",
           "date_updated": "2026-11-23",
@@ -19647,7 +19647,7 @@
       "exploits": [
         {
           "edb_id": "48677",
-          "description": "Sonar Qube 8.3.1 - 'SonarQube Service' Unquoted Service Path",
+          "description": "SonarQube 8.3.1 - 'SonarQube Service' Unquoted Service Path",
           "date": "2020-07-17",
           "date_added": "2020-07-17",
           "date_updated": "2026-12-11",
@@ -20511,7 +20511,7 @@
       "exploits": [
         {
           "edb_id": "48541",
-          "description": "AirControl 1.4.2 - Unauthenticated Remote Code Execution (RCE)",
+          "description": "AirControl <= 1.4.2 - Unauthenticated Remote Code Execution (RCE)",
           "date": "2020-06-04",
           "date_added": "2020-06-04",
           "date_updated": "2026-11-23",
@@ -21240,7 +21240,7 @@
       "exploits": [
         {
           "edb_id": "48200",
-          "description": "Wing FTP Server - Authenticated Cross-Site Request Forgery (CSRF) (Delete Admin)",
+          "description": "Wing FTP Server 6.2.6 - Authenticated Cross-Site Request Forgery (CSRF) (Delete Admin)",
           "date": "2020-03-11",
           "date_added": "2020-03-11",
           "date_updated": "2026-11-23",
@@ -21699,7 +21699,7 @@
       "exploits": [
         {
           "edb_id": "48366",
-          "description": "Edimax EW-7438RPn - Cross-Site Request Forgery (CSRF) (MAC Filtering)",
+          "description": "Edimax EW-7438RPn 1.13 - Cross-Site Request Forgery (CSRF) (MAC Filtering)",
           "date": "2020-04-22",
           "date_added": "2020-04-22",
           "date_updated": "2026-11-23",
@@ -22077,7 +22077,7 @@
       "exploits": [
         {
           "edb_id": "48177",
-          "description": "Davidvg 60CycleCMS - 'news.php' SQL Injection (SQLi)",
+          "description": "Davidvg 60CycleCMS 2.5.2 - 'news.php' SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2020-03-09",
           "date_added": "2020-03-09",
           "date_updated": "2026-11-23",
@@ -22106,7 +22106,7 @@
       "exploits": [
         {
           "edb_id": "48177",
-          "description": "Davidvg 60CycleCMS - 'news.php' SQL Injection (SQLi)",
+          "description": "Davidvg 60CycleCMS 2.5.2 - 'news.php' SQL Injection (SQLi) / Cross-Site Scripting (XSS)",
           "date": "2020-03-09",
           "date_added": "2020-03-09",
           "date_updated": "2026-11-23",
@@ -23624,7 +23624,7 @@
       "exploits": [
         {
           "edb_id": "48065",
-          "description": "WordPress Plugin ultimate-member 2.1.3 - Local File Inclusion (LFI)",
+          "description": "WordPress Plugin Ultimate Member 2.1.3 - Local File Inclusion (LFI)",
           "date": "2020-02-13",
           "date_added": "2020-02-13",
           "date_updated": "2026-11-23",
@@ -24956,7 +24956,7 @@
       "exploits": [
         {
           "edb_id": "48263",
-          "description": "Joomla! com_fabrik 3.9.11 - Directory Traversal",
+          "description": "Joomla! Component Fabrik 3.9.11 - Directory Traversal",
           "date": "2020-03-30",
           "date_added": "2020-03-30",
           "date_updated": "2026-11-23",
@@ -24983,7 +24983,7 @@
       "exploits": [
         {
           "edb_id": "48310",
-          "description": "Huawei HG630 2 Router - Authentication Bypass",
+          "description": "Huawei HG630 V2 Router - Authentication Bypass",
           "date": "2020-04-13",
           "date_added": "2020-04-13",
           "date_updated": "2026-11-23",
@@ -25091,7 +25091,7 @@
       "exploits": [
         {
           "edb_id": "48648",
-          "description": "Joomla! J2 JOBS 1.3.0 - 'sortby' Authenticated SQL Injection (SQLi) (1)",
+          "description": "Joomla! Component JS Jobs 1.3.0 - 'sortby' Authenticated SQL Injection (SQLi) (1)",
           "date": "2020-07-07",
           "date_added": "2020-07-07",
           "date_updated": "2026-11-23",
@@ -25145,7 +25145,7 @@
       "exploits": [
         {
           "edb_id": "48670",
-          "description": "Joomla! J2 JOBS 1.3.0 - 'sortby' Authenticated SQL Injection (SQLi) (2)",
+          "description": "Joomla! Component JS Jobs 1.3.0 - 'sortby' Authenticated SQL Injection (SQLi) (2)",
           "date": "2020-07-15",
           "date_added": "2020-07-15",
           "date_updated": "2026-11-23",

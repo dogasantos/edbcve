@@ -3253,7 +3253,7 @@
       "exploits": [
         {
           "edb_id": "47118",
-          "description": "Cisco Small Business 200/300/500 Switches - Multiple Vulnerabilities",
+          "description": "Cisco Small Business 200/300/500 Switches 1.3.7.18 - Information Disclosure / Open Redirect",
           "date": "2019-07-15",
           "date_added": "2019-07-15",
           "date_updated": "2026-12-15",
@@ -3875,7 +3875,7 @@
         },
         {
           "edb_id": "49465",
-          "description": "Atlassian Confluence Widget Connector Macro - Server-Side Template Injection (SSTI)",
+          "description": "Atlassian Confluence Widget Connector Macro 6.12.1 - Server-Side Template Injection (SSTI)",
           "date": "2021-01-22",
           "date_added": "2021-01-22",
           "date_updated": "2021-01-22",
@@ -4008,7 +4008,7 @@
       "exploits": [
         {
           "edb_id": "46080",
-          "description": "MyBB OUGC Awards Plugin 1.8.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin OUGC Awards 1.8.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2019-01-07",
           "date_added": "2019-01-07",
           "date_updated": "2019-01-07",
@@ -5114,7 +5114,7 @@
       "exploits": [
         {
           "edb_id": "46193",
-          "description": "OpenSSH SCP Client - Multiple Vulnerabilities (SSHtranger Things)",
+          "description": "OpenSSH SCP Client - Arbitrary File Write / Output Spoofing",
           "date": "2019-01-18",
           "date_added": "2019-01-18",
           "date_updated": "2019-01-18",
@@ -5162,7 +5162,7 @@
       "exploits": [
         {
           "edb_id": "46193",
-          "description": "OpenSSH SCP Client - Multiple Vulnerabilities (SSHtranger Things)",
+          "description": "OpenSSH SCP Client - Arbitrary File Write / Output Spoofing",
           "date": "2019-01-18",
           "date_added": "2019-01-18",
           "date_updated": "2019-01-18",
@@ -5237,7 +5237,7 @@
       "exploits": [
         {
           "edb_id": "48029",
-          "description": "Forcepoint WebSecurity 8.5 - Reflective Cross-Site Scripting (XSS)",
+          "description": "Forcepoint Web Security 8.5 - Reflective Cross-Site Scripting (XSS)",
           "date": "2020-02-10",
           "date_added": "2020-02-10",
           "date_updated": "2020-02-10",
@@ -5763,7 +5763,7 @@
       "exploits": [
         {
           "edb_id": "46580",
-          "description": "ChinaMobile PLC Wireless Router GPN2.4P21-C-CN - Missing Authorization",
+          "description": "China Mobile PLC Wireless Router GPN2.4P21-C-CN - Missing Authorization",
           "date": "2019-03-20",
           "date_added": "2019-03-20",
           "date_updated": "2019-03-20",
@@ -5792,7 +5792,7 @@
       "exploits": [
         {
           "edb_id": "46581",
-          "description": "ChinaMobile PLC Wireless Router GPN2.4P21-C-CN - Cross-Site Request Forgery (CSRF)",
+          "description": "China Mobile PLC Wireless Router GPN2.4P21-C-CN W2001EN-00 - Cross-Site Request Forgery (CSRF)",
           "date": "2019-03-20",
           "date_added": "2019-03-20",
           "date_updated": "2019-03-20",
@@ -5870,7 +5870,7 @@
         },
         {
           "edb_id": "46459",
-          "description": "Drupal < 8.6.9 - REST Module Remote Code Execution (RCE)",
+          "description": "Drupal <= 8.6.9 - Unauthenticated REST Module Remote Code Execution (RCE)",
           "date": "2019-02-25",
           "date_added": "2019-02-25",
           "date_updated": "2026-12-15",
@@ -6350,7 +6350,7 @@
       "exploits": [
         {
           "edb_id": "46247",
-          "description": "WordPress Plugin Wisechat 2.6.3 - Reverse Tabnabbing",
+          "description": "WordPress Plugin Wise Chat 2.6.3 - Reverse Tabnabbing",
           "date": "2019-01-25",
           "date_added": "2019-01-25",
           "date_updated": "2019-01-25",
@@ -6665,7 +6665,7 @@
       "exploits": [
         {
           "edb_id": "48105",
-          "description": "Avaya IP Office Application Server 11.0.0.0 - Reflective Cross-Site Scripting (XSS)",
+          "description": "Avaya IP Office Application Server 11.0.0.0 - 'username' Reflected Cross-Site Scripting (XSS)",
           "date": "2020-02-24",
           "date_added": "2020-02-24",
           "date_updated": "2020-02-24",
@@ -10739,7 +10739,7 @@
       "exploits": [
         {
           "edb_id": "46498",
-          "description": "Fiberhome AN5506-04-F RP2669 - Stored Cross-Site Scripting (XSS)",
+          "description": "Fiberhome AN5506-04-F RP2669 - 'account_user' Stored Cross-Site Scripting (XSS)",
           "date": "2019-03-04",
           "date_added": "2019-03-04",
           "date_updated": "2019-03-04",
@@ -11316,7 +11316,7 @@
       "exploits": [
         {
           "edb_id": "46558",
-          "description": "MyBB Upcoming Events Plugin 1.32 - Cross-Site Scripting (XSS)",
+          "description": "MyBB Plugin Upcoming Events 1.32 - Cross-Site Scripting (XSS)",
           "date": "2019-03-19",
           "date_added": "2019-03-19",
           "date_updated": "2019-03-21",
@@ -12087,7 +12087,7 @@
       "exploits": [
         {
           "edb_id": "52346",
-          "description": "Social Warfare WordPress Plugin 3.5.2 - Remote Code Execution (RCE)",
+          "description": "WordPress Plugin Social Warfare 3.5.2 - Remote Code Execution (RCE)",
           "date": "2025-06-26",
           "date_added": "2025-06-26",
           "date_updated": "2025-06-26",
@@ -12767,7 +12767,7 @@
       "exploits": [
         {
           "edb_id": "47351",
-          "description": "DASAN Zhone ZNID GPON 2426A EU - Multiple Cross-Site Scripting (XSS)",
+          "description": "DASAN Zhone ZNID GPON 2426A EU - Multiple Cross-Site Scripting (XSS) / Clickjacking",
           "date": "2019-09-04",
           "date_added": "2019-09-04",
           "date_updated": "2019-09-04",
@@ -13625,7 +13625,7 @@
       "exploits": [
         {
           "edb_id": "46720",
-          "description": "ASUS HG100 - Denial of Service (DoS)",
+          "description": "ASUS HG100 1.05.12 - Denial of Service (DoS)",
           "date": "2019-04-17",
           "date_added": "2019-04-17",
           "date_updated": "2026-11-23",
@@ -13710,7 +13710,7 @@
       "exploits": [
         {
           "edb_id": "49383",
-          "description": "Gitea 1.7.5 - Remote Code Execution (RCE)",
+          "description": "Gitea < 1.7.6 - Authenticated Remote Code Execution (RCE)",
           "date": "2021-01-06",
           "date_added": "2021-01-06",
           "date_updated": "2021-04-01",
@@ -13847,7 +13847,7 @@
       "exploits": [
         {
           "edb_id": "46896",
-          "description": "AUO Solar Data Recorder < 1.3.0 - 'addr' Cross-Site Scripting (XSS)",
+          "description": "AUO Solar Data Recorder < 1.3.0 - 'addr' Stored Cross-Site Scripting (XSS)",
           "date": "2019-05-22",
           "date_added": "2019-05-22",
           "date_updated": "2019-05-29",
@@ -13901,7 +13901,7 @@
       "exploits": [
         {
           "edb_id": "46897",
-          "description": "Carel pCOWeb < B1.2.1 - Cross-Site Scripting (XSS)",
+          "description": "Carel pCOWeb < B1.2.1 - Stored Cross-Site Scripting (XSS)",
           "date": "2019-05-22",
           "date_added": "2019-05-22",
           "date_updated": "2019-05-29",
@@ -15240,7 +15240,7 @@
       "exploits": [
         {
           "edb_id": "47009",
-          "description": "RhinoSoft Serv-U FTP Server < 15.1.7 - 'prepareinstallation' Command Injection / Local Privilege Escalation (LPE) (1)",
+          "description": "SolarWinds Serv-U FTP Server < 15.1.7 - 'prepareinstallation' Command Injection / Local Privilege Escalation (LPE) (1)",
           "date": "2019-06-18",
           "date_added": "2019-06-18",
           "date_updated": "2019-07-26",
@@ -15261,7 +15261,7 @@
         },
         {
           "edb_id": "47173",
-          "description": "RhinoSoft Serv-U FTP Server < 15.1.7 - 'prepareinstallation' Command Injection / Local Privilege Escalation (LPE) (2)",
+          "description": "SolarWinds Serv-U FTP Server < 15.1.7 - 'prepareinstallation' Command Injection / Local Privilege Escalation (LPE) (2)",
           "date": "2019-01-13",
           "date_added": "2019-07-26",
           "date_updated": "2019-07-26",
@@ -16044,7 +16044,7 @@
       "exploits": [
         {
           "edb_id": "47542",
-          "description": "AUO SunVeillance Monitoring System 1.1.9e - 'MailAdd' SQL Injection (SQLi)",
+          "description": "AUO SunVeillance Monitoring System < 1.1.9e - 'MailAdd' SQL Injection (SQLi)",
           "date": "2019-10-24",
           "date_added": "2019-10-24",
           "date_updated": "2026-11-23",
@@ -16336,7 +16336,7 @@
       "exploits": [
         {
           "edb_id": "47019",
-          "description": "EA Origin < 10.5.38 - Remote Code Execution (RCE)",
+          "description": "EA Origin <= 10.5.38 - Remote Code Execution (RCE)",
           "date": "2019-06-21",
           "date_added": "2019-06-21",
           "date_updated": "2026-12-15",
@@ -16805,7 +16805,7 @@
       "exploits": [
         {
           "edb_id": "47059",
-          "description": "CyberPower PowerPanel Business Edition - Cross-Site Scripting (XSS)",
+          "description": "CyberPower PowerPanel Business Edition 3.4.0 - Authenticated Stored Cross-Site Scripting (XSS)",
           "date": "2019-07-01",
           "date_added": "2019-07-01",
           "date_updated": "2026-11-23",
@@ -17290,7 +17290,7 @@
       "exploits": [
         {
           "edb_id": "50316",
-          "description": "OpenCATS 0.9.4-2 - 'docx ' XML External Entity (XXE)",
+          "description": "OpenCATS < 0.9.4-3 - 'docx' XML External Entity (XXE)",
           "date": "2021-09-22",
           "date_added": "2021-09-22",
           "date_updated": "2021-09-27",
@@ -17546,7 +17546,7 @@
       "exploits": [
         {
           "edb_id": "47480",
-          "description": "SMA Solar Technology AG Sunny WebBox device - 1.6 - Cross-Site Request Forgery (CSRF)",
+          "description": "SMA Solar Technology AG Sunny WebBox device <= 1.6 - Cross-Site Request Forgery (CSRF)",
           "date": "2019-10-10",
           "date_added": "2019-10-10",
           "date_updated": "2019-10-10",
@@ -17877,7 +17877,7 @@
       "exploits": [
         {
           "edb_id": "47359",
-          "description": "Publisure Hybrid - Multiple Vulnerabilities",
+          "description": "Publisure Hybrid 2.1.2 - Authentication Bypass / SQL Injection (SQLi) / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2019-09-06",
           "date_added": "2019-09-06",
           "date_updated": "2026-11-23",
@@ -17904,7 +17904,7 @@
       "exploits": [
         {
           "edb_id": "47359",
-          "description": "Publisure Hybrid - Multiple Vulnerabilities",
+          "description": "Publisure Hybrid 2.1.2 - Authentication Bypass / SQL Injection (SQLi) / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2019-09-06",
           "date_added": "2019-09-06",
           "date_updated": "2026-11-23",
@@ -17931,7 +17931,7 @@
       "exploits": [
         {
           "edb_id": "47359",
-          "description": "Publisure Hybrid - Multiple Vulnerabilities",
+          "description": "Publisure Hybrid 2.1.2 - Authentication Bypass / SQL Injection (SQLi) / Arbitrary File Upload / Remote Code Execution (RCE)",
           "date": "2019-09-06",
           "date_added": "2019-09-06",
           "date_updated": "2026-11-23",
@@ -20921,7 +20921,7 @@
       "exploits": [
         {
           "edb_id": "47407",
-          "description": "Gila CMS < 1.11.1 - Local File Inclusion (LFI)",
+          "description": "Gila CMS < 1.11.1 - Authenticated Local File Inclusion (LFI)",
           "date": "2019-09-23",
           "date_added": "2019-09-23",
           "date_updated": "2019-09-23",
@@ -21661,7 +21661,7 @@
       "exploits": [
         {
           "edb_id": "47652",
-          "description": "Technicolor TC7300.B0 - 'hostname' Stored Cross-Site Scripting (XSS)",
+          "description": "Technicolor TC7300.B0 STFA.51.20 - 'hostname' Stored Cross-Site Scripting (XSS)",
           "date": "2019-11-13",
           "date_added": "2019-11-13",
           "date_updated": "2026-11-23",
@@ -22183,7 +22183,7 @@
       "exploits": [
         {
           "edb_id": "47914",
-          "description": "Digi AnywhereUSB 14 - Reflective Cross-Site Scripting (XSS)",
+          "description": "Digi AnywhereUSB 14 - Reflected Cross-Site Scripting (XSS)",
           "date": "2020-01-13",
           "date_added": "2020-01-13",
           "date_updated": "2020-01-13",
@@ -23875,7 +23875,7 @@
         },
         {
           "edb_id": "46841",
-          "description": "D-Link DWL-2600AP - Multiple OS Command Injection",
+          "description": "D-Link DWL-2600AP 4.2.0.15 - Authenticated Multiple OS Command Injection",
           "date": "2019-05-14",
           "date_added": "2019-05-14",
           "date_updated": "2020-03-09",
@@ -23904,7 +23904,7 @@
       "exploits": [
         {
           "edb_id": "46841",
-          "description": "D-Link DWL-2600AP - Multiple OS Command Injection",
+          "description": "D-Link DWL-2600AP 4.2.0.15 - Authenticated Multiple OS Command Injection",
           "date": "2019-05-14",
           "date_added": "2019-05-14",
           "date_updated": "2020-03-09",
@@ -23933,7 +23933,7 @@
       "exploits": [
         {
           "edb_id": "46841",
-          "description": "D-Link DWL-2600AP - Multiple OS Command Injection",
+          "description": "D-Link DWL-2600AP 4.2.0.15 - Authenticated Multiple OS Command Injection",
           "date": "2019-05-14",
           "date_added": "2019-05-14",
           "date_updated": "2020-03-09",
@@ -24154,7 +24154,7 @@
       "exploits": [
         {
           "edb_id": "47821",
-          "description": "AVE DOMINAplus 1.10.x - Cross-Site Request Forgery (CSRF) (enable/disable alarm)",
+          "description": "AVE DOMINAplus 1.10.x - Enable/Disable Alarm Cross-Site Request Forgery (CSRF) / Reflected Cross-Site Scripting (XSS)",
           "date": "2019-12-30",
           "date_added": "2019-12-30",
           "date_updated": "2026-12-15",
@@ -24245,7 +24245,7 @@
       "exploits": [
         {
           "edb_id": "47562",
-          "description": "iSeeQ Hybrid DVR WH-H4 2.0.0.P - (get_jpeg) Stream Disclosure",
+          "description": "iSeeQ Hybrid DVR WH-H4 1.03R/2.0.0.P - 'get_jpeg' Stream Disclosure",
           "date": "2019-10-30",
           "date_added": "2019-10-30",
           "date_updated": "2026-12-15",
@@ -25150,7 +25150,7 @@
       "exploits": [
         {
           "edb_id": "47747",
-          "description": "NETGATE Amiti Antivirus 25.0.640 - Unquoted Service Path",
+          "description": "NETGATE Technologies Amiti Antivirus 25.0.640 - Unquoted Service Path",
           "date": "2019-12-05",
           "date_added": "2019-12-05",
           "date_updated": "2026-11-23",
@@ -26117,7 +26117,7 @@
       "exploits": [
         {
           "edb_id": "47424",
-          "description": "Duplicate-Post 3.2.3 - Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin Duplicate Post 3.2.3 - Stored Cross-Site Scripting (XSS)",
           "date": "2019-09-26",
           "date_added": "2019-09-26",
           "date_updated": "2026-11-23",
@@ -26144,7 +26144,7 @@
       "exploits": [
         {
           "edb_id": "47419",
-          "description": "WP Server Log Viewer 1.0 - 'logfile' Stored Cross-Site Scripting (XSS)",
+          "description": "WordPress Plugin WP Server Log Viewer 1.0 - 'logfile' Stored Cross-Site Scripting (XSS)",
           "date": "2019-09-25",
           "date_added": "2019-09-25",
           "date_updated": "2026-11-23",
@@ -27351,7 +27351,7 @@
       "exploits": [
         {
           "edb_id": "47645",
-          "description": "Control Center PRO 6.2.9 - 'username' Local SEH Stack Buffer Overflow",
+          "description": "WEBGATE Control Center PRO 6.2.9 - 'username' Local SEH Stack Buffer Overflow",
           "date": "2019-11-12",
           "date_added": "2019-11-12",
           "date_updated": "2026-11-23",
@@ -30610,7 +30610,7 @@
       "exploits": [
         {
           "edb_id": "47380",
-          "description": "eWON Flexy - Authentication Bypass",
+          "description": "eWON Flexy - Authentication Bypass / Weak Password Encryption",
           "date": "2019-09-11",
           "date_added": "2019-09-11",
           "date_updated": "2026-11-23",
@@ -31622,7 +31622,7 @@
       "exploits": [
         {
           "edb_id": "46671",
-          "description": "Bdtask Tradebox CryptoCurrency - 'symbol' SQL Injection (SQLi)",
+          "description": "Bdtask Tradebox CryptoCurrency 5.4 - 'symbol' SQL Injection (SQLi)",
           "date": "2019-04-08",
           "date_added": "2019-04-08",
           "date_updated": "2026-11-23",
@@ -32203,7 +32203,7 @@
       "exploits": [
         {
           "edb_id": "46630",
-          "description": "Inout EasyRooms - SQL Injection (SQLi)",
+          "description": "Inout EasyRooms 1.0 - SQL Injection (SQLi)",
           "date": "2019-04-02",
           "date_added": "2019-04-02",
           "date_updated": "2026-11-23",
@@ -32230,7 +32230,7 @@
       "exploits": [
         {
           "edb_id": "46630",
-          "description": "Inout EasyRooms - SQL Injection (SQLi)",
+          "description": "Inout EasyRooms 1.0 - SQL Injection (SQLi)",
           "date": "2019-04-02",
           "date_added": "2019-04-02",
           "date_updated": "2026-11-23",
@@ -32257,7 +32257,7 @@
       "exploits": [
         {
           "edb_id": "46630",
-          "description": "Inout EasyRooms - SQL Injection (SQLi)",
+          "description": "Inout EasyRooms 1.0 - SQL Injection (SQLi)",
           "date": "2019-04-02",
           "date_added": "2019-04-02",
           "date_updated": "2026-11-23",
@@ -32284,7 +32284,7 @@
       "exploits": [
         {
           "edb_id": "46630",
-          "description": "Inout EasyRooms - SQL Injection (SQLi)",
+          "description": "Inout EasyRooms 1.0 - SQL Injection (SQLi)",
           "date": "2019-04-02",
           "date_added": "2019-04-02",
           "date_updated": "2026-11-23",
@@ -35473,7 +35473,7 @@
       "exploits": [
         {
           "edb_id": "46596",
-          "description": "Freshsoftware X-NetStat Pro 5.63 - Local Buffer Overflow",
+          "description": "Fresh Software X-NetStat Pro 5.63 - Local Buffer Overflow",
           "date": "2019-03-25",
           "date_added": "2019-03-25",
           "date_updated": "2026-11-23",
@@ -37391,7 +37391,7 @@
       "exploits": [
         {
           "edb_id": "46132",
-          "description": "Across DR-810 ROM-0 - Backup File Disclosure",
+          "description": "Across DR-810 - 'rom-0' Backup File Disclosure",
           "date": "2019-01-14",
           "date_added": "2019-01-14",
           "date_updated": "2026-11-23",
