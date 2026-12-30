@@ -64,7 +64,7 @@
       "exploits": [
         {
           "edb_id": "40879",
-          "description": "Microsoft Internet Explorer 9 - 'MS13-009' 'CDoc::Execute'­Script­Uri Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 9 - 'MS13-009' 'CDoc::ExecuteScriptUri' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-06",
           "date_added": "2016-12-06",
           "date_updated": "2016-12-06",
@@ -156,7 +156,7 @@
           "date_added": "2017-03-23",
           "date_updated": "2026-12-15",
           "author": "Metasploit",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": true,
@@ -168,7 +168,7 @@
             "OSVDB-91147",
             "OSVDB-98223"
           ],
-          "file": "exploits/windows/local/41702.rb",
+          "file": "exploits/windows/remote/41702.rb",
           "application_url": "",
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/5d0b532b20a4c86ee4f43a053a72a76bef9b7e19/modules/exploits/windows/browser/ms13_022_silverlight_script_object.rb",
           "urls": [
@@ -211,7 +211,7 @@
       "exploits": [
         {
           "edb_id": "40935",
-          "description": "Microsoft Internet Explorer 9 - 'MS13-021' IEFRAME 'CView::Ensure'­Size Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 9 - 'MS13-021' IEFRAME 'CView::EnsureSize' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-16",
           "date_added": "2016-12-16",
           "date_updated": "2016-12-18",
@@ -4428,7 +4428,7 @@
       "exploits": [
         {
           "edb_id": "40169",
-          "description": "VMware - Setuid VMware-mount Popen lsb_release Local Privilege Escalation (LPE)",
+          "description": "VMware - Setuid VMware-mount Popen 'lsb_release' Local Privilege Escalation (LPE)",
           "date": "2013-08-22",
           "date_added": "2016-07-27",
           "date_updated": "2016-11-18",
@@ -4451,7 +4451,7 @@
         },
         {
           "edb_id": "27938",
-          "description": "VMware Workstation <= 9.0.2 - Setuid VMware-mount Unsafe popen(3) (Metasploit)",
+          "description": "VMware Workstation <= 9.0.2 - Setuid VMware-mount Unsafe 'popen(3)' (Metasploit)",
           "date": "2013-08-29",
           "date_added": "2013-08-29",
           "date_updated": "2026-12-15",
@@ -4545,7 +4545,7 @@
       "exploits": [
         {
           "edb_id": "27429",
-          "description": "Mozilla Firefox 17.0.6 - onreadystatechange Event DocumentViewerImpl Use-After-Free (UAF) (Metasploit)",
+          "description": "Mozilla Firefox 17.0.6 - 'onreadystatechange' Event DocumentViewerImpl Use-After-Free (UAF) (Metasploit)",
           "date": "2013-08-08",
           "date_added": "2013-08-08",
           "date_updated": "2026-12-15",
@@ -4576,33 +4576,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "30474",
-          "description": "Mozilla Firefox 5.0 < 15.0.1 - '__exposedProps__' XCS Remote Code Execution (RCE) (Metasploit)",
-          "date": "2013-08-06",
-          "date_added": "2013-12-24",
-          "date_updated": "2026-12-15",
-          "author": "Metasploit",
-          "type": "local",
-          "platform": "multiple",
-          "port": "",
-          "verified": true,
-          "tags": [
-            "Metasploit Framework (MSF)"
-          ],
-          "aliases": "",
-          "references": [
-            "OSVDB-96019",
-            "MFSA 2012-83",
-            "MFSA 2013-69"
-          ],
-          "file": "exploits/multiple/local/30474.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/72caeaa72f843ec3534e272427c3915ef498b2f9/modules/exploits/multi/browser/firefox_proto_crmfrequest.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/30474"
-          ]
-        },
-        {
           "edb_id": "34363",
           "description": "Mozilla Firefox - 'toString'/'console.time' Privileged JavaScript Injection / Remote Code Execution (RCE) (Metasploit)",
           "date": "2014-08-19",
@@ -4627,6 +4600,33 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/34363"
+          ]
+        },
+        {
+          "edb_id": "30474",
+          "description": "Mozilla Firefox 5.0 < 15.0.1 - '__exposedProps__' XCS Remote Code Execution (RCE) (Metasploit)",
+          "date": "2013-08-06",
+          "date_added": "2013-12-24",
+          "date_updated": "2026-12-15",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "multiple",
+          "port": "",
+          "verified": true,
+          "tags": [
+            "Metasploit Framework (MSF)"
+          ],
+          "aliases": "",
+          "references": [
+            "OSVDB-96019",
+            "MFSA 2012-83",
+            "MFSA 2013-69"
+          ],
+          "file": "exploits/multiple/remote/30474.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/72caeaa72f843ec3534e272427c3915ef498b2f9/modules/exploits/multi/browser/firefox_proto_crmfrequest.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/30474"
           ]
         }
       ]
@@ -5666,7 +5666,7 @@
       "exploits": [
         {
           "edb_id": "25450",
-          "description": "Linux Kernel < 3.8.x - open-time Capability 'file_ns_capable()' Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel < 3.8.x - Open-Time Capability 'file_ns_capable()' Local Privilege Escalation (LPE)",
           "date": "2013-05-14",
           "date_added": "2013-05-14",
           "date_updated": "2013-05-14",
@@ -5695,7 +5695,7 @@
       "exploits": [
         {
           "edb_id": "25980",
-          "description": "Apache Struts < 2.3.14.2 - includeParams Remote Code Execution (RCE) (Metasploit)",
+          "description": "Apache Struts < 2.3.14.2 - 'includeParams' Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-06-05",
           "date_added": "2013-06-05",
           "date_updated": "2013-06-05",
@@ -5886,7 +5886,7 @@
       "exploits": [
         {
           "edb_id": "30469",
-          "description": "Red Hat CloudForms Management Engine 5.1 - agent/linuxpkgs Directory Traversal (Metasploit)",
+          "description": "Red Hat CloudForms Management Engine 5.1 - 'agent/linuxpkgs' Directory Traversal (Metasploit)",
           "date": "2013-12-24",
           "date_added": "2013-12-24",
           "date_updated": "2026-12-15",
@@ -6168,7 +6168,7 @@
       "exploits": [
         {
           "edb_id": "25980",
-          "description": "Apache Struts < 2.3.14.2 - includeParams Remote Code Execution (RCE) (Metasploit)",
+          "description": "Apache Struts < 2.3.14.2 - 'includeParams' Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-06-05",
           "date_added": "2013-06-05",
           "date_updated": "2013-06-05",
@@ -6228,7 +6228,7 @@
       "exploits": [
         {
           "edb_id": "27045",
-          "description": "Foreman (Red Hat OpenStack/Satellite) <= 1.2.0-RC1 - bookmarks/create Code Injection (Metasploit)",
+          "description": "Foreman (Red Hat OpenStack/Satellite) <= 1.2.0-RC1 - 'bookmarks/create' Code Injection (Metasploit)",
           "date": "2013-07-23",
           "date_added": "2013-07-23",
           "date_updated": "2013-07-23",
@@ -9109,7 +9109,7 @@
       "exploits": [
         {
           "edb_id": "25852",
-          "description": "ModSecurity < 2.7.4 - Remote Null Pointer Dereference",
+          "description": "ModSecurity < 2.7.4 - Remote NULL Pointer Dereference",
           "date": "2013-05-31",
           "date_added": "2013-05-31",
           "date_updated": "2013-05-31",
@@ -9516,7 +9516,7 @@
       "exploits": [
         {
           "edb_id": "40907",
-          "description": "Microsoft Internet Explorer 9 - 'MS13-047' IEFRAME CSelection­Interact­Button­'Behavior::_Update'­Button­Location Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 9 - 'MS13-047' IEFRAME 'CSelectionInteractButtonBehavior::_UpdateButtonLocation' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-12",
           "date_added": "2016-12-12",
           "date_updated": "2016-12-13",
@@ -9577,7 +9577,7 @@
       "exploits": [
         {
           "edb_id": "40844",
-          "description": "Microsoft Internet Explorer 10 - 'MS13-047' MSHTML 'CEdit­Adorner::Detach' Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 10 - 'MS13-047' MSHTML 'CEditAdorner::Detach' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-11-28",
           "date_added": "2016-11-28",
           "date_updated": "2016-12-01",
@@ -9686,7 +9686,7 @@
       "exploits": [
         {
           "edb_id": "40923",
-          "description": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::Remove'­Pointer­Pos Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::RemovePointerPos' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-15",
           "date_added": "2016-12-15",
           "date_updated": "2016-12-16",
@@ -13113,7 +13113,7 @@
           "date_added": "2017-03-23",
           "date_updated": "2026-12-15",
           "author": "Metasploit",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": true,
@@ -13125,7 +13125,7 @@
             "OSVDB-91147",
             "OSVDB-98223"
           ],
-          "file": "exploits/windows/local/41702.rb",
+          "file": "exploits/windows/remote/41702.rb",
           "application_url": "",
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/5d0b532b20a4c86ee4f43a053a72a76bef9b7e19/modules/exploits/windows/browser/ms13_022_silverlight_script_object.rb",
           "urls": [
@@ -13921,7 +13921,7 @@
       "exploits": [
         {
           "edb_id": "27778",
-          "description": "Samba 3.5.22/3.6.17/4.0.8 - nttrans Reply Denial of Service (DoS)",
+          "description": "Samba 3.5.22/3.6.17/4.0.8 - 'nttrans' Reply Denial of Service (DoS)",
           "date": "2013-08-22",
           "date_added": "2013-08-22",
           "date_updated": "2017-09-06",
@@ -14983,7 +14983,7 @@
       "exploits": [
         {
           "edb_id": "41675",
-          "description": "Google Android 4.2 Browser and WebView - 'addJavascriptInterface' Code Execution (Metasploit)",
+          "description": "Google Android 4.2 Browser/WebView - 'addJavascriptInterface' Code Execution (Metasploit)",
           "date": "2012-12-21",
           "date_added": "2017-03-23",
           "date_updated": "2017-03-23",
@@ -15480,7 +15480,7 @@
       "exploits": [
         {
           "edb_id": "28657",
-          "description": "GNU glibc and eglibc 2.5/2.7/2.13 - Local Buffer Overflow",
+          "description": "GNU glibc/eglibc 2.5/2.7/2.13 - Local Buffer Overflow",
           "date": "2013-09-30",
           "date_added": "2013-09-30",
           "date_updated": "2013-09-30",
@@ -15538,7 +15538,7 @@
       "exploits": [
         {
           "edb_id": "28083",
-          "description": "HP LoadRunner 11.50 - lrFileIOService ActiveX WriteFileString Remote Code Execution (RCE) (Metasploit)",
+          "description": "HP LoadRunner 11.50 - 'lrFileIOService' ActiveX WriteFileString Remote Code Execution (RCE) (Metasploit)",
           "date": "2013-09-04",
           "date_added": "2013-09-04",
           "date_updated": "2013-09-04",
@@ -17078,7 +17078,7 @@
       "exploits": [
         {
           "edb_id": "28332",
-          "description": "Sophos Web Protection Appliance - clear_keys.pl Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "Sophos Web Protection Appliance - 'clear_keys.pl' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2013-09-17",
           "date_added": "2013-09-17",
           "date_updated": "2013-09-17",
@@ -18735,7 +18735,7 @@
       "exploits": [
         {
           "edb_id": "36157",
-          "description": "Zabbix 2.0.5 - Cleartext ldap_bind_Password Credential Disclosure (Metasploit)",
+          "description": "Zabbix 2.0.5 - Cleartext 'ldap_bind_password' Credential Disclosure (Metasploit)",
           "date": "2015-02-23",
           "date_added": "2015-02-23",
           "date_updated": "2015-02-23",
@@ -22366,7 +22366,7 @@
       "exploits": [
         {
           "edb_id": "40944",
-          "description": "Google Chrome < 31.0.1650.48 - HTTP 1xx 'base::String'­Tokenizer­T<...>::Quick­Get­Next Out-of-Bounds Read",
+          "description": "Google Chrome < 31.0.1650.48 - HTTP 1xx 'base::StringTokenizerT<...>::QuickGetNext' Out-of-Bounds Read",
           "date": "2016-12-19",
           "date_added": "2016-12-19",
           "date_updated": "2016-12-19",
@@ -22568,7 +22568,7 @@
       "exploits": [
         {
           "edb_id": "38821",
-          "description": "Google Android 4.4 - Signature Verification Security Bypass",
+          "description": "Google Android < 4.4 - Signature Verification Security Bypass",
           "date": "2013-11-04",
           "date_added": "2013-11-04",
           "date_updated": "2015-11-27",
@@ -23830,7 +23830,7 @@
       "exploits": [
         {
           "edb_id": "35046",
-          "description": "Axway SecureTransport 5.1 SP2 - Arbitrary File Upload (via Cross-Site Request Forgery)",
+          "description": "Axway SecureTransport 5.1 SP2 - Cross-Site Request Forgery (CSRF) / Arbitrary File Upload",
           "date": "2014-10-23",
           "date_added": "2014-10-27",
           "date_updated": "2014-10-27",
@@ -23942,7 +23942,7 @@
       "exploits": [
         {
           "edb_id": "38882",
-          "description": "Icinga - cgi/config.c process_cgivars Function Remote Off-by-One Read Crash (PoC)",
+          "description": "Icinga - 'cgi/config.c' 'process_cgivars' Function Remote Off-by-One Read Crash (PoC)",
           "date": "2013-12-16",
           "date_added": "2013-12-16",
           "date_updated": "2015-12-06",
@@ -24511,7 +24511,7 @@
       "exploits": [
         {
           "edb_id": "38877",
-          "description": "EtoShop C2C Forward Auction Creator 2.0 - '/auction/casp/Admin.asp' SQL Injection (SQLi) (Admin Authentication Bypass)",
+          "description": "EtoShop C2C Forward Auction Creator 2.0 - '/auction/casp/Admin.asp' SQL Injection (SQLi) / Admin Authentication Bypass",
           "date": "2013-12-16",
           "date_added": "2013-12-16",
           "date_updated": "2015-12-06",
@@ -26235,7 +26235,7 @@
         },
         {
           "edb_id": "24453",
-          "description": "D-Link DIR-600 / DIR-300 (Rev B) - Multiple Vulnerabilities",
+          "description": "D-Link DIR-600/DIR-300 (Rev B) - Multiple Vulnerabilities",
           "date": "2013-02-05",
           "date_added": "2013-02-05",
           "date_updated": "2026-11-23",
@@ -26294,7 +26294,7 @@
         },
         {
           "edb_id": "24499",
-          "description": "Raidsonic IB-NAS5220 and IB-NAS4220-B - Authentication Bypass / Stored Cross-Site Scripting (XSS) / OS Command Injection",
+          "description": "Raidsonic IB-NAS5220/IB-NAS4220-B - Authentication Bypass / Stored Cross-Site Scripting (XSS) / OS Command Injection",
           "date": "2013-02-14",
           "date_added": "2013-02-14",
           "date_updated": "2026-11-23",
@@ -27025,7 +27025,7 @@
       "exploits": [
         {
           "edb_id": "24453",
-          "description": "D-Link DIR-600 / DIR-300 (Rev B) - Multiple Vulnerabilities",
+          "description": "D-Link DIR-600/DIR-300 (Rev B) - Multiple Vulnerabilities",
           "date": "2013-02-05",
           "date_added": "2013-02-05",
           "date_updated": "2026-11-23",

@@ -5696,7 +5696,7 @@
         },
         {
           "edb_id": "360",
-          "description": "Apache - Arbitrary Long HTTP Headers (Denial of Service)",
+          "description": "Apache - Arbitrary Long HTTP Headers Denial of Service (DoS)",
           "date": "2004-07-22",
           "date_added": "2004-07-21",
           "date_updated": "2016-03-28",
@@ -12405,7 +12405,7 @@
       "exploits": [
         {
           "edb_id": "701",
-          "description": "IBM AIX 4.3/5.1 < 5.3 - 'lsmcode' Execution Local Privilege Escalation (LPE)",
+          "description": "IBM AIX 5.1 <= 5.3 - 'lsmcode' Execution Local Privilege Escalation (LPE)",
           "date": "2004-12-21",
           "date_added": "2004-12-20",
           "date_updated": "2026-12-11",
@@ -12457,7 +12457,7 @@
       "exploits": [
         {
           "edb_id": "699",
-          "description": "IBM AIX 5.1 <= 5.3 - paginit Local Stack Buffer Overflow",
+          "description": "IBM AIX 5.1 <= 5.3 - 'paginit' Local Stack Buffer Overflow",
           "date": "2004-12-20",
           "date_added": "2004-12-19",
           "date_updated": "",
@@ -12486,7 +12486,7 @@
       "exploits": [
         {
           "edb_id": "690",
-          "description": "Linux Kernel 2.4.28/2.6.9 - vc_resize int Local Buffer Overflow Crash (PoC)",
+          "description": "Linux Kernel 2.4.28/2.6.9 - 'vc_resize' int Local Buffer Overflow Crash (PoC)",
           "date": "2004-12-16",
           "date_added": "2004-12-15",
           "date_updated": "2016-04-19",
@@ -21679,7 +21679,7 @@
       "exploits": [
         {
           "edb_id": "24038",
-          "description": "xine 0.9.x and xine-lib 1 - Multiple Remote File Overwrite Vulnerabilities",
+          "description": "xine 0.9.x/xine-lib 1 - Multiple Remote File Overwrite Vulnerabilities",
           "date": "2004-04-22",
           "date_added": "2004-04-22",
           "date_updated": "2016-11-24",
@@ -24264,6 +24264,29 @@
       "exploit_count": 3,
       "exploits": [
         {
+          "edb_id": "23587",
+          "description": "Novell NetWare Enterprise Web Server 5.1/6.0 - 'snoop.jsp' Information Disclosure",
+          "date": "2004-01-23",
+          "date_added": "2004-01-23",
+          "date_updated": "2012-12-23",
+          "author": "Rafel Ivgi The-Insider",
+          "type": "remote",
+          "platform": "netware",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-3720"
+          ],
+          "file": "exploits/netware/remote/23587.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/9479/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/23587"
+          ]
+        },
+        {
           "edb_id": "23586",
           "description": "Novell NetWare Enterprise Web Server 5.1/6.0 - env.bas Information Disclosure",
           "date": "2004-01-23",
@@ -24284,29 +24307,6 @@
           "source_url": "https://www.securityfocus.com/bid/9479/info",
           "urls": [
             "https://www.exploit-db.com/exploits/23586"
-          ]
-        },
-        {
-          "edb_id": "23587",
-          "description": "Novell NetWare Enterprise Web Server 5.1/6.0 - snoop.jsp Information Disclosure",
-          "date": "2004-01-23",
-          "date_added": "2004-01-23",
-          "date_updated": "2012-12-23",
-          "author": "Rafel Ivgi The-Insider",
-          "type": "remote",
-          "platform": "netware",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-3720"
-          ],
-          "file": "exploits/netware/remote/23587.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/9479/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/23587"
           ]
         },
         {
@@ -27434,7 +27434,7 @@
       "exploits": [
         {
           "edb_id": "23941",
-          "description": "1st Class Mail Server 4.01 - advanced.tagz Cross-Site Scripting (XSS)",
+          "description": "1st Class Mail Server 4.01 - 'advanced.tagz' Cross-Site Scripting (XSS)",
           "date": "2004-04-08",
           "date_added": "2004-04-08",
           "date_updated": "2013-01-06",
@@ -27457,7 +27457,7 @@
         },
         {
           "edb_id": "23940",
-          "description": "1st Class Mail Server 4.01 - general.tagz Cross-Site Scripting (XSS)",
+          "description": "1st Class Mail Server 4.01 - 'general.tagz' Cross-Site Scripting (XSS)",
           "date": "2004-04-08",
           "date_added": "2004-04-08",
           "date_updated": "2013-01-06",
@@ -27476,6 +27476,75 @@
           "source_url": "https://www.securityfocus.com/bid/10089/info",
           "urls": [
             "https://www.exploit-db.com/exploits/23940"
+          ]
+        },
+        {
+          "edb_id": "23942",
+          "description": "1st Class Mail Server 4.01 - 'list.tagz' Cross-Site Scripting (XSS)",
+          "date": "2004-04-08",
+          "date_added": "2004-04-08",
+          "date_updated": "2013-01-06",
+          "author": "dr_insane",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-5017"
+          ],
+          "file": "exploits/cgi/webapps/23942.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/10089/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/23942"
+          ]
+        },
+        {
+          "edb_id": "23939",
+          "description": "1st Class Mail Server 4.01 - 'members.tagz' Cross-Site Scripting (XSS)",
+          "date": "2004-04-08",
+          "date_added": "2004-04-08",
+          "date_updated": "2013-01-06",
+          "author": "dr_insane",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-5014"
+          ],
+          "file": "exploits/cgi/webapps/23939.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/10089/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/23939"
+          ]
+        },
+        {
+          "edb_id": "23937",
+          "description": "1st Class Mail Server 4.01 - 'viewmail.tagz' Cross-Site Scripting (XSS)",
+          "date": "2004-04-08",
+          "date_added": "2004-04-08",
+          "date_updated": "2013-01-06",
+          "author": "dr_insane",
+          "type": "webapps",
+          "platform": "cgi",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-5012"
+          ],
+          "file": "exploits/cgi/webapps/23937.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/10089/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/23937"
           ]
         },
         {
@@ -27499,75 +27568,6 @@
           "source_url": "https://www.securityfocus.com/bid/10089/info",
           "urls": [
             "https://www.exploit-db.com/exploits/23938"
-          ]
-        },
-        {
-          "edb_id": "23942",
-          "description": "1st Class Mail Server 4.01 - list.tagz Cross-Site Scripting (XSS)",
-          "date": "2004-04-08",
-          "date_added": "2004-04-08",
-          "date_updated": "2013-01-06",
-          "author": "dr_insane",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-5017"
-          ],
-          "file": "exploits/cgi/webapps/23942.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/10089/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/23942"
-          ]
-        },
-        {
-          "edb_id": "23939",
-          "description": "1st Class Mail Server 4.01 - members.tagz Cross-Site Scripting (XSS)",
-          "date": "2004-04-08",
-          "date_added": "2004-04-08",
-          "date_updated": "2013-01-06",
-          "author": "dr_insane",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-5014"
-          ],
-          "file": "exploits/cgi/webapps/23939.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/10089/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/23939"
-          ]
-        },
-        {
-          "edb_id": "23937",
-          "description": "1st Class Mail Server 4.01 - viewmail.tagz Cross-Site Scripting (XSS)",
-          "date": "2004-04-08",
-          "date_added": "2004-04-08",
-          "date_updated": "2013-01-06",
-          "author": "dr_insane",
-          "type": "webapps",
-          "platform": "cgi",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-5012"
-          ],
-          "file": "exploits/cgi/webapps/23937.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/10089/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/23937"
           ]
         }
       ]
@@ -28577,7 +28577,7 @@
       "exploits": [
         {
           "edb_id": "24282",
-          "description": "Gattaca Server 2003 1.1.10.0 - 'web.tmpl?Language' CPU Consumption (Denial of Service)",
+          "description": "Gattaca Server 2003 1.1.10.0 - 'web.tmpl?Language' CPU Consumption Denial of Service (DoS)",
           "date": "2004-07-15",
           "date_added": "2004-07-15",
           "date_updated": "2013-01-21",
@@ -29831,7 +29831,7 @@
       "exploits": [
         {
           "edb_id": "23874",
-          "description": "Sun Solaris 2.6/7.0/8/9 - vfs_getvfssw Function Local Privilege Escalation (LPE)",
+          "description": "Sun Solaris 2.6/7.0/8/9 - 'vfs_getvfssw' Function Local Privilege Escalation (LPE)",
           "date": "2004-03-23",
           "date_added": "2004-03-23",
           "date_updated": "2013-01-09",

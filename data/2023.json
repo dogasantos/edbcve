@@ -2976,7 +2976,7 @@
       "exploits": [
         {
           "edb_id": "51239",
-          "description": "Kardex Mlog MCC 5.7.12 - Remote Code Execution (RCE) (Remote Code Execution)",
+          "description": "Kardex Mlog MCC 5.7.12 - Remote Code Execution (RCE)",
           "date": "2023-04-05",
           "date_added": "2023-04-05",
           "date_updated": "2023-04-05",
@@ -3898,7 +3898,7 @@
       "exploits": [
         {
           "edb_id": "51352",
-          "description": "pfsenseCE 2.6.0 - Anti-brute force protection Bypass",
+          "description": "pfsenseCE 2.6.0 - Anti-Brute Force Protection Bypass",
           "date": "2023-04-08",
           "date_added": "2023-04-08",
           "date_updated": "2023-04-28",
@@ -3979,7 +3979,7 @@
       "exploits": [
         {
           "edb_id": "51608",
-          "description": "pfSense 2.7.0 - 'restore_rrddata()' Authenticated OS Command Injection (Metasploit)",
+          "description": "pfSense < 2.7.0 - 'restore_rrddata()' Authenticated OS Command Injection (Metasploit)",
           "date": "2023-07-20",
           "date_added": "2023-07-20",
           "date_updated": "2023-07-20",
@@ -4787,7 +4787,7 @@
       "exploits": [
         {
           "edb_id": "52540",
-          "description": "Repetier-Server 1.4.10 - Path Traversal",
+          "description": "Repetier-Server 1.4.10 - Directory Traversal",
           "date": "2026-04-30",
           "date_added": "2026-04-30",
           "date_updated": "2026-12-11",
@@ -5300,7 +5300,7 @@
       "exploits": [
         {
           "edb_id": "52408",
-          "description": "Ghost CMS < 5.42.1 - Path Traversal",
+          "description": "Ghost CMS < 5.42.1 - Directory Traversal",
           "date": "2025-08-11",
           "date_added": "2025-08-11",
           "date_updated": "2025-08-11",
@@ -5381,7 +5381,7 @@
       "exploits": [
         {
           "edb_id": "51747",
-          "description": "Splunk 9.0.5 - Admin Account take over",
+          "description": "Splunk 9.0.5 - Admin Account Take Over",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2023-10-09",
@@ -7219,7 +7219,7 @@
       "exploits": [
         {
           "edb_id": "51935",
-          "description": "RARLAB WinRAR 6.22 - Remote Code Execution (RCE) via ZIP archive",
+          "description": "RARLAB WinRAR 6.22 - Remote Code Execution (RCE) via ZIP Archive",
           "date": "2024-03-28",
           "date_added": "2024-03-28",
           "date_updated": "2026-11-23",
@@ -7435,7 +7435,7 @@
       "exploits": [
         {
           "edb_id": "51656",
-          "description": "Campcodes Online Matrimonial Website System 3.3 - Code Execution via malicious SVG File Upload",
+          "description": "Campcodes Online Matrimonial Website System 3.3 - Code Execution via Malicious SVG File Upload",
           "date": "2023-08-04",
           "date_added": "2023-08-04",
           "date_updated": "2023-08-04",
@@ -11224,7 +11224,7 @@
       "exploits": [
         {
           "edb_id": "51354",
-          "description": "Ever Gauzy 0.281.9 - JWT Weak HMAC secret",
+          "description": "Ever Gauzy 0.281.9 - JWT Weak HMAC Secret",
           "date": "2023-04-10",
           "date_added": "2023-04-10",
           "date_updated": "2026-11-23",
@@ -12681,7 +12681,7 @@
       "exploits": [
         {
           "edb_id": "51413",
-          "description": "OpenEMR 7.0.1 - Authentication Credentials brute force",
+          "description": "OpenEMR 7.0.1 - Authentication Credentials Brute Force",
           "date": "2023-05-02",
           "date_added": "2023-05-02",
           "date_updated": "2026-12-11",

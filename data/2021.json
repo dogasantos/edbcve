@@ -1485,7 +1485,7 @@
       "exploits": [
         {
           "edb_id": "50135",
-          "description": "Linux Kernel 2.6.19 < 5.9 - 'Netfilter Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel 2.6.19 < 5.9 - Netfilter Local Privilege Escalation (LPE)",
           "date": "2021-07-15",
           "date_added": "2021-07-16",
           "date_updated": "2026-12-15",
@@ -5577,7 +5577,7 @@
       "exploits": [
         {
           "edb_id": "49775",
-          "description": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Cross-Site Request Forgery (CSRF) (Enable Remote Access)",
+          "description": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Enable Remote Access Cross-Site Request Forgery (CSRF)",
           "date": "2021-04-21",
           "date_added": "2021-04-21",
           "date_updated": "2021-04-26",
@@ -6387,7 +6387,7 @@
       "exploits": [
         {
           "edb_id": "49886",
-          "description": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) (Authentication Bypass)",
+          "description": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2021-05-19",
           "date_added": "2021-05-19",
           "date_updated": "2026-11-23",
@@ -11907,7 +11907,7 @@
       "exploits": [
         {
           "edb_id": "50935",
-          "description": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Delete",
+          "description": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Deletion",
           "date": "2022-05-12",
           "date_added": "2022-05-12",
           "date_updated": "2022-05-12",
@@ -14634,7 +14634,7 @@
       "exploits": [
         {
           "edb_id": "49782",
-          "description": "Tenda D151 & D301 - Unauthenticated Configuration Download",
+          "description": "Tenda D151/D301 - Unauthenticated Configuration Download",
           "date": "2021-04-21",
           "date_added": "2021-04-21",
           "date_updated": "2026-11-23",

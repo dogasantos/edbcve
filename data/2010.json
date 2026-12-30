@@ -1271,7 +1271,7 @@
       "exploits": [
         {
           "edb_id": "16289",
-          "description": "Wireshark 0.9.15 <= 1.0.10 / 1.2.0 <= 1.2.5 - LWRES Dissector getaddrsbyname_request Buffer Overflow (Metasploit)",
+          "description": "Wireshark 0.9.15 <= 1.0.10 / 1.2.0 <= 1.2.5 - LWRES Dissector 'getaddrsbyname_request' Buffer Overflow (Metasploit)",
           "date": "2010-02-11",
           "date_added": "2010-02-11",
           "date_updated": "2011-03-06",
@@ -1319,7 +1319,7 @@
         },
         {
           "edb_id": "16292",
-          "description": "Wireshark 0.9.15 <= 1.0.10 / 1.2.0 <= 1.2.5 - LWRES Dissector getaddrsbyname_request Buffer Overflow (Loop) (Metasploit)",
+          "description": "Wireshark 0.9.15 <= 1.0.10 / 1.2.0 <= 1.2.5 - LWRES Dissector 'getaddrsbyname_request' Buffer Overflow (Loop) (Metasploit)",
           "date": "2010-11-24",
           "date_added": "2010-11-24",
           "date_updated": "2011-07-15",
@@ -2417,7 +2417,7 @@
       "exploits": [
         {
           "edb_id": "33635",
-          "description": "Linux Kernel 2.6.x - 'net/ipv6/ip6_output.c' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Linux Kernel 2.6.x - 'net/ipv6/ip6_output.c' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-07-31",
           "date_added": "2008-07-31",
           "date_updated": "2016-09-06",
@@ -5860,7 +5860,7 @@
       "exploits": [
         {
           "edb_id": "12564",
-          "description": "Microsoft Windows Outlook Express and Windows Mail - Integer Overflow Crash (PoC)",
+          "description": "Microsoft Windows Outlook Express/Windows Mail - Integer Overflow Crash (PoC)",
           "date": "2010-05-11",
           "date_added": "2010-05-10",
           "date_updated": "2026-12-15",
@@ -5920,7 +5920,7 @@
       "exploits": [
         {
           "edb_id": "14361",
-          "description": "Microsoft Excel - 'MS10-038' 0x5D record Stack Buffer Overflow",
+          "description": "Microsoft Excel - 'MS10-038' 0x5D Record Stack Buffer Overflow",
           "date": "2010-07-14",
           "date_added": "2010-07-14",
           "date_updated": "2010-07-14",
@@ -6197,29 +6197,6 @@
           ]
         },
         {
-          "edb_id": "41700",
-          "description": "Sun Java Web Start Plugin - Command Line Argument Injection / Remote Code Execution (RCE) (Metasploit)",
-          "date": "2010-04-09",
-          "date_added": "2017-03-23",
-          "date_updated": "2017-03-23",
-          "author": "Metasploit",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-63648"
-          ],
-          "file": "exploits/windows/local/41700.rb",
-          "application_url": "",
-          "source_url": "https://github.com/rapid7/metasploit-framework/blob/b08d1ad8d8d6c0f5cb63cc44e3ff75efb9edb7b3/modules/exploits/windows/browser/java_ws_arginject_altjvm.rb",
-          "urls": [
-            "https://www.exploit-db.com/exploits/41700"
-          ]
-        },
-        {
           "edb_id": "12117",
           "description": "Oracle Java Deployment Toolkit - Performs Insufficient Validation of Parameters",
           "date": "2010-04-09",
@@ -6265,6 +6242,29 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/16585"
+          ]
+        },
+        {
+          "edb_id": "41700",
+          "description": "Sun Java Web Start Plugin - Command Line Argument Injection / Remote Code Execution (RCE) (Metasploit)",
+          "date": "2010-04-09",
+          "date_added": "2017-03-23",
+          "date_updated": "2017-03-23",
+          "author": "Metasploit",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-63648"
+          ],
+          "file": "exploits/windows/remote/41700.rb",
+          "application_url": "",
+          "source_url": "https://github.com/rapid7/metasploit-framework/blob/b08d1ad8d8d6c0f5cb63cc44e3ff75efb9edb7b3/modules/exploits/windows/browser/java_ws_arginject_altjvm.rb",
+          "urls": [
+            "https://www.exploit-db.com/exploits/41700"
           ]
         }
       ]
@@ -7402,7 +7402,7 @@
         },
         {
           "edb_id": "11567",
-          "description": "Apple Safari 4.0.4 / Google Chrome 4.0.249 - CSS style Denial of Service (DoS)",
+          "description": "Apple Safari 4.0.4/Google Chrome 4.0.249 - CSS style Denial of Service (DoS)",
           "date": "2010-02-24",
           "date_added": "2010-02-23",
           "date_updated": "2016-10-27",
@@ -8830,7 +8830,7 @@
       "exploits": [
         {
           "edb_id": "33625",
-          "description": "PHP 5.3.1 - 'session_save_path() Safe_mode()' Restriction Bypass Exploiot",
+          "description": "PHP 5.3.1 - 'session_save_path() Safe_mode()' Restriction Bypass",
           "date": "2010-02-11",
           "date_added": "2010-02-11",
           "date_updated": "2014-06-03",
@@ -9556,7 +9556,7 @@
       "exploits": [
         {
           "edb_id": "34358",
-          "description": "Mozilla Firefox and SeaMonkey Plugin Parameters - Remote Buffer Overflow",
+          "description": "Mozilla Firefox/SeaMonkey Plugin Parameters - Remote Buffer Overflow",
           "date": "2010-07-20",
           "date_added": "2010-07-20",
           "date_updated": "2026-12-15",
@@ -12067,7 +12067,7 @@
           "date_added": "2017-03-23",
           "date_updated": "2017-03-23",
           "author": "Metasploit",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": true,
@@ -12076,7 +12076,7 @@
           "references": [
             "OSVDB-63648"
           ],
-          "file": "exploits/windows/local/41700.rb",
+          "file": "exploits/windows/remote/41700.rb",
           "application_url": "",
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/b08d1ad8d8d6c0f5cb63cc44e3ff75efb9edb7b3/modules/exploits/windows/browser/java_ws_arginject_altjvm.rb",
           "urls": [
@@ -13556,7 +13556,7 @@
       "exploits": [
         {
           "edb_id": "17042",
-          "description": "HP OpenView Network Node Manager (OV NNM) 7.53 - 'getnnmdata.exe' (MaxAge) CGI Buffer Overflow (Metasploit)",
+          "description": "HP OpenView Network Node Manager (OV NNM) 7.53 - 'getnnmdata.exe MaxAge' CGI Buffer Overflow (Metasploit)",
           "date": "2011-03-24",
           "date_added": "2011-03-24",
           "date_updated": "2026-12-15",
@@ -14649,7 +14649,7 @@
       "exploits": [
         {
           "edb_id": "12469",
-          "description": "Urgent Backup 3.20 / ABC Backup Pro 5.20 / ABC Backup 5.50 - '.zip' File SEH Buffer Overflow",
+          "description": "Urgent Backup 3.20/ABC Backup Pro 5.20/ABC Backup 5.50 - '.zip' File SEH Buffer Overflow",
           "date": "2010-04-30",
           "date_added": "2010-04-29",
           "date_updated": "",
@@ -16892,7 +16892,7 @@
       "exploits": [
         {
           "edb_id": "14971",
-          "description": "Microsoft Word 2007 SP2 - sprmCMajority Buffer Overflow Crash (PoC)",
+          "description": "Microsoft Word 2007 SP2 - 'sprmCMajority' Buffer Overflow Crash (PoC)",
           "date": "2010-09-11",
           "date_added": "2010-09-11",
           "date_updated": "2026-12-15",
@@ -20373,7 +20373,7 @@
       "exploits": [
         {
           "edb_id": "15086",
-          "description": "Adobe Acrobat Reader 9.3.2 and Flash - 'newfunction' Remote Code Execution (RCE)",
+          "description": "Adobe Acrobat Reader 9.3.2/Flash - 'newfunction' Remote Code Execution (RCE)",
           "date": "2010-09-23",
           "date_added": "2010-09-23",
           "date_updated": "2026-12-15",
@@ -20403,7 +20403,7 @@
       "exploits": [
         {
           "edb_id": "14982",
-          "description": "Adobe Acrobat and Reader - 'pushstring' Memory Corruption",
+          "description": "Adobe Acrobat/Reader - 'pushstring' Memory Corruption",
           "date": "2010-09-12",
           "date_added": "2010-09-12",
           "date_updated": "2026-12-15",
@@ -22729,7 +22729,7 @@
       "exploits": [
         {
           "edb_id": "14573",
-          "description": "LibTIFF <= 3.9.4 - 'td_stripbytecount' Null Pointer Dereference Remote Denial of Service (DoS)",
+          "description": "LibTIFF <= 3.9.4 - 'td_stripbytecount' NULL Pointer Dereference Remote Denial of Service (DoS)",
           "date": "2010-08-07",
           "date_added": "2010-08-07",
           "date_updated": "2010-08-07",
@@ -24641,7 +24641,7 @@
       "exploits": [
         {
           "edb_id": "14688",
-          "description": "FreeBSD - 'mbufs()' sendfile Cache Poisoning Local Privilege Escalation (LPE)",
+          "description": "FreeBSD - 'mbufs()' 'sendfile' Cache Poisoning Local Privilege Escalation (LPE)",
           "date": "2010-08-19",
           "date_added": "2010-08-19",
           "date_updated": "2010-08-19",
@@ -27687,7 +27687,7 @@
         },
         {
           "edb_id": "16492",
-          "description": "Novell iPrint Client 5.40 - ActiveX Control ExecuteRequest debug Buffer Overflow (Metasploit)",
+          "description": "Novell iPrint Client 5.40 - ActiveX Control ExecuteRequest 'debug' Buffer Overflow (Metasploit)",
           "date": "2010-09-21",
           "date_added": "2010-09-21",
           "date_updated": "2011-03-10",
@@ -28922,7 +28922,7 @@
       "exploits": [
         {
           "edb_id": "34881",
-          "description": "Mozilla Firefox SeaMonkey 3.6.10 / Thunderbird 3.1.4 - 'document.write' Memory Corruption",
+          "description": "Mozilla Firefox SeaMonkey 3.6.10/Thunderbird 3.1.4 - 'document.write' Memory Corruption",
           "date": "2010-10-19",
           "date_added": "2010-10-19",
           "date_updated": "2026-12-15",
@@ -29744,7 +29744,7 @@
       "exploits": [
         {
           "edb_id": "11777",
-          "description": "eGroupWare 1.6.002 and eGroupWare premium line 9.1 - Remote Command Execution / Reflected Cross-Site Scripting (XSS)",
+          "description": "eGroupWare 1.6.002/eGroupWare premium line 9.1 - Remote Command Execution / Reflected Cross-Site Scripting (XSS)",
           "date": "2010-03-16",
           "date_added": "2010-03-15",
           "date_updated": "",
@@ -29774,7 +29774,7 @@
       "exploits": [
         {
           "edb_id": "11777",
-          "description": "eGroupWare 1.6.002 and eGroupWare premium line 9.1 - Remote Command Execution / Reflected Cross-Site Scripting (XSS)",
+          "description": "eGroupWare 1.6.002/eGroupWare premium line 9.1 - Remote Command Execution / Reflected Cross-Site Scripting (XSS)",
           "date": "2010-03-16",
           "date_added": "2010-03-15",
           "date_updated": "",
@@ -30021,7 +30021,7 @@
         },
         {
           "edb_id": "16686",
-          "description": "Microsoft Word - 'MS10-087'/'.RTF' pFragments Stack Buffer Overflow (File Format) (Metasploit)",
+          "description": "Microsoft Word - 'MS10-087'/'.RTF' 'pFragments' Stack Buffer Overflow (File Format) (Metasploit)",
           "date": "2011-03-04",
           "date_added": "2011-03-04",
           "date_updated": "2011-03-10",
@@ -31163,7 +31163,7 @@
       "exploits": [
         {
           "edb_id": "15288",
-          "description": "Oracle JRE 1.6.0_21 - java.net.URLConnection class Same-of-Origin 'SOP' Policy Bypass",
+          "description": "Oracle JRE 1.6.0_21 - 'java.net.URLConnection' Class Same-of-Origin 'SOP' Policy Bypass",
           "date": "2010-10-20",
           "date_added": "2010-10-20",
           "date_updated": "2010-10-20",
@@ -31530,7 +31530,7 @@
       "exploits": [
         {
           "edb_id": "15212",
-          "description": "Adobe Acrobat and Reader <= 8.2.4 / <= 9.3.4 - Array Indexing Remote Code Execution (RCE)",
+          "description": "Adobe Acrobat/Reader <= 8.2.4 / <= 9.3.4 - Array Indexing Remote Code Execution (RCE)",
           "date": "2010-10-06",
           "date_added": "2010-10-06",
           "date_updated": "2026-12-15",
@@ -31935,7 +31935,7 @@
       "exploits": [
         {
           "edb_id": "15431",
-          "description": "PHP 5.3.3/5.2.14 - 'ZipArchive::getArchiveComment' Null Pointer Dereference",
+          "description": "PHP 5.3.3/5.2.14 - 'ZipArchive::getArchiveComment' NULL Pointer Dereference",
           "date": "2010-11-05",
           "date_added": "2010-11-05",
           "date_updated": "2010-11-05",
@@ -34899,7 +34899,7 @@
       "exploits": [
         {
           "edb_id": "15206",
-          "description": "FreeBSD - 'pseudofs' Null Pointer Dereference Local Privilege Escalation (LPE)",
+          "description": "FreeBSD - 'pseudofs' NULL Pointer Dereference Local Privilege Escalation (LPE)",
           "date": "2010-10-04",
           "date_added": "2010-10-04",
           "date_updated": "2019-03-07",
@@ -36346,7 +36346,7 @@
         },
         {
           "edb_id": "16925",
-          "description": "Exim4 < 4.69 - string_format Function Heap Buffer Overflow (Metasploit)",
+          "description": "Exim4 < 4.69 - 'string_format' Function Heap Buffer Overflow (Metasploit)",
           "date": "2010-12-16",
           "date_added": "2010-12-16",
           "date_updated": "2011-03-06",
@@ -36377,7 +36377,7 @@
       "exploits": [
         {
           "edb_id": "16925",
-          "description": "Exim4 < 4.69 - string_format Function Heap Buffer Overflow (Metasploit)",
+          "description": "Exim4 < 4.69 - 'string_format' Function Heap Buffer Overflow (Metasploit)",
           "date": "2010-12-16",
           "date_added": "2010-12-16",
           "date_updated": "2011-03-06",
@@ -46675,7 +46675,7 @@
         },
         {
           "edb_id": "14941",
-          "description": "Race River Integard Home and Pro 2 - Remote HTTP Buffer Overflow (Metasploit)",
+          "description": "Race River Integard Home/Pro 2 - Remote HTTP Buffer Overflow (Metasploit)",
           "date": "2010-09-07",
           "date_added": "2010-09-07",
           "date_updated": "2026-11-23",

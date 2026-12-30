@@ -578,7 +578,7 @@
         },
         {
           "edb_id": "9912",
-          "description": "AWStats 6.2 < 6.1 - configdir Command Injection (Metasploit)",
+          "description": "AWStats 6.2 < 6.1 - 'configdir' Command Injection (Metasploit)",
           "date": "2005-01-15",
           "date_added": "2005-01-14",
           "date_updated": "",
@@ -1769,7 +1769,7 @@
       "exploits": [
         {
           "edb_id": "783",
-          "description": "Painkiller 1.35 - in-game cd-key alpha-numeric Buffer Overflow Crash (PoC)",
+          "description": "Painkiller 1.35 - In-Game CD-Key Alpha-Numeric Buffer Overflow Crash (PoC)",
           "date": "2005-02-02",
           "date_added": "2005-02-01",
           "date_updated": "",
@@ -4929,7 +4929,7 @@
       "exploits": [
         {
           "edb_id": "876",
-          "description": "PaX - Double-Mirrored VMA munmap Local Privilege Escalation (LPE)",
+          "description": "PaX - Double-Mirrored VMA 'munmap' Local Privilege Escalation (LPE)",
           "date": "2005-03-14",
           "date_added": "2005-03-13",
           "date_updated": "",
@@ -5433,7 +5433,7 @@
       "exploits": [
         {
           "edb_id": "25210",
-          "description": "MySQL AB MySQL 4.x - CREATE FUNCTION mysql.func Table Arbitrary Library Injection",
+          "description": "MySQL AB MySQL 4.x - CREATE FUNCTION 'mysql.func' Table Arbitrary Library Injection",
           "date": "2005-03-11",
           "date_added": "2005-03-11",
           "date_updated": "2013-05-05",
@@ -12485,7 +12485,7 @@
       "exploits": [
         {
           "edb_id": "1037",
-          "description": "tcpdump - bgp_update_print Remote Denial of Service (DoS)",
+          "description": "tcpdump - 'bgp_update_print' Remote Denial of Service (DoS)",
           "date": "2005-06-09",
           "date_added": "2005-06-08",
           "date_updated": "2016-05-13",
@@ -47207,7 +47207,7 @@
       "exploits": [
         {
           "edb_id": "1390",
-          "description": "BZFlag 2.0.4 - undelimited String Memory Corruption Crash (PoC)",
+          "description": "BZFlag 2.0.4 - Undelimited String Memory Corruption Crash (PoC)",
           "date": "2005-12-27",
           "date_added": "2005-12-26",
           "date_updated": "",

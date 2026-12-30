@@ -379,7 +379,7 @@
       "exploits": [
         {
           "edb_id": "19680",
-          "description": "SCO UnixWare 7.1 - i2odialogd Remote Buffer Overflow",
+          "description": "SCO UnixWare 7.1 - 'i2odialogd' Remote Buffer Overflow",
           "date": "1999-12-22",
           "date_added": "1999-12-22",
           "date_updated": "2012-07-08",
@@ -1174,7 +1174,7 @@
           "date_added": "2000-01-21",
           "date_updated": "2012-07-10",
           "author": "K2",
-          "type": "local",
+          "type": "remote",
           "platform": "linux",
           "port": "",
           "verified": true,
@@ -1183,7 +1183,7 @@
           "references": [
             "OSVDB-1204"
           ],
-          "file": "exploits/linux/local/19727.c",
+          "file": "exploits/linux/remote/19727.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/942/info",
           "urls": [
@@ -1198,7 +1198,7 @@
       "exploits": [
         {
           "edb_id": "19726",
-          "description": "FreeBSD 3.4 / NetBSD 1.4.1 / OpenBSD 2.6 - '/proc' Local Privilege Escalation (LPE)",
+          "description": "FreeBSD 3.4/NetBSD 1.4.1/OpenBSD 2.6 - '/proc' Local Privilege Escalation (LPE)",
           "date": "2000-01-21",
           "date_added": "2000-01-21",
           "date_updated": "2012-07-10",
@@ -1256,7 +1256,7 @@
       "exploits": [
         {
           "edb_id": "19731",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'CiWebHitsFile' Unauthenticated Directory Traversal",
+          "description": "Microsoft Index Server 2.0/Indexing Service (Windows 2000) - 'CiWebHitsFile' Unauthenticated Directory Traversal",
           "date": "2000-01-26",
           "date_added": "2000-01-26",
           "date_updated": "2026-12-15",
@@ -2160,7 +2160,7 @@
       "exploits": [
         {
           "edb_id": "19778",
-          "description": "Red Hat 4.x/5.x/6.x/Red Hat man 1.5 / Turbolinux man 1.5 / Turbolinux 3.5/4.x - 'man' Buffer Overrun (1)",
+          "description": "Red Hat 4.x/5.x/6.x / Red Hat man 1.5 / Turbolinux man 1.5 / Turbolinux 3.5/4.x - 'man' Buffer Overrun (1)",
           "date": "2000-02-26",
           "date_added": "2000-02-26",
           "date_updated": "2012-07-12",
@@ -2183,7 +2183,7 @@
         },
         {
           "edb_id": "19779",
-          "description": "Red Hat 4.x/5.x/6.x/Red Hat man 1.5 / Turbolinux man 1.5 / Turbolinux 3.5/4.x - 'man' Buffer Overrun (2)",
+          "description": "Red Hat 4.x/5.x/6.x / Red Hat man 1.5 / Turbolinux man 1.5 / Turbolinux 3.5/4.x - 'man' Buffer Overrun (2)",
           "date": "2000-02-26",
           "date_added": "2000-02-26",
           "date_updated": "2012-07-12",
@@ -2264,7 +2264,7 @@
       "exploits": [
         {
           "edb_id": "19796",
-          "description": "Matt Kimball and Roger Wolff mtr 0.28/0.41 / Turbolinux 3.5 b2/4.2/4.4/6.0 - mtr",
+          "description": "Matt Kimball and Roger Wolff mtr 0.28/0.41 / Turbolinux 3.5 b2/4.2/4.4/6.0 - 'mtr'",
           "date": "2000-03-03",
           "date_added": "2000-03-03",
           "date_updated": "2012-07-13",
@@ -2804,7 +2804,7 @@
       "exploits": [
         {
           "edb_id": "19788",
-          "description": "SGI InfoSearch 1.0 / SGI IRIX 6.5.x - 'fname' Command Injection",
+          "description": "SGI InfoSearch 1.0/SGI IRIX 6.5.x - 'fname' Command Injection",
           "date": "2000-03-05",
           "date_added": "2000-03-05",
           "date_updated": "2012-07-12",
@@ -3918,7 +3918,7 @@
       "exploits": [
         {
           "edb_id": "19856",
-          "description": "RealNetworks RealServer 7.0 / GameHouse dldisplay ActiveX control 0 - Denial of Service (DoS)",
+          "description": "RealNetworks RealServer 7.0/GameHouse dldisplay ActiveX control 0 - Denial of Service (DoS)",
           "date": "2000-04-20",
           "date_added": "2000-04-20",
           "date_updated": "2012-07-22",
@@ -7334,7 +7334,7 @@
       "exploits": [
         {
           "edb_id": "19488",
-          "description": "FreeBSD 5.0 / NetBSD 1.4.2 / OpenBSD 2.7 - 'setsockopt()' Denial of Service (DoS)",
+          "description": "FreeBSD 5.0/NetBSD 1.4.2/OpenBSD 2.7 - 'setsockopt()' Denial of Service (DoS)",
           "date": "1999-09-05",
           "date_added": "1999-09-05",
           "date_updated": "2012-06-30",
@@ -8740,7 +8740,7 @@
       "exploits": [
         {
           "edb_id": "20049",
-          "description": "Check Point Software FireWall-1 4.0/1.4.1 - Resource Exhaustion (Denial of Service)",
+          "description": "Check Point Software FireWall-1 4.0/1.4.1 - Resource Exhaustion Denial of Service (DoS)",
           "date": "2000-06-30",
           "date_added": "2000-06-30",
           "date_updated": "2012-07-23",
@@ -9356,7 +9356,7 @@
           "date_added": "2001-06-11",
           "date_updated": "2012-07-25",
           "author": "xternal",
-          "type": "local",
+          "type": "remote",
           "platform": "cgi",
           "port": "",
           "verified": true,
@@ -9365,7 +9365,7 @@
           "references": [
             "OSVDB-1472"
           ],
-          "file": "exploits/cgi/local/20092.txt",
+          "file": "exploits/cgi/remote/20092.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/1494/info",
           "urls": [
@@ -9864,7 +9864,7 @@
       "exploits": [
         {
           "edb_id": "20105",
-          "description": "Conectiva 4.x/5.x/Red Hat 6.x - 'pam_console' Remote User",
+          "description": "Conectiva 4.x/5.x / Red Hat 6.x - 'pam_console' Remote User",
           "date": "2000-07-27",
           "date_added": "2000-07-27",
           "date_updated": "2012-07-25",
@@ -10803,7 +10803,7 @@
       "exploits": [
         {
           "edb_id": "20184",
-          "description": "eEye Digital Security IRIS 1.0.1 / SpyNet CaptureNet 3.0.12 - Remote Buffer Overflow",
+          "description": "eEye Digital Security IRIS 1.0.1/SpyNet CaptureNet 3.0.12 - Remote Buffer Overflow",
           "date": "2000-08-31",
           "date_added": "2000-08-31",
           "date_updated": "2012-08-05",
@@ -14848,7 +14848,7 @@
       "exploits": [
         {
           "edb_id": "20373",
-          "description": "HP-UX 9.x/10.x/11.x - cu Buffer Overflow Crash (PoC)",
+          "description": "HP-UX 9.x/10.x/11.x - 'cu' Buffer Overflow Crash (PoC)",
           "date": "2000-11-02",
           "date_added": "2000-11-02",
           "date_updated": "2012-08-09",
@@ -16848,7 +16848,7 @@
       "exploits": [
         {
           "edb_id": "19722",
-          "description": "Red Hat 6.1 / IRIX 6.5.18 - 'lpd' Command Execution",
+          "description": "Red Hat 6.1/IRIX 6.5.18 - 'lpd' Command Execution",
           "date": "2000-01-11",
           "date_added": "2000-01-11",
           "date_updated": "2017-11-16",

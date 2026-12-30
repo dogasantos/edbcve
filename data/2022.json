@@ -278,7 +278,7 @@
       "exploits": [
         {
           "edb_id": "50808",
-          "description": "Linux Kernel 5.8 < 5.16.11 - Local Privilege Escalation (LPE) (DirtyPipe)",
+          "description": "Linux Kernel 5.8 < 5.16.11 - 'Dirty Pipe' Local Privilege Escalation (LPE)",
           "date": "2022-03-08",
           "date_added": "2022-03-08",
           "date_updated": "2022-03-08",
@@ -1877,7 +1877,7 @@
       "exploits": [
         {
           "edb_id": "52241",
-          "description": "Ethercreative Logs <= 3.0.3 - Path Traversal",
+          "description": "Ethercreative Logs <= 3.0.3 - Directory Traversal",
           "date": "2025-04-16",
           "date_added": "2025-04-16",
           "date_updated": "2025-04-16",
@@ -1991,7 +1991,7 @@
       "exploits": [
         {
           "edb_id": "51028",
-          "description": "AVEVA InTouch Access Anywhere Secure Gateway 2020 R2 - Path Traversal",
+          "description": "AVEVA InTouch Access Anywhere Secure Gateway 2020 R2 - Directory Traversal",
           "date": "2022-11-11",
           "date_added": "2022-11-11",
           "date_updated": "2022-11-11",
@@ -5364,7 +5364,7 @@
       "exploits": [
         {
           "edb_id": "51734",
-          "description": "MinIO 2022-07-29T19-40-48Z - Path Traversal",
+          "description": "MinIO 2022-07-29T19-40-48Z - Directory Traversal",
           "date": "2023-10-09",
           "date_added": "2023-10-09",
           "date_updated": "2026-12-15",
@@ -5501,7 +5501,7 @@
       "exploits": [
         {
           "edb_id": "50996",
-          "description": "Telos Alliance Omnia MPX 1.5.0+r1 - Path Traversal",
+          "description": "Telos Alliance Omnia MPX 1.5.0+r1 - Directory Traversal",
           "date": "2022-08-01",
           "date_added": "2022-08-01",
           "date_updated": "2026-11-23",

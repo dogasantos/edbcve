@@ -590,7 +590,7 @@
       "exploits": [
         {
           "edb_id": "17901",
-          "description": "Apple Mac OS X < 10.6.7 - 'i386_set_ldt()' Kernel Panic (Denial of Service)",
+          "description": "Apple Mac OS X < 10.6.7 - 'i386_set_ldt()' Kernel Panic Denial of Service (DoS)",
           "date": "2011-09-28",
           "date_added": "2011-09-28",
           "date_updated": "2026-12-15",
@@ -1150,7 +1150,7 @@
       "exploits": [
         {
           "edb_id": "16182",
-          "description": "PHP 5.3.5 - 'grapheme_extract()' Null Pointer Dereference",
+          "description": "PHP 5.3.5 - 'grapheme_extract()' NULL Pointer Dereference",
           "date": "2011-02-17",
           "date_added": "2011-02-17",
           "date_updated": "2011-02-17",
@@ -1173,7 +1173,7 @@
         },
         {
           "edb_id": "35354",
-          "description": "PHP 5.3.5 - 'grapheme_extract()' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "PHP 5.3.5 - 'grapheme_extract()' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2011-02-17",
           "date_added": "2011-02-17",
           "date_updated": "2014-11-24",
@@ -1202,7 +1202,7 @@
       "exploits": [
         {
           "edb_id": "17004",
-          "description": "PHP 5.3.5/libzip 0.9.3 - '_zip_name_locate' Null Pointer Dereference",
+          "description": "PHP 5.3.5/libzip 0.9.3 - '_zip_name_locate' NULL Pointer Dereference",
           "date": "2011-03-18",
           "date_added": "2011-03-18",
           "date_updated": "2011-03-18",
@@ -2331,7 +2331,7 @@
       "exploits": [
         {
           "edb_id": "16037",
-          "description": "NetCreated PHP Link Directory 4.1.0 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "NetCreated PHP Link Directory 4.1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2011-01-23",
           "date_added": "2011-01-23",
           "date_updated": "2011-01-23",
@@ -2477,7 +2477,7 @@
           "date_added": "2017-03-23",
           "date_updated": "2026-12-15",
           "author": "Metasploit",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": true,
@@ -2487,7 +2487,7 @@
             "OSVDB-70853",
             "ZDI-11-061"
           ],
-          "file": "exploits/windows/local/41704.rb",
+          "file": "exploits/windows/remote/41704.rb",
           "application_url": "",
           "source_url": "https://github.com/rapid7/metasploit-framework/blob/b08d1ad8d8d6c0f5cb63cc44e3ff75efb9edb7b3/modules/exploits/windows/emc/replication_manager_exec.rb",
           "urls": [
@@ -2738,7 +2738,7 @@
       "exploits": [
         {
           "edb_id": "35725",
-          "description": "Perl 5.10 - Multiple Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Perl 5.10 - Multiple NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2011-05-03",
           "date_added": "2011-05-03",
           "date_updated": "2015-01-08",
@@ -4328,7 +4328,7 @@
       "exploits": [
         {
           "edb_id": "35404",
-          "description": "Linux Kernel 2.6.x - fs/eventpoll.c epoll Data Structure File Descriptor Local Denial of Service (DoS)",
+          "description": "Linux Kernel 2.6.x - 'fs/eventpoll.c' epoll Data Structure File Descriptor Local Denial of Service (DoS)",
           "date": "2011-03-02",
           "date_added": "2011-03-02",
           "date_updated": "2016-09-06",
@@ -4559,7 +4559,7 @@
       "exploits": [
         {
           "edb_id": "35432",
-          "description": "Wireshark 1.4.3 - NTLMSSP Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Wireshark 1.4.3 - NTLMSSP NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2011-03-01",
           "date_added": "2011-03-01",
           "date_updated": "2014-12-03",
@@ -5479,7 +5479,7 @@
       "exploits": [
         {
           "edb_id": "17458",
-          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / NULL Pointer Dereference / Denial of Service (DoS) (PoC)",
           "date": "2011-06-29",
           "date_added": "2011-06-29",
           "date_updated": "2026-12-11",
@@ -5508,7 +5508,7 @@
       "exploits": [
         {
           "edb_id": "17458",
-          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / NULL Pointer Dereference / Denial of Service (DoS) (PoC)",
           "date": "2011-06-29",
           "date_added": "2011-06-29",
           "date_updated": "2026-12-11",
@@ -5688,7 +5688,7 @@
       "exploits": [
         {
           "edb_id": "17097",
-          "description": "IPComp - encapsulation Kernel Memory Corruption Crash (PoC)",
+          "description": "IPComp - Encapsulation Kernel Memory Corruption Crash (PoC)",
           "date": "2011-04-01",
           "date_added": "2011-04-01",
           "date_updated": "2011-05-08",
@@ -6291,7 +6291,7 @@
       "exploits": [
         {
           "edb_id": "17922",
-          "description": "CA Total Defense Suite R12 - reGenerateReports Stored Procedure SQL Injection (SQLi) (Metasploit)",
+          "description": "CA Total Defense Suite R12 - 'reGenerateReports' Stored Procedure SQL Injection (SQLi) (Metasploit)",
           "date": "2011-10-02",
           "date_added": "2011-10-03",
           "date_updated": "2026-12-15",
@@ -6831,7 +6831,7 @@
       "exploits": [
         {
           "edb_id": "17458",
-          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+          "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / NULL Pointer Dereference / Denial of Service (DoS) (PoC)",
           "date": "2011-06-29",
           "date_added": "2011-06-29",
           "date_updated": "2026-12-11",
@@ -7161,7 +7161,7 @@
       "exploits": [
         {
           "edb_id": "35873",
-          "description": "Wireshark 1.4.5 - 'bytes_repr_len()' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Wireshark 1.4.5 - 'bytes_repr_len()' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2011-06-17",
           "date_added": "2011-06-17",
           "date_updated": "2015-01-26",
@@ -7692,7 +7692,7 @@
       "exploits": [
         {
           "edb_id": "36037",
-          "description": "Adobe Flash Media Server 4.0.2 - Null Pointer Dereference Remote Denial of Service (DoS)",
+          "description": "Adobe Flash Media Server 4.0.2 - NULL Pointer Dereference Remote Denial of Service (DoS)",
           "date": "2011-08-09",
           "date_added": "2011-08-09",
           "date_updated": "2026-12-15",
@@ -9836,7 +9836,7 @@
       "exploits": [
         {
           "edb_id": "36070",
-          "description": "PHP < 5.3.7 - Multiple Null Pointer Dereference Denial of Service (DoS)",
+          "description": "PHP < 5.3.7 - Multiple NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2011-08-19",
           "date_added": "2011-08-19",
           "date_updated": "2015-02-13",
@@ -10098,7 +10098,7 @@
       "exploits": [
         {
           "edb_id": "18125",
-          "description": "Wireshark 1.4.0 <= 1.4.8 / 1.6.0 <= 1.6.1 - console.lua pre-loading (Metasploit)",
+          "description": "Wireshark 1.4.0 <= 1.4.8 / 1.6.0 <= 1.6.1 - 'console.lua' Pre-Loading (Metasploit)",
           "date": "2011-11-19",
           "date_added": "2011-11-19",
           "date_updated": "2011-11-19",
@@ -10726,7 +10726,7 @@
       "exploits": [
         {
           "edb_id": "17837",
-          "description": "eSignal and eSignal Pro 10.6.2425.1208 - Multiple Vulnerabilities",
+          "description": "eSignal/eSignal Pro 10.6.2425.1208 - Multiple Vulnerabilities",
           "date": "2011-09-14",
           "date_added": "2011-09-14",
           "date_updated": "2011-09-14",
@@ -11291,7 +11291,7 @@
       "exploits": [
         {
           "edb_id": "17908",
-          "description": "FreeBSD - UIPC socket Heap Buffer Overflow Crash (PoC)",
+          "description": "FreeBSD - UIPC Socket Heap Buffer Overflow Crash (PoC)",
           "date": "2011-09-30",
           "date_added": "2011-09-30",
           "date_updated": "2011-10-04",
@@ -11408,7 +11408,7 @@
       "exploits": [
         {
           "edb_id": "18847",
-          "description": "Mozilla Firefox 7 / 8 < 8.0.1 - nsSVGValue Out-of-Bounds Access (Metasploit)",
+          "description": "Mozilla Firefox 7 / 8 < 8.0.1 - 'nsSVGValue' Out-of-Bounds Access (Metasploit)",
           "date": "2012-05-09",
           "date_added": "2012-05-09",
           "date_updated": "2026-12-15",
@@ -11880,7 +11880,7 @@
       "exploits": [
         {
           "edb_id": "28957",
-          "description": "Google Android Zygote - Socket and Fork Bomb (Denial of Service)",
+          "description": "Google Android Zygote - Socket and Fork Bomb Denial of Service (DoS)",
           "date": "2013-10-14",
           "date_added": "2013-10-14",
           "date_updated": "2013-10-14",
@@ -12461,7 +12461,7 @@
       "exploits": [
         {
           "edb_id": "17908",
-          "description": "FreeBSD - UIPC socket Heap Buffer Overflow Crash (PoC)",
+          "description": "FreeBSD - UIPC Socket Heap Buffer Overflow Crash (PoC)",
           "date": "2011-09-30",
           "date_added": "2011-09-30",
           "date_updated": "2011-10-04",
@@ -12947,7 +12947,7 @@
       "exploits": [
         {
           "edb_id": "27013",
-          "description": "HP Managed Printing Administration <= 2.6.3 - jobAcct Remote Command Execution (Metasploit)",
+          "description": "HP Managed Printing Administration <= 2.6.3 - 'jobAcct' Remote Command Execution (Metasploit)",
           "date": "2013-07-22",
           "date_added": "2013-07-22",
           "date_updated": "2026-12-15",
@@ -13008,7 +13008,7 @@
       "exploits": [
         {
           "edb_id": "18351",
-          "description": "Novell NetWare 6.5 SP8 - XNFS caller_name xdrDecodeString Remote Code Execution (RCE)",
+          "description": "Novell NetWare 6.5 SP8 - XNFS 'caller_name' 'xdrDecodeString' Remote Code Execution (RCE)",
           "date": "2012-01-10",
           "date_added": "2012-01-10",
           "date_updated": "2012-01-10",
@@ -13112,7 +13112,7 @@
       "exploits": [
         {
           "edb_id": "19393",
-          "description": "Investintech.com Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
+          "description": "Investintech.com Able2Doc/Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
           "date": "2012-06-25",
           "date_added": "2012-06-25",
           "date_updated": "2012-06-25",
@@ -13141,7 +13141,7 @@
       "exploits": [
         {
           "edb_id": "19392",
-          "description": "Investintech.com Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
+          "description": "Investintech.com Able2Extract/Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
           "date": "2012-06-25",
           "date_added": "2012-06-25",
           "date_updated": "2012-06-25",
@@ -14180,7 +14180,7 @@
       "exploits": [
         {
           "edb_id": "17817",
-          "description": "ScadaTEC ModbusTagServer <= 4.1.1.81 & ScadaPhone <= 5.3.11.1230 - '.zip' Local Buffer Overflow",
+          "description": "ScadaTEC ModbusTagServer <= 4.1.1.81 / ScadaPhone <= 5.3.11.1230 - '.zip' Local Buffer Overflow",
           "date": "2011-09-12",
           "date_added": "2011-09-12",
           "date_updated": "2011-09-12",
@@ -16564,7 +16564,7 @@
       "exploits": [
         {
           "edb_id": "18567",
-          "description": "HomeSeer HS2 and HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
+          "description": "HomeSeer HS2/HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
           "date": "2012-03-07",
           "date_added": "2012-03-07",
           "date_updated": "2012-10-13",
@@ -16623,7 +16623,7 @@
       "exploits": [
         {
           "edb_id": "18567",
-          "description": "HomeSeer HS2 and HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
+          "description": "HomeSeer HS2/HomeSeer PRO - Directory Traversal / Cross-Site Request Forgery (CSRF)",
           "date": "2012-03-07",
           "date_added": "2012-03-07",
           "date_updated": "2012-10-13",
@@ -17450,7 +17450,7 @@
       "exploits": [
         {
           "edb_id": "18514",
-          "description": "Trend Micro Control Manger 5.5 - 'CmdProcessor.exe' Remote Stack Buffer Overflow (Metasploit)",
+          "description": "Trend Micro Control Manager 5.5 - 'CmdProcessor.exe' Remote Stack Buffer Overflow (Metasploit)",
           "date": "2012-02-23",
           "date_added": "2012-02-23",
           "date_updated": "2026-12-15",

@@ -7635,7 +7635,7 @@
         },
         {
           "edb_id": "76",
-          "description": "Microsoft Windows - 'RPC DCOM' Remote Code Execution (RCE) (Universal)",
+          "description": "Microsoft Windows - 'RPC DCOM' Universal Remote Code Execution (RCE)",
           "date": "2003-08-07",
           "date_added": "2003-08-06",
           "date_updated": "2026-12-15",
@@ -7857,7 +7857,7 @@
       "exploits": [
         {
           "edb_id": "23312",
-          "description": "BEA Tuxedo 6/7/8/WebLogic Enterprise 4/5 - 'INIFILE' Reflected Cross-Site Scripting (XSS)",
+          "description": "BEA Tuxedo 6/7/8 / WebLogic Enterprise 4/5 - 'INIFILE' Reflected Cross-Site Scripting (XSS)",
           "date": "2003-10-30",
           "date_added": "2003-10-30",
           "date_updated": "2012-12-11",
@@ -8257,7 +8257,7 @@
       "exploits": [
         {
           "edb_id": "89",
-          "description": "Linux pam_lib_smb < 1.1.6 - '/bin/login' Remote Buffer Overflow",
+          "description": "Linux pam_lib_smb <= 1.1.6 - '/bin/login' Remote Buffer Overflow",
           "date": "2003-08-29",
           "date_added": "2003-08-28",
           "date_updated": "2017-11-16",
@@ -11968,7 +11968,7 @@
       "exploits": [
         {
           "edb_id": "23504",
-          "description": "Microsoft Windows XP/2000 - 'MS04-023' showHelp '.CHM' File Execution",
+          "description": "Microsoft Windows XP/2000 - 'MS04-023' 'showHelp' '.CHM' File Execution",
           "date": "2003-12-30",
           "date_added": "2003-12-30",
           "date_updated": "2026-12-16",
@@ -12177,7 +12177,7 @@
       "exploits": [
         {
           "edb_id": "22505",
-          "description": "Apache Mod_Access_Referer 1.0.2 - 'Referer' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Apache Mod_Access_Referer 1.0.2 - 'Referer' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2003-04-16",
           "date_added": "2003-04-16",
           "date_updated": "2012-11-05",

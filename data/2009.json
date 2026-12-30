@@ -2972,7 +2972,7 @@
         },
         {
           "edb_id": "16548",
-          "description": "W3C Amaya Browser 11.0 - bdo tag Overflow (Metasploit)",
+          "description": "W3C Amaya Browser 11.0 - 'bdo' Tag Overflow (Metasploit)",
           "date": "2010-05-09",
           "date_added": "2010-05-09",
           "date_updated": "2011-03-10",
@@ -7100,7 +7100,7 @@
       "exploits": [
         {
           "edb_id": "7995",
-          "description": "FeedMon 2.7.0.0 - outline Tag Buffer Overflow Crash (PoC)",
+          "description": "FeedMon 2.7.0.0 - 'outline' Tag Buffer Overflow Crash (PoC)",
           "date": "2009-02-05",
           "date_added": "2009-02-04",
           "date_updated": "",
@@ -8432,7 +8432,7 @@
       "exploits": [
         {
           "edb_id": "8581",
-          "description": "Multiple Vendor - PF Null Pointer Dereference",
+          "description": "Multiple Vendor - PF NULL Pointer Dereference",
           "date": "2009-04-30",
           "date_added": "2009-04-29",
           "date_updated": "",
@@ -8455,7 +8455,7 @@
         },
         {
           "edb_id": "8406",
-          "description": "OpenBSD 4.5 - 'PF' Remote Null Pointer Dereference Denial of Service (DoS)",
+          "description": "OpenBSD 4.5 - 'PF' Remote NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2009-04-13",
           "date_added": "2009-04-12",
           "date_updated": "",
@@ -8478,7 +8478,7 @@
         },
         {
           "edb_id": "8430",
-          "description": "OpenBSD 4.5 - IP Datagram Null Pointer Dereference Denial of Service (DoS)",
+          "description": "OpenBSD 4.5 - IP Datagram NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2009-04-14",
           "date_added": "2009-04-13",
           "date_updated": "",
@@ -9625,7 +9625,7 @@
       "exploits": [
         {
           "edb_id": "32817",
-          "description": "Apple Safari 4 - 'feeds:' URI Null Pointer Dereference Remote Denial of Service (DoS)",
+          "description": "Apple Safari 4 - 'feeds:' URI NULL Pointer Dereference Remote Denial of Service (DoS)",
           "date": "2009-02-25",
           "date_added": "2009-02-25",
           "date_updated": "2014-04-11",
@@ -11488,7 +11488,7 @@
         },
         {
           "edb_id": "9579",
-          "description": "Adobe Acrobat/Reader < 7.1.1/8.1.3/9.1 - Collab getIcon Universal",
+          "description": "Adobe Acrobat/Reader < 7.1.1/8.1.3/9.1 - Collab 'getIcon' Universal",
           "date": "2009-09-03",
           "date_added": "2009-09-02",
           "date_updated": "2026-12-15",
@@ -11512,7 +11512,7 @@
         },
         {
           "edb_id": "16681",
-          "description": "Adobe Reader/Acrobat - 'Collab.getIcon()' Local Buffer Overflow (Metasploit) (2)",
+          "description": "Adobe Reader/Acrobat - 'Collab.getIcon()' Local Buffer Overflow (Metasploit)",
           "date": "2010-09-25",
           "date_added": "2010-09-25",
           "date_updated": "2026-12-15",
@@ -11539,7 +11539,7 @@
         },
         {
           "edb_id": "16606",
-          "description": "Adobe Reader/Acrobat - 'Collab.getIcon()' Local Buffer Overflow (Metasploit) (1)",
+          "description": "Adobe Reader/Acrobat - 'Collab.getIcon()' Remote Buffer Overflow (Metasploit)",
           "date": "2010-04-30",
           "date_added": "2010-04-30",
           "date_updated": "2026-12-15",
@@ -11601,7 +11601,7 @@
       "exploits": [
         {
           "edb_id": "33020",
-          "description": "CUPS 1.3.9 - 'cups/ipp.c' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "CUPS 1.3.9 - 'cups/ipp.c' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2009-06-02",
           "date_added": "2009-06-02",
           "date_updated": "2014-04-25",
@@ -13334,7 +13334,7 @@
         },
         {
           "edb_id": "16537",
-          "description": "Microsoft Office Web Components (OWC) Spreadsheet 10/11 - 'MS09-043' msDataSourceObject Memory Corruption (Metasploit)",
+          "description": "Microsoft Office Web Components (OWC) Spreadsheet 10/11 - 'MS09-043' 'msDataSourceObject' Memory Corruption (Metasploit)",
           "date": "2010-07-20",
           "date_added": "2010-07-20",
           "date_updated": "2016-10-27",
@@ -13771,7 +13771,7 @@
       "exploits": [
         {
           "edb_id": "8314",
-          "description": "W3C Amaya 11.1 - W3C Editor/Browser (defer) Stack Buffer Overflow Crash (PoC)",
+          "description": "W3C Amaya 11.1 - W3C Editor/Browser 'defer' Stack Buffer Overflow Crash (PoC)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -14283,7 +14283,7 @@
       "exploits": [
         {
           "edb_id": "8325",
-          "description": "Apple Safari 3.2.2/4b - nested elements XML Parsing Remote Denial of Service (DoS)",
+          "description": "Apple Safari 3.2.2/4b - Nested Elements XML Parsing Remote Denial of Service (DoS)",
           "date": "2009-03-31",
           "date_added": "2009-03-30",
           "date_updated": "",
@@ -14312,7 +14312,7 @@
       "exploits": [
         {
           "edb_id": "8320",
-          "description": "Opera 9.64 - 7400 nested elements XML Parsing Remote Denial of Service (DoS)",
+          "description": "Opera 9.64 - 7400 Nested Elements XML Parsing Remote Denial of Service (DoS)",
           "date": "2009-03-30",
           "date_added": "2009-03-29",
           "date_updated": "",
@@ -17147,7 +17147,7 @@
       "exploits": [
         {
           "edb_id": "32964",
-          "description": "GnuTLS 2.6.x - libgnutls lib/pk-libgcrypt.c Malformed DSA Key Handling Remote Double Free Crash (PoC)",
+          "description": "GnuTLS 2.6.x - libgnutls 'lib/pk-libgcrypt.c' Malformed DSA Key Handling Remote Double Free Crash (PoC)",
           "date": "2009-04-30",
           "date_added": "2009-04-30",
           "date_updated": "2014-04-22",
@@ -17176,7 +17176,7 @@
       "exploits": [
         {
           "edb_id": "32965",
-          "description": "GnuTLS 2.6.x - libgnutls lib/gnutls_pk.c DSA Key Storage Remote Spoofing",
+          "description": "GnuTLS 2.6.x - libgnutls 'lib/gnutls_pk.c' DSA Key Storage Remote Spoofing",
           "date": "2009-04-30",
           "date_added": "2009-04-30",
           "date_updated": "2014-04-22",
@@ -17917,7 +17917,7 @@
       "exploits": [
         {
           "edb_id": "8597",
-          "description": "Sun Solaris 10 / OpenSolaris - 'dtrace' Local Kernel Memory Corruption Crash (PoC)",
+          "description": "Sun Solaris 10/OpenSolaris - 'dtrace' Local Kernel Memory Corruption Crash (PoC)",
           "date": "2009-05-04",
           "date_added": "2009-05-03",
           "date_updated": "",
@@ -23249,7 +23249,7 @@
       "exploits": [
         {
           "edb_id": "8695",
-          "description": "Eggdrop/Windrop 1.6.19 - ctcpbuf Remote Memory Corruption Crash (PoC)",
+          "description": "Eggdrop/Windrop 1.6.19 - 'ctcpbuf' Remote Memory Corruption Crash (PoC)",
           "date": "2009-05-15",
           "date_added": "2009-05-14",
           "date_updated": "",
@@ -24282,7 +24282,7 @@
       "exploits": [
         {
           "edb_id": "33039",
-          "description": "Mozilla Firefox 3.0.10 / SeaMonkey 1.1.16 - Address Bar URI Spoofing",
+          "description": "Mozilla Firefox 3.0.10/SeaMonkey 1.1.16 - Address Bar URI Spoofing",
           "date": "2009-05-11",
           "date_added": "2009-05-11",
           "date_updated": "2026-12-15",
@@ -24644,7 +24644,7 @@
       "exploits": [
         {
           "edb_id": "33133",
-          "description": "Adobe Flash Player 10.0.22 / AIR - URI Parsing Heap Buffer Overflow Crash (PoC)",
+          "description": "Adobe Flash Player 10.0.22/AIR - URI Parsing Heap Buffer Overflow Crash (PoC)",
           "date": "2009-07-30",
           "date_added": "2009-07-30",
           "date_updated": "2026-12-15",
@@ -24675,7 +24675,7 @@
       "exploits": [
         {
           "edb_id": "33134",
-          "description": "Adobe Flash Player 10.0.22 / AIR - 'intf_count' Integer Overflow",
+          "description": "Adobe Flash Player 10.0.22/AIR - 'intf_count' Integer Overflow",
           "date": "2009-07-30",
           "date_added": "2009-07-30",
           "date_updated": "2026-12-15",
@@ -24947,7 +24947,7 @@
       "exploits": [
         {
           "edb_id": "33088",
-          "description": "Linux Kernel 2.6.30 - 'tun_chr_pool()' Null Pointer Dereference",
+          "description": "Linux Kernel 2.6.30 - 'tun_chr_pool()' NULL Pointer Dereference",
           "date": "2009-06-17",
           "date_added": "2009-06-17",
           "date_updated": "2014-05-01",
@@ -32989,7 +32989,7 @@
       "exploits": [
         {
           "edb_id": "33101",
-          "description": "Mozilla Firefox 3.0.11 and Thunderbird 2.0.9 - RDF File Handling Remote Memory Corruption",
+          "description": "Mozilla Firefox 3.0.11/Thunderbird 2.0.9 - RDF File Handling Remote Memory Corruption",
           "date": "2009-06-21",
           "date_added": "2009-06-21",
           "date_updated": "2026-12-15",
@@ -35973,7 +35973,7 @@
       "exploits": [
         {
           "edb_id": "9253",
-          "description": "Microsoft Internet Explorer 7/8 - findText Unicode Parsing Memory Corruption Crash (PoC)",
+          "description": "Microsoft Internet Explorer 7/8 - 'findText' Unicode Parsing Memory Corruption Crash (PoC)",
           "date": "2009-07-24",
           "date_added": "2009-07-23",
           "date_updated": "",
@@ -36484,7 +36484,7 @@
       "exploits": [
         {
           "edb_id": "9323",
-          "description": "Sun xVM VirtualBox 2.2 <= 3.0.2 r49928 - Local Host Reboot (Denial of Service)",
+          "description": "Sun xVM VirtualBox 2.2 <= 3.0.2 r49928 - Local Host Reboot Denial of Service (DoS)",
           "date": "2009-08-01",
           "date_added": "2009-07-31",
           "date_updated": "2016-10-27",
@@ -36544,7 +36544,7 @@
       "exploits": [
         {
           "edb_id": "33176",
-          "description": "ntop 3.3.10 - HTTP Basic Authentication Null Pointer Dereference Denial of Service (DoS) (Metasploit)",
+          "description": "ntop 3.3.10 - HTTP Basic Authentication NULL Pointer Dereference Denial of Service (DoS) (Metasploit)",
           "date": "2009-08-18",
           "date_added": "2009-08-18",
           "date_updated": "2014-05-04",
@@ -36992,7 +36992,7 @@
       "exploits": [
         {
           "edb_id": "33148",
-          "description": "Linux Kernel 2.6.x - 'posix-timers.c' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Linux Kernel 2.6.x - 'posix-timers.c' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2009-08-06",
           "date_added": "2009-08-06",
           "date_updated": "2016-09-06",
@@ -37893,7 +37893,7 @@
       "exploits": [
         {
           "edb_id": "9352",
-          "description": "Linux Kernel 2.6.31-rc5 - sigaltstack 4-Byte Stack Disclosure",
+          "description": "Linux Kernel 2.6.31-rc5 - 'sigaltstack' 4-Byte Stack Disclosure",
           "date": "2009-08-04",
           "date_added": "2009-08-03",
           "date_updated": "",
@@ -39093,7 +39093,7 @@
       "exploits": [
         {
           "edb_id": "9617",
-          "description": "Dnsmasq < 2.50 - Heap Buffer Overflow Crash / Null Pointer Dereference (PoC)",
+          "description": "Dnsmasq < 2.50 - Heap Buffer Overflow Crash / NULL Pointer Dereference (PoC)",
           "date": "2009-09-09",
           "date_added": "2009-09-08",
           "date_updated": "",
@@ -39123,7 +39123,7 @@
       "exploits": [
         {
           "edb_id": "9617",
-          "description": "Dnsmasq < 2.50 - Heap Buffer Overflow Crash / Null Pointer Dereference (PoC)",
+          "description": "Dnsmasq < 2.50 - Heap Buffer Overflow Crash / NULL Pointer Dereference (PoC)",
           "date": "2009-09-09",
           "date_added": "2009-09-08",
           "date_updated": "",
@@ -39269,7 +39269,7 @@
       "exploits": [
         {
           "edb_id": "33283",
-          "description": "Adobe Reader 9.1.3 / Acrobat - COM Objects Memory Corruption Remote Code Execution (RCE)",
+          "description": "Adobe Reader 9.1.3/Acrobat - COM Objects Memory Corruption Remote Code Execution (RCE)",
           "date": "2009-10-13",
           "date_added": "2009-10-13",
           "date_updated": "2026-12-15",
@@ -39834,7 +39834,7 @@
       "exploits": [
         {
           "edb_id": "33193",
-          "description": "Linux Kernel 2.6.x - 'drivers/char/tty_ldisc.c' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Linux Kernel 2.6.x - 'drivers/char/tty_ldisc.c' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2009-08-19",
           "date_added": "2009-08-19",
           "date_updated": "2016-09-06",
@@ -39863,7 +39863,7 @@
       "exploits": [
         {
           "edb_id": "9569",
-          "description": "phpBB3 - addon prime_quick_style GetAdmin",
+          "description": "phpBB3 - addon 'prime_quick_style' GetAdmin",
           "date": "2009-09-01",
           "date_added": "2009-08-31",
           "date_updated": "",
@@ -42931,7 +42931,7 @@
       "exploits": [
         {
           "edb_id": "33224",
-          "description": "Wireshark 1.2.1 - GSM a RR Dissector packet.c Remote Denial of Service (DoS)",
+          "description": "Wireshark 1.2.1 - GSM a RR Dissector 'packet.c' Remote Denial of Service (DoS)",
           "date": "2009-09-15",
           "date_added": "2009-09-15",
           "date_updated": "2014-05-08",
@@ -43433,7 +43433,7 @@
       "exploits": [
         {
           "edb_id": "9666",
-          "description": "Apple Safari iPhone - Using tel: Remote Buffer Overflow Crash (PoC)",
+          "description": "Apple Safari iPhone - Using 'tel:' Remote Buffer Overflow Crash (PoC)",
           "date": "2009-09-14",
           "date_added": "2009-09-13",
           "date_updated": "",
@@ -43491,7 +43491,7 @@
       "exploits": [
         {
           "edb_id": "10076",
-          "description": "VMware Fusion 2.0.5 - vmx86 kext Kernel Local Privilege Escalation (LPE)",
+          "description": "VMware Fusion 2.0.5 - 'vmx86' kext Kernel Local Privilege Escalation (LPE)",
           "date": "2009-10-02",
           "date_added": "2009-10-01",
           "date_updated": "2026-12-15",
@@ -45035,7 +45035,7 @@
       "exploits": [
         {
           "edb_id": "33313",
-          "description": "Mozilla Firefox 3.5.3 / SeaMonkey 1.1.17 - 'libpr0n' '.GIF' Parser Heap Buffer Overflow",
+          "description": "Mozilla Firefox 3.5.3/SeaMonkey 1.1.17 - 'libpr0n' '.GIF' Parser Heap Buffer Overflow",
           "date": "2009-10-27",
           "date_added": "2009-10-27",
           "date_updated": "2026-12-15",
@@ -50223,7 +50223,7 @@
       "exploits": [
         {
           "edb_id": "33310",
-          "description": "VMware Server 2.0.1 / ESXi Server 3.5 - Directory Traversal",
+          "description": "VMware Server 2.0.1/ESXi Server 3.5 - Directory Traversal",
           "date": "2009-10-27",
           "date_added": "2009-10-27",
           "date_updated": "2026-12-15",
@@ -52289,7 +52289,7 @@
         },
         {
           "edb_id": "16294",
-          "description": "Sun Java JRE - getSoundbank 'file://' URI Buffer Overflow (Metasploit)",
+          "description": "Sun Java JRE - 'getSoundbank' 'file://' URI Buffer Overflow (Metasploit)",
           "date": "2010-09-20",
           "date_added": "2010-09-20",
           "date_updated": "2026-12-15",
@@ -52377,7 +52377,7 @@
       "exploits": [
         {
           "edb_id": "10017",
-          "description": "Linux Kernel 2.6.x - 'fput()' Null Pointer Dereference Local Denial of Service (DoS)",
+          "description": "Linux Kernel 2.6.x - 'fput()' NULL Pointer Dereference Local Denial of Service (DoS)",
           "date": "2009-11-09",
           "date_added": "2009-11-08",
           "date_updated": "",
@@ -54758,7 +54758,7 @@
       "exploits": [
         {
           "edb_id": "10224",
-          "description": "OpenSolution Quick.Cart 3.4 / Quick.CMS 2.4 - Cross-Site Request Forgery (CSRF)",
+          "description": "OpenSolution Quick.Cart 3.4/Quick.CMS 2.4 - Cross-Site Request Forgery (CSRF)",
           "date": "2009-11-24",
           "date_added": "2009-11-23",
           "date_updated": "2016-10-27",
@@ -54781,7 +54781,7 @@
         },
         {
           "edb_id": "33375",
-          "description": "OpenSolution Quick.Cart 3.4 / Quick.CMS 2.4 - Delete Function Cross-Site Request Forgery (CSRF)",
+          "description": "OpenSolution Quick.Cart 3.4/Quick.CMS 2.4 - Delete Function Cross-Site Request Forgery (CSRF)",
           "date": "2009-11-24",
           "date_added": "2009-11-24",
           "date_updated": "2014-05-16",
@@ -55431,7 +55431,7 @@
         },
         {
           "edb_id": "10002",
-          "description": "CutePHP CuteNews and UTF-8 CuteNews - Multiple Vulnerabilities",
+          "description": "CutePHP CuteNews/UTF-8 CuteNews - Multiple Vulnerabilities",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "2016-12-18",
@@ -55485,7 +55485,7 @@
         },
         {
           "edb_id": "10002",
-          "description": "CutePHP CuteNews and UTF-8 CuteNews - Multiple Vulnerabilities",
+          "description": "CutePHP CuteNews/UTF-8 CuteNews - Multiple Vulnerabilities",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "2016-12-18",
@@ -55568,7 +55568,7 @@
         },
         {
           "edb_id": "10002",
-          "description": "CutePHP CuteNews and UTF-8 CuteNews - Multiple Vulnerabilities",
+          "description": "CutePHP CuteNews/UTF-8 CuteNews - Multiple Vulnerabilities",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "2016-12-18",
@@ -56653,7 +56653,7 @@
       "exploits": [
         {
           "edb_id": "33388",
-          "description": "Xfig and Transfig 3.2.5 - '.fig' Remote Buffer Overflow",
+          "description": "Xfig/Transfig 3.2.5 - '.fig' Remote Buffer Overflow",
           "date": "2009-12-03",
           "date_added": "2009-12-03",
           "date_updated": "2014-05-16",
@@ -56863,7 +56863,7 @@
         },
         {
           "edb_id": "10002",
-          "description": "CutePHP CuteNews and UTF-8 CuteNews - Multiple Vulnerabilities",
+          "description": "CutePHP CuteNews/UTF-8 CuteNews - Multiple Vulnerabilities",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "2016-12-18",
@@ -56917,7 +56917,7 @@
         },
         {
           "edb_id": "10002",
-          "description": "CutePHP CuteNews and UTF-8 CuteNews - Multiple Vulnerabilities",
+          "description": "CutePHP CuteNews/UTF-8 CuteNews - Multiple Vulnerabilities",
           "date": "2009-11-10",
           "date_added": "2009-11-09",
           "date_updated": "2016-12-18",
@@ -57341,7 +57341,7 @@
       "exploits": [
         {
           "edb_id": "10436",
-          "description": "PHP Web Scripts Link Up Gold - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "PHP Web Scripts Link Up Gold - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2009-12-14",
           "date_added": "2009-12-13",
           "date_updated": "",
@@ -63071,7 +63071,7 @@
       "exploits": [
         {
           "edb_id": "10653",
-          "description": "Winn Guestbook 2.4 / Winn.ws - 'index.php' Reflected Cross-Site Scripting (XSS)",
+          "description": "Winn Guestbook 2.4/Winn.ws - 'index.php' Reflected Cross-Site Scripting (XSS)",
           "date": "2009-12-25",
           "date_added": "2009-12-24",
           "date_updated": "",
@@ -66971,7 +66971,7 @@
       "exploits": [
         {
           "edb_id": "34634",
-          "description": "Multple I-Escorts Products - 'escorts_search.php' Cross-Site Scripting (XSS)",
+          "description": "Multiple I-Escorts Products - 'escorts_search.php' Cross-Site Scripting (XSS)",
           "date": "2010-09-15",
           "date_added": "2010-09-15",
           "date_updated": "2014-09-12",

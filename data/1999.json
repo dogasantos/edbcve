@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "19096",
-          "description": "Red Hat Linux 5.1 / Caldera OpenLinux Standard 1.2 - 'rpc.mountd' Remote Buffer Overflow",
+          "description": "Red Hat Linux 5.1/Caldera OpenLinux Standard 1.2 - 'rpc.mountd' Remote Buffer Overflow",
           "date": "1998-08-28",
           "date_added": "1998-08-28",
           "date_updated": "2012-06-12",
@@ -112,7 +112,7 @@
         },
         {
           "edb_id": "19107",
-          "description": "Netscape Messaging Server 3.55 & University of Washington imapd 10.234 - 'AUTHENTICATE' Remote Buffer Overflow",
+          "description": "Netscape Messaging Server 3.55/University of Washington imapd 10.234 - 'AUTHENTICATE' Remote Buffer Overflow",
           "date": "1998-07-17",
           "date_added": "1998-07-17",
           "date_updated": "2012-06-13",
@@ -1623,7 +1623,7 @@
       "exploits": [
         {
           "edb_id": "20435",
-          "description": "Apache 0.8.x/1.0.x/NCSA HTTPd 1.x - 'test-cgi' Directory Listing",
+          "description": "Apache 0.8.x/1.0.x / NCSA HTTPd 1.x - 'test-cgi' Directory Listing",
           "date": "1996-04-01",
           "date_added": "1996-04-01",
           "date_updated": "2012-08-11",
@@ -1739,12 +1739,12 @@
       "exploits": [
         {
           "edb_id": "22251",
-          "description": "AIX 3.x/4.x/Windows 95/98/2000/NT 4.0 / SunOS 5 - 'gethostbyname()' Local Buffer Overflow",
+          "description": "AIX 3.x/4.x / Windows 95/98/2000/NT 4.0 / SunOS 5 - 'gethostbyname()' Local Buffer Overflow",
           "date": "2006-09-28",
           "date_added": "2006-09-28",
           "date_updated": "2012-10-25",
           "author": "RoMaNSoFt",
-          "type": "remote",
+          "type": "local",
           "platform": "multiple",
           "port": "",
           "verified": true,
@@ -1753,7 +1753,7 @@
           "references": [
             "OSVDB-7990"
           ],
-          "file": "exploits/multiple/remote/22251.sh",
+          "file": "exploits/multiple/local/22251.sh",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/6853/info",
           "urls": [
@@ -2060,7 +2060,7 @@
       "exploits": [
         {
           "edb_id": "19311",
-          "description": "Red Hat Linux 4.2 / SGI IRIX 6.3 / Solaris 2.6 - 'mailx' Local Buffer Overflow",
+          "description": "Red Hat Linux 4.2/SGI IRIX 6.3/Solaris 2.6 - 'mailx' Local Buffer Overflow",
           "date": "1998-06-20",
           "date_added": "1998-06-20",
           "date_updated": "2014-01-02",
@@ -2083,7 +2083,7 @@
         },
         {
           "edb_id": "19312",
-          "description": "Red Hat Linux 4.2 / SGI IRIX 6.3 / Solaris 2.6 - 'mailx'/'SHELL' Local Privilege Escalation (LPE)",
+          "description": "Red Hat Linux 4.2/SGI IRIX 6.3/Solaris 2.6 - 'mailx'/'SHELL' Local Privilege Escalation (LPE)",
           "date": "1998-06-25",
           "date_added": "1998-06-25",
           "date_updated": "2012-06-20",
@@ -2604,7 +2604,7 @@
       "exploits": [
         {
           "edb_id": "20568",
-          "description": "SCO Skunkware 2.0 - view-source Directory Traversal",
+          "description": "SCO Skunkware 2.0 - 'view-source' Directory Traversal",
           "date": "1997-04-16",
           "date_added": "1997-04-16",
           "date_updated": "2012-08-16",
@@ -2778,7 +2778,7 @@
       "exploits": [
         {
           "edb_id": "19464",
-          "description": "Red Hat Linux 6.0 / Slackware Linux 4.0 - Termcap 'tgetent()' Local Buffer Overflow (1)",
+          "description": "Red Hat Linux 6.0/Slackware Linux 4.0 - Termcap 'tgetent()' Local Buffer Overflow (1)",
           "date": "1999-08-18",
           "date_added": "1999-08-18",
           "date_updated": "2012-06-30",
@@ -2801,7 +2801,7 @@
         },
         {
           "edb_id": "19465",
-          "description": "Red Hat Linux 6.0 / Slackware Linux 4.0 - Termcap 'tgetent()' Local Buffer Overflow (2)",
+          "description": "Red Hat Linux 6.0/Slackware Linux 4.0 - Termcap 'tgetent()' Local Buffer Overflow (2)",
           "date": "1999-08-18",
           "date_added": "1999-08-18",
           "date_updated": "2012-06-30",
@@ -3909,7 +3909,7 @@
       "exploits": [
         {
           "edb_id": "19168",
-          "description": "SGI IRIX 6.5.4 / Solaris 2.5.1 - 'ps(1)' Buffer Overflow",
+          "description": "SGI IRIX 6.5.4/Solaris 2.5.1 - 'ps(1)' Buffer Overflow",
           "date": "1997-04-28",
           "date_added": "1997-04-28",
           "date_updated": "2012-06-14",
@@ -4297,7 +4297,7 @@
       "exploits": [
         {
           "edb_id": "19086",
-          "description": "WU-FTPD 2.4.2 / SCO OpenServer 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (1)",
+          "description": "WU-FTPD 2.4.2/SCO OpenServer 5.0.5/ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (1)",
           "date": "1999-02-09",
           "date_added": "1999-02-09",
           "date_updated": "2017-11-16",
@@ -4320,7 +4320,7 @@
         },
         {
           "edb_id": "19087",
-          "description": "WU-FTPD 2.4.2 / SCO OpenServer 5.0.5 / ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (2)",
+          "description": "WU-FTPD 2.4.2/SCO OpenServer 5.0.5/ProFTPD 1.2 pre1 - 'realpath' Remote Buffer Overflow (2)",
           "date": "1999-02-09",
           "date_added": "1999-02-09",
           "date_updated": "2017-11-16",
@@ -5678,7 +5678,7 @@
       "exploits": [
         {
           "edb_id": "19447",
-          "description": "NetBSD 1.4 / OpenBSD 2.5 / Solaris 7.0 - 'profil(2)' Modify the Internal Data Space",
+          "description": "NetBSD 1.4/OpenBSD 2.5/Solaris 7.0 - 'profil(2)' Modify the Internal Data Space",
           "date": "1999-08-09",
           "date_added": "1999-08-09",
           "date_updated": "2017-11-15",
@@ -5852,7 +5852,7 @@
       "exploits": [
         {
           "edb_id": "19498",
-          "description": "The Open Group Common Desktop Environment 2.1 20 / Sun Solaris 7.0 - 'dtspcd' Symlink / Local Privilege Escalation (LPE)",
+          "description": "The Open Group Common Desktop Environment 2.1 20/Sun Solaris 7.0 - 'dtspcd' Symlink / Local Privilege Escalation (LPE)",
           "date": "1999-09-13",
           "date_added": "1999-09-13",
           "date_updated": "2017-11-22",
@@ -6103,7 +6103,7 @@
       "exploits": [
         {
           "edb_id": "19480",
-          "description": "ISC INN 2.2 / Red Hat Linux 6.0 - 'inews' Buffer Overflow",
+          "description": "ISC INN 2.2/Red Hat Linux 6.0 - 'inews' Buffer Overflow",
           "date": "1999-09-02",
           "date_added": "1999-09-02",
           "date_updated": "2012-06-30",
@@ -6452,7 +6452,7 @@
       "exploits": [
         {
           "edb_id": "19129",
-          "description": "Microsoft IIS 4.0 / Microsoft Site Server 3.0 - 'showcode.asp' Directory Traversal",
+          "description": "Microsoft IIS 4.0/Microsoft Site Server 3.0 - 'showcode.asp' Directory Traversal",
           "date": "1999-05-07",
           "date_added": "1999-05-07",
           "date_updated": "2012-06-13",
@@ -6875,7 +6875,7 @@
       "exploits": [
         {
           "edb_id": "19213",
-          "description": "IBM AIX 4.2.1 / Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (1)",
+          "description": "IBM AIX 4.2.1/Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (1)",
           "date": "1999-05-22",
           "date_added": "1999-05-22",
           "date_updated": "2014-01-02",
@@ -6898,7 +6898,7 @@
         },
         {
           "edb_id": "19214",
-          "description": "IBM AIX 4.2.1 / Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (2)",
+          "description": "IBM AIX 4.2.1/Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (2)",
           "date": "1999-05-22",
           "date_added": "1999-05-22",
           "date_updated": "2012-06-16",
@@ -6921,7 +6921,7 @@
         },
         {
           "edb_id": "19215",
-          "description": "IBM AIX 4.2.1 / Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (3)",
+          "description": "IBM AIX 4.2.1/Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (3)",
           "date": "1999-05-22",
           "date_added": "1999-05-22",
           "date_updated": "2017-11-15",
@@ -6944,7 +6944,7 @@
         },
         {
           "edb_id": "19216",
-          "description": "IBM AIX 4.2.1 / Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (4)",
+          "description": "IBM AIX 4.2.1/Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (4)",
           "date": "1999-05-22",
           "date_added": "1999-05-22",
           "date_updated": "2012-06-16",
@@ -6967,7 +6967,7 @@
         },
         {
           "edb_id": "19217",
-          "description": "IBM AIX 4.2.1 / Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (5)",
+          "description": "IBM AIX 4.2.1/Sun Solaris 7.0 - 'LC_MESSAGES' libc Buffer Overflow (5)",
           "date": "1999-05-22",
           "date_added": "1999-05-22",
           "date_updated": "2017-11-15",
@@ -7872,7 +7872,7 @@
           "date_added": "1999-12-14",
           "date_updated": "2012-07-07",
           "author": "Alberto Solino",
-          "type": "local",
+          "type": "remote",
           "platform": "linux",
           "port": "",
           "verified": true,
@@ -7881,7 +7881,7 @@
           "references": [
             "OSVDB-213"
           ],
-          "file": "exploits/linux/local/19655.txt",
+          "file": "exploits/linux/remote/19655.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/843/info",
           "urls": [
@@ -8035,7 +8035,7 @@
         },
         {
           "edb_id": "19640",
-          "description": "Alt-N WorldClient Pro 2.0.0.0/2.0.1.0/Standard 2.0.0.0 - Long URL Buffer Overflow Crash (PoC)",
+          "description": "Alt-N WorldClient Pro 2.0.0.0/2.0.1.0 / Standard 2.0.0.0 - Long URL Buffer Overflow Crash (PoC)",
           "date": "1999-11-26",
           "date_added": "1999-11-26",
           "date_updated": "2012-07-06",
@@ -8064,7 +8064,7 @@
       "exploits": [
         {
           "edb_id": "19643",
-          "description": "SCO UnixWare 2.1/7.0/7.0.1/7.1/7.1.1 - su(1) Buffer Overflow",
+          "description": "SCO UnixWare 2.1/7.0/7.0.1/7.1/7.1.1 - 'su(1)' Buffer Overflow",
           "date": "1999-10-30",
           "date_added": "1999-10-30",
           "date_updated": "2012-07-06",
@@ -8093,7 +8093,7 @@
       "exploits": [
         {
           "edb_id": "19615",
-          "description": "ISC BIND 8.2.2 / IRIX 6.5.17 / Solaris 7.0 - 'NXT' Buffer Overflow / Denial of Service (DoS)",
+          "description": "ISC BIND 8.2.2/IRIX 6.5.17/Solaris 7.0 - 'NXT' Buffer Overflow / Denial of Service (DoS)",
           "date": "1999-11-10",
           "date_added": "1999-11-10",
           "date_updated": "2012-07-05",
@@ -8508,7 +8508,7 @@
       "exploits": [
         {
           "edb_id": "19451",
-          "description": "Microsoft Windows 98a/98b/98SE/Solaris 2.6 - IRDP",
+          "description": "Microsoft Windows 98a/98b/98SE / Solaris 2.6 - IRDP",
           "date": "1999-08-11",
           "date_added": "1999-08-11",
           "date_updated": "2012-06-28",
@@ -9108,7 +9108,7 @@
           "date_added": "1999-01-03",
           "date_updated": "2012-06-17",
           "author": "anonymous",
-          "type": "local",
+          "type": "remote",
           "platform": "linux",
           "port": "",
           "verified": true,
@@ -9117,7 +9117,7 @@
           "references": [
             "OSVDB-974"
           ],
-          "file": "exploits/linux/local/19256.txt",
+          "file": "exploits/linux/remote/19256.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/324/info",
           "urls": [
@@ -9531,7 +9531,7 @@
       "exploits": [
         {
           "edb_id": "20274",
-          "description": "IBM WebSphere 2.0/3.0 - ikeyman Weak Encrypted Password",
+          "description": "IBM WebSphere 2.0/3.0 - 'ikeyman' Weak Encrypted Password",
           "date": "1999-10-24",
           "date_added": "1999-10-24",
           "date_updated": "2012-08-05",
@@ -9618,7 +9618,7 @@
       "exploits": [
         {
           "edb_id": "19582",
-          "description": "SGI IRIX 6.5 / Solaris 7.0 / Turbolinux 4.2 - 'uum' Local Buffer Overflow",
+          "description": "SGI IRIX 6.5/Solaris 7.0/Turbolinux 4.2 - 'uum' Local Buffer Overflow",
           "date": "1999-11-02",
           "date_added": "1999-11-02",
           "date_updated": "2012-07-04",
@@ -10638,31 +10638,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "19425",
-          "description": "Microsoft Data Access Components (MDAC) 2.1 / Microsoft IIS 3.0/4.0 / Microsoft Index Server 2.0 / Microsoft Site Server Commerce Edition 3.0 i386 MDAC - RDS Remote Command Execution (2)",
-          "date": "1999-07-19",
-          "date_added": "1999-07-19",
-          "date_updated": "2026-12-15",
-          "author": "Wanderley J. Abreu Jr",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "MS99-025",
-            "MS98-004",
-            "OSVDB-272"
-          ],
-          "file": "exploits/windows/local/19425.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/529/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/19425"
-          ]
-        },
-        {
           "edb_id": "19424",
           "description": "Microsoft Data Access Components (MDAC) 2.1 / Microsoft IIS 3.0/4.0 / Microsoft Index Server 2.0 / Microsoft Site Server Commerce Edition 3.0 i386 MDAC - RDS Remote Command Execution (1)",
           "date": "1999-07-19",
@@ -10685,6 +10660,31 @@
           "source_url": "https://www.securityfocus.com/bid/529/info",
           "urls": [
             "https://www.exploit-db.com/exploits/19424"
+          ]
+        },
+        {
+          "edb_id": "19425",
+          "description": "Microsoft Data Access Components (MDAC) 2.1 / Microsoft IIS 3.0/4.0 / Microsoft Index Server 2.0 / Microsoft Site Server Commerce Edition 3.0 i386 MDAC - RDS Remote Command Execution (2)",
+          "date": "1999-07-19",
+          "date_added": "1999-07-19",
+          "date_updated": "2026-12-15",
+          "author": "Wanderley J. Abreu Jr",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "MS99-025",
+            "MS98-004",
+            "OSVDB-272"
+          ],
+          "file": "exploits/windows/remote/19425.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/529/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/19425"
           ]
         }
       ]
@@ -11213,7 +11213,7 @@
       "exploits": [
         {
           "edb_id": "20482",
-          "description": "Novell NetWare Web Server 3.x - files.pl",
+          "description": "Novell NetWare Web Server 3.x - 'files.pl'",
           "date": "1998-12-01",
           "date_added": "1998-12-01",
           "date_updated": "2012-08-13",
@@ -12356,7 +12356,7 @@
       "exploits": [
         {
           "edb_id": "19278",
-          "description": "HP HP-UX 10.20 / IBM AIX 4.1.5 - 'connect()' Denial of Service (DoS)",
+          "description": "HP HP-UX 10.20/IBM AIX 4.1.5 - 'connect()' Denial of Service (DoS)",
           "date": "1997-03-05",
           "date_added": "1997-03-05",
           "date_updated": "2012-06-18",
@@ -12559,7 +12559,7 @@
       "exploits": [
         {
           "edb_id": "19144",
-          "description": "Microsoft Zero Administration Kit (ZAK) 1.0 / Office97 - Policy Restriction Bypass",
+          "description": "Microsoft Zero Administration Kit (ZAK) 1.0/Office97 - Policy Restriction Bypass",
           "date": "1999-01-07",
           "date_added": "1999-01-07",
           "date_updated": "2012-06-14",
@@ -12622,7 +12622,7 @@
           "date_added": "1998-07-15",
           "date_updated": "2012-06-13",
           "author": "emffmmadffsdf",
-          "type": "remote",
+          "type": "local",
           "platform": "linux",
           "port": "",
           "verified": true,
@@ -12631,7 +12631,7 @@
           "references": [
             "OSVDB-919"
           ],
-          "file": "exploits/linux/remote/19124.txt",
+          "file": "exploits/linux/local/19124.txt",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/157/info",
           "urls": [
@@ -12878,7 +12878,7 @@
       "exploits": [
         {
           "edb_id": "19512",
-          "description": "Mandriva Linux Mandrake 6.0 / GNOME Libs 1.0.8 - 'espeaker' Local Buffer Overflow",
+          "description": "Mandriva Linux Mandrake 6.0/GNOME Libs 1.0.8 - 'espeaker' Local Buffer Overflow",
           "date": "1999-09-26",
           "date_added": "1999-09-26",
           "date_updated": "2012-07-01",

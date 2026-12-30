@@ -768,7 +768,7 @@
       "exploits": [
         {
           "edb_id": "52108",
-          "description": "ABB Cylon Aspect 3.08.01 - 'databaseFileDelete.php' Unauthenticated Arbitrary File Delete",
+          "description": "ABB Cylon Aspect 3.08.01 - 'databaseFileDelete.php' Unauthenticated Arbitrary File Deletion",
           "date": "2025-04-02",
           "date_added": "2025-04-02",
           "date_updated": "2025-04-13",
@@ -1574,7 +1574,7 @@
         },
         {
           "edb_id": "25978",
-          "description": "Netgear DGN1000 / DGN2200 - Authentication Bypass / Command Execution",
+          "description": "Netgear DGN1000/DGN2200 - Authentication Bypass / Command Execution",
           "date": "2013-06-05",
           "date_added": "2013-06-05",
           "date_updated": "2026-11-23",
@@ -4371,7 +4371,7 @@
       "exploits": [
         {
           "edb_id": "52066",
-          "description": "Devika 1 - Path Traversal via 'snapshot_path'",
+          "description": "Devika 1 - Directory Traversal via 'snapshot_path'",
           "date": "2024-08-04",
           "date_added": "2024-08-04",
           "date_updated": "2024-08-04",
@@ -5011,7 +5011,7 @@
       "exploits": [
         {
           "edb_id": "52531",
-          "description": "Camaleon CMS 2.9.0 - Path Traversal",
+          "description": "Camaleon CMS 2.9.0 - Directory Traversal",
           "date": "2026-04-30",
           "date_added": "2026-04-30",
           "date_updated": "2026-12-15",
@@ -7036,7 +7036,7 @@
       "exploits": [
         {
           "edb_id": "51932",
-          "description": "Siklu MultiHaul TG series < 2.0.0 - Unauthenticated Credential Disclosure",
+          "description": "Siklu MultiHaul TG series <= 2.0.0 - Unauthenticated Credential Disclosure",
           "date": "2024-03-28",
           "date_added": "2024-03-28",
           "date_updated": "2026-11-23",

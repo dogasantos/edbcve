@@ -2799,7 +2799,7 @@
         },
         {
           "edb_id": "41356",
-          "description": "ntfs-3g - Unsanitized modprobe Environment Local Privilege Escalation (LPE)",
+          "description": "ntfs-3g - Unsanitized 'modprobe' Environment Local Privilege Escalation (LPE)",
           "date": "2017-02-14",
           "date_added": "2017-02-14",
           "date_updated": "2017-02-14",
@@ -2828,7 +2828,7 @@
       "exploits": [
         {
           "edb_id": "41354",
-          "description": "Google Android - 'android.util.MemoryIntArray' Inter-Process munmap (PoC)",
+          "description": "Google Android - 'android.util.MemoryIntArray' Inter-Process 'munmap' (PoC)",
           "date": "2017-02-14",
           "date_added": "2017-02-14",
           "date_updated": "2017-02-14",
@@ -3324,7 +3324,7 @@
       "exploits": [
         {
           "edb_id": "41164",
-          "description": "Apple macOS 10.12.1 / iOS Kernel - 'IOService::matchPassive' Use-After-Free (UAF) Crash (PoC)",
+          "description": "Apple macOS 10.12.1/iOS Kernel - 'IOService::matchPassive' Use-After-Free (UAF) Crash (PoC)",
           "date": "2017-01-26",
           "date_added": "2017-01-26",
           "date_updated": "2026-12-15",
@@ -3355,7 +3355,7 @@
       "exploits": [
         {
           "edb_id": "41165",
-          "description": "Apple macOS 10.12.1 / iOS Kernel - 'host_self_trap' Use-After-Free (UAF) Crash (PoC)",
+          "description": "Apple macOS 10.12.1/iOS Kernel - 'host_self_trap' Use-After-Free (UAF) Crash (PoC)",
           "date": "2017-01-26",
           "date_added": "2017-01-26",
           "date_updated": "2026-12-15",
@@ -3610,7 +3610,7 @@
       "exploits": [
         {
           "edb_id": "41163",
-          "description": "Apple macOS 10.12.1 / iOS 10.2 - Kernel Userspace Pointer Memory Corruption",
+          "description": "Apple macOS 10.12.1/iOS 10.2 - Kernel Userspace Pointer Memory Corruption",
           "date": "2017-01-26",
           "date_added": "2017-01-26",
           "date_updated": "2026-12-15",
@@ -4042,7 +4042,7 @@
       "exploits": [
         {
           "edb_id": "41810",
-          "description": "Apple WebKit - Negative-Size memmove in HTMLFormElement",
+          "description": "Apple WebKit - Negative-Size 'memmove' in HTMLFormElement",
           "date": "2017-04-04",
           "date_added": "2017-04-04",
           "date_updated": "2026-12-15",
@@ -4439,7 +4439,7 @@
       "exploits": [
         {
           "edb_id": "41794",
-          "description": "Apple macOS/iOS Kernel 10.12.3 (16D32) - Bad Locking in necp_open Use-After-Free (UAF) Crash (PoC)",
+          "description": "Apple macOS/iOS Kernel 10.12.3 (16D32) - Bad Locking in 'necp_open' Use-After-Free (UAF) Crash (PoC)",
           "date": "2017-04-04",
           "date_added": "2017-04-04",
           "date_updated": "2026-12-15",
@@ -4643,7 +4643,7 @@
       "exploits": [
         {
           "edb_id": "41804",
-          "description": "Apple macOS/iOS Kernel 10.12.3 (16D32) - Double-Free Due to Bad Locking in fsevents Device",
+          "description": "Apple macOS/iOS Kernel 10.12.3 (16D32) - Double-Free Due to Bad Locking in 'fsevents' Device",
           "date": "2017-04-04",
           "date_added": "2017-04-04",
           "date_updated": "2026-12-15",
@@ -4957,7 +4957,7 @@
       "exploits": [
         {
           "edb_id": "42103",
-          "description": "Apple WebKit JSC - 'JSObject::ensureLength' ensureLengthSlow Check Failure",
+          "description": "Apple WebKit JSC - 'JSObject::ensureLength' 'ensureLengthSlow' Check Failure",
           "date": "2017-06-01",
           "date_added": "2017-06-01",
           "date_updated": "2026-12-15",
@@ -5116,7 +5116,7 @@
       "exploits": [
         {
           "edb_id": "42105",
-          "description": "Apple WebKit - CachedFrame does Not Detach Openers Universal Cross-Site Scripting (XSS)",
+          "description": "Apple WebKit - CachedFrame Does Not Detach Openers Universal Cross-Site Scripting (XSS)",
           "date": "2017-06-01",
           "date_added": "2017-06-01",
           "date_updated": "2026-12-15",
@@ -5148,7 +5148,7 @@
       "exploits": [
         {
           "edb_id": "42104",
-          "description": "Apple WebKit JSC - Incorrect Check in emitPutDerivedConstructorToArrowFunctionContextScope",
+          "description": "Apple WebKit JSC - Incorrect Check in 'emitPutDerivedConstructorToArrowFunctionContextScope'",
           "date": "2017-06-01",
           "date_added": "2017-06-01",
           "date_updated": "2026-12-15",
@@ -6609,7 +6609,7 @@
       "exploits": [
         {
           "edb_id": "45479",
-          "description": "Oracle Solaris - 'EXTREMEPARR' dtappgather Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "Oracle Solaris - 'EXTREMEPARR' 'dtappgather' Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2018-09-25",
           "date_added": "2018-09-25",
           "date_updated": "2018-09-25",
@@ -8509,7 +8509,7 @@
         },
         {
           "edb_id": "43493",
-          "description": "HPE iMC < 7.3 E0504P04 - dbman 'RestartDB' Remote Command Execution (Metasploit)",
+          "description": "HPE iMC < 7.3 E0504P04 - 'dbman' 'RestartDB' Remote Command Execution (Metasploit)",
           "date": "2018-01-10",
           "date_added": "2018-01-10",
           "date_updated": "2018-01-10",
@@ -8559,7 +8559,7 @@
         },
         {
           "edb_id": "43492",
-          "description": "HPE iMC < 7.3 E0504P04 - dbman 'RestoreDBase' Remote Command Execution (Metasploit)",
+          "description": "HPE iMC < 7.3 E0504P04 - 'dbman' 'RestoreDBase' Remote Command Execution (Metasploit)",
           "date": "2018-01-10",
           "date_added": "2018-01-10",
           "date_updated": "2018-01-10",
@@ -8875,7 +8875,7 @@
       "exploits": [
         {
           "edb_id": "42138",
-          "description": "Artifex MuPDF - Null Pointer Dereference",
+          "description": "Artifex MuPDF - NULL Pointer Dereference",
           "date": "2017-06-07",
           "date_added": "2017-06-07",
           "date_updated": "2017-06-07",
@@ -9012,7 +9012,7 @@
       "exploits": [
         {
           "edb_id": "42139",
-          "description": "Artifex MuPDF mujstest 1.10a - Null Pointer Dereference",
+          "description": "Artifex MuPDF mujstest 1.10a - NULL Pointer Dereference",
           "date": "2017-02-17",
           "date_added": "2017-06-07",
           "date_updated": "2017-06-07",
@@ -9411,7 +9411,7 @@
       "exploits": [
         {
           "edb_id": "41542",
-          "description": "USBPcap 1.1.0.0 (WireShark 2.2.5) - 'USBPcap.sys' Null Pointer Dereference / Local Privilege Escalation (LPE)",
+          "description": "USBPcap 1.1.0.0 (WireShark 2.2.5) - 'USBPcap.sys' NULL Pointer Dereference / Local Privilege Escalation (LPE)",
           "date": "2017-03-07",
           "date_added": "2017-03-07",
           "date_updated": "2017-03-15",
@@ -9492,7 +9492,7 @@
       "exploits": [
         {
           "edb_id": "41840",
-          "description": "D-Link DWR-116 / DWR-116A1 - Arbitrary File Download",
+          "description": "D-Link DWR-116/DWR-116A1 - Arbitrary File Download",
           "date": "2017-04-07",
           "date_added": "2017-04-07",
           "date_updated": "2017-04-12",
@@ -11208,7 +11208,7 @@
       "exploits": [
         {
           "edb_id": "42189",
-          "description": "WebKit JSC - arrayProtoFuncSplice does Not Initialize all Indices",
+          "description": "WebKit JSC - 'arrayProtoFuncSplice' Does Not Initialize All Indices",
           "date": "2017-06-16",
           "date_added": "2017-06-16",
           "date_updated": "2026-12-15",
@@ -12354,7 +12354,7 @@
       "exploits": [
         {
           "edb_id": "41928",
-          "description": "OpenText Documentum Content Server - dm_bp_transition.ebs docbase Method Arbitrary Code Execution",
+          "description": "OpenText Documentum Content Server - 'dm_bp_transition.ebs' Docbase Method Arbitrary Code Execution",
           "date": "2017-04-25",
           "date_added": "2017-04-25",
           "date_updated": "2017-04-25",
@@ -14312,7 +14312,7 @@
       "exploits": [
         {
           "edb_id": "42217",
-          "description": "Microsoft Windows - 'IOCTL_DISK_GET_DRIVE_LAYOUT_EX' Kernel partmgr Pool Memory Disclosure",
+          "description": "Microsoft Windows - 'IOCTL_DISK_GET_DRIVE_LAYOUT_EX' Kernel 'partmgr' Pool Memory Disclosure",
           "date": "2017-06-21",
           "date_added": "2017-06-21",
           "date_updated": "2017-06-21",
@@ -14825,7 +14825,7 @@
       "exploits": [
         {
           "edb_id": "42215",
-          "description": "Microsoft Windows - 'IOCTL_VOLUME_GET_VOLUME_DISK_EXTENTS' volmgr Pool Memory Disclosure",
+          "description": "Microsoft Windows - 'IOCTL_VOLUME_GET_VOLUME_DISK_EXTENTS' 'volmgr' Pool Memory Disclosure",
           "date": "2017-06-21",
           "date_added": "2017-06-21",
           "date_updated": "2017-06-21",
@@ -14852,7 +14852,7 @@
       "exploits": [
         {
           "edb_id": "42216",
-          "description": "Microsoft Windows - 'IOCTL_DISK_GET_DRIVE_GEOMETRY_EX' Kernel partmgr Pool Memory Disclosure",
+          "description": "Microsoft Windows - 'IOCTL_DISK_GET_DRIVE_GEOMETRY_EX' Kernel 'partmgr' Pool Memory Disclosure",
           "date": "2017-06-21",
           "date_added": "2017-06-21",
           "date_updated": "2017-06-21",
@@ -15153,7 +15153,7 @@
       "exploits": [
         {
           "edb_id": "42338",
-          "description": "Microsoft Windows Kernel - 'IOCTL 0x120007 NsiGetParameter' nsiproxy/netio Pool Memory Disclosure",
+          "description": "Microsoft Windows Kernel - 'IOCTL 0x120007 NsiGetParameter' 'nsiproxy'/'netio' Pool Memory Disclosure",
           "date": "2017-07-18",
           "date_added": "2017-07-18",
           "date_updated": "2017-07-18",
@@ -16258,7 +16258,7 @@
       "exploits": [
         {
           "edb_id": "43234",
-          "description": "Linux Kernel 4.10.5 / < 4.14.3 (Ubuntu) - 'dccp_disconnect()' DCCP Socket Use-After-Free (UAF) Crash (PoC)",
+          "description": "Linux Kernel 4.10.5 / < 4.14.20 (Ubuntu) - 'dccp_disconnect()' DCCP Socket Use-After-Free (UAF) Crash (PoC)",
           "date": "2017-12-07",
           "date_added": "2017-12-07",
           "date_updated": "2017-12-08",
@@ -16909,7 +16909,7 @@
       "exploits": [
         {
           "edb_id": "44599",
-          "description": "playSMS 1.4 - 'sendfromfile.php?Filename' Authenticated 'Code Execution (Metasploit)",
+          "description": "playSMS 1.4 - 'sendfromfile.php?Filename' Authenticated Code Execution (Metasploit)",
           "date": "2018-05-08",
           "date_added": "2018-05-08",
           "date_updated": "2018-05-09",
@@ -18001,7 +18001,7 @@
       "exploits": [
         {
           "edb_id": "44241",
-          "description": "Parallels Remote Application Server 15.5 - Path Traversal",
+          "description": "Parallels Remote Application Server 15.5 - Directory Traversal",
           "date": "2018-02-22",
           "date_added": "2018-03-04",
           "date_updated": "2026-11-23",
@@ -19528,14 +19528,14 @@
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
           "author": "SecuriTeam",
-          "type": "local",
+          "type": "webapps",
           "platform": "linux",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/linux/local/44064.md",
+          "file": "exploits/linux/webapps/44064.md",
           "application_url": "",
           "source_url": "https://blogs.securiteam.com/index.php/archives/3246",
           "urls": [
@@ -19878,7 +19878,7 @@
       "exploits": [
         {
           "edb_id": "42783",
-          "description": "Adobe Flash - Out-of-Bounds Read in applyToRange",
+          "description": "Adobe Flash - Out-of-Bounds Read in 'applyToRange'",
           "date": "2017-09-25",
           "date_added": "2017-09-25",
           "date_updated": "2026-12-15",
@@ -20440,7 +20440,7 @@
       "exploits": [
         {
           "edb_id": "44072",
-          "description": "Geneko Routers - Path Traversal",
+          "description": "Geneko Routers - Directory Traversal",
           "date": "2017-07-16",
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
@@ -21639,7 +21639,7 @@
       "exploits": [
         {
           "edb_id": "43370",
-          "description": "Microsoft Windows - jscript.dll 'Array.sort' Heap Buffer Overflow Crash (PoC)",
+          "description": "Microsoft Windows - 'jscript.dll' 'Array.sort' Heap Buffer Overflow Crash (PoC)",
           "date": "2017-12-19",
           "date_added": "2017-12-19",
           "date_updated": "2017-12-19",
@@ -21929,7 +21929,7 @@
         },
         {
           "edb_id": "43030",
-          "description": "Unitrends UEB 9 - http api/storage Remote Root (Metasploit)",
+          "description": "Unitrends UEB 9 - HTTP 'api/storage' Remote Root (Metasploit)",
           "date": "2017-10-23",
           "date_added": "2017-10-23",
           "date_updated": "2017-10-23",
@@ -22697,7 +22697,7 @@
       "exploits": [
         {
           "edb_id": "44065",
-          "description": "Sophos XG Firewall 16.05.4 MR-4 - Path Traversal",
+          "description": "Sophos XG Firewall 16.05.4 MR-4 - Directory Traversal",
           "date": "2017-06-19",
           "date_added": "2018-02-15",
           "date_updated": "2018-02-15",
@@ -23292,7 +23292,7 @@
       "exploits": [
         {
           "edb_id": "43513",
-          "description": "Google Android - Hardware Service Manager Arbitrary Service Replacement Due to getpidcon",
+          "description": "Google Android - Hardware Service Manager Arbitrary Service Replacement Due to 'getpidcon'",
           "date": "2018-01-11",
           "date_added": "2018-01-11",
           "date_updated": "2018-01-11",
@@ -23319,7 +23319,7 @@
       "exploits": [
         {
           "edb_id": "43464",
-          "description": "Google Android - Inter-Process munmap Due to Race Condition in ashmem",
+          "description": "Google Android - Inter-Process 'munmap' Due to Race Condition in 'ashmem'",
           "date": "2018-01-08",
           "date_added": "2018-01-08",
           "date_updated": "2018-01-09",
@@ -24188,7 +24188,7 @@
       "exploits": [
         {
           "edb_id": "43318",
-          "description": "Apple macOS - 'necp_get_socket_attributes' so_pcb Type Confusion Crash (PoC)",
+          "description": "Apple macOS - 'necp_get_socket_attributes' 'so_pcb' Type Confusion Crash (PoC)",
           "date": "2017-12-11",
           "date_added": "2017-12-11",
           "date_updated": "2026-12-15",
@@ -25578,7 +25578,7 @@
       "exploits": [
         {
           "edb_id": "49914",
-          "description": "Fonality Trixbox 2.8.0.4 - 'lang' Path Traversal",
+          "description": "Fonality Trixbox 2.8.0.4 - 'lang' Directory Traversal",
           "date": "2021-05-28",
           "date_added": "2021-05-28",
           "date_updated": "2021-05-28",
@@ -28276,7 +28276,7 @@
       "exploits": [
         {
           "edb_id": "48514",
-          "description": "Synology DiskStation Manager - smart.cgi Remote Command Execution (Metasploit)",
+          "description": "Synology DiskStation Manager - 'smart.cgi' Remote Command Execution (Metasploit)",
           "date": "2020-05-25",
           "date_added": "2020-05-25",
           "date_updated": "2020-05-25",
@@ -35106,7 +35106,7 @@
       "exploits": [
         {
           "edb_id": "45175",
-          "description": "Linux Kernel 4.14.7 (Ubuntu 16.04 / CentOS 7) - (KASLR & SMEP Bypass) Arbitrary File Read",
+          "description": "Linux Kernel 4.14.7 (Ubuntu 16.04 / CentOS 7) - Arbitrary File Read + KASLR/SMEP Bypass",
           "date": "2018-08-09",
           "date_added": "2018-08-09",
           "date_updated": "2018-08-09",
@@ -38143,7 +38143,7 @@
       "exploits": [
         {
           "edb_id": "45198",
-          "description": "Oracle GlassFish OSE 4.1 - Path Traversal (Metasploit)",
+          "description": "Oracle GlassFish OSE 4.1 - Directory Traversal (Metasploit)",
           "date": "2018-08-14",
           "date_added": "2018-08-14",
           "date_updated": "2018-08-17",
@@ -38187,7 +38187,7 @@
         },
         {
           "edb_id": "45196",
-          "description": "Oracle GlassFish Server Open Source Edition 4.1 - Path Traversal (Metasploit)",
+          "description": "Oracle GlassFish Server Open Source Edition 4.1 - Directory Traversal (Metasploit)",
           "date": "2018-08-14",
           "date_added": "2018-08-14",
           "date_updated": "2018-08-14",
@@ -38294,7 +38294,7 @@
         },
         {
           "edb_id": "47169",
-          "description": "Linux Kernel < 4.4.0 / < 4.8.0 (Ubuntu 14.04/16.04/Linux Mint 17/18/Zorin) - Local Privilege Escalation (LPE) + KASLR/SMEP Bypass",
+          "description": "Linux Kernel < 4.4.0 / < 4.8.0 (Ubuntu 14.04/16.04 / Linux Mint 17/18 / Zorin) - Local Privilege Escalation (LPE) + KASLR/SMEP Bypass",
           "date": "2018-12-29",
           "date_added": "2019-07-26",
           "date_updated": "2019-07-26",
@@ -38400,7 +38400,7 @@
       "exploits": [
         {
           "edb_id": "49693",
-          "description": "WordPress Plugin Delightful Downloads Jquery File Tree 1.6.6 - Path Traversal",
+          "description": "WordPress Plugin Delightful Downloads Jquery File Tree 1.6.6 - Directory Traversal",
           "date": "2021-03-22",
           "date_added": "2021-03-22",
           "date_updated": "2021-03-22",

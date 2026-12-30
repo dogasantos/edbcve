@@ -191,7 +191,7 @@
       "exploits": [
         {
           "edb_id": "40757",
-          "description": "Microsoft Internet Explorer 11 - 'MS15-009' MSHTML CMap­'Element::Notify' Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Internet Explorer 11 - 'MS15-009' MSHTML 'CMapElement::Notify' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-11-14",
           "date_added": "2016-11-14",
           "date_updated": "2016-12-01",
@@ -220,7 +220,7 @@
       "exploits": [
         {
           "edb_id": "40841",
-          "description": "Microsoft Internet Explorer 8 - 'MS15-009' MSHTML 'SRun­Pointer::Span­Qualifier/Run­Type' Out-Of-Bounds Read Crash (PoC)",
+          "description": "Microsoft Internet Explorer 8 - 'MS15-009' MSHTML 'SRunPointer::SpanQualifier/RunType' Out-Of-Bounds Read Crash (PoC)",
           "date": "2016-11-28",
           "date_added": "2016-11-28",
           "date_updated": "2016-12-01",
@@ -515,7 +515,7 @@
       "exploits": [
         {
           "edb_id": "35951",
-          "description": "Exim ESMTP 4.80 - 'GHOST' glibc gethostbyname Buffer Overflow Crash (PoC)",
+          "description": "Exim ESMTP 4.80 - 'GHOST' glibc 'gethostbyname' Buffer Overflow Crash (PoC)",
           "date": "2015-01-29",
           "date_added": "2015-02-03",
           "date_updated": "2026-12-18",
@@ -538,7 +538,7 @@
         },
         {
           "edb_id": "36421",
-          "description": "Exim - 'GHOST' glibc gethostbyname Buffer Overflow (Metasploit)",
+          "description": "Exim - 'GHOST' glibc 'gethostbyname' Buffer Overflow (Metasploit)",
           "date": "2015-03-18",
           "date_added": "2015-03-18",
           "date_updated": "2026-12-18",
@@ -808,7 +808,7 @@
       "exploits": [
         {
           "edb_id": "36956",
-          "description": "Adobe Flash Player <= 17.0.0.134 - domainMemory ByteArray Use-After-Free (UAF) (Metasploit)",
+          "description": "Adobe Flash Player <= 17.0.0.134 - 'domainMemory' ByteArray Use-After-Free (UAF) (Metasploit)",
           "date": "2015-05-08",
           "date_added": "2015-05-08",
           "date_updated": "2026-12-15",
@@ -3550,7 +3550,7 @@
       "exploits": [
         {
           "edb_id": "34511",
-          "description": "Mulitple WordPress Themes - 'admin-ajax.php?img' Arbitrary File Download",
+          "description": "Multiple WordPress Themes - 'admin-ajax.php?img' Arbitrary File Download",
           "date": "2014-09-01",
           "date_added": "2014-09-01",
           "date_updated": "2014-09-01",
@@ -4003,7 +4003,7 @@
       "exploits": [
         {
           "edb_id": "38274",
-          "description": "Microsoft Windows Kernel - 'MS15-061' Null Pointer Dereference with Window Station and Clipboard",
+          "description": "Microsoft Windows Kernel - 'MS15-061' NULL Pointer Dereference with Window Station and Clipboard",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -4146,7 +4146,7 @@
       "exploits": [
         {
           "edb_id": "38271",
-          "description": "Microsoft Windows Kernel - 'MS15-061'/'SURFOBJ' Null Pointer Dereference",
+          "description": "Microsoft Windows Kernel - 'MS15-061'/'SURFOBJ' NULL Pointer Dereference",
           "date": "2015-09-22",
           "date_added": "2015-09-22",
           "date_updated": "2015-09-22",
@@ -5437,7 +5437,7 @@
       "exploits": [
         {
           "edb_id": "37663",
-          "description": "tcpdump - rpki_rtr_pdu_print Out-of-Bounds Write Crash (PoC)",
+          "description": "tcpdump - 'rpki_rtr_pdu_print' Out-of-Bounds Write Crash (PoC)",
           "date": "2015-07-20",
           "date_added": "2015-07-20",
           "date_updated": "2015-07-20",
@@ -6489,7 +6489,7 @@
       "exploits": [
         {
           "edb_id": "44743",
-          "description": "Microsoft Internet Explorer 11 - javascript Code Execution",
+          "description": "Microsoft Internet Explorer 11 - JavaScript Code Execution",
           "date": "2016-02-01",
           "date_added": "2018-05-24",
           "date_updated": "2026-12-15",
@@ -6761,7 +6761,7 @@
       "exploits": [
         {
           "edb_id": "37922",
-          "description": "Microsoft Windows - 'ATMFD.DLL' CFF table (ATMFD+0x34072 / ATMFD+0x3407b) Invalid Memory Access",
+          "description": "Microsoft Windows - 'ATMFD.DLL' CFF Table (ATMFD+0x34072 / ATMFD+0x3407b) Invalid Memory Access",
           "date": "2015-08-21",
           "date_added": "2015-08-21",
           "date_updated": "2026-12-15",
@@ -6790,7 +6790,7 @@
       "exploits": [
         {
           "edb_id": "37921",
-          "description": "Microsoft Windows - 'ATMFD.dll' CFF table (ATMFD+0x3440b / ATMFD+0x3440e) Invalid Memory Access",
+          "description": "Microsoft Windows - 'ATMFD.dll' CFF Table (ATMFD+0x3440b / ATMFD+0x3440e) Invalid Memory Access",
           "date": "2015-08-21",
           "date_added": "2015-08-21",
           "date_updated": "2026-12-15",
@@ -8349,7 +8349,7 @@
       "exploits": [
         {
           "edb_id": "36369",
-          "description": "Citrix NetScaler NS10.5 - WAF Bypass (Via HTTP Header Pollution)",
+          "description": "Citrix NetScaler NS10.5 - HTTP Header Pollution WAF Bypass",
           "date": "2015-03-12",
           "date_added": "2015-03-16",
           "date_updated": "2015-03-16",
@@ -9523,7 +9523,7 @@
       "exploits": [
         {
           "edb_id": "37347",
-          "description": "Adobe Photoshop CC2014 / Bridge CC 2014 - '.gif' Parsing Memory Corruption",
+          "description": "Adobe Photoshop CC2014/Bridge CC 2014 - '.gif' Parsing Memory Corruption",
           "date": "2015-06-23",
           "date_added": "2015-06-23",
           "date_updated": "2026-12-15",
@@ -9554,7 +9554,7 @@
       "exploits": [
         {
           "edb_id": "37348",
-          "description": "Adobe Photoshop CC2014 / Bridge CC 2014 - '.png' Parsing Memory Corruption",
+          "description": "Adobe Photoshop CC2014/Bridge CC 2014 - '.png' Parsing Memory Corruption",
           "date": "2015-06-23",
           "date_added": "2015-06-23",
           "date_updated": "2026-12-15",
@@ -9586,7 +9586,7 @@
       "exploits": [
         {
           "edb_id": "37348",
-          "description": "Adobe Photoshop CC2014 / Bridge CC 2014 - '.png' Parsing Memory Corruption",
+          "description": "Adobe Photoshop CC2014/Bridge CC 2014 - '.png' Parsing Memory Corruption",
           "date": "2015-06-23",
           "date_added": "2015-06-23",
           "date_updated": "2026-12-15",
@@ -11039,7 +11039,7 @@
         },
         {
           "edb_id": "40436",
-          "description": "Google Android 5.0 < 5.1.1 - 'Stagefright' '.MP4' tx3g Integer Overflow / Remote Code Execution (RCE) (Metasploit)",
+          "description": "Google Android 5.0 < 5.1.1 - 'Stagefright' '.MP4' 'tx3g' Integer Overflow / Remote Code Execution (RCE) (Metasploit)",
           "date": "2016-09-27",
           "date_added": "2016-09-27",
           "date_updated": "2026-12-18",
@@ -12994,7 +12994,7 @@
       "exploits": [
         {
           "edb_id": "37257",
-          "description": "FiverrScript 7.2 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "FiverrScript 7.2 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2015-06-10",
           "date_added": "2015-06-10",
           "date_updated": "2015-06-10",
@@ -13243,7 +13243,7 @@
       "exploits": [
         {
           "edb_id": "39867",
-          "description": "Oracle MySQL 5.5.45 - Procedure analyse Function Denial of Service (DoS)",
+          "description": "Oracle MySQL 5.5.45 - Procedure Analyse Function Denial of Service (DoS)",
           "date": "2016-05-30",
           "date_added": "2016-05-30",
           "date_updated": "2016-05-30",
@@ -14977,7 +14977,7 @@
       "exploits": [
         {
           "edb_id": "37871",
-          "description": "Adobe Flash - swapDepths Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'swapDepths' Use-After-Free (UAF) Crash (PoC)",
           "date": "2015-08-19",
           "date_added": "2015-08-19",
           "date_updated": "2026-12-15",
@@ -15006,7 +15006,7 @@
       "exploits": [
         {
           "edb_id": "37865",
-          "description": "Adobe Flash - attachMovie Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'attachMovie' Use-After-Free (UAF) Crash (PoC)",
           "date": "2015-08-19",
           "date_added": "2015-08-19",
           "date_updated": "2026-12-15",
@@ -15035,7 +15035,7 @@
       "exploits": [
         {
           "edb_id": "37876",
-          "description": "Adobe Flash - XMLSocket Destructor Not Cleared Before Setting User Data in connect",
+          "description": "Adobe Flash - XMLSocket Destructor Not Cleared Before Setting User Data in 'connect'",
           "date": "2015-08-19",
           "date_added": "2015-08-19",
           "date_updated": "2026-12-15",
@@ -15093,7 +15093,7 @@
       "exploits": [
         {
           "edb_id": "37873",
-          "description": "Adobe Flash - createTextField Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'createTextField' Use-After-Free (UAF) Crash (PoC)",
           "date": "2015-08-19",
           "date_added": "2015-08-19",
           "date_updated": "2026-12-15",
@@ -15122,7 +15122,7 @@
       "exploits": [
         {
           "edb_id": "37877",
-          "description": "Adobe Flash - textfield.gridFitType Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'TextField.gridFitType' Use-After-Free (UAF) Crash (PoC)",
           "date": "2015-08-19",
           "date_added": "2015-08-19",
           "date_updated": "2026-12-15",
@@ -15483,7 +15483,7 @@
       "exploits": [
         {
           "edb_id": "38551",
-          "description": "Atlassian JIRA and HipChat for JIRA Plugin - Velocity Template Injection",
+          "description": "Atlassian JIRA/HipChat for JIRA Plugin - Velocity Template Injection",
           "date": "2015-10-28",
           "date_added": "2015-10-28",
           "date_updated": "2015-12-08",
@@ -15723,7 +15723,7 @@
       "exploits": [
         {
           "edb_id": "38137",
-          "description": "Apple Mac OSX Install.Framework - Arbitrary mkdir / unlink and chown to Admin Group",
+          "description": "Apple Mac OSX Install.Framework - Arbitrary 'mkdir'/'unlink' and 'chown' to Admin Group",
           "date": "2015-09-10",
           "date_added": "2015-09-10",
           "date_updated": "2026-12-15",
@@ -15864,7 +15864,7 @@
       "exploits": [
         {
           "edb_id": "45078",
-          "description": "Tenda Wireless N150 Router 5.07.50 - Cross-Site Request Forgery (CSRF) (Reboot Router)",
+          "description": "Tenda Wireless N150 Router 5.07.50 - Reboot Router Cross-Site Request Forgery (CSRF)",
           "date": "2018-07-23",
           "date_added": "2018-07-23",
           "date_updated": "2018-07-23",
@@ -16570,7 +16570,7 @@
       "exploits": [
         {
           "edb_id": "40878",
-          "description": "Microsoft Edge 11.0.10240.16384 - 'MS15-125' 'CMarkup::Ensure'­Delete­CFState Use-After-Free (UAF) Crash (PoC)",
+          "description": "Microsoft Edge 11.0.10240.16384 - 'MS15-125' 'CMarkup::EnsureDeleteCFState' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-06",
           "date_added": "2016-12-06",
           "date_updated": "2026-12-15",
@@ -16600,7 +16600,7 @@
       "exploits": [
         {
           "edb_id": "39025",
-          "description": "Microsoft Windows Kernel - 'win32k!OffsetChildren' Null Pointer Dereference",
+          "description": "Microsoft Windows Kernel - 'win32k!OffsetChildren' NULL Pointer Dereference",
           "date": "2015-12-17",
           "date_added": "2015-12-17",
           "date_updated": "2026-12-15",
@@ -16660,7 +16660,7 @@
       "exploits": [
         {
           "edb_id": "39026",
-          "description": "win32k Desktop and Clipboard - Null Pointer Dereference",
+          "description": "win32k Desktop and Clipboard - NULL Pointer Dereference",
           "date": "2015-12-17",
           "date_added": "2015-12-17",
           "date_updated": "2026-12-15",
@@ -17387,7 +17387,7 @@
       "exploits": [
         {
           "edb_id": "37955",
-          "description": "Pligg CMS 2.0.2 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Pligg CMS 2.0.2 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2015-08-24",
           "date_added": "2015-08-24",
           "date_updated": "2015-08-24",
@@ -17800,7 +17800,7 @@
       "exploits": [
         {
           "edb_id": "38145",
-          "description": "OpenLDAP <= 2.4.42 - ber_get_next Denial of Service (DoS)",
+          "description": "OpenLDAP <= 2.4.42 - 'ber_get_next' Denial of Service (DoS)",
           "date": "2015-09-11",
           "date_added": "2015-09-11",
           "date_updated": "2015-09-11",
@@ -18251,7 +18251,7 @@
       "exploits": [
         {
           "edb_id": "39380",
-          "description": "Apple Mac OSX - 'OSMetaClassBase::safeMetaCast' in 'IOAccelContext2::connectClient' NULL Dereference",
+          "description": "Apple Mac OSX - 'OSMetaClassBase::safeMetaCast' in 'IOAccelContext2::connectClient' NULL Pointer Dereference",
           "date": "2016-01-28",
           "date_added": "2016-01-28",
           "date_updated": "2026-12-15",
@@ -18605,7 +18605,7 @@
       "exploits": [
         {
           "edb_id": "39366",
-          "description": "Apple Mac OSX/iOS Kernel - iokit Registry Iterator Manipulation Double-Free",
+          "description": "Apple Mac OSX/iOS Kernel - IOKit Registry Iterator Manipulation Double-Free",
           "date": "2016-01-28",
           "date_added": "2016-01-28",
           "date_updated": "2026-12-15",
@@ -19424,7 +19424,7 @@
       "exploits": [
         {
           "edb_id": "38403",
-          "description": "TrueCrypt 7 / VeraCrypt 1.13 - Drive Letter Symbolic Link Creation Local Privilege Escalation (LPE)",
+          "description": "TrueCrypt 7/VeraCrypt 1.13 - Drive Letter Symbolic Link Creation Local Privilege Escalation (LPE)",
           "date": "2015-10-05",
           "date_added": "2015-10-05",
           "date_updated": "2015-10-05",
@@ -19865,7 +19865,7 @@
       "exploits": [
         {
           "edb_id": "39540",
-          "description": "Linux Kernel 3.10.0 (CentOS / RHEL 7.1) - visor clie_5_attach Nullpointer Dereference",
+          "description": "Linux Kernel 3.10.0 (CentOS / RHEL 7.1) - 'visor' 'clie_5_attach' Nullpointer Dereference",
           "date": "2016-03-09",
           "date_added": "2016-03-09",
           "date_updated": "2016-03-09",
@@ -21087,7 +21087,7 @@
       "exploits": [
         {
           "edb_id": "38611",
-          "description": "Samsung Galaxy S6 - android.media.process Face Recognition Memory Corruption Crash (PoC)",
+          "description": "Samsung Galaxy S6 - 'android.media.process' Face Recognition Memory Corruption Crash (PoC)",
           "date": "2015-11-03",
           "date_added": "2015-11-03",
           "date_updated": "2015-11-03",
@@ -22640,7 +22640,7 @@
       "exploits": [
         {
           "edb_id": "39650",
-          "description": "Adobe Flash - textfield.maxChars Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'TextField.maxChars' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-04-01",
           "date_added": "2016-04-01",
           "date_updated": "2026-12-15",
@@ -22955,7 +22955,7 @@
       "exploits": [
         {
           "edb_id": "46186",
-          "description": "blueman - set_dhcp_handler D-Bus Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "blueman - 'set_dhcp_handler' D-Bus Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2019-01-16",
           "date_added": "2019-01-16",
           "date_updated": "2019-01-16",
@@ -23293,7 +23293,7 @@
       "exploits": [
         {
           "edb_id": "39003",
-          "description": "Wireshark - dissect_diameter_base_framed_ipv6_prefix Stack Buffer Overflow Crash (PoC)",
+          "description": "Wireshark - 'dissect_diameter_base_framed_ipv6_prefix' Stack Buffer Overflow Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23323,7 +23323,7 @@
       "exploits": [
         {
           "edb_id": "39004",
-          "description": "Wireshark - find_signature Stack Out-of-Bounds Read Crash (PoC)",
+          "description": "Wireshark - 'find_signature' Stack Out-of-Bounds Read Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23352,7 +23352,7 @@
       "exploits": [
         {
           "edb_id": "39002",
-          "description": "Wireshark - addresses_equal 'dissect_rsvp_common' Use-After-Free (UAF) Crash (PoC)",
+          "description": "Wireshark - 'addresses_equal' 'dissect_rsvp_common' Use-After-Free (UAF) Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23381,7 +23381,7 @@
       "exploits": [
         {
           "edb_id": "39000",
-          "description": "Wireshark - my_dgt_tbcd_unpack Static Buffer Overflow Crash (PoC)",
+          "description": "Wireshark - 'my_dgt_tbcd_unpack' Static Buffer Overflow Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23410,7 +23410,7 @@
       "exploits": [
         {
           "edb_id": "39001",
-          "description": "Wireshark - ascend_seek Static Out-of-Bounds Read Crash (PoC)",
+          "description": "Wireshark - 'ascend_seek' Static Out-of-Bounds Read Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23439,7 +23439,7 @@
       "exploits": [
         {
           "edb_id": "38999",
-          "description": "Wireshark - dissect_nbap_MACdPDU_Size SIGSEGV",
+          "description": "Wireshark - 'dissect_nbap_MACdPDU_Size' SIGSEGV",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23468,7 +23468,7 @@
       "exploits": [
         {
           "edb_id": "38996",
-          "description": "Wireshark - dissct_rsl_ipaccess_msg Static Out-of-Bounds Read Crash (PoC)",
+          "description": "Wireshark - 'dissct_rsl_ipaccess_msg' Static Out-of-Bounds Read Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23497,7 +23497,7 @@
       "exploits": [
         {
           "edb_id": "38995",
-          "description": "Wireshark - dissect_zcl_pwr_prof_pwrprofstatersp Static Out-of-Bounds Read Crash (PoC)",
+          "description": "Wireshark - 'dissect_zcl_pwr_prof_pwrprofstatersp' Static Out-of-Bounds Read Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23555,7 +23555,7 @@
       "exploits": [
         {
           "edb_id": "38998",
-          "description": "Wireshark - memcpy 'get_value / dissect_btatt' SIGSEGV",
+          "description": "Wireshark - 'memcpy' 'get_value / dissect_btatt' SIGSEGV",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23584,7 +23584,7 @@
       "exploits": [
         {
           "edb_id": "38997",
-          "description": "Wireshark - file_read 'wtap_read_bytes_or_eof/mp2t_find_next_pcr' Stack Buffer Overflow Crash (PoC)",
+          "description": "Wireshark - 'file_read' 'wtap_read_bytes_or_eof/mp2t_find_next_pcr' Stack Buffer Overflow Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23613,7 +23613,7 @@
       "exploits": [
         {
           "edb_id": "38994",
-          "description": "Wireshark - wmem_alloc Assertion Failure",
+          "description": "Wireshark - 'wmem_alloc' Assertion Failure",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",
@@ -23642,7 +23642,7 @@
       "exploits": [
         {
           "edb_id": "39003",
-          "description": "Wireshark - dissect_diameter_base_framed_ipv6_prefix Stack Buffer Overflow Crash (PoC)",
+          "description": "Wireshark - 'dissect_diameter_base_framed_ipv6_prefix' Stack Buffer Overflow Crash (PoC)",
           "date": "2015-12-16",
           "date_added": "2015-12-16",
           "date_updated": "2015-12-16",

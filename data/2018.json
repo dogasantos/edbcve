@@ -92,6 +92,31 @@
       "exploit_count": 2,
       "exploits": [
         {
+          "edb_id": "44956",
+          "description": "Cisco Adaptive Security Appliance - Directory Traversal",
+          "date": "2018-06-28",
+          "date_added": "2018-06-28",
+          "date_updated": "2026-12-15",
+          "author": "Yassine Aboukir",
+          "type": "webapps",
+          "platform": "hardware",
+          "port": "",
+          "verified": false,
+          "tags": [
+            "Traversal"
+          ],
+          "aliases": "",
+          "references": [
+            "cisco-sa-20180606-asaftd"
+          ],
+          "file": "exploits/hardware/webapps/44956.py",
+          "application_url": "",
+          "source_url": "https://github.com/yassineaboukir/CVE-2018-0296",
+          "urls": [
+            "https://www.exploit-db.com/exploits/44956"
+          ]
+        },
+        {
           "edb_id": "47220",
           "description": "Cisco Adaptive Security Appliance - Directory Traversal (Metasploit)",
           "date": "2019-08-12",
@@ -114,31 +139,6 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/47220"
-          ]
-        },
-        {
-          "edb_id": "44956",
-          "description": "Cisco Adaptive Security Appliance - Path Traversal",
-          "date": "2018-06-28",
-          "date_added": "2018-06-28",
-          "date_updated": "2026-12-15",
-          "author": "Yassine Aboukir",
-          "type": "webapps",
-          "platform": "hardware",
-          "port": "",
-          "verified": false,
-          "tags": [
-            "Traversal"
-          ],
-          "aliases": "",
-          "references": [
-            "cisco-sa-20180606-asaftd"
-          ],
-          "file": "exploits/hardware/webapps/44956.py",
-          "application_url": "",
-          "source_url": "https://github.com/yassineaboukir/CVE-2018-0296",
-          "urls": [
-            "https://www.exploit-db.com/exploits/44956"
           ]
         }
       ]
@@ -1147,7 +1147,7 @@
       "exploits": [
         {
           "edb_id": "44189",
-          "description": "Microsoft Windows 8.1/2012 R2 - SMBv3 Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Microsoft Windows 8.1/2012 R2 - SMBv3 NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2018-02-27",
           "date_added": "2018-02-27",
           "date_updated": "2018-03-03",
@@ -2915,7 +2915,7 @@
       "exploits": [
         {
           "edb_id": "44441",
-          "description": "Dell EMC Avamar and Integrated Data Protection Appliance Installation Manager - Invalid Access Control",
+          "description": "Dell EMC Avamar/Integrated Data Protection Appliance Installation Manager - Invalid Access Control",
           "date": "2018-04-10",
           "date_added": "2018-04-10",
           "date_updated": "2018-04-10",
@@ -3733,7 +3733,7 @@
       "exploits": [
         {
           "edb_id": "44215",
-          "description": "Apple iOS 11.2.5 / watchOS 4.2.2 / tvOS 11.2.5 - 'bluetoothd' Memory Corruption Crash (PoC)",
+          "description": "Apple iOS 11.2.5/watchOS 4.2.2/tvOS 11.2.5 - 'bluetoothd' Memory Corruption Crash (PoC)",
           "date": "2018-02-28",
           "date_added": "2018-02-28",
           "date_updated": "2026-12-15",
@@ -3864,7 +3864,7 @@
       "exploits": [
         {
           "edb_id": "44561",
-          "description": "Apple macOS 10.13.2 - 'kextd' Double mach_port_deallocate Due to Failure to Comply with MIG Ownership Rules",
+          "description": "Apple macOS 10.13.2 - 'kextd' Double 'mach_port_deallocate' Due to Failure to Comply with MIG Ownership Rules",
           "date": "2018-04-30",
           "date_added": "2018-04-30",
           "date_updated": "2026-12-15",
@@ -4862,7 +4862,7 @@
       "exploits": [
         {
           "edb_id": "45960",
-          "description": "Apple XNU - POSIX Shared Memory Mappings have Incorrect Maximum Protection",
+          "description": "Apple XNU - POSIX Shared Memory Mappings Have Incorrect Maximum Protection",
           "date": "2018-12-11",
           "date_added": "2018-12-11",
           "date_updated": "2026-12-15",
@@ -4896,7 +4896,7 @@
       "exploits": [
         {
           "edb_id": "45984",
-          "description": "Apple WebKit JIT - Int32/Double Arrays Can have Proxy Objects in the Prototype Chains",
+          "description": "Apple WebKit JIT - Int32/Double Arrays Can Have Proxy Objects in the Prototype Chains",
           "date": "2018-12-13",
           "date_added": "2018-12-13",
           "date_updated": "2026-12-15",
@@ -5248,7 +5248,7 @@
       "exploits": [
         {
           "edb_id": "44529",
-          "description": "Adobe Flash - Out-of-Bounds Write in blur Filtering",
+          "description": "Adobe Flash - Out-of-Bounds Write in Blur Filtering",
           "date": "2018-04-24",
           "date_added": "2018-04-24",
           "date_updated": "2026-12-15",
@@ -5277,7 +5277,7 @@
       "exploits": [
         {
           "edb_id": "44759",
-          "description": "Skia and Firefox - 'SkTDArray' Integer Overflow Out-of-Bounds Write Crash (PoC)",
+          "description": "Skia/Firefox - 'SkTDArray' Integer Overflow Out-of-Bounds Write Crash (PoC)",
           "date": "2018-05-25",
           "date_added": "2018-05-25",
           "date_updated": "2026-12-15",
@@ -5556,7 +5556,7 @@
       "exploits": [
         {
           "edb_id": "47957",
-          "description": "Reliable Datagram Sockets (RDS) - rds_atomic_free_op NULL Pointer Dereference Local Privilege Escalation (LPE) (Metasploit)",
+          "description": "Reliable Datagram Sockets (RDS) - 'rds_atomic_free_op' NULL Pointer Dereference Local Privilege Escalation (LPE) (Metasploit)",
           "date": "2020-01-23",
           "date_added": "2020-01-23",
           "date_updated": "2020-01-23",
@@ -5918,7 +5918,7 @@
       "exploits": [
         {
           "edb_id": "46600",
-          "description": "VMware Workstation 14.1.5 / VMware Player 15.0.2 - Host VMX Process Impersonation Hijack Local Privilege Escalation (LPE)",
+          "description": "VMware Workstation 14.1.5/VMware Player 15.0.2 - Host VMX Process Impersonation Hijack Local Privilege Escalation (LPE)",
           "date": "2019-03-25",
           "date_added": "2019-03-25",
           "date_updated": "2019-03-25",
@@ -8979,7 +8979,7 @@
       "exploits": [
         {
           "edb_id": "44804",
-          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Path Traversal / Upload Bypass",
+          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Directory Traversal / Upload Bypass",
           "date": "2018-05-30",
           "date_added": "2018-05-30",
           "date_updated": "2018-05-30",
@@ -9008,7 +9008,7 @@
       "exploits": [
         {
           "edb_id": "44804",
-          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Path Traversal / Upload Bypass",
+          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Directory Traversal / Upload Bypass",
           "date": "2018-05-30",
           "date_added": "2018-05-30",
           "date_updated": "2018-05-30",
@@ -9037,7 +9037,7 @@
       "exploits": [
         {
           "edb_id": "44804",
-          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Path Traversal / Upload Bypass",
+          "description": "Appnitro MachForm < 4.2.3 - SQL Injection (SQLi) / Directory Traversal / Upload Bypass",
           "date": "2018-05-30",
           "date_added": "2018-05-30",
           "date_updated": "2018-05-30",
@@ -12938,7 +12938,7 @@
       "exploits": [
         {
           "edb_id": "44741",
-          "description": "Microsoft Internet Explorer 11 (Windows 7 x86/x64) - vbscript Code Execution",
+          "description": "Microsoft Internet Explorer 11 (Windows 7 x86/x64) - VBScript Code Execution",
           "date": "2018-05-21",
           "date_added": "2018-05-24",
           "date_updated": "2018-05-24",
@@ -13963,7 +13963,7 @@
       "exploits": [
         {
           "edb_id": "44843",
-          "description": "Jenkins Mailer Plugin < 1.20 - Cross-Site Request Forgery (CSRF) (Send Email)",
+          "description": "Jenkins Mailer Plugin < 1.20 - Send Email Cross-Site Request Forgery (CSRF)",
           "date": "2018-06-05",
           "date_added": "2018-06-05",
           "date_updated": "2018-06-15",
@@ -14832,7 +14832,7 @@
       "exploits": [
         {
           "edb_id": "47748",
-          "description": "Broadcom CA Privilged Access Manager 2.8.2 - Remote Command Execution",
+          "description": "Broadcom CA Privileged Access Manager 2.8.2 - Remote Command Execution",
           "date": "2019-12-05",
           "date_added": "2019-12-05",
           "date_updated": "2019-12-05",
@@ -14859,7 +14859,7 @@
       "exploits": [
         {
           "edb_id": "47748",
-          "description": "Broadcom CA Privilged Access Manager 2.8.2 - Remote Command Execution",
+          "description": "Broadcom CA Privileged Access Manager 2.8.2 - Remote Command Execution",
           "date": "2019-12-05",
           "date_added": "2019-12-05",
           "date_updated": "2019-12-05",
@@ -15562,7 +15562,7 @@
       "exploits": [
         {
           "edb_id": "45790",
-          "description": "blueimp's jQuery 9.22.0 - (Arbitrary) File Upload (Metasploit)",
+          "description": "blueimp's jQuery 9.22.0 - Arbitrary File Upload (Metasploit)",
           "date": "2018-11-06",
           "date_added": "2018-11-06",
           "date_updated": "2018-11-06",
@@ -15933,7 +15933,7 @@
         },
         {
           "edb_id": "45192",
-          "description": "Google Android - Directory Traversal over USB via Injection in blkid Output",
+          "description": "Google Android - Directory Traversal over USB via Injection in 'blkid' Output",
           "date": "2018-08-13",
           "date_added": "2018-08-13",
           "date_updated": "2018-08-13",
@@ -15992,7 +15992,7 @@
       "exploits": [
         {
           "edb_id": "45558",
-          "description": "Google Android - sdcardfs Changes current->fs Without Proper Locking",
+          "description": "Google Android - 'sdcardfs' Changes 'current->fs' Without Proper Locking",
           "date": "2018-10-08",
           "date_added": "2018-10-08",
           "date_updated": "2018-10-08",
@@ -16418,7 +16418,7 @@
       "exploits": [
         {
           "edb_id": "44577",
-          "description": "TBK DVR4104 / DVR4216 - Credentials Leak",
+          "description": "TBK DVR4104/DVR4216 - Credentials Leak",
           "date": "2018-05-02",
           "date_added": "2018-05-03",
           "date_updated": "2018-05-03",
@@ -16479,14 +16479,14 @@
           "date_added": "2018-04-09",
           "date_updated": "2026-12-11",
           "author": "gambler",
-          "type": "local",
+          "type": "remote",
           "platform": "java",
           "port": "",
           "verified": true,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/java/local/44422.py",
+          "file": "exploits/java/remote/44422.py",
           "application_url": "http://www.exploit-db.comh2-2017-06-10.zip",
           "source_url": "https://mthbernardes.github.io/rce/2018/03/14/abusing-h2-database-alias.html",
           "urls": [
@@ -16555,7 +16555,7 @@
       "exploits": [
         {
           "edb_id": "44450",
-          "description": "MikroTik 6.41.4 - FTP daemon Denial of Service (DoS)",
+          "description": "MikroTik 6.41.4 - FTP Daemon Denial of Service (DoS)",
           "date": "2018-04-13",
           "date_added": "2018-04-13",
           "date_updated": "2018-04-13",
@@ -17719,7 +17719,7 @@
       "exploits": [
         {
           "edb_id": "44564",
-          "description": "LibreOffice/Open Office - '.odt' Information Disclosure",
+          "description": "LibreOffice 6.0.3/Apache OpenOffice 4.1.5 - '.odt' Information Disclosure",
           "date": "2018-05-02",
           "date_added": "2018-05-02",
           "date_updated": "2018-05-02",
@@ -17855,7 +17855,7 @@
       "exploits": [
         {
           "edb_id": "44892",
-          "description": "RSLinx Classic and FactoryTalk Linx Gateway - Local Privilege Escalation (LPE)",
+          "description": "RSLinx Classic/FactoryTalk Linx Gateway - Local Privilege Escalation (LPE)",
           "date": "2018-06-13",
           "date_added": "2018-06-13",
           "date_updated": "2018-06-13",
@@ -19619,7 +19619,7 @@
       "exploits": [
         {
           "edb_id": "44794",
-          "description": "NUUO NVRmini2 / NVRsolo - Arbitrary File Upload",
+          "description": "NUUO NVRmini2/NVRsolo - Arbitrary File Upload",
           "date": "2018-05-29",
           "date_added": "2018-05-29",
           "date_updated": "2018-05-29",
@@ -19861,7 +19861,7 @@
       "exploits": [
         {
           "edb_id": "44837",
-          "description": "Pagekit < 1.0.13 - '.svg' Cross-Site Scripting (XSS) Code Generator",
+          "description": "Pagekit <= 1.0.13 - '.svg' Cross-Site Scripting (XSS) Code Generator",
           "date": "2018-06-05",
           "date_added": "2018-06-05",
           "date_updated": "2018-06-05",
@@ -19969,7 +19969,7 @@
       "exploits": [
         {
           "edb_id": "44876",
-          "description": "WebKitGTK+ < 2.21.3 - 'WebKitFaviconDatabase' Denial of Service (DoS) (Metasploit)",
+          "description": "WebKitGTK+ <= 2.21.3 - 'WebKitFaviconDatabase' Denial of Service (DoS) (Metasploit)",
           "date": "2018-06-11",
           "date_added": "2018-06-11",
           "date_updated": "2018-06-12",
@@ -21159,7 +21159,7 @@
       "exploits": [
         {
           "edb_id": "44933",
-          "description": "Intex Router N-150 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Intex Router N-150 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2018-06-25",
           "date_added": "2018-06-25",
           "date_updated": "2026-11-23",
@@ -22302,7 +22302,7 @@
       "exploits": [
         {
           "edb_id": "44938",
-          "description": "Ecessa ShieldLink SL175EHQ < 10.7.4 - Cross-Site Request Forgery (CSRF) (Add Superuser)",
+          "description": "Ecessa ShieldLink SL175EHQ < 10.7.4 - Add Superuser Cross-Site Request Forgery (CSRF)",
           "date": "2018-06-25",
           "date_added": "2018-06-25",
           "date_updated": "2026-11-23",
@@ -23142,7 +23142,7 @@
       "exploits": [
         {
           "edb_id": "45127",
-          "description": "Creatiwity wityCMS 0.6.2 - Cross-Site Request Forgery (CSRF) (Password Change)",
+          "description": "Creatiwity wityCMS 0.6.2 - Password Change Cross-Site Request Forgery (CSRF)",
           "date": "2018-08-02",
           "date_added": "2018-08-02",
           "date_updated": "2018-08-02",
@@ -25737,7 +25737,7 @@
       "exploits": [
         {
           "edb_id": "45264",
-          "description": "RICOH MP C4504ex Printer - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "RICOH MP C4504ex Printer - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2018-08-27",
           "date_added": "2018-08-27",
           "date_updated": "2018-08-27",
@@ -30629,7 +30629,7 @@
       "exploits": [
         {
           "edb_id": "45892",
-          "description": "Abisoft Ticketly 1.0 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Abisoft Ticketly 1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2018-11-20",
           "date_added": "2018-11-20",
           "date_updated": "2026-11-23",
@@ -32024,7 +32024,7 @@
       "exploits": [
         {
           "edb_id": "45941",
-          "description": "DomainMOD 4.11.01 - Owner name Field Cross-Site Scripting (XSS)",
+          "description": "DomainMOD 4.11.01 - Owner Name Field Cross-Site Scripting (XSS)",
           "date": "2018-12-04",
           "date_added": "2018-12-04",
           "date_updated": "2018-12-04",
@@ -32886,7 +32886,7 @@
       "exploits": [
         {
           "edb_id": "46552",
-          "description": "RARLAB WinRAR 5.61 - Path Traversal",
+          "description": "RARLAB WinRAR 5.61 - Directory Traversal",
           "date": "2019-02-22",
           "date_added": "2019-03-16",
           "date_updated": "2019-04-25",
@@ -34169,7 +34169,7 @@
       "exploits": [
         {
           "edb_id": "45894",
-          "description": "Synaccess netBooter NP-0801DU 7.4 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Synaccess netBooter NP-0801DU 7.4 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2018-11-21",
           "date_added": "2018-11-21",
           "date_updated": "2026-12-15",
@@ -34672,7 +34672,7 @@
       "exploits": [
         {
           "edb_id": "44938",
-          "description": "Ecessa ShieldLink SL175EHQ < 10.7.4 - Cross-Site Request Forgery (CSRF) (Add Superuser)",
+          "description": "Ecessa ShieldLink SL175EHQ < 10.7.4 - Add Superuser Cross-Site Request Forgery (CSRF)",
           "date": "2018-06-25",
           "date_added": "2018-06-25",
           "date_updated": "2026-11-23",
@@ -34701,7 +34701,7 @@
       "exploits": [
         {
           "edb_id": "44936",
-          "description": "Ecessa WANWorx WVR-30 < 10.7.4 - Cross-Site Request Forgery (CSRF) (Add Superuser)",
+          "description": "Ecessa WANWorx WVR-30 < 10.7.4 - Add Superuser Cross-Site Request Forgery (CSRF)",
           "date": "2018-06-25",
           "date_added": "2018-06-25",
           "date_updated": "2026-11-23",
@@ -36468,7 +36468,7 @@
       "exploits": [
         {
           "edb_id": "46003",
-          "description": "Exel Password Recovery 8.2.0.0 - Local Buffer Overflow Crash (PoC)",
+          "description": "Excel Password Recovery 8.2.0.0 - Local Buffer Overflow Crash (PoC)",
           "date": "2018-12-18",
           "date_added": "2018-12-18",
           "date_updated": "2026-11-23",

@@ -1030,7 +1030,7 @@
       "exploits": [
         {
           "edb_id": "39959",
-          "description": "Microsoft Windows 7 - 'MS16-062' win32k Bitmap Use-After-Free (UAF) (1)",
+          "description": "Microsoft Windows 7 - 'MS16-062' 'win32k' Bitmap Use-After-Free (UAF) (1)",
           "date": "2016-06-15",
           "date_added": "2016-06-15",
           "date_updated": "2016-06-15",
@@ -1059,7 +1059,7 @@
       "exploits": [
         {
           "edb_id": "39960",
-          "description": "Microsoft Windows 7 - 'MS16-062' win32k Bitmap Use-After-Free (UAF) (2)",
+          "description": "Microsoft Windows 7 - 'MS16-062' 'win32k' Bitmap Use-After-Free (UAF) (2)",
           "date": "2016-06-15",
           "date_added": "2016-06-15",
           "date_updated": "2026-12-15",
@@ -1725,7 +1725,7 @@
       "exploits": [
         {
           "edb_id": "44376",
-          "description": "Advantech WebAccess < 8.1 - webvrpcs DrawSrv.dll Path BwBuildPath Stack-Based Buffer Overflow",
+          "description": "Advantech WebAccess < 8.1 - 'webvrpcs' DrawSrv.dll Path BwBuildPath Stack-Based Buffer Overflow",
           "date": "2018-03-30",
           "date_added": "2018-03-30",
           "date_updated": "2026-12-15",
@@ -4400,7 +4400,7 @@
       "exploits": [
         {
           "edb_id": "39925",
-          "description": "Apple Mac OSX Kernel - NULL Dereference in CoreCaptureResponder Due to Unchecked Return Value",
+          "description": "Apple Mac OSX Kernel - NULL Pointer Dereference in CoreCaptureResponder Due to Unchecked Return Value",
           "date": "2016-06-10",
           "date_added": "2016-06-10",
           "date_updated": "2026-12-15",
@@ -4465,7 +4465,7 @@
       "exploits": [
         {
           "edb_id": "39924",
-          "description": "Apple Mac OSX Kernel - 'IOAccelSharedUserClient2::page_off_resource' NULL Dereference",
+          "description": "Apple Mac OSX Kernel - 'IOAccelSharedUserClient2::page_off_resource' NULL Pointer Dereference",
           "date": "2016-06-10",
           "date_added": "2016-06-10",
           "date_updated": "2026-12-15",
@@ -4558,7 +4558,7 @@
       "exploits": [
         {
           "edb_id": "39927",
-          "description": "Apple Mac OSX Kernel - 'IOHIDDevice::handleReportWithTime' Unchecked enum Cast Out-of-Bounds Read of Object Pointer Crash (PoC)",
+          "description": "Apple Mac OSX Kernel - 'IOHIDDevice::handleReportWithTime' Unchecked Enum Cast Out-of-Bounds Read of Object Pointer Crash (PoC)",
           "date": "2016-06-10",
           "date_added": "2016-06-10",
           "date_updated": "2026-12-15",
@@ -4686,7 +4686,7 @@
       "exploits": [
         {
           "edb_id": "39493",
-          "description": "libxml2 2.9.3 - xmlParserPrintFileContextInternal Heap Buffer Overread",
+          "description": "libxml2 2.9.3 - 'xmlParserPrintFileContextInternal' Heap Buffer Overread",
           "date": "2016-02-24",
           "date_added": "2016-02-24",
           "date_updated": "2016-02-24",
@@ -4713,7 +4713,7 @@
       "exploits": [
         {
           "edb_id": "39491",
-          "description": "libxml2 2.9.3 - xmlDictAddString Heap Buffer Overread",
+          "description": "libxml2 2.9.3 - 'xmlDictAddString' Heap Buffer Overread",
           "date": "2016-02-24",
           "date_added": "2016-02-24",
           "date_updated": "2016-02-24",
@@ -4740,7 +4740,7 @@
       "exploits": [
         {
           "edb_id": "39920",
-          "description": "Apple Mac OSX Kernel - 'GeForce.kext'/'nvCommandQueue::GetHandleIndex' Null Pointer Dereference",
+          "description": "Apple Mac OSX Kernel - 'GeForce.kext'/'nvCommandQueue::GetHandleIndex' NULL Pointer Dereference",
           "date": "2016-06-10",
           "date_added": "2016-06-10",
           "date_updated": "2026-12-15",
@@ -5104,7 +5104,7 @@
         },
         {
           "edb_id": "42484",
-          "description": "Mozilla Firefox < 45.0 - 'nsHtml5TreeBuilder' Use-After-Free (UAF) (EMET 5.52 Bypass)",
+          "description": "Mozilla Firefox < 45.0 - 'nsHtml5TreeBuilder' Use-After-Free (UAF) + EMET 5.52 Bypass",
           "date": "2017-08-18",
           "date_added": "2017-08-18",
           "date_updated": "2026-12-15",
@@ -5184,7 +5184,7 @@
       "exploits": [
         {
           "edb_id": "47114",
-          "description": "Xymon 4.3.25 - useradm Command Execution (Metasploit)",
+          "description": "Xymon 4.3.25 - 'useradm' Command Execution (Metasploit)",
           "date": "2019-07-12",
           "date_added": "2019-07-12",
           "date_updated": "2019-07-12",
@@ -5487,7 +5487,7 @@
       "exploits": [
         {
           "edb_id": "40032",
-          "description": "Symantec AntiVirus - 'CSymLHA::get_header()' dec2lha Remote Stack Buffer Overflow Crash (PoC)",
+          "description": "Symantec AntiVirus - 'CSymLHA::get_header()' 'dec2lha' Remote Stack Buffer Overflow Crash (PoC)",
           "date": "2016-06-29",
           "date_added": "2016-06-29",
           "date_updated": "2016-06-29",
@@ -6100,7 +6100,7 @@
       "exploits": [
         {
           "edb_id": "39539",
-          "description": "Linux Kernel 3.10.0 (CentOS / RHEL 7.1) - visor 'treo_attach' Nullpointer Dereference",
+          "description": "Linux Kernel 3.10.0 (CentOS / RHEL 7.1) - 'visor' 'treo_attach' Nullpointer Dereference",
           "date": "2016-03-09",
           "date_added": "2016-03-09",
           "date_updated": "2016-03-09",
@@ -6512,7 +6512,7 @@
       "exploits": [
         {
           "edb_id": "39569",
-          "description": "OpenSSH 7.2p1 - Authenticated xauth Command Injection",
+          "description": "OpenSSH 7.2p1 - Authenticated 'xauth' Command Injection",
           "date": "2016-03-16",
           "date_added": "2016-03-16",
           "date_updated": "2018-01-11",
@@ -6817,7 +6817,7 @@
       "exploits": [
         {
           "edb_id": "40880",
-          "description": "Microsoft Edge - 'MS16-068' CBase­'Scriptable::Private'­Query­Interface Memory Corruption Crash (PoC)",
+          "description": "Microsoft Edge - 'MS16-068' 'CBaseScriptable::PrivateQueryInterface' Memory Corruption Crash (PoC)",
           "date": "2016-12-06",
           "date_added": "2016-12-06",
           "date_updated": "2026-12-15",
@@ -6970,7 +6970,7 @@
       "exploits": [
         {
           "edb_id": "40797",
-          "description": "Microsoft Edge 11.0.10240.16384 - 'MS16-104' 'CText­Extractor::Get­Block­Text' Out-of-Bounds Read Crash (PoC)",
+          "description": "Microsoft Edge 11.0.10240.16384 - 'MS16-104' 'CTextExtractor::GetBlockText' Out-of-Bounds Read Crash (PoC)",
           "date": "2016-11-21",
           "date_added": "2016-11-21",
           "date_updated": "2026-12-16",
@@ -7174,7 +7174,7 @@
       "exploits": [
         {
           "edb_id": "40238",
-          "description": "Microsoft Word 2013/2016 - 'MS16-099' sprmSdyaTop Denial of Service (DoS)",
+          "description": "Microsoft Word 2013/2016 - 'MS16-099' 'sprmSdyaTop' Denial of Service (DoS)",
           "date": "2016-08-16",
           "date_added": "2016-08-16",
           "date_updated": "2016-08-16",
@@ -7951,7 +7951,7 @@
       "exploits": [
         {
           "edb_id": "40354",
-          "description": "Google Android - libutils UTF16 to UTF8 Conversion Heap Buffer Overflow",
+          "description": "Google Android - 'libutils' UTF16 to UTF8 Conversion Heap Buffer Overflow",
           "date": "2016-09-08",
           "date_added": "2016-09-08",
           "date_updated": "2016-12-21",
@@ -8306,7 +8306,7 @@
       "exploits": [
         {
           "edb_id": "39830",
-          "description": "Adobe Flash - addProperty Use-After-Free (UAF) Crash (PoC)",
+          "description": "Adobe Flash - 'addProperty' Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-05-17",
           "date_added": "2016-05-17",
           "date_updated": "2026-12-15",
@@ -9062,7 +9062,7 @@
       "exploits": [
         {
           "edb_id": "40421",
-          "description": "Adobe Flash - Crash When Freeing Memory After AVC decoding",
+          "description": "Adobe Flash - Crash When Freeing Memory After AVC Decoding",
           "date": "2016-09-23",
           "date_added": "2016-09-23",
           "date_updated": "2026-12-15",
@@ -9548,7 +9548,7 @@
         },
         {
           "edb_id": "39772",
-          "description": "Linux Kernel 4.4.x (Ubuntu 16.04) - 'double-fdput()' bpf(BPF_PROG_LOAD) Local Privilege Escalation (LPE)",
+          "description": "Linux Kernel 4.4.x (Ubuntu 16.04) - 'double-fdput()' 'bpf(BPF_PROG_LOAD)' Local Privilege Escalation (LPE)",
           "date": "2016-05-04",
           "date_added": "2016-05-04",
           "date_updated": "2017-07-14",
@@ -10637,7 +10637,7 @@
       "exploits": [
         {
           "edb_id": "46764",
-          "description": "Netgear DGN2200 / DGND3700 - Admin Credential Disclosure",
+          "description": "Netgear DGN2200/DGND3700 - Admin Credential Disclosure",
           "date": "2019-04-30",
           "date_added": "2019-04-30",
           "date_updated": "2026-11-23",
@@ -11416,7 +11416,7 @@
       "exploits": [
         {
           "edb_id": "41598",
-          "description": "Netgear R7000 1.0.7.2_1.1.93 / R6400 1.0.1.12_1.0.11 - 'cgi-bin' Command Injection (Metasploit)",
+          "description": "Netgear R7000 1.0.7.2_1.1.93/R6400 1.0.1.12_1.0.11 - 'cgi-bin' Command Injection (Metasploit)",
           "date": "2017-03-13",
           "date_added": "2017-03-13",
           "date_updated": "2017-03-14",
@@ -12204,7 +12204,7 @@
       "exploits": [
         {
           "edb_id": "40874",
-          "description": "Google Android - 'android.graphics.Bitmap' Inter-Process munmap with User-Controlled Size",
+          "description": "Google Android - 'android.graphics.Bitmap' Inter-Process 'munmap' with User-Controlled Size",
           "date": "2016-12-06",
           "date_added": "2016-12-06",
           "date_updated": "2016-12-21",
@@ -12669,7 +12669,7 @@
       "exploits": [
         {
           "edb_id": "40270",
-          "description": "WatchGuard Firewalls - 'ESCALATEPLOWMAN' ifconfig Local Privilege Escalation (LPE)",
+          "description": "WatchGuard Firewalls - 'ESCALATEPLOWMAN' 'ifconfig' Local Privilege Escalation (LPE)",
           "date": "2016-08-19",
           "date_added": "2016-08-19",
           "date_updated": "2016-09-15",
@@ -13818,7 +13818,7 @@
       "exploits": [
         {
           "edb_id": "40955",
-          "description": "Apple macOS < 10.12.2 / iOS < 10.2 Kernel - 'io_service_add_notification_ool' ipc_port_t Reference Count Leak / Use-After-Free (UAF) (PoC)",
+          "description": "Apple macOS < 10.12.2 / iOS < 10.2 Kernel - 'io_service_add_notification_ool' 'ipc_port_t' Reference Count Leak / Use-After-Free (UAF) (PoC)",
           "date": "2016-12-22",
           "date_added": "2016-12-22",
           "date_updated": "2026-12-15",
@@ -13972,7 +13972,7 @@
       "exploits": [
         {
           "edb_id": "40954",
-          "description": "Apple macOS 10.12 - Double vm_deallocate in Userspace MIG Code Use-After-Free (UAF) Crash (PoC)",
+          "description": "Apple macOS 10.12 - Double 'vm_deallocate' in Userspace MIG Code Use-After-Free (UAF) Crash (PoC)",
           "date": "2016-12-22",
           "date_added": "2016-12-22",
           "date_updated": "2026-12-15",
@@ -14301,7 +14301,7 @@
       "exploits": [
         {
           "edb_id": "40596",
-          "description": "SPIP <= 3.1.2 - File Enumeration / Path Traversal",
+          "description": "SPIP <= 3.1.2 - File Enumeration / Directory Traversal",
           "date": "2016-10-20",
           "date_added": "2016-10-20",
           "date_updated": "2016-10-20",
@@ -14845,7 +14845,7 @@
       "exploits": [
         {
           "edb_id": "40762",
-          "description": "Linux Kernel 4.8.0-22/3.10.0-327 (Ubuntu 16.10 / Red Hat) - 'keyctl' Null Pointer Dereference",
+          "description": "Linux Kernel 4.8.0-22/3.10.0-327 (Ubuntu 16.10 / Red Hat) - 'keyctl' NULL Pointer Dereference",
           "date": "2016-11-15",
           "date_added": "2016-11-15",
           "date_updated": "2026-12-16",
@@ -15216,7 +15216,7 @@
       "exploits": [
         {
           "edb_id": "40660",
-          "description": "NVIDIA Driver - NvStreamKms 'PsSetCreateProcessNotifyRoutineEx Local Stack Buffer Overflow Callback / Local Privilege Escalation (LPE)",
+          "description": "NVIDIA Driver - NvStreamKms 'PsSetCreateProcessNotifyRoutineEx' Callback Local Stack Buffer Overflow / Local Privilege Escalation (LPE)",
           "date": "2016-10-31",
           "date_added": "2016-10-31",
           "date_updated": "2016-10-31",

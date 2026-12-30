@@ -8,7 +8,7 @@
       "exploits": [
         {
           "edb_id": "47921",
-          "description": "Google Android - 'remap_file_pages()'/'ASHMEM_UNPIN' ashmem Read-Only Bypass",
+          "description": "Google Android - 'remap_file_pages()'/'ASHMEM_UNPIN' 'ashmem' Read-Only Bypass",
           "date": "2020-01-14",
           "date_added": "2020-01-14",
           "date_updated": "2020-01-14",
@@ -246,14 +246,14 @@
           "date_added": "2021-02-08",
           "date_updated": "2026-11-23",
           "author": "Forrest Orr",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/local/49541.html",
+          "file": "exploits/windows/remote/49541.html",
           "application_url": "",
           "source_url": "",
           "urls": [
@@ -267,14 +267,14 @@
           "date_added": "2020-11-17",
           "date_updated": "2020-11-17",
           "author": "maxpl0it",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/local/49062.html",
+          "file": "exploits/windows/remote/49062.html",
           "application_url": "",
           "source_url": "",
           "urls": [
@@ -535,7 +535,7 @@
       "exploits": [
         {
           "edb_id": "48143",
-          "description": "Apache Tomcat - AJP 'Ghostcat File Read/Inclusion",
+          "description": "Apache Tomcat - AJP 'Ghostcat' File Read/Inclusion",
           "date": "2020-02-20",
           "date_added": "2020-02-27",
           "date_updated": "2020-03-02",
@@ -928,7 +928,7 @@
         },
         {
           "edb_id": "49262",
-          "description": "Cisco ASA 9.14.1.10 and FTD 6.6.0.1 - Path Traversal",
+          "description": "Cisco ASA 9.14.1.10/FTD 6.6.0.1 - Directory Traversal",
           "date": "2020-12-15",
           "date_added": "2020-12-15",
           "date_updated": "2026-12-15",
@@ -951,7 +951,7 @@
         },
         {
           "edb_id": "48871",
-          "description": "Cisco ASA and FTD 9.6.4.42 - Directory Traversal",
+          "description": "Cisco ASA/FTD 9.6.4.42 - Directory Traversal",
           "date": "2020-10-12",
           "date_added": "2020-10-12",
           "date_updated": "2026-12-15",
@@ -1341,7 +1341,7 @@
       "exploits": [
         {
           "edb_id": "51248",
-          "description": "Dell EMC Networking PC5500 firmware versions 4.1.0.22 and Cisco Sx/SMB - Information Disclosure",
+          "description": "Dell EMC Networking PC5500 firmware versions 4.1.0.22/Cisco Sx/SMB - Information Disclosure",
           "date": "2023-04-05",
           "date_added": "2023-04-05",
           "date_updated": "2026-12-15",
@@ -2537,7 +2537,7 @@
       "exploits": [
         {
           "edb_id": "49491",
-          "description": "Rapid7 Metasploit Framework 6.0.11 - msfvenom APK Template Command Injection",
+          "description": "Rapid7 Metasploit Framework 6.0.11 - 'msfvenom' APK Template Command Injection",
           "date": "2021-01-28",
           "date_added": "2021-01-28",
           "date_updated": "2021-01-28",
@@ -3440,7 +3440,7 @@
       "exploits": [
         {
           "edb_id": "48151",
-          "description": "WordPress Plugin Tutor LMS 1.5.3 - Cross-Site Request Forgery (CSRF) (Add User)",
+          "description": "WordPress Plugin Tutor LMS 1.5.3 - Add User Cross-Site Request Forgery (CSRF)",
           "date": "2020-03-02",
           "date_added": "2020-03-02",
           "date_updated": "2020-03-02",
@@ -4646,7 +4646,7 @@
       "exploits": [
         {
           "edb_id": "48217",
-          "description": "Sumavision Enhanced Multimedia Router 3.0.4.27 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Sumavision Enhanced Multimedia Router 3.0.4.27 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-03-16",
           "date_added": "2020-03-16",
           "date_updated": "2026-11-23",
@@ -5637,7 +5637,7 @@
         },
         {
           "edb_id": "48491",
-          "description": "Pi-hole <= 4.4 - heisenbergCompensator Blocklist OS Command Execution (Metasploit)",
+          "description": "Pi-hole <= 4.4 - 'heisenbergCompensator' Blocklist OS Command Execution (Metasploit)",
           "date": "2020-05-19",
           "date_added": "2020-05-19",
           "date_updated": "2020-05-19",
@@ -7087,7 +7087,7 @@
       "exploits": [
         {
           "edb_id": "48809",
-          "description": "RAD SecFlow-1v SF_0290_2.3.01.26 - Cross-Site Request Forgery (CSRF) (Reboot)",
+          "description": "RAD SecFlow-1v SF_0290_2.3.01.26 - Reboot Cross-Site Request Forgery (CSRF)",
           "date": "2020-09-14",
           "date_added": "2020-09-14",
           "date_updated": "2020-12-04",
@@ -8178,7 +8178,7 @@
       "exploits": [
         {
           "edb_id": "48652",
-          "description": "SuperMicro IPMI 03.40 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "SuperMicro IPMI 03.40 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-07-08",
           "date_added": "2020-07-08",
           "date_updated": "2020-07-08",
@@ -8199,7 +8199,7 @@
         },
         {
           "edb_id": "48668",
-          "description": "SuperMicro IPMI WebInterface 03.40 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "SuperMicro IPMI WebInterface 03.40 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-07-15",
           "date_added": "2020-07-15",
           "date_updated": "2020-07-15",
@@ -10304,7 +10304,7 @@
       "exploits": [
         {
           "edb_id": "48738",
-          "description": "OSWAPP Warehouse Inventory System 1.0 - Cross-Site Request Forgery (CSRF) (Change Admin Password)",
+          "description": "OSWAPP Warehouse Inventory System 1.0 - Change Admin Password Cross-Site Request Forgery (CSRF)",
           "date": "2020-08-10",
           "date_added": "2020-08-10",
           "date_updated": "2026-11-23",
@@ -10622,7 +10622,7 @@
       "exploits": [
         {
           "edb_id": "48901",
-          "description": "HiSilicon video encoders - Remote Code Execution (RCE) via Unauthenticated Upload of malicious firmware",
+          "description": "HiSilicon video encoders - Remote Code Execution (RCE) via Unauthenticated Upload of Malicious Firmware",
           "date": "2020-10-19",
           "date_added": "2020-10-19",
           "date_updated": "2020-10-19",
@@ -10670,7 +10670,7 @@
       "exploits": [
         {
           "edb_id": "48899",
-          "description": "HiSilicon Video Encoders - Unauthenticated File Disclosure via Path Traversal",
+          "description": "HiSilicon Video Encoders - Unauthenticated File Disclosure via Directory Traversal",
           "date": "2020-10-19",
           "date_added": "2020-10-19",
           "date_updated": "2020-10-19",
@@ -12363,7 +12363,7 @@
       "exploits": [
         {
           "edb_id": "49173",
-          "description": "Anuko Time Tracker <= 1.19.23.5311 - No rate Limit on Password Reset functionality",
+          "description": "Anuko Time Tracker <= 1.19.23.5311 - No Rate Limit on Password Reset Functionality",
           "date": "2020-12-02",
           "date_added": "2020-12-02",
           "date_updated": "2020-12-02",
@@ -16106,7 +16106,7 @@
       "exploits": [
         {
           "edb_id": "48844",
-          "description": "BrightSign Digital Signage Diagnostic Web Server 8.2.26 - File Delete Path Traversal",
+          "description": "BrightSign Digital Signage Diagnostic Web Server 8.2.26 - File Delete Directory Traversal",
           "date": "2020-10-01",
           "date_added": "2020-10-01",
           "date_updated": "2026-12-15",
@@ -16193,7 +16193,7 @@
       "exploits": [
         {
           "edb_id": "48846",
-          "description": "SpinetiX Fusion Digital Signage 3.4.8 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "SpinetiX Fusion Digital Signage 3.4.8 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-10-01",
           "date_added": "2020-10-01",
           "date_updated": "2026-12-15",
@@ -16512,7 +16512,7 @@
       "exploits": [
         {
           "edb_id": "48736",
-          "description": "All-Dynamics Digital Signage System 2.0.2 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "All-Dynamics Digital Signage System 2.0.2 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-08-07",
           "date_added": "2020-08-07",
           "date_updated": "2026-12-15",
@@ -16541,7 +16541,7 @@
       "exploits": [
         {
           "edb_id": "48694",
-          "description": "UBICOD Medivision Digital Signage 1.5.1 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "UBICOD Medivision Digital Signage 1.5.1 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-07-26",
           "date_added": "2020-07-26",
           "date_updated": "2026-12-15",
@@ -16744,7 +16744,7 @@
       "exploits": [
         {
           "edb_id": "48554",
-          "description": "Secure Computing SnapGear Management Console SG560 3.1.5 - Cross-Site Request Forgery (CSRF) (Add Super User)",
+          "description": "Secure Computing SnapGear Management Console SG560 3.1.5 - Add Super User Cross-Site Request Forgery (CSRF)",
           "date": "2020-06-04",
           "date_added": "2020-06-04",
           "date_updated": "2026-12-15",
@@ -20538,7 +20538,7 @@
       "exploits": [
         {
           "edb_id": "48545",
-          "description": "Navigate CMS 2.8.7 - '' Authenticatedsidx' SQL Injection (SQLi)",
+          "description": "Navigate CMS 2.8.7 - 'sidx' Authenticated SQL Injection (SQLi)",
           "date": "2020-06-04",
           "date_added": "2020-06-04",
           "date_updated": "2026-11-23",
@@ -21240,7 +21240,7 @@
       "exploits": [
         {
           "edb_id": "48200",
-          "description": "Wing FTP Server 6.2.6 - Authenticated Cross-Site Request Forgery (CSRF) (Delete Admin)",
+          "description": "Wing FTP Server 6.2.6 - Authenticated Delete Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-03-11",
           "date_added": "2020-03-11",
           "date_updated": "2026-11-23",
@@ -21699,7 +21699,7 @@
       "exploits": [
         {
           "edb_id": "48366",
-          "description": "Edimax EW-7438RPn 1.13 - Cross-Site Request Forgery (CSRF) (MAC Filtering)",
+          "description": "Edimax EW-7438RPn 1.13 - MAC Filtering Cross-Site Request Forgery (CSRF)",
           "date": "2020-04-22",
           "date_added": "2020-04-22",
           "date_updated": "2026-11-23",
@@ -21726,7 +21726,7 @@
       "exploits": [
         {
           "edb_id": "48365",
-          "description": "Edimax EW-7438RPn - Information Disclosure (WiFi Password)",
+          "description": "Edimax EW-7438RPn - WiFi Password Information Disclosure",
           "date": "2020-04-22",
           "date_added": "2020-04-22",
           "date_updated": "2026-11-23",
@@ -22974,7 +22974,7 @@
       "exploits": [
         {
           "edb_id": "48234",
-          "description": "Exagate SYSGuard 6001 - Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "Exagate SYSGuard 6001 - Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2020-03-20",
           "date_added": "2020-03-20",
           "date_updated": "2026-11-23",
@@ -25552,7 +25552,7 @@
       "exploits": [
         {
           "edb_id": "49507",
-          "description": "bloofoxCMS 0.5.2.1 - Cross-Site Request Forgery (CSRF) (Add user)",
+          "description": "bloofoxCMS 0.5.2.1 - Add User Cross-Site Request Forgery (CSRF)",
           "date": "2021-02-01",
           "date_added": "2021-02-01",
           "date_updated": "2026-11-23",

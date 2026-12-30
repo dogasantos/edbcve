@@ -686,7 +686,7 @@
       "exploits": [
         {
           "edb_id": "21432",
-          "description": "BEA Systems WebLogic Server and Express 7.0 - Null Character Denial of Service (DoS)",
+          "description": "BEA Systems WebLogic Server/Express 7.0 - Null Character Denial of Service (DoS)",
           "date": "2002-04-30",
           "date_added": "2002-04-30",
           "date_updated": "2012-09-21",
@@ -3475,7 +3475,7 @@
       "exploits": [
         {
           "edb_id": "21346",
-          "description": "Microsoft Internet Explorer 5/6 / Mozilla 0.8/0.9.x/Opera 5/6 - JavaScript Interpreter Denial of Service (DoS)",
+          "description": "Microsoft Internet Explorer 5/6 / Mozilla 0.8/0.9.x / Opera 5/6 - JavaScript Interpreter Denial of Service (DoS)",
           "date": "2002-03-19",
           "date_added": "2002-03-19",
           "date_updated": "2012-09-17",
@@ -3585,7 +3585,7 @@
       "exploits": [
         {
           "edb_id": "21347",
-          "description": "PHP 3.0.x/4.x - 'move_uploaded_file' open_basedir Circumvention",
+          "description": "PHP 3.0.x/4.x - 'move_uploaded_file' 'open_basedir' Circumvention",
           "date": "2002-03-17",
           "date_added": "2002-03-17",
           "date_updated": "2016-12-02",
@@ -6140,7 +6140,7 @@
         },
         {
           "edb_id": "21501",
-          "description": "QNX Software Systems QNX RTOS 4.25 - dumper Arbitrary File Modification",
+          "description": "QNX Software Systems QNX RTOS 4.25 - 'dumper' Arbitrary File Modification",
           "date": "2002-05-31",
           "date_added": "2002-05-31",
           "date_updated": "2012-09-23",
@@ -6163,7 +6163,7 @@
         },
         {
           "edb_id": "21500",
-          "description": "QNX Software Systems QNX RTOS 4.25 - monitor Arbitrary File Modification",
+          "description": "QNX Software Systems QNX RTOS 4.25 - 'monitor' Arbitrary File Modification",
           "date": "2002-05-31",
           "date_added": "2002-05-31",
           "date_updated": "2012-09-23",
@@ -6662,7 +6662,7 @@
       "exploits": [
         {
           "edb_id": "21569",
-          "description": "Microsoft SQL Server 2000 / Microsoft Jet 4.0 Engine - Unicode Buffer Overflow",
+          "description": "Microsoft SQL Server 2000/Microsoft Jet 4.0 Engine - Unicode Buffer Overflow",
           "date": "2002-06-19",
           "date_added": "2002-06-19",
           "date_updated": "2012-09-28",
@@ -13177,7 +13177,7 @@
       "exploits": [
         {
           "edb_id": "21879",
-          "description": "Sun ONE Starter Kit 2.0 / ASTAware SearchDisc 3.1 - Search Engine Directory Traversal",
+          "description": "Sun ONE Starter Kit 2.0/ASTAware SearchDisc 3.1 - Search Engine Directory Traversal",
           "date": "2002-09-30",
           "date_added": "2002-09-30",
           "date_updated": "2012-10-10",
@@ -17234,7 +17234,7 @@
       "exploits": [
         {
           "edb_id": "21502",
-          "description": "QNX Software Systems QNX RTOS 4.25/6.1 - su Password Hash Disclosure",
+          "description": "QNX Software Systems QNX RTOS 4.25/6.1 - 'su' Password Hash Disclosure",
           "date": "2002-06-03",
           "date_added": "2002-06-03",
           "date_updated": "2012-09-23",
@@ -19483,7 +19483,7 @@
       "exploits": [
         {
           "edb_id": "21539",
-          "description": "Netscape 4.x/6.x/Mozilla 0.9.x - Malformed Email POP3 Denial of Service (DoS)",
+          "description": "Netscape 4.x/6.x / Mozilla 0.9.x - Malformed Email POP3 Denial of Service (DoS)",
           "date": "2002-06-12",
           "date_added": "2002-06-12",
           "date_updated": "2012-09-26",

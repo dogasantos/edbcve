@@ -17,7 +17,7 @@
 |:---:|:---:|:---:|:---:|
 | **28,160** | **30,250** | **76%** | **1999–2026** |
 
-<sub>Data last changed on 2026-12-29.</sub>
+<sub>Data last changed on 2026-12-30.</sub>
 <!-- summary:end -->
 
 <img alt="Column chart of CVEs with a public exploit in Exploit-DB, by CVE year. The counts are in data/stats.json." src="assets/cves-by-year.svg" width="100%">
@@ -131,7 +131,7 @@ In the `metadata` of `exploitdb_cves.json`, `total_exploits` counts CVE and expl
 | 2026-10-22 | CVE-2026-109618 +1 | [PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52704) | remote | php |
 | 2026-10-21 | CVE-2026-18963 | [Keycloak 26.7.2 - Unauthenticated Account Takeover](https://www.exploit-db.com/exploits/52699) | webapps | multiple |
 | 2026-10-21 | CVE-2024-26503 | [GUnet Open eClass 3.15 - Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52698) | webapps | multiple |
-| 2026-10-01 | CVE-2026-87902 | [WordPress 7.0.2 - Path Travesal](https://www.exploit-db.com/exploits/52690) | webapps | multiple |
+| 2026-10-01 | CVE-2026-87902 | [WordPress 7.0.2 - Directory Traversal](https://www.exploit-db.com/exploits/52690) | webapps | multiple |
 | 2026-10-01 | CVE-2026-100885 | [Krayin CRM 2.2.4 - Insecure Direct Object Reference (IDOR)](https://www.exploit-db.com/exploits/52687) | webapps | multiple |
 | 2026-10-01 | CVE-2026-69137 | [SuiteCRM 8.10.1 - Authenticated Server-Side Request Forgery (SSRF)](https://www.exploit-db.com/exploits/52686) | webapps | multiple |
 | 2026-10-01 | CVE-2026-40297 | [InvoicePlane 1.7.1 - Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52685) | webapps | multiple |

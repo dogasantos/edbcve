@@ -3801,7 +3801,7 @@
       "exploits": [
         {
           "edb_id": "3112",
-          "description": "eIQnetworks Network Security Analyzer - Null Pointer Dereference",
+          "description": "eIQnetworks Network Security Analyzer - NULL Pointer Dereference",
           "date": "2007-01-10",
           "date_added": "2007-01-09",
           "date_updated": "2016-09-20",
@@ -8185,7 +8185,7 @@
           "date_added": "2007-01-29",
           "date_updated": "2013-11-11",
           "author": "Andres Tarasco Acuna",
-          "type": "remote",
+          "type": "local",
           "platform": "windows",
           "port": "",
           "verified": true,
@@ -8194,7 +8194,7 @@
           "references": [
             "OSVDB-38119"
           ],
-          "file": "exploits/windows/remote/29538.c",
+          "file": "exploits/windows/local/29538.c",
           "application_url": "",
           "source_url": "https://www.securityfocus.com/bid/22301/info",
           "urls": [
@@ -8238,7 +8238,7 @@
       "exploits": [
         {
           "edb_id": "29555",
-          "description": "Apple Mac OSX 10.4.x - Safari window.console.log Format String Crash (PoC)",
+          "description": "Apple Mac OSX 10.4.x - Safari 'window.console.log' Format String Crash (PoC)",
           "date": "2007-01-30",
           "date_added": "2007-01-30",
           "date_updated": "2013-11-13",
@@ -8754,7 +8754,7 @@
       "exploits": [
         {
           "edb_id": "3224",
-          "description": "Intel 2200BG 802.11 - disassociation packet Kernel Memory Corruption Crash (PoC)",
+          "description": "Intel 2200BG 802.11 - Disassociation Packet Kernel Memory Corruption Crash (PoC)",
           "date": "2007-01-29",
           "date_added": "2007-01-28",
           "date_updated": "2011-04-28",
@@ -9217,7 +9217,7 @@
       "exploits": [
         {
           "edb_id": "3985",
-          "description": "Apple Mac OS X 10.4.8 - pppd Plugin Loading Local Privilege Escalation (LPE)",
+          "description": "Apple Mac OS X 10.4.8 - 'pppd' Plugin Loading Local Privilege Escalation (LPE)",
           "date": "2007-05-25",
           "date_added": "2007-05-24",
           "date_updated": "2016-10-05",
@@ -9294,7 +9294,7 @@
       "exploits": [
         {
           "edb_id": "3257",
-          "description": "Chicken of the VNC 2.0 - Remote Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Chicken of the VNC 2.0 - Remote NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2007-02-02",
           "date_added": "2007-02-01",
           "date_updated": "2016-09-27",
@@ -9931,7 +9931,7 @@
       "exploits": [
         {
           "edb_id": "3272",
-          "description": "Microsoft Internet Explorer 6 - 'mshtml.dll' Null Pointer Dereference",
+          "description": "Microsoft Internet Explorer 6 - 'mshtml.dll' NULL Pointer Dereference",
           "date": "2007-02-05",
           "date_added": "2007-02-04",
           "date_updated": "2016-09-27",
@@ -17586,7 +17586,7 @@
       "exploits": [
         {
           "edb_id": "29781",
-          "description": "Linux Kernel 2.6.x - IPv6_SockGlue.c Null Pointer Dereference / Kernel Memory Disclosure",
+          "description": "Linux Kernel 2.6.x - IPv6_SockGlue.c NULL Pointer Dereference / Kernel Memory Disclosure",
           "date": "2007-03-26",
           "date_added": "2007-03-26",
           "date_updated": "2016-09-06",
@@ -19203,7 +19203,7 @@
       "exploits": [
         {
           "edb_id": "29746",
-          "description": "Horde Framework and IMP 2.x/3.x - Cleanup Cron Script Arbitrary File Deletion",
+          "description": "Horde Framework/IMP 2.x/3.x - Cleanup Cron Script Arbitrary File Deletion",
           "date": "2007-03-15",
           "date_added": "2007-03-15",
           "date_updated": "2013-11-21",
@@ -25137,7 +25137,7 @@
       "exploits": [
         {
           "edb_id": "29801",
-          "description": "PHP 5.2.1 - 'session.save_path' TMPDIR open_basedir Restriction Bypass",
+          "description": "PHP 5.2.1 - 'session.save_path' TMPDIR 'open_basedir' Restriction Bypass",
           "date": "2007-03-28",
           "date_added": "2007-03-28",
           "date_updated": "2013-11-25",
@@ -29312,7 +29312,7 @@
       "exploits": [
         {
           "edb_id": "3778",
-          "description": "WEBInsta FM <= 0.1.4 - 'login.php' absolute_path Remote File Inclusion (RFI)",
+          "description": "WEBInsta FM <= 0.1.4 - 'login.php' 'absolute_path' Remote File Inclusion (RFI)",
           "date": "2007-04-23",
           "date_added": "2007-04-22",
           "date_updated": "2016-09-30",
@@ -30882,7 +30882,7 @@
         },
         {
           "edb_id": "3792",
-          "description": "Cisco Linksys SPA941 - Remote Reboot (Denial of Service)",
+          "description": "Cisco Linksys SPA941 - Remote Reboot Denial of Service (DoS)",
           "date": "2007-04-24",
           "date_added": "2007-04-23",
           "date_updated": "",
@@ -32562,7 +32562,7 @@
       "exploits": [
         {
           "edb_id": "3812",
-          "description": "Adobe Photoshop CS2/CS3/Corel Paint Shop Pro 11.20 - '.png' Local Buffer Overflow",
+          "description": "Adobe Photoshop CS2/CS3 / Corel Paint Shop Pro 11.20 - '.png' Local Buffer Overflow",
           "date": "2007-04-27",
           "date_added": "2007-04-26",
           "date_updated": "2026-12-15",
@@ -32596,7 +32596,7 @@
       "exploits": [
         {
           "edb_id": "3812",
-          "description": "Adobe Photoshop CS2/CS3/Corel Paint Shop Pro 11.20 - '.png' Local Buffer Overflow",
+          "description": "Adobe Photoshop CS2/CS3 / Corel Paint Shop Pro 11.20 - '.png' Local Buffer Overflow",
           "date": "2007-04-27",
           "date_added": "2007-04-26",
           "date_updated": "2026-12-15",
@@ -34457,7 +34457,7 @@
       "exploits": [
         {
           "edb_id": "29962",
-          "description": "OTRS 2.0.4 - index.pl Cross-Site Scripting (XSS)",
+          "description": "OTRS 2.0.4 - 'index.pl' Cross-Site Scripting (XSS)",
           "date": "2007-05-07",
           "date_added": "2007-05-07",
           "date_updated": "2013-12-02",
@@ -35071,7 +35071,7 @@
         },
         {
           "edb_id": "6749",
-          "description": "Nuked-klaN 1.7.7 / SP4.4 - SQL Injection (SQLi) / Remote Code Execution (RCE)",
+          "description": "Nuked-klaN 1.7.7/SP4.4 - SQL Injection (SQLi) / Remote Code Execution (RCE)",
           "date": "2008-10-14",
           "date_added": "2008-10-13",
           "date_updated": "",
@@ -40796,7 +40796,7 @@
       "exploits": [
         {
           "edb_id": "3993",
-          "description": "Microsoft Internet Explorer 6 / Ademco co. ltd. ATNBaseLoader100 Module - 'Send485CMD' Remote Buffer Overflow",
+          "description": "Microsoft Internet Explorer 6/Ademco co. ltd. ATNBaseLoader100 Module - 'Send485CMD' Remote Buffer Overflow",
           "date": "2007-05-26",
           "date_added": "2007-05-25",
           "date_updated": "2016-10-05",
@@ -41719,7 +41719,7 @@
         },
         {
           "edb_id": "16857",
-          "description": "Alcatel-Lucent OmniPCX Enterprise <= 7.1 - masterCGI Arbitrary Command Execution (Metasploit)",
+          "description": "Alcatel-Lucent OmniPCX Enterprise <= 7.1 - 'masterCGI' Arbitrary Command Execution (Metasploit)",
           "date": "2010-10-05",
           "date_added": "2010-10-05",
           "date_updated": "2011-03-06",
@@ -41744,7 +41744,7 @@
         },
         {
           "edb_id": "10031",
-          "description": "Alcatel-Lucent OmniPCX Enterprise Communication Server <= 7.1 - masterCGI Command Injection (Metasploit)",
+          "description": "Alcatel-Lucent OmniPCX Enterprise Communication Server <= 7.1 - 'masterCGI' Command Injection (Metasploit)",
           "date": "2007-09-17",
           "date_added": "2007-09-16",
           "date_updated": "",
@@ -46812,7 +46812,7 @@
       "exploits": [
         {
           "edb_id": "4118",
-          "description": "RealNetworks RealPlayer/HelixPlayer - SMIL wallclock Stack Buffer Overflow Crash (PoC)",
+          "description": "RealNetworks RealPlayer/HelixPlayer - SMIL 'wallclock' Stack Buffer Overflow Crash (PoC)",
           "date": "2007-06-27",
           "date_added": "2007-06-26",
           "date_updated": "2016-10-05",
@@ -47402,7 +47402,7 @@
       "exploits": [
         {
           "edb_id": "30251",
-          "description": "GD Graphics Library 2.0.34 - 'libgd' gdImageCreateXbm Function Unspecified Denial of Service (DoS)",
+          "description": "GD Graphics Library 2.0.34 - 'libgd' 'gdImageCreateFromXbm' Function Unspecified Denial of Service (DoS)",
           "date": "2007-06-26",
           "date_added": "2007-06-26",
           "date_updated": "2013-12-13",
@@ -48568,7 +48568,7 @@
       "exploits": [
         {
           "edb_id": "30260",
-          "description": "Yoggie Pico and Pico Pro Backticks - Remote Code Execution (RCE)",
+          "description": "Yoggie Pico/Pico Pro Backticks - Remote Code Execution (RCE)",
           "date": "2007-07-02",
           "date_added": "2007-07-02",
           "date_updated": "2013-12-13",
@@ -49053,6 +49053,29 @@
           ]
         },
         {
+          "edb_id": "30273",
+          "description": "AdventNet OpManager 6/7 - 'reports/ReportViewAction.do' Multiple Cross-Site Scripting (XSS)",
+          "date": "2007-07-04",
+          "date_added": "2007-07-04",
+          "date_updated": "2013-12-13",
+          "author": "Lostmon",
+          "type": "webapps",
+          "platform": "jsp",
+          "port": "",
+          "verified": true,
+          "tags": [],
+          "aliases": "",
+          "references": [
+            "OSVDB-37823"
+          ],
+          "file": "exploits/jsp/webapps/30273.txt",
+          "application_url": "",
+          "source_url": "https://www.securityfocus.com/bid/24767/info",
+          "urls": [
+            "https://www.exploit-db.com/exploits/30273"
+          ]
+        },
+        {
           "edb_id": "30272",
           "description": "AdventNet OpManager 6/7 - 'traceRoute.do?name' Cross-Site Scripting (XSS)",
           "date": "2007-07-04",
@@ -49073,29 +49096,6 @@
           "source_url": "https://www.securityfocus.com/bid/24767/info",
           "urls": [
             "https://www.exploit-db.com/exploits/30272"
-          ]
-        },
-        {
-          "edb_id": "30273",
-          "description": "AdventNet OpManager 6/7 - reports/ReportViewAction.do Multiple Cross-Site Scripting (XSS)",
-          "date": "2007-07-04",
-          "date_added": "2007-07-04",
-          "date_updated": "2013-12-13",
-          "author": "Lostmon",
-          "type": "webapps",
-          "platform": "jsp",
-          "port": "",
-          "verified": true,
-          "tags": [],
-          "aliases": "",
-          "references": [
-            "OSVDB-37823"
-          ],
-          "file": "exploits/jsp/webapps/30273.txt",
-          "application_url": "",
-          "source_url": "https://www.securityfocus.com/bid/24767/info",
-          "urls": [
-            "https://www.exploit-db.com/exploits/30273"
           ]
         }
       ]
@@ -49947,7 +49947,7 @@
       "exploits": [
         {
           "edb_id": "30285",
-          "description": "Microsoft Internet Explorer and Mozilla Firefox - URI Handler Command Injection",
+          "description": "Microsoft Internet Explorer/Mozilla Firefox - URI Handler Command Injection",
           "date": "2007-07-10",
           "date_added": "2007-07-10",
           "date_updated": "2026-12-15",
@@ -50325,7 +50325,7 @@
       "exploits": [
         {
           "edb_id": "30291",
-          "description": "ClamAV < 0.91/UnRAR 3.70 - '.RAR' Handling Remote Null Pointer Dereference",
+          "description": "ClamAV < 0.91/UnRAR 3.70 - '.RAR' Handling Remote NULL Pointer Dereference",
           "date": "2007-07-11",
           "date_added": "2007-07-11",
           "date_updated": "2013-12-16",
@@ -52820,7 +52820,7 @@
       "exploits": [
         {
           "edb_id": "4218",
-          "description": "PHP 5.2.3 Win32std - 'win_shell_execute' Safe Mode / disable_functions Bypass",
+          "description": "PHP 5.2.3 Win32std - 'win_shell_execute' Safe Mode / 'disable_functions' Bypass",
           "date": "2007-07-24",
           "date_added": "2007-07-23",
           "date_updated": "2020-02-14",
@@ -53009,7 +53009,7 @@
         },
         {
           "edb_id": "4227",
-          "description": "PHP 5.2.3 - 'PHP_gd2.dll' imagepsloadfont Local Buffer Overflow Crash (PoC)",
+          "description": "PHP 5.2.3 - 'PHP_gd2.dll' 'imagepsloadfont' Local Buffer Overflow Crash (PoC)",
           "date": "2007-07-26",
           "date_added": "2007-07-25",
           "date_updated": "2016-12-01",
@@ -55138,7 +55138,7 @@
       "exploits": [
         {
           "edb_id": "30452",
-          "description": "Joomla! Component J! Reactions 1.8.1 - comPath Remote File Inclusion (RFI)",
+          "description": "Joomla! Component J! Reactions 1.8.1 - 'comPath' Remote File Inclusion (RFI)",
           "date": "2007-08-04",
           "date_added": "2007-08-04",
           "date_updated": "2013-12-24",
@@ -57435,7 +57435,7 @@
       "exploits": [
         {
           "edb_id": "30766",
-          "description": "GNU TAR 1.15.91 / cpio 2.5.90 - 'safer_name_suffix' Remote Denial of Service (DoS)",
+          "description": "GNU TAR 1.15.91/cpio 2.5.90 - 'safer_name_suffix' Remote Denial of Service (DoS)",
           "date": "2007-11-14",
           "date_added": "2007-11-14",
           "date_updated": "2017-11-14",
@@ -57783,7 +57783,7 @@
       "exploits": [
         {
           "edb_id": "4304",
-          "description": "PHP 5.2.3 - php_ntuser 'ntuser_getuserlist()' Local Buffer Overflow Crash (PoC)",
+          "description": "PHP 5.2.3 - 'php_ntuser' 'ntuser_getuserlist()' Local Buffer Overflow Crash (PoC)",
           "date": "2007-08-23",
           "date_added": "2007-08-22",
           "date_updated": "2016-10-12",
@@ -58094,7 +58094,7 @@
       "exploits": [
         {
           "edb_id": "30526",
-          "description": "Vavoom 1.24 - sv_main.cpp Say Command Remote Format String Crash (PoC)",
+          "description": "Vavoom 1.24 - 'sv_main.cpp' Say Command Remote Format String Crash (PoC)",
           "date": "2007-08-24",
           "date_added": "2007-08-24",
           "date_updated": "2013-12-27",
@@ -58570,7 +58570,7 @@
       "exploits": [
         {
           "edb_id": "30605",
-          "description": "Linux Kernel 2.6.x - ALSA snd-page-alloc Local Proc File Information Disclosure",
+          "description": "Linux Kernel 2.6.x - ALSA 'snd-page-alloc' Local Proc File Information Disclosure",
           "date": "2007-09-21",
           "date_added": "2007-09-21",
           "date_updated": "2016-09-06",
@@ -59126,7 +59126,7 @@
         },
         {
           "edb_id": "4328",
-          "description": "Postcast Server Pro 3.0.61 / Quiksoft EasyMail - 'emsmtp.dll 6.0.1' Remote Buffer Overflow",
+          "description": "Postcast Server Pro 3.0.61/Quiksoft EasyMail - 'emsmtp.dll 6.0.1' Remote Buffer Overflow",
           "date": "2007-08-28",
           "date_added": "2007-08-27",
           "date_updated": "",
@@ -59302,7 +59302,7 @@
       "exploits": [
         {
           "edb_id": "30541",
-          "description": "Cisco CallManager 4.2 / CUCM 4.2 - Logon Page 'lang' SQL Injection (SQLi)",
+          "description": "Cisco CallManager 4.2/CUCM 4.2 - Logon Page 'lang' SQL Injection (SQLi)",
           "date": "2007-08-29",
           "date_added": "2007-08-29",
           "date_updated": "2017-06-22",
@@ -59712,7 +59712,7 @@
       "exploits": [
         {
           "edb_id": "10557",
-          "description": "PHP 5.2.12/5.3.1 - 'symlink()' open_basedir Bypass",
+          "description": "PHP 5.2.12/5.3.1 - 'symlink()' 'open_basedir' Bypass",
           "date": "2009-12-19",
           "date_added": "2009-12-18",
           "date_updated": "",
@@ -63761,7 +63761,7 @@
       "exploits": [
         {
           "edb_id": "4432",
-          "description": "Sun jre1.6.0_X - isInstalled.dnsResolve Function Overflow Crash (PoC)",
+          "description": "Sun jre1.6.0_X - 'isInstalled.dnsResolve' Function Overflow Crash (PoC)",
           "date": "2007-09-19",
           "date_added": "2007-09-18",
           "date_updated": "2016-10-19",
@@ -66165,7 +66165,7 @@
       "exploits": [
         {
           "edb_id": "4516",
-          "description": "Sun Solaris 8/9/10 (SPARC/x86) - fifofs I_PEEK Kernel Memory Disclosure",
+          "description": "Sun Solaris 8/9/10 (SPARC/x86) - 'fifofs' I_PEEK Kernel Memory Disclosure",
           "date": "2007-10-10",
           "date_added": "2007-10-09",
           "date_updated": "2026-12-11",
@@ -68776,7 +68776,7 @@
       "exploits": [
         {
           "edb_id": "4517",
-          "description": "PHP 5.2.4 ionCube - 'ioncube_read_file' Safe Mode / disable_functions Bypass",
+          "description": "PHP 5.2.4 ionCube - 'ioncube_read_file' Safe Mode / 'disable_functions' Bypass",
           "date": "2007-10-11",
           "date_added": "2007-10-10",
           "date_updated": "2020-02-14",
@@ -70831,7 +70831,7 @@
       "exploits": [
         {
           "edb_id": "4553",
-          "description": "PHP 5.x COM - Safe Mode / disable_functions Bypass",
+          "description": "PHP 5.x COM - Safe Mode / 'disable_functions' Bypass",
           "date": "2007-10-22",
           "date_added": "2007-10-21",
           "date_updated": "2020-02-14",
@@ -70889,7 +70889,7 @@
       "exploits": [
         {
           "edb_id": "31114",
-          "description": "Adobe Acrobat and Reader 8.1.1 - Multiple Arbitrary Code Execution / Security Vulnerabilities",
+          "description": "Adobe Acrobat/Reader 8.1.1 - Multiple Arbitrary Code Execution / Security Vulnerabilities",
           "date": "2008-02-06",
           "date_added": "2008-02-06",
           "date_updated": "2026-12-15",
@@ -77634,7 +77634,7 @@
       "exploits": [
         {
           "edb_id": "30905",
-          "description": "Adobe Flash Player 8.0.34.0/9.0.x - 'main.swf?baseurl' asfunction: Protocol Handler Cross-Site Scripting (XSS)",
+          "description": "Adobe Flash Player 8.0.34.0/9.0.x - 'main.swf?baseurl' 'asfunction:' Protocol Handler Cross-Site Scripting (XSS)",
           "date": "2007-12-18",
           "date_added": "2007-12-18",
           "date_updated": "2026-12-15",
@@ -80183,7 +80183,7 @@
       "exploits": [
         {
           "edb_id": "4748",
-          "description": "NetWin SurgeMail 38k4 - webmail Host Header Buffer Overflow Crash (PoC)",
+          "description": "NetWin SurgeMail 38k4 - Webmail Host Header Buffer Overflow Crash (PoC)",
           "date": "2007-12-18",
           "date_added": "2007-12-17",
           "date_updated": "",

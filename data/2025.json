@@ -2283,7 +2283,7 @@
       "exploits": [
         {
           "edb_id": "52369",
-          "description": "Node.js 24.x - Path Traversal",
+          "description": "Node.js 24.x - Directory Traversal",
           "date": "2025-07-16",
           "date_added": "2025-07-16",
           "date_updated": "2025-07-16",
@@ -2363,27 +2363,6 @@
       "exploit_count": 2,
       "exploits": [
         {
-          "edb_id": "52337",
-          "description": "Microsoft Excel LTSC 2024 - Remote Code Execution (RCE)",
-          "date": "2025-06-20",
-          "date_added": "2025-06-20",
-          "date_updated": "2026-11-23",
-          "author": "nu11secur1ty",
-          "type": "local",
-          "platform": "windows",
-          "port": "",
-          "verified": false,
-          "tags": [],
-          "aliases": "",
-          "references": [],
-          "file": "exploits/windows/local/52337.txt",
-          "application_url": "",
-          "source_url": "",
-          "urls": [
-            "https://www.exploit-db.com/exploits/52337"
-          ]
-        },
-        {
           "edb_id": "52332",
           "description": "Microsoft Excel Use After Free - Local Code Execution",
           "date": "2025-06-15",
@@ -2402,6 +2381,27 @@
           "source_url": "",
           "urls": [
             "https://www.exploit-db.com/exploits/52332"
+          ]
+        },
+        {
+          "edb_id": "52337",
+          "description": "Microsoft Excel LTSC 2024 - Remote Code Execution (RCE)",
+          "date": "2025-06-20",
+          "date_added": "2025-06-20",
+          "date_updated": "2026-11-23",
+          "author": "nu11secur1ty",
+          "type": "remote",
+          "platform": "windows",
+          "port": "",
+          "verified": false,
+          "tags": [],
+          "aliases": "",
+          "references": [],
+          "file": "exploits/windows/remote/52337.txt",
+          "application_url": "",
+          "source_url": "",
+          "urls": [
+            "https://www.exploit-db.com/exploits/52337"
           ]
         }
       ]
@@ -3876,7 +3876,7 @@
       "exploits": [
         {
           "edb_id": "42023",
-          "description": "Serviio Media Server - checkStreamUrl Command Execution (Metasploit)",
+          "description": "Serviio Media Server - 'checkStreamUrl' Command Execution (Metasploit)",
           "date": "2017-05-17",
           "date_added": "2017-05-17",
           "date_updated": "2026-12-15",
@@ -5394,14 +5394,14 @@
           "date_added": "2025-06-20",
           "date_updated": "2026-11-23",
           "author": "nu11secur1ty",
-          "type": "local",
+          "type": "remote",
           "platform": "windows",
           "port": "",
           "verified": false,
           "tags": [],
           "aliases": "",
           "references": [],
-          "file": "exploits/windows/local/52337.txt",
+          "file": "exploits/windows/remote/52337.txt",
           "application_url": "",
           "source_url": "",
           "urls": [
@@ -6533,7 +6533,7 @@
       "exploits": [
         {
           "edb_id": "52557",
-          "description": "FlowiseAI Flowise < 3.0.5 - 'forgot-password' Missing Authentication for Critical Function",
+          "description": "FlowiseAI Flowise <= 3.0.5 - 'forgot-password' Missing Authentication for Critical Function",
           "date": "2026-05-13",
           "date_added": "2026-05-13",
           "date_updated": "2026-12-15",
@@ -6589,7 +6589,7 @@
       "exploits": [
         {
           "edb_id": "52461",
-          "description": "esm-dev 136 - Path Traversal",
+          "description": "esm-dev 136 - Directory Traversal",
           "date": "2025-12-16",
           "date_added": "2025-12-16",
           "date_updated": "2026-12-15",

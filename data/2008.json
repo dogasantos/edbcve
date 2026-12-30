@@ -5053,7 +5053,7 @@
       "exploits": [
         {
           "edb_id": "4935",
-          "description": "OpenBSD 4.2 - 'rtlabel_id2name()' Local Null Pointer Dereference Denial of Service (DoS)",
+          "description": "OpenBSD 4.2 - 'rtlabel_id2name()' Local NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-01-18",
           "date_added": "2008-01-17",
           "date_updated": "2016-11-09",
@@ -5701,7 +5701,7 @@
       "exploits": [
         {
           "edb_id": "4952",
-          "description": "boastMachine <= 3.1 - 'mail.php' id SQL Injection (SQLi)",
+          "description": "boastMachine <= 3.1 - 'mail.php' 'id' SQL Injection (SQLi)",
           "date": "2008-01-21",
           "date_added": "2008-01-20",
           "date_updated": "",
@@ -11598,7 +11598,7 @@
       "exploits": [
         {
           "edb_id": "31148",
-          "description": "Opium OPI Server and CyanPrintIP - Format String / Denial of Service (DoS)",
+          "description": "Opium OPI Server/CyanPrintIP - Format String / Denial of Service (DoS)",
           "date": "2008-02-11",
           "date_added": "2008-02-11",
           "date_updated": "2014-01-28",
@@ -15211,7 +15211,7 @@
       "exploits": [
         {
           "edb_id": "31298",
-          "description": "Packeteer PacketShaper and PolicyCenter 8.2.2 - 'FILELIST' Cross-Site Scripting (XSS)",
+          "description": "Packeteer PacketShaper/PolicyCenter 8.2.2 - 'FILELIST' Cross-Site Scripting (XSS)",
           "date": "2008-02-25",
           "date_added": "2008-02-25",
           "date_updated": "2014-01-30",
@@ -15588,7 +15588,7 @@
       "exploits": [
         {
           "edb_id": "31300",
-          "description": "NetWin SurgeMail and WebMail 3.0 - 'Page' Remote Format String",
+          "description": "NetWin SurgeMail/WebMail 3.0 - 'Page' Remote Format String",
           "date": "2008-02-25",
           "date_added": "2008-02-25",
           "date_updated": "2014-02-05",
@@ -15880,7 +15880,7 @@
       "exploits": [
         {
           "edb_id": "6330",
-          "description": "Microsoft Windows - GDI (CreateDIBPatternBrushPt) Heap Buffer Overflow (PoC)",
+          "description": "Microsoft Windows - GDI 'CreateDIBPatternBrushPt' Heap Buffer Overflow (PoC)",
           "date": "2008-08-29",
           "date_added": "2008-08-28",
           "date_updated": "2026-12-15",
@@ -16729,7 +16729,7 @@
       "exploits": [
         {
           "edb_id": "5142",
-          "description": "DESlock+ <= 3.2.6 - 'DLMFENC.sys' Local Kernel Ring0 link list zero Crash (PoC)",
+          "description": "DESlock+ <= 3.2.6 - 'DLMFENC.sys' Local Kernel Ring0 Link List Zero Crash (PoC)",
           "date": "2008-02-18",
           "date_added": "2008-02-17",
           "date_updated": "",
@@ -16758,7 +16758,7 @@
       "exploits": [
         {
           "edb_id": "5143",
-          "description": "DESlock+ <= 3.2.6 - Local Kernel Ring0 link list zero SYSTEM",
+          "description": "DESlock+ <= 3.2.6 - Local Kernel Ring0 Link List Zero SYSTEM",
           "date": "2008-02-18",
           "date_added": "2008-02-17",
           "date_updated": "",
@@ -16787,7 +16787,7 @@
       "exploits": [
         {
           "edb_id": "5144",
-          "description": "DESlock+ <= 3.2.6 - 'DLMFDISK.sy's Local Kernel Ring0 SYSTEM",
+          "description": "DESlock+ <= 3.2.6 - 'DLMFDISK.sys' Local Kernel Ring0 SYSTEM",
           "date": "2008-02-18",
           "date_added": "2008-02-17",
           "date_updated": "",
@@ -17762,7 +17762,7 @@
       "exploits": [
         {
           "edb_id": "31396",
-          "description": "lighttpd 1.4.x - mod_userdir Information Disclosure",
+          "description": "lighttpd 1.4.x - 'mod_userdir' Information Disclosure",
           "date": "2008-03-12",
           "date_added": "2008-03-12",
           "date_updated": "2014-02-04",
@@ -18595,7 +18595,7 @@
       "exploits": [
         {
           "edb_id": "31322",
-          "description": "PHP-Nuke Johannes Hass 'Gaestebuch 2.2 Module - 'id' SQL Injection (SQLi)",
+          "description": "PHP-Nuke Johannes Hass Gaestebuch 2.2 Module - 'id' SQL Injection (SQLi)",
           "date": "2008-03-01",
           "date_added": "2008-03-01",
           "date_updated": "2014-01-31",
@@ -26038,7 +26038,7 @@
       "exploits": [
         {
           "edb_id": "5458",
-          "description": "xine-lib 1.1.12 - NSF demuxer Stack Buffer Overflow Crash (PoC)",
+          "description": "xine-lib 1.1.12 - NSF Demuxer Stack Buffer Overflow Crash (PoC)",
           "date": "2008-04-16",
           "date_added": "2008-04-15",
           "date_updated": "2016-11-24",
@@ -27716,7 +27716,7 @@
       "exploits": [
         {
           "edb_id": "5472",
-          "description": "SubEdit Player build 4066 - subtitle Buffer Overflow Crash (PoC)",
+          "description": "SubEdit Player build 4066 - Subtitle Buffer Overflow Crash (PoC)",
           "date": "2008-04-19",
           "date_added": "2008-04-18",
           "date_updated": "",
@@ -32391,7 +32391,7 @@
       "exploits": [
         {
           "edb_id": "32350",
-          "description": "Apple Bonjour for Windows 1.0.4 - mDNSResponder Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Apple Bonjour for Windows 1.0.4 - mDNSResponder NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-09-09",
           "date_added": "2008-09-09",
           "date_updated": "2026-12-15",
@@ -43257,7 +43257,7 @@
       "exploits": [
         {
           "edb_id": "16624",
-          "description": "Adobe - 'util.printf()' Local Buffer Overflow (Metasploit) (2)",
+          "description": "Adobe - 'util.printf()' Local Buffer Overflow (Metasploit)",
           "date": "2010-09-25",
           "date_added": "2010-09-25",
           "date_updated": "2026-12-15",
@@ -43334,7 +43334,7 @@
         },
         {
           "edb_id": "16504",
-          "description": "Adobe - 'util.printf()' Local Buffer Overflow (Metasploit) (1)",
+          "description": "Adobe - 'util.printf()' Remote Buffer Overflow (Metasploit)",
           "date": "2010-05-03",
           "date_added": "2010-05-03",
           "date_updated": "2026-12-15",
@@ -44773,7 +44773,7 @@
       "exploits": [
         {
           "edb_id": "6031",
-          "description": "OllyDbg 1.10 and ImpREC 1.7f - Export Name Buffer Overflow",
+          "description": "OllyDbg 1.10/ImpREC 1.7f - Export Name Buffer Overflow",
           "date": "2008-07-08",
           "date_added": "2008-07-07",
           "date_updated": "",
@@ -55764,7 +55764,7 @@
       "exploits": [
         {
           "edb_id": "6296",
-          "description": "BtiTracker 1.4.7 / xbtit 2.0.542 - 'info_hash' SQL Injection (SQLi)",
+          "description": "BtiTracker 1.4.7/xbtit 2.0.542 - 'info_hash' SQL Injection (SQLi)",
           "date": "2008-08-25",
           "date_added": "2008-08-24",
           "date_updated": "2016-12-21",
@@ -56086,7 +56086,7 @@
       "exploits": [
         {
           "edb_id": "32451",
-          "description": "Linux Kernel (Fedora 8/9) - 'utrace_control' Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Linux Kernel (Fedora 8/9) - 'utrace_control' NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-10-02",
           "date_added": "2008-10-02",
           "date_updated": "2016-09-04",
@@ -58879,7 +58879,7 @@
       "exploits": [
         {
           "edb_id": "6471",
-          "description": "Apple QuickTime 7.5.5 / iTunes 8.0 - Remote Off-by-One Crash (PoC)",
+          "description": "Apple QuickTime 7.5.5/iTunes 8.0 - Remote Off-by-One Crash (PoC)",
           "date": "2008-09-16",
           "date_added": "2008-09-15",
           "date_updated": "2016-10-27",
@@ -60955,7 +60955,7 @@
       "exploits": [
         {
           "edb_id": "7431",
-          "description": "Microsoft Visual Basic - ActiveX Controls mscomct2.ocx Buffer Overflow Crash (PoC)",
+          "description": "Microsoft Visual Basic - ActiveX Controls 'mscomct2.ocx' Buffer Overflow Crash (PoC)",
           "date": "2008-12-12",
           "date_added": "2008-12-11",
           "date_updated": "2026-12-15",
@@ -61372,7 +61372,7 @@
       "exploits": [
         {
           "edb_id": "6614",
-          "description": "Mozilla Firefox 3.0.3 - User Interface Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Mozilla Firefox 3.0.3 - User Interface NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-09-28",
           "date_added": "2008-09-27",
           "date_updated": "2016-12-23",
@@ -63084,7 +63084,7 @@
       "exploits": [
         {
           "edb_id": "6215",
-          "description": "pPIM 1.0 - 'file' Arbitrary File Delete / 'date' Reflected Cross-Site Scripting (XSS)",
+          "description": "pPIM 1.0 - 'file' Arbitrary File Deletion / 'date' Reflected Cross-Site Scripting (XSS)",
           "date": "2008-08-10",
           "date_added": "2008-08-09",
           "date_updated": "2016-12-30",
@@ -63119,7 +63119,7 @@
       "exploits": [
         {
           "edb_id": "6215",
-          "description": "pPIM 1.0 - 'file' Arbitrary File Delete / 'date' Reflected Cross-Site Scripting (XSS)",
+          "description": "pPIM 1.0 - 'file' Arbitrary File Deletion / 'date' Reflected Cross-Site Scripting (XSS)",
           "date": "2008-08-10",
           "date_added": "2008-08-09",
           "date_updated": "2016-12-30",
@@ -65429,7 +65429,7 @@
       "exploits": [
         {
           "edb_id": "32452",
-          "description": "Adobe Flash Player 9/10 - SWF Version Null Pointer Dereference Denial of Service (DoS)",
+          "description": "Adobe Flash Player 9/10 - SWF Version NULL Pointer Dereference Denial of Service (DoS)",
           "date": "2008-10-02",
           "date_added": "2008-10-02",
           "date_updated": "2026-12-15",
@@ -65459,7 +65459,7 @@
       "exploits": [
         {
           "edb_id": "4903",
-          "description": "NUVICO DVR NVDV4 / PdvrAtl Module 'PdvrAtl.DLL 1.0.1.25' - Remote Buffer Overflow",
+          "description": "NUVICO DVR NVDV4/PdvrAtl Module 'PdvrAtl.DLL 1.0.1.25' - Remote Buffer Overflow",
           "date": "2008-01-13",
           "date_added": "2008-01-12",
           "date_updated": "",
@@ -71712,7 +71712,7 @@
       "exploits": [
         {
           "edb_id": "5522",
-          "description": "LokiCMS 0.3.3 - 'delete' Arbitrary File Delete",
+          "description": "LokiCMS 0.3.3 - 'delete' Arbitrary File Deletion",
           "date": "2008-04-29",
           "date_added": "2008-04-28",
           "date_updated": "",
@@ -74300,7 +74300,7 @@
       "exploits": [
         {
           "edb_id": "7150",
-          "description": "CUPS 1.3.7 - Cross-Site Request Forgery (CSRF) (Add RSS Subscription) Remote Denial of Service (DoS)",
+          "description": "CUPS 1.3.7 - Add RSS Subscription Cross-Site Request Forgery (CSRF) Remote Denial of Service (DoS)",
           "date": "2008-11-18",
           "date_added": "2008-11-17",
           "date_updated": "",
@@ -75346,7 +75346,7 @@
       "exploits": [
         {
           "edb_id": "31864",
-          "description": "Xerox DocuShare <= 6 - docushare/dsweb/ServicesLib/Group URI Cross-Site Scripting (XSS)",
+          "description": "Xerox DocuShare <= 6 - 'docushare/dsweb/ServicesLib/Group' URI Cross-Site Scripting (XSS)",
           "date": "2008-05-29",
           "date_added": "2008-05-29",
           "date_updated": "2014-02-24",
@@ -75369,7 +75369,7 @@
         },
         {
           "edb_id": "31862",
-          "description": "Xerox DocuShare <= 6 - dsdn/dsweb/SearchResults URI Cross-Site Scripting (XSS)",
+          "description": "Xerox DocuShare <= 6 - 'dsdn/dsweb/SearchResults' URI Cross-Site Scripting (XSS)",
           "date": "2008-05-29",
           "date_added": "2008-05-29",
           "date_updated": "2014-02-24",
@@ -75392,7 +75392,7 @@
         },
         {
           "edb_id": "31863",
-          "description": "Xerox DocuShare <= 6 - dsdn/dsweb/Services/User URI Cross-Site Scripting (XSS)",
+          "description": "Xerox DocuShare <= 6 - 'dsdn/dsweb/Services/User' URI Cross-Site Scripting (XSS)",
           "date": "2008-05-29",
           "date_added": "2008-05-29",
           "date_updated": "2014-02-24",
@@ -77423,7 +77423,7 @@
         },
         {
           "edb_id": "16392",
-          "description": "Microsoft SQL Server 2000/2005 - 'MS09-004' sp_replwritetovarbin Memory Corruption (Metasploit)",
+          "description": "Microsoft SQL Server 2000/2005 - 'MS09-004' 'sp_replwritetovarbin' Memory Corruption (Metasploit)",
           "date": "2011-01-24",
           "date_added": "2011-01-24",
           "date_updated": "2011-03-09",
@@ -77449,7 +77449,7 @@
         },
         {
           "edb_id": "16396",
-          "description": "Microsoft SQL Server 2000/2005 - 'MS09-004' sp_replwritetovarbin Memory Corruption (via SQL Injection) (Metasploit)",
+          "description": "Microsoft SQL Server 2000/2005 - 'MS09-004' 'sp_replwritetovarbin' Memory Corruption (via SQL Injection) (Metasploit)",
           "date": "2011-02-08",
           "date_added": "2011-02-08",
           "date_updated": "2011-03-10",
@@ -85898,7 +85898,7 @@
       "exploits": [
         {
           "edb_id": "7443",
-          "description": "FlexPHPNews 0.0.6 / PRO - SQL Injection (SQLi) / Authentication Bypass",
+          "description": "FlexPHPNews 0.0.6/PRO - SQL Injection (SQLi) / Authentication Bypass",
           "date": "2008-12-14",
           "date_added": "2008-12-13",
           "date_updated": "2016-12-05",
@@ -94248,7 +94248,7 @@
       "exploits": [
         {
           "edb_id": "6990",
-          "description": "nicLOR Sito - includefile Local File Inclusion (LFI)",
+          "description": "nicLOR Sito - 'includefile.php' Local File Inclusion (LFI)",
           "date": "2008-11-04",
           "date_added": "2008-11-03",
           "date_updated": "",
@@ -98647,7 +98647,7 @@
       "exploits": [
         {
           "edb_id": "31603",
-          "description": "Parallels Virtuozzo Containers 3.0.0-25.4/4.0.0-365.6 VZPP Interface File Manger - Cross-Site Request Forgery (CSRF)",
+          "description": "Parallels Virtuozzo Containers 3.0.0-25.4/4.0.0-365.6 VZPP Interface File Manager - Cross-Site Request Forgery (CSRF)",
           "date": "2008-04-03",
           "date_added": "2008-04-03",
           "date_updated": "2014-02-12",
@@ -101641,7 +101641,7 @@
       "exploits": [
         {
           "edb_id": "31671",
-          "description": "TorrentFlux 2.3 - 'admin.php' Cross-Site Request Forgery (CSRF) (Add Admin)",
+          "description": "TorrentFlux 2.3 - 'admin.php' Add Admin Cross-Site Request Forgery (CSRF)",
           "date": "2008-04-18",
           "date_added": "2008-04-18",
           "date_updated": "2014-02-14",
@@ -111937,7 +111937,7 @@
       "exploits": [
         {
           "edb_id": "31112",
-          "description": "DevTracker Module For bcoos 1.1.11 and E-xoops 1.0.8 - Multiple Cross-Site Scripting (XSS)",
+          "description": "DevTracker Module For bcoos 1.1.11/E-xoops 1.0.8 - Multiple Cross-Site Scripting (XSS)",
           "date": "2008-02-04",
           "date_added": "2008-02-04",
           "date_updated": "2014-01-21",
@@ -115119,7 +115119,7 @@
       "exploits": [
         {
           "edb_id": "31890",
-          "description": "Diigo Toolbar and Diigolet Comment Feature - HTML Injection / Information Disclosure",
+          "description": "Diigo Toolbar/Diigolet Comment Feature - HTML Injection / Information Disclosure",
           "date": "2008-06-20",
           "date_added": "2008-06-20",
           "date_updated": "2014-02-25",

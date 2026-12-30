@@ -646,7 +646,7 @@
       "exploits": [
         {
           "edb_id": "20473",
-          "description": "Cisco Catalyst 4000 4.x/5.x/Catalyst 5000 4.5/5.x/Catalyst 6000 5.x - Memory Leak Denial of Service (DoS)",
+          "description": "Cisco Catalyst 4000 4.x/5.x / Catalyst 5000 4.5/5.x / Catalyst 6000 5.x - Memory Leak Denial of Service (DoS)",
           "date": "2000-12-06",
           "date_added": "2000-12-06",
           "date_updated": "2012-08-13",
@@ -2086,7 +2086,7 @@
       "exploits": [
         {
           "edb_id": "258",
-          "description": "glibc-2.2 / openssh-2.3.0p1 / glibc 2.1.9x - 'RESOLV_HOST_CONF' Local Arbitrary File Read",
+          "description": "glibc-2.2/openssh-2.3.0p1/glibc 2.1.9x - 'RESOLV_HOST_CONF' Local Arbitrary File Read",
           "date": "2001-01-25",
           "date_added": "2001-01-24",
           "date_updated": "2017-11-15",
@@ -2399,7 +2399,7 @@
       "exploits": [
         {
           "edb_id": "20604",
-          "description": "Debian 2.2 / Su.S.E 6.3/6.4/7.0 - man '-l' Format String",
+          "description": "Debian 2.2 / Su.S.E 6.3/6.4/7.0 - 'man' '-l' Format String",
           "date": "2001-01-31",
           "date_added": "2001-01-31",
           "date_updated": "2012-08-18",
@@ -5396,7 +5396,7 @@
       "exploits": [
         {
           "edb_id": "20747",
-          "description": "Oracle Application Server 4.0.8.2 - ndwfn4.so Buffer Overflow Crash (PoC)",
+          "description": "Oracle Application Server 4.0.8.2 - 'ndwfn4.so' Buffer Overflow Crash (PoC)",
           "date": "2001-04-11",
           "date_added": "2001-04-11",
           "date_updated": "2012-08-22",
@@ -6331,7 +6331,7 @@
       "exploits": [
         {
           "edb_id": "20930",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow Crash (PoC)",
+          "description": "Microsoft Index Server 2.0/Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow Crash (PoC)",
           "date": "2001-06-18",
           "date_added": "2001-06-18",
           "date_updated": "2016-12-08",
@@ -6380,7 +6380,7 @@
         },
         {
           "edb_id": "20931",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (1)",
+          "description": "Microsoft Index Server 2.0/Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (1)",
           "date": "2001-06-21",
           "date_added": "2001-06-21",
           "date_updated": "2016-12-08",
@@ -6403,7 +6403,7 @@
         },
         {
           "edb_id": "20932",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (2)",
+          "description": "Microsoft Index Server 2.0/Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (2)",
           "date": "2001-06-18",
           "date_added": "2001-06-18",
           "date_updated": "2016-12-08",
@@ -6426,7 +6426,7 @@
         },
         {
           "edb_id": "20933",
-          "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow",
+          "description": "Microsoft Index Server 2.0/Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow",
           "date": "2001-06-18",
           "date_added": "2001-06-18",
           "date_updated": "2016-12-08",
@@ -7441,7 +7441,7 @@
       "exploits": [
         {
           "edb_id": "20737",
-          "description": "SCO OpenServer 5.0.6 - lpshut Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - 'lpshut' Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7470,7 +7470,7 @@
       "exploits": [
         {
           "edb_id": "20739",
-          "description": "SCO OpenServer 5.0.6 - lpusers Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - 'lpusers' Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7499,7 +7499,7 @@
       "exploits": [
         {
           "edb_id": "20742",
-          "description": "SCO OpenServer 5.0.6 - recon Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - 'recon' Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7528,7 +7528,7 @@
       "exploits": [
         {
           "edb_id": "20736",
-          "description": "SCO OpenServer 5.0.6 - lpforms Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - 'lpforms' Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -7557,7 +7557,7 @@
       "exploits": [
         {
           "edb_id": "20735",
-          "description": "SCO OpenServer 5.0.6 - lpadmin Buffer Overflow Crash (PoC)",
+          "description": "SCO OpenServer 5.0.6 - 'lpadmin' Buffer Overflow Crash (PoC)",
           "date": "2001-03-27",
           "date_added": "2001-03-27",
           "date_updated": "2012-08-22",
@@ -8316,7 +8316,7 @@
       "exploits": [
         {
           "edb_id": "21058",
-          "description": "Sun Solaris 2.6/7/8 (SPARC) - xlock Heap Buffer Overflow",
+          "description": "Sun Solaris 2.6/7/8 (SPARC) - 'xlock' Heap Buffer Overflow",
           "date": "2001-08-10",
           "date_added": "2001-08-10",
           "date_updated": "2012-09-04",
@@ -8339,7 +8339,7 @@
         },
         {
           "edb_id": "21059",
-          "description": "Sun Solaris 8 - x86 xlock Heap Buffer Overflow",
+          "description": "Sun Solaris 8 - x86 'xlock' Heap Buffer Overflow",
           "date": "2001-08-10",
           "date_added": "2001-08-10",
           "date_updated": "2012-09-04",
@@ -8839,7 +8839,7 @@
       "exploits": [
         {
           "edb_id": "20946",
-          "description": "Cerberus FTP Server 1.x - Unauthenticated Buffer Overflow (Denial of Service) (PoC)",
+          "description": "Cerberus FTP Server 1.x - Unauthenticated Buffer Overflow Denial of Service (DoS) (PoC)",
           "date": "2001-06-21",
           "date_added": "2001-06-21",
           "date_updated": "2017-05-12",
@@ -14579,7 +14579,7 @@
       "exploits": [
         {
           "edb_id": "21181",
-          "description": "Microsoft Internet Explorer 6.0 / Mozilla 0.9.6 / Opera 5.1 - Image Count Denial of Service (DoS)",
+          "description": "Microsoft Internet Explorer 6.0/Mozilla 0.9.6/Opera 5.1 - Image Count Denial of Service (DoS)",
           "date": "2001-12-11",
           "date_added": "2001-12-11",
           "date_updated": "2012-09-09",
@@ -14610,7 +14610,7 @@
       "exploits": [
         {
           "edb_id": "21181",
-          "description": "Microsoft Internet Explorer 6.0 / Mozilla 0.9.6 / Opera 5.1 - Image Count Denial of Service (DoS)",
+          "description": "Microsoft Internet Explorer 6.0/Mozilla 0.9.6/Opera 5.1 - Image Count Denial of Service (DoS)",
           "date": "2001-12-11",
           "date_added": "2001-12-11",
           "date_updated": "2012-09-09",
@@ -14641,7 +14641,7 @@
       "exploits": [
         {
           "edb_id": "21181",
-          "description": "Microsoft Internet Explorer 6.0 / Mozilla 0.9.6 / Opera 5.1 - Image Count Denial of Service (DoS)",
+          "description": "Microsoft Internet Explorer 6.0/Mozilla 0.9.6/Opera 5.1 - Image Count Denial of Service (DoS)",
           "date": "2001-12-11",
           "date_added": "2001-12-11",
           "date_updated": "2012-09-09",
@@ -15120,7 +15120,7 @@
         },
         {
           "edb_id": "1167",
-          "description": "Sun Solaris 10 LPD - Arbitrary File Delete (Metasploit)",
+          "description": "Sun Solaris 10 LPD - Arbitrary File Deletion (Metasploit)",
           "date": "2005-08-19",
           "date_added": "2005-08-18",
           "date_updated": "",
